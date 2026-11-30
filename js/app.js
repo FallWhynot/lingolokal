@@ -32,7 +32,7 @@
   };
 
   const SCRIPT_GATED_VIEWS = new Set([
-    'flashcards', 'conjugation', 'quiz', 'dialogs', 'readings', 'grammar', 'exam', 'dictionary', 'sprint'
+    'conjugation', 'exam'
   ]);
 
   const NAV_ITEMS = [
@@ -737,7 +737,7 @@
     const pack = state.packs[langCode];
     if (!pack || !Array.isArray(pack.flashcards)) return 0;
     const today = Store.getTodayKey(0);
-    return pack.flashcards.filter((c) => Store.isCardDue(c, today)).length;
+    return pack.flashcards.filter((c) => Store.isCardReviewDue(c, today)).length;
   }
 
   function renderLangSelectors() {
@@ -1002,18 +1002,12 @@
       let badge = '';
       if (hub.id === 'hub-learn') {
         if (!gate.unlocked) {
-          badge = `<span class="nav-badge" title="Kuasai ${gate.required} huruf aksara">${gate.learned}/${gate.required}</span>`;
+          badge = `<span class="nav-badge-muted" title="Kenali ${gate.required} huruf aksara">${gate.learned}/${gate.required}</span>`;
         } else if (totalMods > 0) {
           badge = `<span class="nav-badge-muted">${doneMods}/${totalMods}</span>`;
         }
-      } else if (hub.id === 'hub-practice') {
-        if (!gate.unlocked) {
-          badge = `<span class="nav-lock-pill" title="Kuasai ${gate.required} huruf aksara dulu">${ICONS.lock}</span>`;
-        } else if (dueCount > 0) {
-          badge = `<span class="nav-badge" aria-label="${dueCount} kartu jatuh tempo">${dueCount}</span>`;
-        }
-      } else if (hub.id === 'hub-immerse' && !gate.unlocked) {
-        badge = `<span class="nav-lock-pill" title="Kuasai ${gate.required} huruf aksara dulu">${ICONS.lock}</span>`;
+      } else if (hub.id === 'hub-practice' && dueCount > 0) {
+        badge = `<span class="nav-badge" aria-label="${dueCount} kata siap diulas">${dueCount}</span>`;
       }
       return `<li><button type="button" class="nav-btn" data-nav="${targetView}" ${active ? 'aria-current="page"' : ''}>${ICONS[hub.icon]}<span>${esc(hub.label)}</span>${badge}</button></li>`;
     }).join('');
@@ -1966,11 +1960,21 @@
     let heroCtaLabel = recMod ? 'Mulai Pelajaran Modul' : 'Buka Peta Belajar';
     let heroCtaAttrs = recMod ? `data-action="lesson-start" data-mod="${esc(recMod.id)}"` : 'data-nav="modules"';
 
-    if (!gate.unlocked) {
+    const draft = getLessonDraft(meta.code);
+    if (draft && pack) {
+      const dMod = pack.modules.find((m) => m.id === draft.modId);
+      if (dMod) {
+        heroEyebrow = `Sedang Dipelajari · Tahap ${draft.step}/6`;
+        heroHeading = draft.unitTitle || cleanModuleTitle(dMod);
+        heroSub = `Lanjutkan pertemuan terakhirmu di Level ${dMod.level} tepat dari Tahap ${draft.step} tanpa mengulang dari awal.`;
+        heroCtaLabel = `Lanjutkan Pertemuan (Tahap ${draft.step}/6)`;
+        heroCtaAttrs = 'data-action="resume-lesson-draft"';
+      }
+    } else if (!gate.unlocked) {
       const remain = Math.max(1, gate.required - gate.learned);
       heroEyebrow = `Langkah Awal · Fondasi Aksara`;
       heroHeading = `Kenali ${remain} huruf ${meta.name_id} lagi`;
-      heroSub = `Hafalkan minimal ${gate.required} huruf dasar di Kartu Aksara agar seluruh modul dan Quiz Harian terbuka.`;
+      heroSub = `Kenali ${gate.required} huruf dasar di Kartu Aksara agar membaca kosakata ${meta.name_id} jauh lebih mudah. Kamus & Tata Bahasa tetap bebas dibuka.`;
       heroPct = gate.pct;
       heroPctLabel = `${gate.learned}/${gate.required} huruf dasar`;
       heroCtaLabel = `Mulai Kartu Aksara (${gate.learned}/${gate.required})`;
@@ -2027,10 +2031,10 @@
             <span class="kpi-label">Soal diperbarui tiap hari khusus level ${esc(prof.label)}.</span>
           </button>
 
-          <button type="button" class="card calm-action-card" data-nav="${!gate.unlocked ? 'alphabet' : 'flashcards'}">
-            <span class="tag ${!gate.unlocked ? 'accent' : 'jade'}">${!gate.unlocked ? `${gate.learned}/${gate.required} huruf` : `${dueCount} siap diulas`}</span>
-            <strong class="calm-card-title">${!gate.unlocked ? 'Kartu Aksara' : 'Kartu Hafalan'}</strong>
-            <span class="kpi-label">${!gate.unlocked ? '1 huruf per kartu dengan audio pelafalan.' : 'Ulas kosakata terjadwal dalam 2 menit.'}</span>
+          <button type="button" class="card calm-action-card" data-nav="flashcards">
+            <span class="tag ${dueCount > 0 ? 'jade' : ''}">${dueCount > 0 ? `${dueCount} kata siap diulas` : 'Sesi baru (20 kata)'}</span>
+            <strong class="calm-card-title">Kartu Hafalan</strong>
+            <span class="kpi-label">${dueCount > 0 ? 'Ulas kosakata yang jatuh tempo hari ini.' : 'Pelajari 20 kartu baru sesuai levelmu.'}</span>
           </button>
 
           <button type="button" class="card calm-action-card" data-nav="dialogs">
@@ -2088,7 +2092,52 @@
     return out;
   }
 
-  function startGuidedLesson(modId, unitIndexArg) {
+  // --- Mid-Lesson Auto-Save Draft (localStorage) ---
+  function getLessonDraft(langCode) {
+    try {
+      const raw = global.localStorage.getItem('lingolokal-lesson-draft');
+      if (!raw) return null;
+      const map = JSON.parse(raw);
+      const code = langCode || (state && state.activeLang);
+      const d = map && code ? map[code] : null;
+      if (!d || !d.modId || !d.step || d.step < 1 || d.step > 6) return null;
+      return d;
+    } catch (_e) {
+      return null;
+    }
+  }
+
+  function saveLessonDraft() {
+    try {
+      if (!state || !ui.lessonModId || !ui.courseUnit || ui.lessonStep < 1 || ui.lessonStep > 6) return;
+      const raw = global.localStorage.getItem('lingolokal-lesson-draft');
+      const map = raw ? JSON.parse(raw) : {};
+      map[state.activeLang] = {
+        modId: ui.lessonModId,
+        unitIndex: ui.courseUnit.unitIndex,
+        unitId: ui.courseUnit.id,
+        unitTitle: ui.courseUnit.title,
+        step: ui.lessonStep,
+        savedAt: Date.now()
+      };
+      global.localStorage.setItem('lingolokal-lesson-draft', JSON.stringify(map));
+    } catch (_e) {}
+  }
+
+  function clearLessonDraft(langCode) {
+    try {
+      const code = langCode || (state && state.activeLang);
+      const raw = global.localStorage.getItem('lingolokal-lesson-draft');
+      if (!raw || !code) return;
+      const map = JSON.parse(raw);
+      if (map && map[code]) {
+        delete map[code];
+        global.localStorage.setItem('lingolokal-lesson-draft', JSON.stringify(map));
+      }
+    } catch (_e) {}
+  }
+
+  function startGuidedLesson(modId, unitIndexArg, initialStep) {
     const pack = getActivePack();
     if (!pack) return;
     const mod = pack.modules.find((m) => m.id === modId);
@@ -2098,11 +2147,9 @@
     const syllabus = CE && CE.buildLevelSyllabus ? CE.buildLevelSyllabus(pack, mod.id, 22) : [];
     ui.courseSyllabus = syllabus;
 
-    // If caller passed a specific unitIndex (including '0'), jump straight into that Pertemuan.
-    // Otherwise open the Level Syllabus view so the learner sees all Pertemuan in this level.
     if (unitIndexArg !== undefined && unitIndexArg !== null && unitIndexArg !== '') {
       const idx = Math.max(0, Math.min(Number(unitIndexArg) || 0, Math.max(0, syllabus.length - 1)));
-      startCourseUnit(pack, mod, syllabus[idx] || null);
+      startCourseUnit(pack, mod, syllabus[idx] || null, initialStep);
       return;
     }
 
@@ -2113,12 +2160,14 @@
     global.scrollTo({ top: 0, behavior: 'auto' });
   }
 
-  function startCourseUnit(pack, mod, unit) {
+  function startCourseUnit(pack, mod, unit, initialStep) {
     if (!unit) return;
     ui.lessonModId = mod.id;
     ui.courseActiveUnitIdx = unit.unitIndex;
     ui.courseUnit = unit;
-    ui.lessonStep = 1; // 1..6 stages, 7 = exam summary / mastery gate
+    const stepNum = Number(initialStep);
+    ui.lessonStep = (stepNum >= 1 && stepNum <= 6) ? stepNum : 1; // 1..6 stages, 7 = exam summary / mastery gate
+    saveLessonDraft();
 
     // Stage 1: Grammar Deep-Dive + Concept Checks
     ui.courseDeepDive = CE && CE.buildGrammarDeepDive ? CE.buildGrammarDeepDive(pack, unit) : { sections: [], conceptChecks: [] };
@@ -2786,7 +2835,7 @@
           </h1>
           <p class="page-sub" style="margin-bottom:18px;">
             ${passed
-              ? `Kamu lulus Ujian Pertemuan ${unit.unitNumber} Level ${esc(unit.level)} dengan skor ${qPct}% (${ui.courseExamScore}/${qTotal}). Progres silabusmu sudah tercatat.`
+              ? `Kamu lulus Ujian Pertemuan ${unit.unitNumber} Level ${esc(unit.level)} dengan skor ${qPct}% (${ui.courseExamScore}/${qTotal}).${ui.lastLessonSrsSummary && ui.lastLessonSrsSummary.enrolledCount > 0 ? ` Sebanyak ${ui.lastLessonSrsSummary.enrolledCount} kosakata otomatis masuk jadwal ulasan Kartu Hafalan.` : ' Progres silabusmu sudah tercatat.'}`
               : `Untuk lulus standar kursus, kamu butuh minimal 75% jawaban benar. Tinjau ${wrongList.length} soal yang meleset di bawah lalu coba remedial atau ulangi ujian.`}
           </p>
           <div class="mini-metrics-row" style="margin-bottom:18px;">
@@ -3118,12 +3167,29 @@
       return;
     }
     const today = Store.getTodayKey(0);
-    ui.fcQueue = pack.flashcards.filter((c) => {
+    const pool = pack.flashcards.filter((c) => {
       if (ui.fcModule !== 'ALL' && c.module_id !== ui.fcModule) return false;
       if (ui.fcMinedOnly && c.source !== 'mined') return false;
-      if (ui.fcDueOnly && !Store.isCardDue(c, today)) return false;
       return true;
-    }).map((c) => c.id);
+    });
+
+    if (ui.fcDueOnly) {
+      const reviewDue = pool.filter((c) => Store.isCardReviewDue(c, today));
+      const dailyLimit = Math.max(10, Math.min(25, (state && state.settings && state.settings.targetCards) || 20));
+      if (reviewDue.length >= dailyLimit) {
+        ui.fcQueue = reviewDue.map((c) => c.id);
+      } else {
+        const neededNew = Math.max(0, dailyLimit - reviewDue.length);
+        const modOrder = new Map((pack.modules || []).map((m, idx) => [m.id, m.order || idx]));
+        const newCards = pool
+          .filter((c) => !Store.isCardEnrolled(c))
+          .sort((a, b) => (modOrder.get(a.module_id) || 99) - (modOrder.get(b.module_id) || 99))
+          .slice(0, neededNew);
+        ui.fcQueue = reviewDue.concat(newCards).map((c) => c.id);
+      }
+    } else {
+      ui.fcQueue = pool.map((c) => c.id);
+    }
     ui.fcIndex = 0;
     ui.fcFlipped = false;
   }
@@ -3336,7 +3402,7 @@
           <label for="fc-module-select" class="sr-only">Filter modul flashcard</label>
           <select id="fc-module-select" class="lang-select" style="width:auto;min-width:220px;">${modOpts}</select>
           <button type="button" class="chip ${ui.fcDueOnly ? 'active' : ''}" data-action="fc-toggle-due" aria-pressed="${ui.fcDueOnly}">
-            Jatuh Tempo Hari Ini (${getDueCountForLang(state.activeLang)})
+            Fokus Hari Ini (${getDueCountForLang(state.activeLang) > 0 ? `${getDueCountForLang(state.activeLang)} ulasan` : '20 kata baru'})
           </button>
           <button type="button" class="chip ${ui.fcMinedOnly ? 'active' : ''}" data-action="fc-toggle-mined" aria-pressed="${ui.fcMinedOnly}">
             Hasil Tambang (${minedCount})
@@ -6670,6 +6736,15 @@
           }
           break;
         // --- Course Syllabus & 6-Stage Deep Class Flow ---
+        case 'resume-lesson-draft': {
+          const d = getLessonDraft(state.activeLang);
+          if (d) {
+            startGuidedLesson(d.modId, d.unitIndex, d.step);
+          } else {
+            navigate('modules');
+          }
+          break;
+        }
         case 'lesson-start':
           startGuidedLesson(actEl.getAttribute('data-mod'), actEl.getAttribute('data-unit'));
           break;
@@ -6687,6 +6762,7 @@
         case 'lesson-step':
           ui.lessonStep = Number(actEl.getAttribute('data-step')) || 1;
           ui.lessonCardFlipped = false;
+          saveLessonDraft();
           renderView();
           global.scrollTo({ top: 0, behavior: 'auto' });
           break;
@@ -6879,6 +6955,9 @@
                   state.completedModules[state.activeLang] = state.completedModules[state.activeLang] || {};
                   state.completedModules[state.activeLang][ui.lessonModId] = true;
                 }
+                const wrongIds = (ui.courseExamWrong || []).map((q) => q && q.cardId).filter(Boolean);
+                ui.lastLessonSrsSummary = Store.enrollLessonCardsToSrs(state, state.activeLang, unit.cards || [], wrongIds);
+                clearLessonDraft();
                 launchMiniConfetti();
               }
               await persistState();

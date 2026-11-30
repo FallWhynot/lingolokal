@@ -772,10 +772,66 @@
     };
   }
 
+  function isCardEnrolled(card) {
+    const srs = card && card.srs;
+    return Boolean(srs && (srs.due_date || (srs.repetitions || 0) > 0));
+  }
+
+  function isCardReviewDue(card, todayKey) {
+    if (!isCardEnrolled(card)) return false;
+    return card.srs.due_date <= todayKey;
+  }
+
   function isCardDue(card, todayKey) {
     const srs = card.srs || {};
     if (!srs.due_date) return true;
     return srs.due_date <= todayKey;
+  }
+
+  function getDailyFlashcardBudget(state, pack, todayKey) {
+    if (!pack || !Array.isArray(pack.flashcards)) {
+      return { reviewDue: 0, newQuota: 0, totalRecommended: 0, unenrolledCount: 0 };
+    }
+    const today = todayKey || getTodayKey(0);
+    let reviewDue = 0;
+    let unenrolledCount = 0;
+    pack.flashcards.forEach((c) => {
+      if (isCardReviewDue(c, today)) reviewDue += 1;
+      else if (!isCardEnrolled(c)) unenrolledCount += 1;
+    });
+    const target = Math.max(10, Math.min(30, (state && state.settings && state.settings.targetCards) || 20));
+    const studiedToday = (state && state.dailyLogs && state.dailyLogs[today] && state.dailyLogs[today].cards) || 0;
+    const newQuota = Math.min(unenrolledCount, Math.max(0, target - studiedToday));
+    const totalRecommended = reviewDue > 0 ? reviewDue : newQuota;
+    return { reviewDue, newQuota, totalRecommended, unenrolledCount };
+  }
+
+  function enrollLessonCardsToSrs(state, langCode, unitCards, mistakeIds) {
+    const pack = state && state.packs && state.packs[langCode];
+    if (!pack || !Array.isArray(pack.flashcards) || !Array.isArray(unitCards) || !unitCards.length) {
+      return { enrolledCount: 0, reviewTodayCount: 0, reviewTomorrowCount: 0 };
+    }
+    const mistakeSet = new Set(Array.isArray(mistakeIds) ? mistakeIds : []);
+    const cardMap = new Map(pack.flashcards.map((c) => [c.id, c]));
+    const today = getTodayKey(0);
+    let enrolledCount = 0;
+    let reviewTodayCount = 0;
+    let reviewTomorrowCount = 0;
+
+    unitCards.forEach((uc) => {
+      const card = cardMap.get(uc.id);
+      if (!card) return;
+      if (mistakeSet.has(card.id)) {
+        card.srs = previewSM2(card.srs, 1);
+        reviewTodayCount += 1;
+        enrolledCount += 1;
+      } else if (!isCardEnrolled(card) || isCardReviewDue(card, today)) {
+        card.srs = previewSM2(card.srs, 4);
+        reviewTomorrowCount += 1;
+        enrolledCount += 1;
+      }
+    });
+    return { enrolledCount, reviewTodayCount, reviewTomorrowCount };
   }
 
   function isCardMastered(card) {
@@ -999,7 +1055,11 @@
     saveState,
     ensureDayLog,
     previewSM2,
+    isCardEnrolled,
+    isCardReviewDue,
     isCardDue,
+    getDailyFlashcardBudget,
+    enrollLessonCardsToSrs,
     isCardMastered,
     isDayAchieved,
     isDayPartial,

@@ -7873,3 +7873,76 @@ body[data-mode="app"] .home-landing {
     padding: 22px 18px;
   }
 }
+
+/* ==========================================================================
+   VISUAL CALMNESS & 2-TIER NEO-BRUTALIST HIERARCHY (v27)
+   Reduces border/shadow fatigue and enforces max 1 dominant accent per screen
+   ========================================================================== */
+.streak-pill {
+  background: var(--surface);
+  color: var(--ink);
+  border: 2px solid var(--border-brutal);
+  box-shadow: 2px 2px 0 var(--shadow-ink);
+}
+
+.streak-pill svg {
+  color: var(--accent-text);
+}
+
+.calm-level-pill {
+  border: 1.5px solid var(--border-brutal);
+  box-shadow: none;
+  background: var(--surface-subtle);
+}
+
+.calm-level-pill:hover {
+  border-color: var(--border-strong);
+  box-shadow: 2px 2px 0 var(--shadow-ink);
+}
+
+.tag {
+  border-width: 1.5px;
+  box-shadow: none;
+}
+
+.tag.accent {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  border-color: var(--border-brutal);
+}
+
+.tag.jade {
+  background: var(--jade-soft);
+  color: var(--ink);
+  border-color: var(--border-brutal);
+}
+
+.calm-hero {
+  box-shadow: 5px 5px 0 var(--shadow-ink);
+}
+
+.calm-action-card {
+  box-shadow: 2px 2px 0 var(--shadow-ink);
+  border-width: 2px;
+}
+
+.calm-action-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 var(--shadow-ink);
+  border-color: var(--border-strong);
+}
+
+.mini-metric {
+  border: 1.5px solid var(--border);
+  box-shadow: none;
+}
+
+.topbar-home-mobile {
+  display: none;
+}
+
+@media (max-width: 960px) {
+  .topbar-home-mobile {
+    display: inline-flex;
+  }
+}
