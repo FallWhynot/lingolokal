@@ -338,6 +338,60 @@
     applyColorScheme(pref === 'light' || pref === 'dark' ? pref : null);
   }
 
+  const DARK_PALETTES = [
+    {
+      id: 'obsidian',
+      name: 'Warm Obsidian',
+      desc: 'Espresso hangat & ochre gold',
+      swatches: ['#141210', '#1D1A17', '#E5B83B']
+    },
+    {
+      id: 'sumi',
+      name: 'Sumi & Vermilion',
+      desc: 'Tinta sumi & merah cetak',
+      swatches: ['#111110', '#1A1A18', '#EF5B3E']
+    },
+    {
+      id: 'pine',
+      name: 'Chalkboard Pine',
+      desc: 'Papan tulis hijau & kapur kuning',
+      swatches: ['#0F1613', '#16201C', '#E5C14B']
+    },
+    {
+      id: 'graphite',
+      name: 'Graphite Swiss',
+      desc: 'Grafit murni & acid lime',
+      swatches: ['#121212', '#1C1C1C', '#C8F04D']
+    }
+  ];
+
+  function getStoredDarkPalette() {
+    try {
+      const v = global.localStorage.getItem('dark-palette');
+      return DARK_PALETTES.some((p) => p.id === v) ? v : 'obsidian';
+    } catch (_e) {
+      return 'obsidian';
+    }
+  }
+
+  function applyDarkPalette(paletteId) {
+    const valid = DARK_PALETTES.some((p) => p.id === paletteId) ? paletteId : 'obsidian';
+    document.documentElement.dataset.darkPalette = valid;
+    if (currentView === 'stats') {
+      renderStatsChart();
+    } else if (currentView === 'writing') {
+      redrawWritingCanvas(document.getElementById('writing-canvas'));
+    }
+  }
+
+  function setDarkPalettePreference(paletteId) {
+    const valid = DARK_PALETTES.some((p) => p.id === paletteId) ? paletteId : 'obsidian';
+    try {
+      global.localStorage.setItem('dark-palette', valid);
+    } catch (_e) {}
+    applyDarkPalette(valid);
+  }
+
   function toggleThemeTwoState() {
     const sys = getSystemTheme();
     const stored = getStoredScheme();
@@ -5466,6 +5520,25 @@
             </div>
           </div>
 
+          <div style="border-top:1px solid var(--border);margin-top:14px;padding-top:14px;">
+            <span class="field-label-sm">Palet Mode Gelap</span>
+            <p class="kpi-label" style="font-size:0.8rem;margin-bottom:4px;">Klik salah satu palet untuk langsung melihat pratinjau Mode Gelap.</p>
+            <div class="dark-palette-grid" role="group" aria-label="Pilih palet warna mode gelap">
+              ${DARK_PALETTES.map((p) => {
+                const isAct = getStoredDarkPalette() === p.id;
+                return `
+                  <button type="button" class="palette-option-btn ${isAct ? 'active' : ''}" data-action="set-dark-palette" data-val="${esc(p.id)}" aria-pressed="${isAct}">
+                    <span class="palette-swatches" aria-hidden="true">
+                      ${p.swatches.map((hex) => `<span class="palette-swatch" style="background:${hex};"></span>`).join('')}
+                    </span>
+                    <span class="palette-option-name">${esc(p.name)}</span>
+                    <span class="palette-option-desc">${esc(p.desc)}</span>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          </div>
+
           <div style="border-top:1px solid var(--border);margin-top:14px;padding-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;">
             <div>
               <span class="field-label-sm" style="margin-bottom:2px;">Kecepatan Audio Pelafalan</span>
@@ -5623,6 +5696,9 @@
     global.addEventListener('storage', (ev) => {
       if (ev.key === 'color-scheme') {
         applyColorScheme(getStoredScheme());
+        if (currentView === 'settings') renderView();
+      } else if (ev.key === 'dark-palette') {
+        applyDarkPalette(getStoredDarkPalette());
         if (currentView === 'settings') renderView();
       }
     });
@@ -6147,6 +6223,16 @@
           setColorSchemePreference(actEl.getAttribute('data-val'));
           renderView();
           break;
+        case 'set-dark-palette': {
+          const pal = actEl.getAttribute('data-val');
+          setDarkPalettePreference(pal);
+          const resolved = getStoredScheme() || getSystemTheme();
+          if (resolved !== 'dark') {
+            setColorSchemePreference('dark');
+          }
+          renderView();
+          break;
+        }
         case 'download-template': {
           const sel = document.getElementById('template-lang-select');
           const code = sel ? sel.value : ui.settingsTemplateLang;
@@ -7075,6 +7161,7 @@
   // --- Bootstrap ---
   async function init() {
     applyColorScheme(getStoredScheme());
+    applyDarkPalette(getStoredDarkPalette());
     initMobileDrawer();
     initDialogs();
     bindGlobalEvents();
