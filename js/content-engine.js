@@ -623,6 +623,9 @@
     };
 
     topicBuckets.forEach((b) => {
+      if (cur && cur.cards.length >= 10 && b.cards.length >= 15 && cur.cards.length + b.cards.length > maxSize) {
+        pushCur();
+      }
       let idx = 0;
       while (idx < b.cards.length) {
         if (!cur) cur = { topics: [], cards: [] };

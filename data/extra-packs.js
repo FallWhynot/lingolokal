@@ -26192,6 +26192,3483 @@
         "common_mistakes_id": "Pastikan selalu memakai bentuk V3 (past participle) setelah \"be\" (salah: \"is save automatically\", benar: \"is saved automatically\")."
       }
     ]
+  },
+  {
+    "schema_version": "1.0",
+    "language": {
+      "code": "en",
+      "name_id": "Inggris",
+      "name_native": "English",
+      "tts_lang": "en-US",
+      "roadmap_levels": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    },
+    "modules": [
+      {
+        "id": "en-exp-a0-1",
+        "level": "A0",
+        "title": "Angka, Waktu, Hari & Rutinitas Dasar",
+        "order": 100,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menyebutkan waktu, hari, dan angka dasar dalam percakapan sehari-hari",
+          "Menggunakan kata kerja rutinitas pagi hingga malam dengan struktur sederhana",
+          "Menerapkan To Be (am/is/are) dan kata ganti subjek dengan tepat"
+        ]
+      },
+      {
+        "id": "en-exp-a0-2",
+        "level": "A0",
+        "title": "Keluarga, Rumah, Warna & Benda Sekitar",
+        "order": 101,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Memperkenalkan anggota keluarga dan benda di dalam rumah",
+          "Mendeskripsikan benda dengan warna dan kata sifat dasar",
+          "Membedakan penggunaan a/an/the serta kata ganti kepemilikan (my/your/his/her)"
+        ]
+      },
+      {
+        "id": "en-exp-c1-1",
+        "level": "C1",
+        "title": "Wacana Akademik, Riset & Analisis Kritis",
+        "order": 102,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Mengevaluasi bukti, metodologi, dan klaim riset dengan diksi akademik presisi",
+          "Menggunakan participle clauses dan nominalisasi untuk tulisan ilmiah ringkas",
+          "Menyampaikan kritik konstruktif dalam diskusi seminar berbahasa Inggris"
+        ]
+      },
+      {
+        "id": "en-exp-c1-2",
+        "level": "C1",
+        "title": "Kepemimpinan, Strategi Bisnis & Negosiasi Lanjut",
+        "order": 103,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menyampaikan keputusan strategis, mitigasi risiko, dan diplomasi kerja",
+          "Menggunakan cleft sentences dan modal deduksi lanjut saat rapat eksekutif",
+          "Menganalisis studi kasus operasional dan menyusun rekomendasi bisnis"
+        ]
+      },
+      {
+        "id": "en-exp-c2-1",
+        "level": "C2",
+        "title": "Retorika, Nuansa Makna & Idiom Tingkat Tinggi",
+        "order": 104,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menggunakan idiom tingkat tinggi dan diksi presisi secara natural seperti penutur asli",
+          "Menerapkan negative inversion dan subjunctive mood untuk penekanan retoris",
+          "Menangkap sarkasme halus, eufemisme, dan nuansa tersirat dalam debat publik"
+        ]
+      },
+      {
+        "id": "en-exp-c2-2",
+        "level": "C2",
+        "title": "Sastra, Opini Editorial & Gaya Bahasa Native",
+        "order": 105,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Membaca dan menulis esai editorial dengan register bahasa tinggi dan metafora halus",
+          "Menggunakan ellipsis, substitution, dan penanda wacana (discourse markers) secara alami",
+          "Membedakan konotasi emosional dan register formal vs kolokial tingkat lanjut"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "id": "en-exp-a0-1-c01",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "waktu",
+        "front": "today",
+        "reading": "/təˈdeɪ/",
+        "romaji": "/təˈdeɪ/",
+        "meaning_id": "hari ini",
+        "example_native": "I am very happy today.",
+        "example_romaji": "I am very happy today.",
+        "example_id": "Saya sangat senang hari ini.",
+        "mnemonic": "Gabungan to + day (hari ini).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c02",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "waktu",
+        "front": "tomorrow",
+        "reading": "/təˈmɒr.oʊ/",
+        "romaji": "/təˈmɒr.oʊ/",
+        "meaning_id": "besok",
+        "example_native": "My English class is tomorrow morning.",
+        "example_romaji": "My English class is tomorrow morning.",
+        "example_id": "Kelas bahasa Inggris saya besok pagi.",
+        "mnemonic": "Ingat: satu m, dua r (to-mor-row).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c03",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "waktu",
+        "front": "yesterday",
+        "reading": "/ˈjes.tə.deɪ/",
+        "romaji": "/ˈjes.tə.deɪ/",
+        "meaning_id": "kemarin",
+        "example_native": "We met at the park yesterday.",
+        "example_romaji": "We met at the park yesterday.",
+        "example_id": "Kami bertemu di taman kemarin.",
+        "mnemonic": "Selalu dipakai untuk kejadian lampau.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c04",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "waktu",
+        "front": "morning",
+        "reading": "/ˈmɔː.nɪŋ/",
+        "romaji": "/ˈmɔː.nɪŋ/",
+        "meaning_id": "pagi hari",
+        "example_native": "I drink warm water every morning.",
+        "example_romaji": "I drink warm water every morning.",
+        "example_id": "Saya minum air hangat setiap pagi.",
+        "mnemonic": "Dari sapaan Good morning.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c05",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "waktu",
+        "front": "afternoon",
+        "reading": "/ˌɑːf.təˈnuːn/",
+        "romaji": "/ˌɑːf.təˈnuːn/",
+        "meaning_id": "siang / sore",
+        "example_native": "She studies English in the afternoon.",
+        "example_romaji": "She studies English in the afternoon.",
+        "example_id": "Dia belajar bahasa Inggris di sore hari.",
+        "mnemonic": "After (setelah) + noon (tengah hari).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c06",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "waktu",
+        "front": "evening",
+        "reading": "/ˈiːv.nɪŋ/",
+        "romaji": "/ˈiːv.nɪŋ/",
+        "meaning_id": "petang / awal malam",
+        "example_native": "We cook dinner together every evening.",
+        "example_romaji": "We cook dinner together every evening.",
+        "example_id": "Kami memasak makan malam bersama setiap petang.",
+        "mnemonic": "Dipakai sekitar pukul 18.00 sampai 21.00.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c07",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "waktu",
+        "front": "night",
+        "reading": "/naɪt/",
+        "romaji": "/naɪt/",
+        "meaning_id": "malam hari",
+        "example_native": "The street is very quiet at night.",
+        "example_romaji": "The street is very quiet at night.",
+        "example_id": "Jalanan sangat tenang pada malam hari.",
+        "mnemonic": "Gunakan preposisi \"at night\", bukan \"in night\".",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c08",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "waktu",
+        "front": "Monday",
+        "reading": "/ˈmʌn.deɪ/",
+        "romaji": "/ˈmʌn.deɪ/",
+        "meaning_id": "hari Senin",
+        "example_native": "Work starts early on Monday.",
+        "example_romaji": "Work starts early on Monday.",
+        "example_id": "Pekerjaan dimulai pagi pada hari Senin.",
+        "mnemonic": "Huruf awal nama hari selalu kapital.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c09",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "waktu",
+        "front": "Friday",
+        "reading": "/ˈfraɪ.deɪ/",
+        "romaji": "/ˈfraɪ.deɪ/",
+        "meaning_id": "hari Jumat",
+        "example_native": "We watch a movie every Friday.",
+        "example_romaji": "We watch a movie every Friday.",
+        "example_id": "Kami menonton film setiap hari Jumat.",
+        "mnemonic": "Akhir pekan kerja dimulai Jumat sore.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c10",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "waktu",
+        "front": "weekend",
+        "reading": "/ˌwiːkˈend/",
+        "romaji": "/ˌwiːkˈend/",
+        "meaning_id": "akhir pekan",
+        "example_native": "I visit my parents on the weekend.",
+        "example_romaji": "I visit my parents on the weekend.",
+        "example_id": "Saya mengunjungi orang tua pada akhir pekan.",
+        "mnemonic": "Week (minggu) + end (akhir).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c11",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "waktu",
+        "front": "hour",
+        "reading": "/aʊər/",
+        "romaji": "/aʊər/",
+        "meaning_id": "jam (durasi 60 menit)",
+        "example_native": "The bus ride takes one hour.",
+        "example_romaji": "The bus ride takes one hour.",
+        "example_id": "Perjalanan bus memakan waktu satu jam.",
+        "mnemonic": "Huruf \"h\" tidak dibaca, jadi pakai \"an hour\".",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c12",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "waktu",
+        "front": "minute",
+        "reading": "/ˈmɪn.ɪt/",
+        "romaji": "/ˈmɪn.ɪt/",
+        "meaning_id": "menit",
+        "example_native": "Please wait a minute at the door.",
+        "example_romaji": "Please wait a minute at the door.",
+        "example_id": "Tolong tunggu satu menit di pintu.",
+        "mnemonic": "Untuk satuan waktu dibaca \"MI-nit\".",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c13",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "sifat",
+        "front": "early",
+        "reading": "/ˈɜː.li/",
+        "romaji": "/ˈɜː.li/",
+        "meaning_id": "lebih awal / pagi-pagi",
+        "example_native": "He wakes up early for jogging.",
+        "example_romaji": "He wakes up early for jogging.",
+        "example_id": "Dia bangun pagi-pagi untuk lari santai.",
+        "mnemonic": "Lawan katanya adalah late.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c14",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "sifat",
+        "front": "late",
+        "reading": "/leɪt/",
+        "romaji": "/leɪt/",
+        "meaning_id": "terlambat / larut",
+        "example_native": "Sorry, I am ten minutes late.",
+        "example_romaji": "Sorry, I am ten minutes late.",
+        "example_id": "Maaf, saya terlambat sepuluh menit.",
+        "mnemonic": "Dipakai dengan To Be: I am late.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c15",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "kerja",
+        "front": "wake up",
+        "reading": "/weɪk ʌp/",
+        "romaji": "/weɪk ʌp/",
+        "meaning_id": "bangun tidur",
+        "example_native": "I wake up at six every day.",
+        "example_romaji": "I wake up at six every day.",
+        "example_id": "Saya bangun tidur pukul enam setiap hari.",
+        "mnemonic": "Phrasal verb paling dasar untuk rutinitas pagi.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c16",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "benda",
+        "front": "breakfast",
+        "reading": "/ˈbrek.fəst/",
+        "romaji": "/ˈbrek.fəst/",
+        "meaning_id": "sarapan",
+        "example_native": "We eat bread and eggs for breakfast.",
+        "example_romaji": "We eat bread and eggs for breakfast.",
+        "example_id": "Kami makan roti dan telur untuk sarapan.",
+        "mnemonic": "Break (memutus) + fast (puasa semalaman).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c17",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "benda",
+        "front": "lunch",
+        "reading": "/lʌntʃ/",
+        "romaji": "/lʌntʃ/",
+        "meaning_id": "makan siang",
+        "example_native": "Let us have lunch at twelve.",
+        "example_romaji": "Let us have lunch at twelve.",
+        "example_id": "Mari kita makan siang pukul dua belas.",
+        "mnemonic": "Gunakan \"have lunch\" agar terdengar natural.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c18",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "benda",
+        "front": "dinner",
+        "reading": "/ˈdɪn.ər/",
+        "romaji": "/ˈdɪn.ər/",
+        "meaning_id": "makan malam",
+        "example_native": "Dinner is ready on the table.",
+        "example_romaji": "Dinner is ready on the table.",
+        "example_id": "Makan malam sudah siap di meja.",
+        "mnemonic": "Makanan utama di malam hari.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c19",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "kerja",
+        "front": "sleep",
+        "reading": "/sliːp/",
+        "romaji": "/sliːp/",
+        "meaning_id": "tidur",
+        "example_native": "I sleep for seven hours every night.",
+        "example_romaji": "I sleep for seven hours every night.",
+        "example_id": "Saya tidur selama tujuh jam setiap malam.",
+        "mnemonic": "Bentuk lampaunya slept.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c20",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "keterangan",
+        "front": "always",
+        "reading": "/ˈɔːl.weɪz/",
+        "romaji": "/ˈɔːl.weɪz/",
+        "meaning_id": "selalu",
+        "example_native": "She always brings a water bottle.",
+        "example_romaji": "She always brings a water bottle.",
+        "example_id": "Dia selalu membawa botol air.",
+        "mnemonic": "Letakkan sebelum kata kerja utama.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c21",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "keterangan",
+        "front": "sometimes",
+        "reading": "/ˈsʌm.taɪmz/",
+        "romaji": "/ˈsʌm.taɪmz/",
+        "meaning_id": "kadang-kadang",
+        "example_native": "Sometimes I walk to the market.",
+        "example_romaji": "Sometimes I walk to the market.",
+        "example_id": "Kadang-kadang saya berjalan kaki ke pasar.",
+        "mnemonic": "Bisa ditaruh di awal atau tengah kalimat.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-1-c22",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "category": "keterangan",
+        "front": "never",
+        "reading": "/ˈnev.ər/",
+        "romaji": "/ˈnev.ər/",
+        "meaning_id": "tidak pernah",
+        "example_native": "He never skips his morning coffee.",
+        "example_romaji": "He never skips his morning coffee.",
+        "example_id": "Dia tidak pernah melewatkan kopi paginya.",
+        "mnemonic": "Sudah bermakna negatif, jangan ditambah \"not\".",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c01",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "family",
+        "reading": "/ˈfæm.əl.i/",
+        "romaji": "/ˈfæm.əl.i/",
+        "meaning_id": "keluarga",
+        "example_native": "My family lives in Bandung.",
+        "example_romaji": "My family lives in Bandung.",
+        "example_id": "Keluarga saya tinggal di Bandung.",
+        "mnemonic": "Kata benda tunggal kolektif.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c02",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "mother",
+        "reading": "/ˈmʌð.ər/",
+        "romaji": "/ˈmʌð.ər/",
+        "meaning_id": "ibu",
+        "example_native": "My mother cooks delicious soup.",
+        "example_romaji": "My mother cooks delicious soup.",
+        "example_id": "Ibu saya memasak sup yang lezat.",
+        "mnemonic": "Bentuk santainya mom atau mum.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c03",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "father",
+        "reading": "/ˈfɑː.ðər/",
+        "romaji": "/ˈfɑː.ðər/",
+        "meaning_id": "ayah",
+        "example_native": "His father works at a hospital.",
+        "example_romaji": "His father works at a hospital.",
+        "example_id": "Ayahnya bekerja di rumah sakit.",
+        "mnemonic": "Bentuk santainya dad.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c04",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "brother",
+        "reading": "/ˈbrʌð.ər/",
+        "romaji": "/ˈbrʌð.ər/",
+        "meaning_id": "saudara laki-laki",
+        "example_native": "My older brother plays the guitar.",
+        "example_romaji": "My older brother plays the guitar.",
+        "example_id": "Kakak laki-laki saya bermain gitar.",
+        "mnemonic": "Tambah older/younger untuk kakak/adik.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c05",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "sister",
+        "reading": "/ˈsɪs.tər/",
+        "romaji": "/ˈsɪs.tər/",
+        "meaning_id": "saudara perempuan",
+        "example_native": "Her younger sister loves drawing.",
+        "example_romaji": "Her younger sister loves drawing.",
+        "example_id": "Adik perempuannya suka menggambar.",
+        "mnemonic": "Tambah older/younger untuk kakak/adik.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c06",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "friend",
+        "reading": "/frend/",
+        "romaji": "/frend/",
+        "meaning_id": "teman",
+        "example_native": "This is my best friend from school.",
+        "example_romaji": "This is my best friend from school.",
+        "example_id": "Ini teman terbaik saya dari sekolah.",
+        "mnemonic": "Ingat ejaan: i sebelum e (fri-end).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c07",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "house",
+        "reading": "/haʊs/",
+        "romaji": "/haʊs/",
+        "meaning_id": "rumah (bangunan)",
+        "example_native": "Their house has a small garden.",
+        "example_romaji": "Their house has a small garden.",
+        "example_id": "Rumah mereka punya taman kecil.",
+        "mnemonic": "House = bangunannya; home = rasa tempat tinggal.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c08",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "room",
+        "reading": "/ruːm/",
+        "romaji": "/ruːm/",
+        "meaning_id": "kamar / ruangan",
+        "example_native": "My room is clean and bright.",
+        "example_romaji": "My room is clean and bright.",
+        "example_id": "Kamar saya bersih dan terang.",
+        "mnemonic": "Bedroom = kamar tidur; living room = ruang tamu.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c09",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "kitchen",
+        "reading": "/ˈkɪtʃ.ən/",
+        "romaji": "/ˈkɪtʃ.ən/",
+        "meaning_id": "dapur",
+        "example_native": "The kettle is in the kitchen.",
+        "example_romaji": "The kettle is in the kitchen.",
+        "example_id": "Teko air ada di dapur.",
+        "mnemonic": "Jangan tertukar dengan chicken (ayam).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c10",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "table",
+        "reading": "/ˈteɪ.bəl/",
+        "romaji": "/ˈteɪ.bəl/",
+        "meaning_id": "meja",
+        "example_native": "Put the notebook on the table.",
+        "example_romaji": "Put the notebook on the table.",
+        "example_id": "Taruh buku catatan itu di atas meja.",
+        "mnemonic": "Pakai preposisi \"on the table\".",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c11",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "chair",
+        "reading": "/tʃeər/",
+        "romaji": "/tʃeər/",
+        "meaning_id": "kursi",
+        "example_native": "Please sit on this wooden chair.",
+        "example_romaji": "Please sit on this wooden chair.",
+        "example_id": "Silakan duduk di kursi kayu ini.",
+        "mnemonic": "Bunyi awal \"ch\" seperti \"c\" pada cari.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c12",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "window",
+        "reading": "/ˈwɪn.doʊ/",
+        "romaji": "/ˈwɪn.doʊ/",
+        "meaning_id": "jendela",
+        "example_native": "Open the window for fresh air.",
+        "example_romaji": "Open the window for fresh air.",
+        "example_id": "Buka jendela untuk udara segar.",
+        "mnemonic": "Akhiran -ow dibaca \"ou\".",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c13",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "door",
+        "reading": "/dɔːr/",
+        "romaji": "/dɔːr/",
+        "meaning_id": "pintu",
+        "example_native": "Please close the door gently.",
+        "example_romaji": "Please close the door gently.",
+        "example_id": "Tolong tutup pintunya pelan-pelan.",
+        "mnemonic": "Open the door / close the door.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c14",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "book",
+        "reading": "/bʊk/",
+        "romaji": "/bʊk/",
+        "meaning_id": "buku",
+        "example_native": "I read one English book every month.",
+        "example_romaji": "I read one English book every month.",
+        "example_id": "Saya membaca satu buku Inggris setiap bulan.",
+        "mnemonic": "Vokal pendek \"u\" seperti pada look.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c15",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "phone",
+        "reading": "/foʊn/",
+        "romaji": "/foʊn/",
+        "meaning_id": "telepon / ponsel",
+        "example_native": "My phone is on the desk.",
+        "example_romaji": "My phone is on the desk.",
+        "example_id": "Ponsel saya ada di atas meja kerja.",
+        "mnemonic": "Huruf ph dibaca /f/.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c16",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "benda",
+        "front": "water",
+        "reading": "/ˈwɔː.tər/",
+        "romaji": "/ˈwɔː.tər/",
+        "meaning_id": "air",
+        "example_native": "Can I have a glass of water?",
+        "example_romaji": "Can I have a glass of water?",
+        "example_id": "Boleh saya minta segelas air?",
+        "mnemonic": "Uncountable noun, jadi pakai \"a glass of water\".",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c17",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "sifat",
+        "front": "blue",
+        "reading": "/bluː/",
+        "romaji": "/bluː/",
+        "meaning_id": "biru",
+        "example_native": "The sky is bright blue today.",
+        "example_romaji": "The sky is bright blue today.",
+        "example_id": "Langit berwarna biru cerah hari ini.",
+        "mnemonic": "Kata sifat warna ditaruh sebelum kata benda.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c18",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "sifat",
+        "front": "green",
+        "reading": "/ɡriːn/",
+        "romaji": "/ɡriːn/",
+        "meaning_id": "hijau",
+        "example_native": "She wears a green jacket to class.",
+        "example_romaji": "She wears a green jacket to class.",
+        "example_id": "Dia memakai jaket hijau ke kelas.",
+        "mnemonic": "Vokal panjang /iː/ karena dua e.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c19",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "sifat",
+        "front": "big",
+        "reading": "/bɪɡ/",
+        "romaji": "/bɪɡ/",
+        "meaning_id": "besar",
+        "example_native": "They live in a big city.",
+        "example_romaji": "They live in a big city.",
+        "example_id": "Mereka tinggal di kota besar.",
+        "mnemonic": "Sinonim lebih formal: large.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c20",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "sifat",
+        "front": "small",
+        "reading": "/smɔːl/",
+        "romaji": "/smɔːl/",
+        "meaning_id": "kecil",
+        "example_native": "We ordered two small cups of tea.",
+        "example_romaji": "We ordered two small cups of tea.",
+        "example_id": "Kami memesan dua cangkir teh kecil.",
+        "mnemonic": "Lawan kata langsung dari big.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c21",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "sifat",
+        "front": "new",
+        "reading": "/njuː/",
+        "romaji": "/njuː/",
+        "meaning_id": "baru",
+        "example_native": "He bought a new pair of shoes.",
+        "example_romaji": "He bought a new pair of shoes.",
+        "example_id": "Dia membeli sepasang sepatu baru.",
+        "mnemonic": "Lawan katanya old.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-a0-2-c22",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "category": "sifat",
+        "front": "clean",
+        "reading": "/kliːn/",
+        "romaji": "/kliːn/",
+        "meaning_id": "bersih / membersihkan",
+        "example_native": "Keep your study desk clean every day.",
+        "example_romaji": "Keep your study desk clean every day.",
+        "example_id": "Jaga meja belajarmu tetap bersih setiap hari.",
+        "mnemonic": "Bisa jadi kata sifat maupun kata kerja.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c01",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "akademik",
+        "front": "hypothesis",
+        "reading": "/haɪˈpɒθ.ə.sɪs/",
+        "romaji": "/haɪˈpɒθ.ə.sɪs/",
+        "meaning_id": "hipotesis / dugaan ilmiah awal",
+        "example_native": "The team designed an experiment to test their hypothesis.",
+        "example_romaji": "The team designed an experiment to test their hypothesis.",
+        "example_id": "Tim itu merancang eksperimen untuk menguji hipotesis mereka.",
+        "mnemonic": "Bentuk jamaknya hypotheses.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c02",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "akademik",
+        "front": "methodology",
+        "reading": "/ˌmeθ.əˈdɒl.ə.dʒi/",
+        "romaji": "/ˌmeθ.əˈdɒl.ə.dʒi/",
+        "meaning_id": "metodologi / kerangka metode",
+        "example_native": "A clear methodology strengthens the credibility of any paper.",
+        "example_romaji": "A clear methodology strengthens the credibility of any paper.",
+        "example_id": "Metodologi yang jelas memperkuat kredibilitas makalah mana pun.",
+        "mnemonic": "Bukan sekadar method; mencakup sistem metode keseluruhan.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c03",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "kerja",
+        "front": "correlate",
+        "reading": "/ˈkɒr.ə.leɪt/",
+        "romaji": "/ˈkɒr.ə.leɪt/",
+        "meaning_id": "berkorelasi / saling berkaitan",
+        "example_native": "Higher reading frequency tends to correlate with richer vocabulary.",
+        "example_romaji": "Higher reading frequency tends to correlate with richer vocabulary.",
+        "example_id": "Frekuensi membaca lebih tinggi cenderung berkorelasi dengan kosakata lebih kaya.",
+        "mnemonic": "Ingat: correlation does not imply causation.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c04",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "kerja",
+        "front": "substantiate",
+        "reading": "/səbˈstæn.ʃi.eɪt/",
+        "romaji": "/səbˈstæn.ʃi.eɪt/",
+        "meaning_id": "membuktikan dengan bukti kuat",
+        "example_native": "You must substantiate every claim with peer-reviewed data.",
+        "example_romaji": "You must substantiate every claim with peer-reviewed data.",
+        "example_id": "Kamu harus membuktikan setiap klaim dengan data tinjauan sejawat.",
+        "mnemonic": "Lebih kuat daripada sekadar support.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c05",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "kerja",
+        "front": "refute",
+        "reading": "/rɪˈfjuːt/",
+        "romaji": "/rɪˈfjuːt/",
+        "meaning_id": "membantah dengan bukti valid",
+        "example_native": "New archaeological findings refute the earlier timeline.",
+        "example_romaji": "New archaeological findings refute the earlier timeline.",
+        "example_id": "Temuan arkeologi baru membantah lini masa sebelumnya.",
+        "mnemonic": "Refute = membantah pakai bukti; deny = sekadar menyangkal.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c06",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "kerja",
+        "front": "extrapolate",
+        "reading": "/ɪkˈstræp.ə.leɪt/",
+        "romaji": "/ɪkˈstræp.ə.leɪt/",
+        "meaning_id": "mengekstrapolasi / memproyeksikan dari data",
+        "example_native": "Researchers extrapolate future demand from five-year trends.",
+        "example_romaji": "Researchers extrapolate future demand from five-year trends.",
+        "example_id": "Peneliti memproyeksikan permintaan masa depan dari tren lima tahun.",
+        "mnemonic": "Extra (di luar) + polate (memperkirakan).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c07",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "sifat",
+        "front": "rigorous",
+        "reading": "/ˈrɪɡ.ər.əs/",
+        "romaji": "/ˈrɪɡ.ər.əs/",
+        "meaning_id": "ketat / teliti secara metodologis",
+        "example_native": "The vaccine underwent rigorous clinical testing before approval.",
+        "example_romaji": "The vaccine underwent rigorous clinical testing before approval.",
+        "example_id": "Vaksin itu menjalani pengujian klinis ketat sebelum disetujui.",
+        "mnemonic": "Kolokasi umum: rigorous analysis / rigorous standards.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c08",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "sifat",
+        "front": "ambiguous",
+        "reading": "/æmˈbɪɡ.ju.əs/",
+        "romaji": "/æmˈbɪɡ.ju.əs/",
+        "meaning_id": "ambigu / bermakna ganda",
+        "example_native": "Avoid ambiguous wording in survey questions.",
+        "example_romaji": "Avoid ambiguous wording in survey questions.",
+        "example_id": "Hindari redaksi ambigu dalam pertanyaan survei.",
+        "mnemonic": "Lawan katanya unambiguous / explicit.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c09",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "sifat",
+        "front": "coherent",
+        "reading": "/kəʊˈhɪə.rənt/",
+        "romaji": "/kəʊˈhɪə.rənt/",
+        "meaning_id": "koheren / runtut dan logis",
+        "example_native": "A coherent essay links each paragraph to the thesis.",
+        "example_romaji": "A coherent essay links each paragraph to the thesis.",
+        "example_id": "Esai yang runtut menghubungkan setiap paragraf ke tesis utama.",
+        "mnemonic": "Kunci skor tinggi di IELTS Writing Coherence.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c10",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "sifat",
+        "front": "underlying",
+        "reading": "/ˌʌn.dəˈlaɪ.ɪŋ/",
+        "romaji": "/ˌʌn.dəˈlaɪ.ɪŋ/",
+        "meaning_id": "mendasar / tersembunyi di balik permukaan",
+        "example_native": "We need to identify the underlying cause of user churn.",
+        "example_romaji": "We need to identify the underlying cause of user churn.",
+        "example_id": "Kita perlu mengidentifikasi penyebab mendasar turunnya pengguna.",
+        "mnemonic": "Kolokasi kuat: underlying cause / underlying assumption.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c11",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "benda",
+        "front": "discrepancy",
+        "reading": "/dɪˈskrep.ən.si/",
+        "romaji": "/dɪˈskrep.ən.si/",
+        "meaning_id": "ketidaksesuaian / selisih data",
+        "example_native": "Auditors noticed a sharp discrepancy between the two reports.",
+        "example_romaji": "Auditors noticed a sharp discrepancy between the two reports.",
+        "example_id": "Auditor menemukan ketidaksesuaian tajam antara kedua laporan.",
+        "mnemonic": "Sangat umum di riset data dan keuangan.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c12",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "benda",
+        "front": "inference",
+        "reading": "/ˈɪn.fər.əns/",
+        "romaji": "/ˈɪn.fər.əns/",
+        "meaning_id": "inferensi / kesimpulan berbasis bukti",
+        "example_native": "Drawing a valid inference requires checking all variables.",
+        "example_romaji": "Drawing a valid inference requires checking all variables.",
+        "example_id": "Menarik inferensi yang valid memerlukan pemeriksaan semua variabel.",
+        "mnemonic": "Kata kerjanya infer (menyimpulkan).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c13",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "benda",
+        "front": "paradigm",
+        "reading": "/ˈpær.ə.daɪm/",
+        "romaji": "/ˈpær.ə.daɪm/",
+        "meaning_id": "paradigma / kerangka pikir utama",
+        "example_native": "Remote work triggered a paradigm shift in office culture.",
+        "example_romaji": "Remote work triggered a paradigm shift in office culture.",
+        "example_id": "Kerja jarak jauh memicu pergeseran paradigma dalam budaya kantor.",
+        "mnemonic": "Huruf g tidak dibaca: PA-ra-daim.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c14",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "sifat",
+        "front": "prevalent",
+        "reading": "/ˈprev.əl.ənt/",
+        "romaji": "/ˈprev.əl.ənt/",
+        "meaning_id": "lazim / tersebar luas",
+        "example_native": "Mobile payments have become prevalent across urban markets.",
+        "example_romaji": "Mobile payments have become prevalent across urban markets.",
+        "example_id": "Pembayaran seluler menjadi sangat lazim di pasar perkotaan.",
+        "mnemonic": "Lebih akademis daripada common.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c15",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "benda",
+        "front": "anomaly",
+        "reading": "/əˈnɒm.ə.li/",
+        "romaji": "/əˈnɒm.ə.li/",
+        "meaning_id": "anomali / penyimpangan dari pola",
+        "example_native": "The sensor flagged a sudden temperature anomaly overnight.",
+        "example_romaji": "The sensor flagged a sudden temperature anomaly overnight.",
+        "example_id": "Sensor itu menandai anomali suhu mendadak semalam.",
+        "mnemonic": "Data point yang menyimpang jauh dari rata-rata.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c16",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "benda",
+        "front": "criterion",
+        "reading": "/kraɪˈtɪə.ri.ən/",
+        "romaji": "/kraɪˈtɪə.ri.ən/",
+        "meaning_id": "kriteria (bentuk tunggal)",
+        "example_native": "Accuracy is the primary criterion for grading this translation.",
+        "example_romaji": "Accuracy is the primary criterion for grading this translation.",
+        "example_id": "Akurasi adalah kriteria utama untuk menilai terjemahan ini.",
+        "mnemonic": "Tunggal: criterion; jamak: criteria.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c17",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "kerja",
+        "front": "synthesize",
+        "reading": "/ˈsɪn.θə.saɪz/",
+        "romaji": "/ˈsɪn.θə.saɪz/",
+        "meaning_id": "mensintesis / memadukan berbagai sumber",
+        "example_native": "Good literature reviews synthesize findings from multiple studies.",
+        "example_romaji": "Good literature reviews synthesize findings from multiple studies.",
+        "example_id": "Tinjauan pustaka yang baik memadukan temuan dari berbagai studi.",
+        "mnemonic": "Bukan sekadar merangkum satu per satu.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c18",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "kerja",
+        "front": "delineate",
+        "reading": "/dɪˈlɪn.i.eɪt/",
+        "romaji": "/dɪˈlɪn.i.eɪt/",
+        "meaning_id": "menguraikan batas atau rincian secara tegas",
+        "example_native": "The charter clearly delineates each committee member role.",
+        "example_romaji": "The charter clearly delineates each committee member role.",
+        "example_id": "Piagam itu menguraikan secara tegas peran setiap anggota komite.",
+        "mnemonic": "Dari kata line (menggambar garis batas jelas).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c19",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "keterangan",
+        "front": "predominantly",
+        "reading": "/prɪˈdɒm.ɪ.nənt.li/",
+        "romaji": "/prɪˈdɒm.ɪ.nənt.li/",
+        "meaning_id": "sebagian besar / secara dominan",
+        "example_native": "The sample consisted predominantly of university graduates.",
+        "example_romaji": "The sample consisted predominantly of university graduates.",
+        "example_id": "Sampel tersebut sebagian besar terdiri atas lulusan universitas.",
+        "mnemonic": "Pengganti elegan untuk \"mostly\" di tulisan C1.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c20",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "sifat",
+        "front": "tentative",
+        "reading": "/ˈten.tə.tɪv/",
+        "romaji": "/ˈten.tə.tɪv/",
+        "meaning_id": "tentatif / bersifat sementara",
+        "example_native": "Our conclusions remain tentative pending further field trials.",
+        "example_romaji": "Our conclusions remain tentative pending further field trials.",
+        "example_id": "Kesimpulan kami masih sementara menunggu uji lapangan lanjutan.",
+        "mnemonic": "Sangat berguna untuk hedging ilmiah.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c21",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "sifat",
+        "front": "viable",
+        "reading": "/ˈvaɪ.ə.bəl/",
+        "romaji": "/ˈvaɪ.ə.bəl/",
+        "meaning_id": "layak dijalankan / mampu bertahan",
+        "example_native": "Solar microgrids offer a viable alternative for remote islands.",
+        "example_romaji": "Solar microgrids offer a viable alternative for remote islands.",
+        "example_id": "Mikrogrid surya menawarkan alternatif layak bagi pulau terpencil.",
+        "mnemonic": "Kolokasi: viable option / commercially viable.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-1-c22",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "category": "benda",
+        "front": "ramification",
+        "reading": "/ˌræm.ɪ.fɪˈkeɪ.ʃən/",
+        "romaji": "/ˌræm.ɪ.fɪˈkeɪ.ʃən/",
+        "meaning_id": "dampak lanjutan / konsekuensi kompleks",
+        "example_native": "Policymakers must weigh every economic ramification of the tax.",
+        "example_romaji": "Policymakers must weigh every economic ramification of the tax.",
+        "example_id": "Pembuat kebijakan harus menimbang setiap dampak ekonomi dari pajak itu.",
+        "mnemonic": "Biasanya dipakai dalam bentuk jamak: ramifications.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c01",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "akademik",
+        "front": "stakeholder",
+        "reading": "/ˈsteɪkˌhəʊl.dər/",
+        "romaji": "/ˈsteɪkˌhəʊl.dər/",
+        "meaning_id": "pemangku kepentingan",
+        "example_native": "Early alignment with every stakeholder prevents costly rework.",
+        "example_romaji": "Early alignment with every stakeholder prevents costly rework.",
+        "example_id": "Penyelarasan awal dengan setiap pemangku kepentingan mencegah kerja ulang mahal.",
+        "mnemonic": "Mencakup klien, tim, investor, dan regulator.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c02",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "kerja",
+        "front": "leverage",
+        "reading": "/ˈlev.ər.ɪdʒ/",
+        "romaji": "/ˈlev.ər.ɪdʒ/",
+        "meaning_id": "memanfaatkan secara maksimal / daya ungkit",
+        "example_native": "We can leverage local partnerships to enter new regions.",
+        "example_romaji": "We can leverage local partnerships to enter new regions.",
+        "example_id": "Kita bisa memanfaatkan kemitraan lokal untuk memasuki wilayah baru.",
+        "mnemonic": "Bisa berupa kata kerja maupun kata benda.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c03",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "kerja",
+        "front": "streamline",
+        "reading": "/ˈstriːm.laɪn/",
+        "romaji": "/ˈstriːm.laɪn/",
+        "meaning_id": "merampingkan / menyederhanakan alur",
+        "example_native": "Automation helped streamline the monthly invoicing workflow.",
+        "example_romaji": "Automation helped streamline the monthly invoicing workflow.",
+        "example_id": "Otomasi membantu merampingkan alur penagihan bulanan.",
+        "mnemonic": "Membuat proses lebih cepat dengan memangkas hambatan.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c04",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "benda",
+        "front": "bottleneck",
+        "reading": "/ˈbɒt.əl.nek/",
+        "romaji": "/ˈbɒt.əl.nek/",
+        "meaning_id": "hambatan utama dalam alur kerja",
+        "example_native": "Manual approval became the biggest bottleneck in shipping.",
+        "example_romaji": "Manual approval became the biggest bottleneck in shipping.",
+        "example_id": "Persetujuan manual menjadi hambatan terbesar dalam pengiriman.",
+        "mnemonic": "Seperti leher botol yang menyempitkan aliran.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c05",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "benda",
+        "front": "contingency",
+        "reading": "/kənˈtɪn.dʒən.si/",
+        "romaji": "/kənˈtɪn.dʒən.si/",
+        "meaning_id": "rencana darurat / kontingensi",
+        "example_native": "Every launch needs a contingency plan for server outages.",
+        "example_romaji": "Every launch needs a contingency plan for server outages.",
+        "example_id": "Setiap peluncuran butuh rencana darurat untuk gangguan server.",
+        "mnemonic": "Kolokasi wajib: contingency plan.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c06",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "benda",
+        "front": "benchmark",
+        "reading": "/ˈbentʃ.mɑːk/",
+        "romaji": "/ˈbentʃ.mɑːk/",
+        "meaning_id": "tolok ukur standar kualitas",
+        "example_native": "Their response speed set a new industry benchmark.",
+        "example_romaji": "Their response speed set a new industry benchmark.",
+        "example_id": "Kecepatan respons mereka menetapkan tolok ukur industri baru.",
+        "mnemonic": "Dipakai untuk membandingkan kinerja.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c07",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "benda",
+        "front": "delegation",
+        "reading": "/ˌdel.ɪˈɡeɪ.ʃən/",
+        "romaji": "/ˌdel.ɪˈɡeɪ.ʃən/",
+        "meaning_id": "pendelegasian tugas & wewenang",
+        "example_native": "Effective delegation frees leaders to focus on strategy.",
+        "example_romaji": "Effective delegation frees leaders to focus on strategy.",
+        "example_id": "Pendelegasian efektif membebaskan pemimpin untuk fokus pada strategi.",
+        "mnemonic": "Kata kerjanya delegate.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c08",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "benda",
+        "front": "accountability",
+        "reading": "/əˌkaʊn.təˈbɪl.ə.ti/",
+        "romaji": "/əˌkaʊn.təˈbɪl.ə.ti/",
+        "meaning_id": "akuntabilitas / tanggung jawab terukur",
+        "example_native": "Clear ownership builds strong accountability across departments.",
+        "example_romaji": "Clear ownership builds strong accountability across departments.",
+        "example_id": "Kepemilikan tugas yang jelas membangun akuntabilitas kuat lintas divisi.",
+        "mnemonic": "Lebih spesifik daripada responsibility: siap dipertanggungjawabkan.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c09",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "benda",
+        "front": "scalability",
+        "reading": "/ˌskeɪ.ləˈbɪl.ə.ti/",
+        "romaji": "/ˌskeɪ.ləˈbɪl.ə.ti/",
+        "meaning_id": "skalabilitas / kemampuan bertumbuh besar",
+        "example_native": "Investors closely examine the scalability of our business model.",
+        "example_romaji": "Investors closely examine the scalability of our business model.",
+        "example_id": "Investor meneliti dengan cermat skalabilitas model bisnis kami.",
+        "mnemonic": "Dari kata scale (skala).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c10",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "benda",
+        "front": "procurement",
+        "reading": "/prəˈkjʊə.mənt/",
+        "romaji": "/prəˈkjʊə.mənt/",
+        "meaning_id": "pengadaan barang dan jasa",
+        "example_native": "The procurement team negotiated a twelve percent bulk discount.",
+        "example_romaji": "The procurement team negotiated a twelve percent bulk discount.",
+        "example_id": "Tim pengadaan menegosiasikan diskon grosir dua belas persen.",
+        "mnemonic": "Istilah resmi korporat untuk pembelian skala organisasi.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c11",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "kerja",
+        "front": "allocate",
+        "reading": "/ˈæl.ə.keɪt/",
+        "romaji": "/ˈæl.ə.keɪt/",
+        "meaning_id": "mengalokasikan sumber daya",
+        "example_native": "Management decided to allocate more budget to user research.",
+        "example_romaji": "Management decided to allocate more budget to user research.",
+        "example_id": "Manajemen memutuskan mengalokasikan lebih banyak anggaran untuk riset pengguna.",
+        "mnemonic": "Kolokasi: allocate funds / allocate time.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c12",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "kerja",
+        "front": "spearhead",
+        "reading": "/ˈspɪə.hed/",
+        "romaji": "/ˈspɪə.hed/",
+        "meaning_id": "memelopori / memimpin inisiatif utama",
+        "example_native": "She will spearhead our Southeast Asia expansion this quarter.",
+        "example_romaji": "She will spearhead our Southeast Asia expansion this quarter.",
+        "example_id": "Dia akan memimpin inisiatif ekspansi Asia Tenggara kuartal ini.",
+        "mnemonic": "Kuat dan ringkas di CV atau presentasi eksekutif.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c13",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "kerja",
+        "front": "reconcile",
+        "reading": "/ˈrek.ən.saɪl/",
+        "romaji": "/ˈrek.ən.saɪl/",
+        "meaning_id": "menyelaraskan dua hal yang bertentangan",
+        "example_native": "We must reconcile rapid growth with strict quality control.",
+        "example_romaji": "We must reconcile rapid growth with strict quality control.",
+        "example_id": "Kita harus menyelaraskan pertumbuhan cepat dengan kontrol kualitas ketat.",
+        "mnemonic": "Juga dipakai di akuntansi: reconcile accounts.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c14",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "kerja",
+        "front": "stipulate",
+        "reading": "/ˈstɪp.jʊ.leɪt/",
+        "romaji": "/ˈstɪp.jʊ.leɪt/",
+        "meaning_id": "menetapkan syarat secara tertulis",
+        "example_native": "The contract stipulates payment within thirty calendar days.",
+        "example_romaji": "The contract stipulates payment within thirty calendar days.",
+        "example_id": "Kontrak tersebut menetapkan pembayaran dalam tiga puluh hari kalender.",
+        "mnemonic": "Sangat sering muncul di dokumen legal & perjanjian.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c15",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "benda",
+        "front": "deadlock",
+        "reading": "/ˈded.lɒk/",
+        "romaji": "/ˈded.lɒk/",
+        "meaning_id": "kebuntuan negosiasi",
+        "example_native": "A creative compromise finally broke the wage deadlock.",
+        "example_romaji": "A creative compromise finally broke the wage deadlock.",
+        "example_id": "Kompromi kreatif akhirnya memecahkan kebuntuan negosiasi upah.",
+        "mnemonic": "Kolokasi: break the deadlock / reach a deadlock.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c16",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "benda",
+        "front": "concession",
+        "reading": "/kənˈseʃ.ən/",
+        "romaji": "/kənˈseʃ.ən/",
+        "meaning_id": "konsesi / kelonggaran dalam negosiasi",
+        "example_native": "Neither party offered a major concession during round one.",
+        "example_romaji": "Neither party offered a major concession during round one.",
+        "example_id": "Tidak ada pihak yang memberi konsesi besar pada putaran pertama.",
+        "mnemonic": "Dari kata kerja concede.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c17",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "sifat",
+        "front": "unanimous",
+        "reading": "/juːˈnæn.ɪ.məs/",
+        "romaji": "/juːˈnæn.ɪ.məs/",
+        "meaning_id": "bulat / disetujui semua pihak",
+        "example_native": "The board reached a unanimous vote on the merger.",
+        "example_romaji": "The board reached a unanimous vote on the merger.",
+        "example_id": "Dewan mencapai suara bulat atas penggabungan usaha tersebut.",
+        "mnemonic": "Uni (satu) + animus (pikiran).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c18",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "sifat",
+        "front": "prudent",
+        "reading": "/ˈpruː.dənt/",
+        "romaji": "/ˈpruː.dənt/",
+        "meaning_id": "bijaksana dan penuh perhitungan",
+        "example_native": "Keeping a cash reserve is a prudent financial step.",
+        "example_romaji": "Keeping a cash reserve is a prudent financial step.",
+        "example_id": "Menyimpan cadangan kas adalah langkah keuangan yang bijaksana.",
+        "mnemonic": "Sangat natural untuk nasihat finansial dan risiko.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c19",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "sifat",
+        "front": "stringent",
+        "reading": "/ˈstrɪn.dʒənt/",
+        "romaji": "/ˈstrɪn.dʒənt/",
+        "meaning_id": "sangat ketat (aturan/standar)",
+        "example_native": "Export goods must meet stringent food safety regulations.",
+        "example_romaji": "Export goods must meet stringent food safety regulations.",
+        "example_id": "Barang ekspor harus memenuhi regulasi keamanan pangan yang ketat.",
+        "mnemonic": "Kolokasi: stringent rules / stringent requirements.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c20",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "benda",
+        "front": "overhaul",
+        "reading": "/ˌəʊ.vəˈhɔːl/",
+        "romaji": "/ˌəʊ.vəˈhɔːl/",
+        "meaning_id": "perombakan menyeluruh",
+        "example_native": "The legacy billing system requires a complete overhaul.",
+        "example_romaji": "The legacy billing system requires a complete overhaul.",
+        "example_id": "Sistem penagihan lama memerlukan perombakan menyeluruh.",
+        "mnemonic": "Bisa berupa kata benda maupun kata kerja.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c21",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "benda",
+        "front": "synergy",
+        "reading": "/ˈsɪn.ə.dʒi/",
+        "romaji": "/ˈsɪn.ə.dʒi/",
+        "meaning_id": "sinergi / hasil gabungan lebih besar",
+        "example_native": "Combining design and engineering created immediate product synergy.",
+        "example_romaji": "Combining design and engineering created immediate product synergy.",
+        "example_id": "Memadukan desain dan rekayasa menciptakan sinergi produk langsung.",
+        "mnemonic": "Hasil kerja sama melampaui jumlah kerja terpisah.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c1-2-c22",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "category": "benda",
+        "front": "turnover",
+        "reading": "/ˈtɜːnˌəʊ.vər/",
+        "romaji": "/ˈtɜːnˌəʊ.vər/",
+        "meaning_id": "perputaran karyawan atau omzet",
+        "example_native": "Flexible hours helped lower annual staff turnover.",
+        "example_romaji": "Flexible hours helped lower annual staff turnover.",
+        "example_id": "Jam kerja fleksibel membantu menurunkan perputaran staf tahunan.",
+        "mnemonic": "Staff turnover = pergantian staf; annual turnover = omzet tahunan.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c01",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "benda",
+        "front": "eloquence",
+        "reading": "/ˈel.ə.kwəns/",
+        "romaji": "/ˈel.ə.kwəns/",
+        "meaning_id": "kefasihan berpidato yang memikat",
+        "example_native": "Her quiet eloquence persuaded even the most skeptical critics.",
+        "example_romaji": "Her quiet eloquence persuaded even the most skeptical critics.",
+        "example_id": "Kefasihan tenangnya meyakinkan bahkan para pengkritik paling skeptis.",
+        "mnemonic": "Kata bendanya eloquence; kata sifatnya eloquent.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c02",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "sifat",
+        "front": "equivocal",
+        "reading": "/ɪˈkwɪv.ə.kəl/",
+        "romaji": "/ɪˈkwɪv.ə.kəl/",
+        "meaning_id": "bermakna kabur / sengaja mengelak tegas",
+        "example_native": "The spokesperson gave an equivocal reply to the budget question.",
+        "example_romaji": "The spokesperson gave an equivocal reply to the budget question.",
+        "example_id": "Juru bicara itu memberi jawaban mengelak atas pertanyaan anggaran.",
+        "mnemonic": "Lawan katanya unequivocal (tegas tanpa ragu).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c03",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "sifat",
+        "front": "tacit",
+        "reading": "/ˈtæs.ɪt/",
+        "romaji": "/ˈtæs.ɪt/",
+        "meaning_id": "tersirat / dipahami tanpa diucapkan",
+        "example_native": "There was tacit agreement not to mention the failed bid.",
+        "example_romaji": "There was tacit agreement not to mention the failed bid.",
+        "example_id": "Ada kesepakatan tersirat untuk tidak menyinggung tawaran yang gagal.",
+        "mnemonic": "Kolokasi khas: tacit approval / tacit understanding.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c04",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "keterangan",
+        "front": "ostensibly",
+        "reading": "/ɒsˈten.sə.bli/",
+        "romaji": "/ɒsˈten.sə.bli/",
+        "meaning_id": "tampaknya / secara lahiriah saja",
+        "example_native": "The policy was ostensibly designed to protect small shops.",
+        "example_romaji": "The policy was ostensibly designed to protect small shops.",
+        "example_id": "Kebijakan itu tampaknya dirancang untuk melindungi toko kecil.",
+        "mnemonic": "Menyiratkan alasan sebenarnya mungkin berbeda.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c05",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "benda",
+        "front": "conjecture",
+        "reading": "/kənˈdʒek.tʃər/",
+        "romaji": "/kənˈdʒek.tʃər/",
+        "meaning_id": "dugaan spekulatif tanpa bukti utuh",
+        "example_native": "Without sales logs, those forecasts remain pure conjecture.",
+        "example_romaji": "Without sales logs, those forecasts remain pure conjecture.",
+        "example_id": "Tanpa catatan penjualan, perkiraan itu hanyalah dugaan spekulatif.",
+        "mnemonic": "Kolokasi: pure conjecture / mere conjecture.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c06",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "benda",
+        "front": "dichotomy",
+        "reading": "/daɪˈkɒt.ə.mi/",
+        "romaji": "/daɪˈkɒt.ə.mi/",
+        "meaning_id": "dikotomi / pembelahan dua kutub kontras",
+        "example_native": "The debate exposed a false dichotomy between speed and safety.",
+        "example_romaji": "The debate exposed a false dichotomy between speed and safety.",
+        "example_id": "Debat itu mengungkap dikotomi palsu antara kecepatan dan keamanan.",
+        "mnemonic": "Kolokasi kuat: false dichotomy.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c07",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "sifat",
+        "front": "cogent",
+        "reading": "/ˈkəʊ.dʒənt/",
+        "romaji": "/ˈkəʊ.dʒənt/",
+        "meaning_id": "meyakinkan, tajam, dan logis",
+        "example_native": "She delivered a cogent defense of open-source education.",
+        "example_romaji": "She delivered a cogent defense of open-source education.",
+        "example_id": "Dia menyampaikan pembelaan yang tajam atas pendidikan sumber terbuka.",
+        "mnemonic": "Lebih tinggi tingkatnya daripada convincing.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c08",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "sifat",
+        "front": "specious",
+        "reading": "/ˈspiː.ʃəs/",
+        "romaji": "/ˈspiː.ʃəs/",
+        "meaning_id": "tampak masuk akal padahal keliru",
+        "example_native": "Fact-checkers quickly dismantled his specious statistical claim.",
+        "example_romaji": "Fact-checkers quickly dismantled his specious statistical claim.",
+        "example_id": "Pemeriksa fakta segera membongkar klaim statistiknya yang menyesatkan.",
+        "mnemonic": "Cocok untuk membedah sesat pikir (logical fallacy).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c09",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "sifat",
+        "front": "magnanimous",
+        "reading": "/mæɡˈnæn.ɪ.məs/",
+        "romaji": "/mæɡˈnæn.ɪ.məs/",
+        "meaning_id": "berjiwa besar / murah hati saat menang",
+        "example_native": "The champion was magnanimous in praising his opponent.",
+        "example_romaji": "The champion was magnanimous in praising his opponent.",
+        "example_id": "Sang juara berjiwa besar saat memuji lawannya.",
+        "mnemonic": "Magna (besar) + animus (jiwa).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c10",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "sifat",
+        "front": "intransigent",
+        "reading": "/ɪnˈtræn.zɪ.dʒənt/",
+        "romaji": "/ɪnˈtræn.zɪ.dʒənt/",
+        "meaning_id": "keras kepala menolak kompromi",
+        "example_native": "Both sides remained intransigent despite public frustration.",
+        "example_romaji": "Both sides remained intransigent despite public frustration.",
+        "example_id": "Kedua pihak tetap keras kepala menolak kompromi meski publik kecewa.",
+        "mnemonic": "Jauh lebih presisi daripada stubborn di wacana politik/diplomasi.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c11",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "benda",
+        "front": "repercussion",
+        "reading": "/ˌriː.pəˈkʌʃ.ən/",
+        "romaji": "/ˌriː.pəˈkʌʃ.ən/",
+        "meaning_id": "dampak balik yang tidak diinginkan",
+        "example_native": "Ignoring privacy rules carries severe legal repercussions.",
+        "example_romaji": "Ignoring privacy rules carries severe legal repercussions.",
+        "example_id": "Mengabaikan aturan privasi membawa dampak hukum yang berat.",
+        "mnemonic": "Selalu bernuansa konsekuensi negatif atau serius.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c12",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "kerja",
+        "front": "obfuscate",
+        "reading": "/ˈɒb.fʌs.keɪt/",
+        "romaji": "/ˈɒb.fʌs.keɪt/",
+        "meaning_id": "mengaburkan makna agar sulit dipahami",
+        "example_native": "Dense jargon tends to obfuscate simple policy flaws.",
+        "example_romaji": "Dense jargon tends to obfuscate simple policy flaws.",
+        "example_id": "Jargon rumit cenderung mengaburkan kelemahan kebijakan yang sederhana.",
+        "mnemonic": "Lawan katanya clarify / elucidate.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c13",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "kerja",
+        "front": "elucidate",
+        "reading": "/iˈluː.sɪ.deɪt/",
+        "romaji": "/iˈluː.sɪ.deɪt/",
+        "meaning_id": "menjelaskan secara gamblang dan jernih",
+        "example_native": "Could you elucidate how the scoring weights interact?",
+        "example_romaji": "Could you elucidate how the scoring weights interact?",
+        "example_id": "Bisakah kamu menjelaskan secara gamblang bagaimana bobot penilaian saling memengaruhi?",
+        "mnemonic": "Dari akar kata lucid (jernih).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c14",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "sifat",
+        "front": "fastidious",
+        "reading": "/fæsˈtɪd.i.əs/",
+        "romaji": "/fæsˈtɪd.i.əs/",
+        "meaning_id": "sangat teliti hingga detail terkecil",
+        "example_native": "He is fastidious about typography and margin alignment.",
+        "example_romaji": "He is fastidious about typography and margin alignment.",
+        "example_id": "Dia sangat teliti soal tipografi dan perataan margin.",
+        "mnemonic": "Positif untuk ketelitian, bisa juga berarti terlalu perfeksionis.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c15",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "sifat",
+        "front": "pernicious",
+        "reading": "/pəˈnɪʃ.əs/",
+        "romaji": "/pəˈnɪʃ.əs/",
+        "meaning_id": "merusak secara perlahan dan tersembunyi",
+        "example_native": "Chronic sleep loss has a pernicious effect on memory.",
+        "example_romaji": "Chronic sleep loss has a pernicious effect on memory.",
+        "example_id": "Kurang tidur kronis berdampak merusak secara perlahan pada memori.",
+        "mnemonic": "Lebih kuat dan halus daripada harmful.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c16",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "sifat",
+        "front": "salient",
+        "reading": "/ˈseɪ.li.ənt/",
+        "romaji": "/ˈseɪ.li.ənt/",
+        "meaning_id": "paling menonjol / inti utama",
+        "example_native": "Let me summarize the three most salient points of the brief.",
+        "example_romaji": "Let me summarize the three most salient points of the brief.",
+        "example_id": "Izinkan saya merangkum tiga poin paling menonjol dari ringkasan ini.",
+        "mnemonic": "Kolokasi: salient feature / salient point.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c17",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "benda",
+        "front": "watershed",
+        "reading": "/ˈwɔː.tə.ʃed/",
+        "romaji": "/ˈwɔː.tə.ʃed/",
+        "meaning_id": "titik balik bersejarah",
+        "example_native": "The treaty marked a watershed moment in climate diplomacy.",
+        "example_romaji": "The treaty marked a watershed moment in climate diplomacy.",
+        "example_id": "Perjanjian itu menandai titik balik bersejarah dalam diplomasi iklim.",
+        "mnemonic": "Kolokasi khas: watershed moment.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c18",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "frasa",
+        "front": "status quo",
+        "reading": "/ˌsteɪ.təs ˈkwəʊ/",
+        "romaji": "/ˌsteɪ.təs ˈkwəʊ/",
+        "meaning_id": "keadaan mapan saat ini",
+        "example_native": "Innovators rarely accept the status quo without questioning it.",
+        "example_romaji": "Innovators rarely accept the status quo without questioning it.",
+        "example_id": "Para inovator jarang menerima keadaan mapan tanpa mempertanyakannya.",
+        "mnemonic": "Serapan Latin yang sangat umum di wacana C2.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c19",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "frasa",
+        "front": "by the same token",
+        "reading": "/baɪ ðə seɪm ˈtəʊ.kən/",
+        "romaji": "/baɪ ðə seɪm ˈtəʊ.kən/",
+        "meaning_id": "dengan alasan/logika yang sama",
+        "example_native": "Automation saves time; by the same token, it demands new skills.",
+        "example_romaji": "Automation saves time; by the same token, it demands new skills.",
+        "example_id": "Otomasi menghemat waktu; dengan logika yang sama, ia menuntut keahlian baru.",
+        "mnemonic": "Penghubung argumen elegan setara \"similarly\".",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c20",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "frasa",
+        "front": "beg the question",
+        "reading": "/beɡ ðə ˈkwes.tʃən/",
+        "romaji": "/beɡ ðə ˈkwes.tʃən/",
+        "meaning_id": "mengasumsikan kesimpulan / memicu pertanyaan lanjutan",
+        "example_native": "Cutting training budgets begs the question of long-term quality.",
+        "example_romaji": "Cutting training budgets begs the question of long-term quality.",
+        "example_id": "Memangkas anggaran pelatihan memicu pertanyaan soal kualitas jangka panjang.",
+        "mnemonic": "Dipakai dalam kritik kebijakan dan esai.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c21",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "frasa",
+        "front": "silver lining",
+        "reading": "/ˌsɪl.vər ˈlaɪ.nɪŋ/",
+        "romaji": "/ˌsɪl.vər ˈlaɪ.nɪŋ/",
+        "meaning_id": "hikmah positif di balik kesulitan",
+        "example_native": "The delay had a silver lining: we fixed two critical bugs.",
+        "example_romaji": "The delay had a silver lining: we fixed two critical bugs.",
+        "example_id": "Penundaan itu punya hikmah positif: kami memperbaiki dua bug kritis.",
+        "mnemonic": "Idiom klasik dari \"Every cloud has a silver lining\".",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-1-c22",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "category": "frasa",
+        "front": "cut corners",
+        "reading": "/kʌt ˈkɔː.nəz/",
+        "romaji": "/kʌt ˈkɔː.nəz/",
+        "meaning_id": "mengambil jalan pintas dengan mengorbankan mutu",
+        "example_native": "Never cut corners when testing medical software.",
+        "example_romaji": "Never cut corners when testing medical software.",
+        "example_id": "Jangan pernah mengambil jalan pintas mutu saat menguji perangkat lunak medis.",
+        "mnemonic": "Idiom kerja yang sangat sering muncul di percakapan native.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c01",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "benda",
+        "front": "zeitgeist",
+        "reading": "/ˈzaɪt.ɡaɪst/",
+        "romaji": "/ˈzaɪt.ɡaɪst/",
+        "meaning_id": "jiwa zaman / semangat budaya suatu era",
+        "example_native": "The film effortlessly captured the cultural zeitgeist of the decade.",
+        "example_romaji": "The film effortlessly captured the cultural zeitgeist of the decade.",
+        "example_id": "Film itu dengan mudah menangkap jiwa zaman budaya dekade tersebut.",
+        "mnemonic": "Serapan Jerman yang lazim di kritik seni & kolom opini.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c02",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "sifat",
+        "front": "poignant",
+        "reading": "/ˈpɔɪ.njənt/",
+        "romaji": "/ˈpɔɪ.njənt/",
+        "meaning_id": "menyentuh hati secara mendalam dan pilu",
+        "example_native": "The memoir ends with a poignant reflection on home.",
+        "example_romaji": "The memoir ends with a poignant reflection on home.",
+        "example_id": "Memoar itu ditutup dengan refleksi menyentuh tentang rumah.",
+        "mnemonic": "Huruf g tidak dibaca: POY-nyent.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c03",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "sifat",
+        "front": "evocative",
+        "reading": "/ɪˈvɒk.ə.tɪv/",
+        "romaji": "/ɪˈvɒk.ə.tɪv/",
+        "meaning_id": "menggugah ingatan atau imajinasi kuat",
+        "example_native": "Her evocative prose brings coastal villages vividly to life.",
+        "example_romaji": "Her evocative prose brings coastal villages vividly to life.",
+        "example_id": "Prosanya yang menggugah menghidupkan desa pesisir secara nyata.",
+        "mnemonic": "Dari kata kerja evoke (membangkitkan rasa/ingatan).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c04",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "sifat",
+        "front": "candid",
+        "reading": "/ˈkæn.dɪd/",
+        "romaji": "/ˈkæn.dɪd/",
+        "meaning_id": "jujur apa adanya tanpa dibuat-buat",
+        "example_native": "He offered a candid assessment of his early failures.",
+        "example_romaji": "He offered a candid assessment of his early failures.",
+        "example_id": "Dia memberikan penilaian jujur apa adanya tentang kegagalan awalnya.",
+        "mnemonic": "Kolokasi: candid interview / candid photo.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c05",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "sifat",
+        "front": "understated",
+        "reading": "/ˌʌn.dəˈsteɪ.tɪd/",
+        "romaji": "/ˌʌn.dəˈsteɪ.tɪd/",
+        "meaning_id": "bersahaja / elegan tanpa berlebihan",
+        "example_native": "The hotel favors understated luxury over flashy decor.",
+        "example_romaji": "The hotel favors understated luxury over flashy decor.",
+        "example_id": "Hotel itu memilih kemewahan bersahaja daripada dekorasi mencolok.",
+        "mnemonic": "Sangat khas dalam pujian desain dan gaya bahasa Inggris.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c06",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "kerja",
+        "front": "juxtapose",
+        "reading": "/ˌdʒʌk.stəˈpəʊz/",
+        "romaji": "/ˌdʒʌk.stəˈpəʊz/",
+        "meaning_id": "menjajarkan dua hal kontras untuk efek makna",
+        "example_native": "The essay juxtaposes ancient craft with modern automation.",
+        "example_romaji": "The essay juxtaposes ancient craft with modern automation.",
+        "example_id": "Esai itu menjajarkan kerajinan kuno dengan otomasi modern.",
+        "mnemonic": "Kata bendanya juxtaposition.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c07",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "sifat",
+        "front": "reminiscent",
+        "reading": "/ˌrem.ɪˈnɪs.ənt/",
+        "romaji": "/ˌrem.ɪˈnɪs.ənt/",
+        "meaning_id": "mengingatkan pada sesuatu di masa lalu",
+        "example_native": "The jazz melody is reminiscent of classic 1960s recordings.",
+        "example_romaji": "The jazz melody is reminiscent of classic 1960s recordings.",
+        "example_id": "Melodi jazz itu mengingatkan pada rekaman klasik era 1960-an.",
+        "mnemonic": "Selalu diikuti preposisi \"of\".",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c08",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "benda",
+        "front": "ubiquity",
+        "reading": "/juːˈbɪk.wɪ.ti/",
+        "romaji": "/juːˈbɪk.wɪ.ti/",
+        "meaning_id": "keberadaan di mana-mana",
+        "example_native": "The ubiquity of smartphones reshaped how we read news.",
+        "example_romaji": "The ubiquity of smartphones reshaped how we read news.",
+        "example_id": "Keberadaan ponsel di mana-mana mengubah cara kita membaca berita.",
+        "mnemonic": "Bentuk kata benda dari ubiquitous.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c09",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "benda",
+        "front": "resonance",
+        "reading": "/ˈrez.ən.əns/",
+        "romaji": "/ˈrez.ən.əns/",
+        "meaning_id": "gaung makna / resonansi emosional",
+        "example_native": "Simple stories often carry the deepest emotional resonance.",
+        "example_romaji": "Simple stories often carry the deepest emotional resonance.",
+        "example_id": "Cerita sederhana sering membawa gaung emosional terdalam.",
+        "mnemonic": "Kata kerjanya resonate with.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c10",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "benda",
+        "front": "verisimilitude",
+        "reading": "/ˌver.ɪ.sɪˈmɪl.ɪ.tjuːd/",
+        "romaji": "/ˌver.ɪ.sɪˈmɪl.ɪ.tjuːd/",
+        "meaning_id": "kesan nyata dan meyakinkan dalam fiksi/karya",
+        "example_native": "Historical details give the novel remarkable verisimilitude.",
+        "example_romaji": "Historical details give the novel remarkable verisimilitude.",
+        "example_id": "Detail sejarah memberi novel itu kesan nyata yang luar biasa.",
+        "mnemonic": "Veri (kebenaran) + similitude (kemiripan).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c11",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "sifat",
+        "front": "laconic",
+        "reading": "/ləˈkɒn.ɪk/",
+        "romaji": "/ləˈkɒn.ɪk/",
+        "meaning_id": "sangat singkat, padat, dan hemat kata",
+        "example_native": "Her laconic reply spoke volumes in the tense room.",
+        "example_romaji": "Her laconic reply spoke volumes in the tense room.",
+        "example_id": "Balasannya yang singkat padat menyiratkan banyak hal di ruang tegang itu.",
+        "mnemonic": "Berasal dari Laconia (Sparta), terkenal hemat kata.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c12",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "sifat",
+        "front": "verbose",
+        "reading": "/vɜːˈbəʊs/",
+        "romaji": "/vɜːˈbəʊs/",
+        "meaning_id": "bertele-tele / terlalu banyak kata",
+        "example_native": "Editors cut verbose sentences to sharpen the argument.",
+        "example_romaji": "Editors cut verbose sentences to sharpen the argument.",
+        "example_id": "Editor memangkas kalimat bertele-tele untuk mempertajam argumen.",
+        "mnemonic": "Lawan langsung dari concise / laconic.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c13",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "sifat",
+        "front": "perspicacious",
+        "reading": "/ˌpɜː.spɪˈkeɪ.ʃəs/",
+        "romaji": "/ˌpɜː.spɪˈkeɪ.ʃəs/",
+        "meaning_id": "tajam pengamatan dan cepat memahami inti",
+        "example_native": "A perspicacious critic spots structural flaws on page one.",
+        "example_romaji": "A perspicacious critic spots structural flaws on page one.",
+        "example_id": "Kritikus yang tajam pengamatannya melihat cacat struktur sejak halaman pertama.",
+        "mnemonic": "Sinonim elegan dari insightful / astute.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c14",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "sifat",
+        "front": "mellifluous",
+        "reading": "/məˈlɪf.lu.əs/",
+        "romaji": "/məˈlɪf.lu.əs/",
+        "meaning_id": "merdu, halus, dan mengalir enak didengar",
+        "example_native": "The narrator had a warm, mellifluous voice.",
+        "example_romaji": "The narrator had a warm, mellifluous voice.",
+        "example_id": "Narator itu memiliki suara hangat yang merdu mengalir.",
+        "mnemonic": "Mel (madu) + fluere (mengalir).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c15",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "benda",
+        "front": "anachronism",
+        "reading": "/əˈnæk.rə.nɪ.zəm/",
+        "romaji": "/əˈnæk.rə.nɪ.zəm/",
+        "meaning_id": "anakronisme / hal yang tidak sesuai zamannya",
+        "example_native": "A wristwatch in a medieval movie is an obvious anachronism.",
+        "example_romaji": "A wristwatch in a medieval movie is an obvious anachronism.",
+        "example_id": "Jam tangan di film abad pertengahan adalah anakronisme yang mencolok.",
+        "mnemonic": "Ana (keliru) + chronos (waktu).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c16",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "benda",
+        "front": "iconoclast",
+        "reading": "/aɪˈkɒn.ə.klæst/",
+        "romaji": "/aɪˈkɒn.ə.klæst/",
+        "meaning_id": "pendobrak tradisi atau keyakinan mapan",
+        "example_native": "The architect was hailed as a bold iconoclast of urban design.",
+        "example_romaji": "The architect was hailed as a bold iconoclast of urban design.",
+        "example_id": "Arsitek itu dipuji sebagai pendobrak berani dalam desain kota.",
+        "mnemonic": "Sering muncul di profil tokoh di majalah editorial.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c17",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "benda",
+        "front": "paragon",
+        "reading": "/ˈpær.ə.ɡən/",
+        "romaji": "/ˈpær.ə.ɡən/",
+        "meaning_id": "teladan sempurna suatu keunggulan",
+        "example_native": "The manual is a paragon of clear technical writing.",
+        "example_romaji": "The manual is a paragon of clear technical writing.",
+        "example_id": "Buku panduan itu adalah teladan sempurna tulisan teknis yang jelas.",
+        "mnemonic": "Kolokasi: a paragon of virtue / excellence.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c18",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "sifat",
+        "front": "halcyon",
+        "reading": "/ˈhæl.si.ən/",
+        "romaji": "/ˈhæl.si.ən/",
+        "meaning_id": "masa tenang, damai, dan penuh nostalgia",
+        "example_native": "Writers often idealize the halcyon days of print newspapers.",
+        "example_romaji": "Writers often idealize the halcyon days of print newspapers.",
+        "example_id": "Penulis sering mengidealkan masa tenang penuh nostalgia koran cetak.",
+        "mnemonic": "Kolokasi klasik: halcyon days.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c19",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "sifat",
+        "front": "sardonic",
+        "reading": "/sɑːˈdɒn.ɪk/",
+        "romaji": "/sɑːˈdɒn.ɪk/",
+        "meaning_id": "sinis tajam dengan humor kering",
+        "example_native": "His column is famous for its dry, sardonic wit.",
+        "example_romaji": "His column is famous for its dry, sardonic wit.",
+        "example_id": "Kolomnya terkenal karena kecerdasan sinis yang kering.",
+        "mnemonic": "Lebih pahit/sinis daripada sekadar ironic.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c20",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "frasa",
+        "front": "in hindsight",
+        "reading": "/ɪn ˈhaɪnd.saɪt/",
+        "romaji": "/ɪn ˈhaɪnd.saɪt/",
+        "meaning_id": "jika dilihat kembali setelah kejadian",
+        "example_native": "In hindsight, launching a smaller pilot would have saved months.",
+        "example_romaji": "In hindsight, launching a smaller pilot would have saved months.",
+        "example_id": "Jika dilihat kembali, meluncurkan uji coba lebih kecil akan menghemat berbulan-bulan.",
+        "mnemonic": "Sangat natural di esai refleksi dan wawancara.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c21",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "frasa",
+        "front": "to all intents and purposes",
+        "reading": "/tuː ɔːl ɪnˈtents ənd ˈpɜː.pə.sɪz/",
+        "romaji": "/tuː ɔːl ɪnˈtents ənd ˈpɜː.pə.sɪz/",
+        "meaning_id": "pada praktiknya / secara efektif",
+        "example_native": "To all intents and purposes, the old standard is now obsolete.",
+        "example_romaji": "To all intents and purposes, the old standard is now obsolete.",
+        "example_id": "Pada praktiknya, standar lama tersebut kini sudah usang.",
+        "mnemonic": "Ungkapan editorial formal untuk \"effectively\".",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "en-exp-c2-2-c22",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "category": "frasa",
+        "front": "speak volumes",
+        "reading": "/spiːk ˈvɒl.juːmz/",
+        "romaji": "/spiːk ˈvɒl.juːmz/",
+        "meaning_id": "berbicara banyak / sangat jelas menyiratkan makna",
+        "example_native": "His silence during the vote spoke volumes about his doubts.",
+        "example_romaji": "His silence during the vote spoke volumes about his doubts.",
+        "example_id": "Keheningannya saat pemungutan suara menyiratkan banyak hal tentang keraguannya.",
+        "mnemonic": "Idiom C2 yang sangat ekspresif di esai & percakapan.",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "en-exp-a0-1-q1",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: I am very happy ___. (\"Saya sangat senang hari ini.\")",
+        "options": [
+          "evening",
+          "today",
+          "tomorrow",
+          "weekend"
+        ],
+        "answer": "today",
+        "explanation_id": "Kalimat lengkap: \"I am very happy today.\" (Saya sangat senang hari ini.). \"today\" berarti \"hari ini\"."
+      },
+      {
+        "id": "en-exp-a0-1-q2",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: She studies English in the ___. (\"Dia belajar bahasa Inggris di sore hari.\")",
+        "options": [
+          "afternoon",
+          "evening",
+          "late",
+          "weekend"
+        ],
+        "answer": "afternoon",
+        "explanation_id": "Kalimat lengkap: \"She studies English in the afternoon.\" (Dia belajar bahasa Inggris di sore hari.). \"afternoon\" berarti \"siang / sore\"."
+      },
+      {
+        "id": "en-exp-a0-1-q3",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: We watch a movie every ___. (\"Kami menonton film setiap hari Jumat.\")",
+        "options": [
+          "Friday",
+          "dinner",
+          "late",
+          "weekend"
+        ],
+        "answer": "Friday",
+        "explanation_id": "Kalimat lengkap: \"We watch a movie every Friday.\" (Kami menonton film setiap hari Jumat.). \"Friday\" berarti \"hari Jumat\"."
+      },
+      {
+        "id": "en-exp-a0-1-q4",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "type": "multiple_choice",
+        "prompt": "Apa arti paling tepat dari \"early\" (/ˈɜː.li/)?",
+        "options": [
+          "lebih awal / pagi-pagi",
+          "makan malam",
+          "terlambat / larut",
+          "tidak pernah"
+        ],
+        "answer": "lebih awal / pagi-pagi",
+        "explanation_id": "\"early\" berarti \"lebih awal / pagi-pagi\". Contoh: He wakes up early for jogging."
+      },
+      {
+        "id": "en-exp-a0-1-q5",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "type": "multiple_choice",
+        "prompt": "Apa arti paling tepat dari \"lunch\" (/lʌntʃ/)?",
+        "options": [
+          "makan malam",
+          "makan siang",
+          "pagi hari",
+          "tidak pernah"
+        ],
+        "answer": "makan siang",
+        "explanation_id": "\"lunch\" berarti \"makan siang\". Contoh: Let us have lunch at twelve."
+      },
+      {
+        "id": "en-exp-a0-2-q1",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: My ___ lives in Bandung. (\"Keluarga saya tinggal di Bandung.\")",
+        "options": [
+          "family",
+          "friend",
+          "mother",
+          "table"
+        ],
+        "answer": "family",
+        "explanation_id": "Kalimat lengkap: \"My family lives in Bandung.\" (Keluarga saya tinggal di Bandung.). \"family\" berarti \"keluarga\"."
+      },
+      {
+        "id": "en-exp-a0-2-q2",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: Her younger ___ loves drawing. (\"Adik perempuannya suka menggambar.\")",
+        "options": [
+          "book",
+          "friend",
+          "sister",
+          "table"
+        ],
+        "answer": "sister",
+        "explanation_id": "Kalimat lengkap: \"Her younger sister loves drawing.\" (Adik perempuannya suka menggambar.). \"sister\" berarti \"saudara perempuan\"."
+      },
+      {
+        "id": "en-exp-a0-2-q3",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: The kettle is in the ___. (\"Teko air ada di dapur.\")",
+        "options": [
+          "book",
+          "green",
+          "kitchen",
+          "table"
+        ],
+        "answer": "kitchen",
+        "explanation_id": "Kalimat lengkap: \"The kettle is in the kitchen.\" (Teko air ada di dapur.). \"kitchen\" berarti \"dapur\"."
+      },
+      {
+        "id": "en-exp-a0-2-q4",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "type": "multiple_choice",
+        "prompt": "Apa arti paling tepat dari \"door\" (/dɔːr/)?",
+        "options": [
+          "bersih / membersihkan",
+          "buku",
+          "hijau",
+          "pintu"
+        ],
+        "answer": "pintu",
+        "explanation_id": "\"door\" berarti \"pintu\". Contoh: Please close the door gently."
+      },
+      {
+        "id": "en-exp-a0-2-q5",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "type": "multiple_choice",
+        "prompt": "Apa arti paling tepat dari \"blue\" (/bluː/)?",
+        "options": [
+          "bersih / membersihkan",
+          "biru",
+          "hijau",
+          "saudara laki-laki"
+        ],
+        "answer": "biru",
+        "explanation_id": "\"blue\" berarti \"biru\". Contoh: The sky is bright blue today."
+      },
+      {
+        "id": "en-exp-c1-1-q1",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: The team designed an experiment to test their ___. (\"Tim itu merancang eksperimen untuk menguji hipotesis mereka.\")",
+        "options": [
+          "extrapolate",
+          "hypothesis",
+          "methodology",
+          "underlying"
+        ],
+        "answer": "hypothesis",
+        "explanation_id": "Kalimat lengkap: \"The team designed an experiment to test their hypothesis.\" (Tim itu merancang eksperimen untuk menguji hipotesis mereka.). \"hypothesis\" berarti \"hipotesis / dugaan ilmiah awal\"."
+      },
+      {
+        "id": "en-exp-c1-1-q2",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: New archaeological findings ___ the earlier timeline. (\"Temuan arkeologi baru membantah lini masa sebelumnya.\")",
+        "options": [
+          "extrapolate",
+          "prevalent",
+          "refute",
+          "underlying"
+        ],
+        "answer": "refute",
+        "explanation_id": "Kalimat lengkap: \"New archaeological findings refute the earlier timeline.\" (Temuan arkeologi baru membantah lini masa sebelumnya.). \"refute\" berarti \"membantah dengan bukti valid\"."
+      },
+      {
+        "id": "en-exp-c1-1-q3",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: A ___ essay links each paragraph to the thesis. (\"Esai yang runtut menghubungkan setiap paragraf ke tesis utama.\")",
+        "options": [
+          "coherent",
+          "delineate",
+          "prevalent",
+          "underlying"
+        ],
+        "answer": "coherent",
+        "explanation_id": "Kalimat lengkap: \"A coherent essay links each paragraph to the thesis.\" (Esai yang runtut menghubungkan setiap paragraf ke tesis utama.). \"coherent\" berarti \"koheren / runtut dan logis\"."
+      },
+      {
+        "id": "en-exp-c1-1-q4",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti paling tepat dari \"paradigm\" (/ˈpær.ə.daɪm/)?",
+        "options": [
+          "dampak lanjutan / konsekuensi kompleks",
+          "lazim / tersebar luas",
+          "menguraikan batas atau rincian secara tegas",
+          "paradigma / kerangka pikir utama"
+        ],
+        "answer": "paradigma / kerangka pikir utama",
+        "explanation_id": "\"paradigm\" berarti \"paradigma / kerangka pikir utama\". Contoh: Remote work triggered a paradigm shift in office culture."
+      },
+      {
+        "id": "en-exp-c1-1-q5",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti paling tepat dari \"synthesize\" (/ˈsɪn.θə.saɪz/)?",
+        "options": [
+          "dampak lanjutan / konsekuensi kompleks",
+          "membuktikan dengan bukti kuat",
+          "menguraikan batas atau rincian secara tegas",
+          "mensintesis / memadukan berbagai sumber"
+        ],
+        "answer": "mensintesis / memadukan berbagai sumber",
+        "explanation_id": "\"synthesize\" berarti \"mensintesis / memadukan berbagai sumber\". Contoh: Good literature reviews synthesize findings from multiple studies."
+      },
+      {
+        "id": "en-exp-c1-2-q1",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: Early alignment with every ___ prevents costly rework. (\"Penyelarasan awal dengan setiap pemangku kepentingan mencegah kerja ulang mahal.\")",
+        "options": [
+          "benchmark",
+          "leverage",
+          "procurement",
+          "stakeholder"
+        ],
+        "answer": "stakeholder",
+        "explanation_id": "Kalimat lengkap: \"Early alignment with every stakeholder prevents costly rework.\" (Penyelarasan awal dengan setiap pemangku kepentingan mencegah kerja ulang mahal.). \"stakeholder\" berarti \"pemangku kepentingan\"."
+      },
+      {
+        "id": "en-exp-c1-2-q2",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: Every launch needs a ___ plan for server outages. (\"Setiap peluncuran butuh rencana darurat untuk gangguan server.\")",
+        "options": [
+          "benchmark",
+          "contingency",
+          "procurement",
+          "stipulate"
+        ],
+        "answer": "contingency",
+        "explanation_id": "Kalimat lengkap: \"Every launch needs a contingency plan for server outages.\" (Setiap peluncuran butuh rencana darurat untuk gangguan server.). \"contingency\" berarti \"rencana darurat / kontingensi\"."
+      },
+      {
+        "id": "en-exp-c1-2-q3",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: Investors closely examine the ___ of our business model. (\"Investor meneliti dengan cermat skalabilitas model bisnis kami.\")",
+        "options": [
+          "procurement",
+          "prudent",
+          "scalability",
+          "stipulate"
+        ],
+        "answer": "scalability",
+        "explanation_id": "Kalimat lengkap: \"Investors closely examine the scalability of our business model.\" (Investor meneliti dengan cermat skalabilitas model bisnis kami.). \"scalability\" berarti \"skalabilitas / kemampuan bertumbuh besar\"."
+      },
+      {
+        "id": "en-exp-c1-2-q4",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti paling tepat dari \"reconcile\" (/ˈrek.ən.saɪl/)?",
+        "options": [
+          "bijaksana dan penuh perhitungan",
+          "menetapkan syarat secara tertulis",
+          "menyelaraskan dua hal yang bertentangan",
+          "perputaran karyawan atau omzet"
+        ],
+        "answer": "menyelaraskan dua hal yang bertentangan",
+        "explanation_id": "\"reconcile\" berarti \"menyelaraskan dua hal yang bertentangan\". Contoh: We must reconcile rapid growth with strict quality control."
+      },
+      {
+        "id": "en-exp-c1-2-q5",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti paling tepat dari \"unanimous\" (/juːˈnæn.ɪ.məs/)?",
+        "options": [
+          "bijaksana dan penuh perhitungan",
+          "bulat / disetujui semua pihak",
+          "hambatan utama dalam alur kerja",
+          "perputaran karyawan atau omzet"
+        ],
+        "answer": "bulat / disetujui semua pihak",
+        "explanation_id": "\"unanimous\" berarti \"bulat / disetujui semua pihak\". Contoh: The board reached a unanimous vote on the merger."
+      },
+      {
+        "id": "en-exp-c2-1-q1",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: Her quiet ___ persuaded even the most skeptical critics. (\"Kefasihan tenangnya meyakinkan bahkan para pengkritik paling skeptis.\")",
+        "options": [
+          "dichotomy",
+          "eloquence",
+          "equivocal",
+          "intransigent"
+        ],
+        "answer": "eloquence",
+        "explanation_id": "Kalimat lengkap: \"Her quiet eloquence persuaded even the most skeptical critics.\" (Kefasihan tenangnya meyakinkan bahkan para pengkritik paling skeptis.). \"eloquence\" berarti \"kefasihan berpidato yang memikat\"."
+      },
+      {
+        "id": "en-exp-c2-1-q2",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: Without sales logs, those forecasts remain pure ___. (\"Tanpa catatan penjualan, perkiraan itu hanyalah dugaan spekulatif.\")",
+        "options": [
+          "conjecture",
+          "dichotomy",
+          "fastidious",
+          "intransigent"
+        ],
+        "answer": "conjecture",
+        "explanation_id": "Kalimat lengkap: \"Without sales logs, those forecasts remain pure conjecture.\" (Tanpa catatan penjualan, perkiraan itu hanyalah dugaan spekulatif.). \"conjecture\" berarti \"dugaan spekulatif tanpa bukti utuh\"."
+      },
+      {
+        "id": "en-exp-c2-1-q3",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: The champion was ___ in praising his opponent. (\"Sang juara berjiwa besar saat memuji lawannya.\")",
+        "options": [
+          "fastidious",
+          "intransigent",
+          "magnanimous",
+          "status quo"
+        ],
+        "answer": "magnanimous",
+        "explanation_id": "Kalimat lengkap: \"The champion was magnanimous in praising his opponent.\" (Sang juara berjiwa besar saat memuji lawannya.). \"magnanimous\" berarti \"berjiwa besar / murah hati saat menang\"."
+      },
+      {
+        "id": "en-exp-c2-1-q4",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti paling tepat dari \"elucidate\" (/iˈluː.sɪ.deɪt/)?",
+        "options": [
+          "keadaan mapan saat ini",
+          "mengambil jalan pintas dengan mengorbankan mutu",
+          "menjelaskan secara gamblang dan jernih",
+          "sangat teliti hingga detail terkecil"
+        ],
+        "answer": "menjelaskan secara gamblang dan jernih",
+        "explanation_id": "\"elucidate\" berarti \"menjelaskan secara gamblang dan jernih\". Contoh: Could you elucidate how the scoring weights interact?"
+      },
+      {
+        "id": "en-exp-c2-1-q5",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti paling tepat dari \"watershed\" (/ˈwɔː.tə.ʃed/)?",
+        "options": [
+          "keadaan mapan saat ini",
+          "mengambil jalan pintas dengan mengorbankan mutu",
+          "tampaknya / secara lahiriah saja",
+          "titik balik bersejarah"
+        ],
+        "answer": "titik balik bersejarah",
+        "explanation_id": "\"watershed\" berarti \"titik balik bersejarah\". Contoh: The treaty marked a watershed moment in climate diplomacy."
+      },
+      {
+        "id": "en-exp-c2-2-q1",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: The film effortlessly captured the cultural ___ of the decade. (\"Film itu dengan mudah menangkap jiwa zaman budaya dekade tersebut.\")",
+        "options": [
+          "juxtapose",
+          "poignant",
+          "verisimilitude",
+          "zeitgeist"
+        ],
+        "answer": "zeitgeist",
+        "explanation_id": "Kalimat lengkap: \"The film effortlessly captured the cultural zeitgeist of the decade.\" (Film itu dengan mudah menangkap jiwa zaman budaya dekade tersebut.). \"zeitgeist\" berarti \"jiwa zaman / semangat budaya suatu era\"."
+      },
+      {
+        "id": "en-exp-c2-2-q2",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: The hotel favors ___ luxury over flashy decor. (\"Hotel itu memilih kemewahan bersahaja daripada dekorasi mencolok.\")",
+        "options": [
+          "juxtapose",
+          "mellifluous",
+          "understated",
+          "verisimilitude"
+        ],
+        "answer": "understated",
+        "explanation_id": "Kalimat lengkap: \"The hotel favors understated luxury over flashy decor.\" (Hotel itu memilih kemewahan bersahaja daripada dekorasi mencolok.). \"understated\" berarti \"bersahaja / elegan tanpa berlebihan\"."
+      },
+      {
+        "id": "en-exp-c2-2-q3",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "type": "fill_blank",
+        "prompt": "Lengkapi kalimat berikut: Simple stories often carry the deepest emotional ___. (\"Cerita sederhana sering membawa gaung emosional terdalam.\")",
+        "options": [
+          "halcyon",
+          "mellifluous",
+          "resonance",
+          "verisimilitude"
+        ],
+        "answer": "resonance",
+        "explanation_id": "Kalimat lengkap: \"Simple stories often carry the deepest emotional resonance.\" (Cerita sederhana sering membawa gaung emosional terdalam.). \"resonance\" berarti \"gaung makna / resonansi emosional\"."
+      },
+      {
+        "id": "en-exp-c2-2-q4",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti paling tepat dari \"perspicacious\" (/ˌpɜː.spɪˈkeɪ.ʃəs/)?",
+        "options": [
+          "berbicara banyak / sangat jelas menyiratkan makna",
+          "masa tenang, damai, dan penuh nostalgia",
+          "merdu, halus, dan mengalir enak didengar",
+          "tajam pengamatan dan cepat memahami inti"
+        ],
+        "answer": "tajam pengamatan dan cepat memahami inti",
+        "explanation_id": "\"perspicacious\" berarti \"tajam pengamatan dan cepat memahami inti\". Contoh: A perspicacious critic spots structural flaws on page one."
+      },
+      {
+        "id": "en-exp-c2-2-q5",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti paling tepat dari \"paragon\" (/ˈpær.ə.ɡən/)?",
+        "options": [
+          "berbicara banyak / sangat jelas menyiratkan makna",
+          "jujur apa adanya tanpa dibuat-buat",
+          "masa tenang, damai, dan penuh nostalgia",
+          "teladan sempurna suatu keunggulan"
+        ],
+        "answer": "teladan sempurna suatu keunggulan",
+        "explanation_id": "\"paragon\" berarti \"teladan sempurna suatu keunggulan\". Contoh: The manual is a paragon of clear technical writing."
+      }
+    ],
+    "dialogs": [
+      {
+        "id": "en-exp-dlg-a0-1",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "title": "Jadwal Pagi & Rencana Akhir Pekan",
+        "roles": {
+          "A": "Rani",
+          "B": "Alex"
+        },
+        "lines": [
+          {
+            "role": "A",
+            "native": "Good morning, Alex! What time do you wake up on Monday?",
+            "romaji": "Good morning, Alex! What time do you wake up on Monday?",
+            "translation_id": "Selamat pagi, Alex! Jam berapa kamu bangun pada hari Senin?"
+          },
+          {
+            "role": "B",
+            "native": "I always wake up early at six and have breakfast.",
+            "romaji": "I always wake up early at six and have breakfast.",
+            "translation_id": "Saya selalu bangun pagi pukul enam lalu sarapan."
+          },
+          {
+            "role": "A",
+            "native": "Do you study English in the afternoon or evening?",
+            "romaji": "Do you study English in the afternoon or evening?",
+            "translation_id": "Apakah kamu belajar bahasa Inggris di sore hari atau petang?"
+          },
+          {
+            "role": "B",
+            "native": "Usually in the evening for one hour, and sometimes on the weekend.",
+            "romaji": "Usually in the evening for one hour, and sometimes on the weekend.",
+            "translation_id": "Biasanya di petang hari selama satu jam, dan kadang-kadang di akhir pekan."
+          }
+        ]
+      },
+      {
+        "id": "en-exp-dlg-c1-1",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "title": "Diskusi Seminar: Menguji Hipotesis Riset",
+        "roles": {
+          "A": "Dr. Maya",
+          "B": "Dion"
+        },
+        "lines": [
+          {
+            "role": "A",
+            "native": "Your methodology looks rigorous, yet there is a discrepancy in table three.",
+            "romaji": "Your methodology looks rigorous, yet there is a discrepancy in table three.",
+            "translation_id": "Metodologimu tampak ketat, namun ada selisih data di tabel tiga."
+          },
+          {
+            "role": "B",
+            "native": "Good catch. We flagged that anomaly and will substantiate the underlying trend with new samples.",
+            "romaji": "Good catch. We flagged that anomaly and will substantiate the underlying trend with new samples.",
+            "translation_id": "Pengamatan tajam. Kami sudah menandai anomali itu dan akan membuktikan tren dasarnya dengan sampel baru."
+          },
+          {
+            "role": "A",
+            "native": "Keep your conclusions tentative until you can synthesize both datasets.",
+            "romaji": "Keep your conclusions tentative until you can synthesize both datasets.",
+            "translation_id": "Jaga kesimpulanmu tetap tentatif sampai kamu bisa mensintesis kedua kumpulan data."
+          },
+          {
+            "role": "B",
+            "native": "Agreed. That will make our final inference far more coherent.",
+            "romaji": "Agreed. That will make our final inference far more coherent.",
+            "translation_id": "Setuju. Itu akan membuat inferensi akhir kami jauh lebih runtut."
+          }
+        ]
+      },
+      {
+        "id": "en-exp-dlg-c2-1",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "title": "Debat Panel: Etika Otomasi & Kebijakan Publik",
+        "roles": {
+          "A": "Moderator",
+          "B": "Nadia"
+        },
+        "lines": [
+          {
+            "role": "A",
+            "native": "Critics call the new framework equivocal and warn of pernicious repercussions.",
+            "romaji": "Critics call the new framework equivocal and warn of pernicious repercussions.",
+            "translation_id": "Kritikus menyebut kerangka baru itu kabur dan memperingatkan dampak balik yang merusak."
+          },
+          {
+            "role": "B",
+            "native": "That frames a false dichotomy. Rarely do we see progress without challenging the status quo.",
+            "romaji": "That frames a false dichotomy. Rarely do we see progress without challenging the status quo.",
+            "translation_id": "Itu membentuk dikotomi palsu. Jarang kita melihat kemajuan tanpa menantang keadaan mapan."
+          },
+          {
+            "role": "A",
+            "native": "Could you elucidate the most salient safeguard in your proposal?",
+            "romaji": "Could you elucidate the most salient safeguard in your proposal?",
+            "translation_id": "Bisakah Anda menjelaskan secara gamblang pengaman paling menonjol dalam proposal Anda?"
+          },
+          {
+            "role": "B",
+            "native": "Certainly: we prohibit firms from cutting corners on audits, which offers a cogent guarantee of public trust.",
+            "romaji": "Certainly: we prohibit firms from cutting corners on audits, which offers a cogent guarantee of public trust.",
+            "translation_id": "Tentu: kami melarang perusahaan mengambil jalan pintas mutu pada audit, yang memberi jaminan logis bagi kepercayaan publik."
+          }
+        ]
+      }
+    ],
+    "readings": [
+      {
+        "id": "en-exp-rd-a0-2",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "title": "Rumah Kecil & Keluarga Kami",
+        "sentences": [
+          {
+            "native": "My family lives in a small, clean house with a green garden.",
+            "romaji": "My family lives in a small, clean house with a green garden.",
+            "translation_id": "Keluarga saya tinggal di rumah kecil yang bersih dengan taman hijau."
+          },
+          {
+            "native": "My mother and father drink tea at the wooden table in the kitchen.",
+            "romaji": "My mother and father drink tea at the wooden table in the kitchen.",
+            "translation_id": "Ibu dan ayah saya minum teh di meja kayu di dapur."
+          },
+          {
+            "native": "My sister reads a new book near the big window in her room.",
+            "romaji": "My sister reads a new book near the big window in her room.",
+            "translation_id": "Saudara perempuan saya membaca buku baru dekat jendela besar di kamarnya."
+          },
+          {
+            "native": "My brother puts his blue phone on a chair and opens the door for our friend.",
+            "romaji": "My brother puts his blue phone on a chair and opens the door for our friend.",
+            "translation_id": "Saudara laki-laki saya menaruh ponsel birunya di kursi dan membuka pintu untuk teman kami."
+          }
+        ],
+        "comprehension_check": {
+          "question": "Di mana saudara perempuan membaca buku barunya?",
+          "options": [
+            "Dekat jendela besar di kamarnya",
+            "Di meja kayu di dapur",
+            "Di taman hijau depan rumah",
+            "Di dekat pintu masuk"
+          ],
+          "answer_index": 0,
+          "explanation_id": "Kalimat ketiga menyatakan: \"My sister reads a new book near the big window in her room.\""
+        }
+      },
+      {
+        "id": "en-exp-rd-c1-2",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "title": "Studi Kasus: Merampingkan Operasi Skala Regional",
+        "sentences": [
+          {
+            "native": "Rapid expansion exposed a severe bottleneck in our regional procurement workflow.",
+            "romaji": "Rapid expansion exposed a severe bottleneck in our regional procurement workflow.",
+            "translation_id": "Ekspansi cepat mengungkap hambatan parah pada alur pengadaan regional kami."
+          },
+          {
+            "native": "To streamline delivery, leadership decided to allocate dedicated engineers and overhaul legacy approvals.",
+            "romaji": "To streamline delivery, leadership decided to allocate dedicated engineers and overhaul legacy approvals.",
+            "translation_id": "Untuk merampingkan pengiriman, pimpinan memutuskan mengalokasikan insinyur khusus dan merombak persetujuan lama."
+          },
+          {
+            "native": "Every stakeholder agreed in a unanimous vote to adopt stringent quality benchmarks alongside a contingency plan.",
+            "romaji": "Every stakeholder agreed in a unanimous vote to adopt stringent quality benchmarks alongside a contingency plan.",
+            "translation_id": "Setiap pemangku kepentingan sepakat dengan suara bulat menerapkan tolok ukur kualitas ketat beserta rencana darurat."
+          },
+          {
+            "native": "Within two quarters, clear accountability improved scalability and reduced annual staff turnover.",
+            "romaji": "Within two quarters, clear accountability improved scalability and reduced annual staff turnover.",
+            "translation_id": "Dalam dua kuartal, akuntabilitas yang jelas meningkatkan skalabilitas dan menurunkan perputaran staf tahunan."
+          }
+        ],
+        "comprehension_check": {
+          "question": "Apa masalah utama yang terungkap akibat ekspansi cepat pada studi kasus tersebut?",
+          "options": [
+            "Hambatan parah pada alur pengadaan regional",
+            "Kurangnya anggaran pemasaran",
+            "Penolakan suara dari dewan direksi",
+            "Kenaikan harga bahan baku global"
+          ],
+          "answer_index": 0,
+          "explanation_id": "Kalimat pertama menyebut \"a severe bottleneck in our regional procurement workflow\"."
+        }
+      },
+      {
+        "id": "en-exp-rd-c2-2",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "title": "Kolom Editorial: Keheningan yang Berbicara Banyak",
+        "sentences": [
+          {
+            "native": "In an era defined by the ubiquity of verbose commentary, understated writing carries rare emotional resonance.",
+            "romaji": "In an era defined by the ubiquity of verbose commentary, understated writing carries rare emotional resonance.",
+            "translation_id": "Di era yang ditandai keberadaan komentar bertele-tele di mana-mana, tulisan bersahaja membawa gaung emosional langka."
+          },
+          {
+            "native": "A perspicacious editor knows that laconic prose often speaks volumes more than ornate rhetoric.",
+            "romaji": "A perspicacious editor knows that laconic prose often speaks volumes more than ornate rhetoric.",
+            "translation_id": "Editor yang tajam pengamatannya tahu bahwa prosa singkat padat sering menyiratkan jauh lebih banyak daripada retorika berhias."
+          },
+          {
+            "native": "By juxtaposing candid memory with poignant observation, great essays capture the zeitgeist without feeling contrived.",
+            "romaji": "By juxtaposing candid memory with poignant observation, great essays capture the zeitgeist without feeling contrived.",
+            "translation_id": "Dengan menjajarkan ingatan jujur dan pengamatan menyentuh, esai hebat menangkap jiwa zaman tanpa terasa dibuat-buat."
+          },
+          {
+            "native": "In hindsight, those halcyon columns remain a paragon of clarity to all intents and purposes.",
+            "romaji": "In hindsight, those halcyon columns remain a paragon of clarity to all intents and purposes.",
+            "translation_id": "Jika dilihat kembali, kolom-kolom masa tenang itu pada praktiknya tetap menjadi teladan sempurna kejernihan."
+          }
+        ],
+        "comprehension_check": {
+          "question": "Menurut editorial tersebut, mengapa tulisan bersahaja (understated) dan padat (laconic) bernilai tinggi?",
+          "options": [
+            "Membawa gaung emosional langka dan menyiratkan makna lebih kuat dibanding komentar bertele-tele",
+            "Lebih mudah ditulis oleh pemula tanpa perlu penyuntingan",
+            "Lebih cepat viral di media sosial karena memakai jargon rumit",
+            "Menghindari semua bentuk ingatan pribadi"
+          ],
+          "answer_index": 0,
+          "explanation_id": "Editorial menekankan bahwa tulisan bersahaja dan singkat padat membawa \"rare emotional resonance\" dan \"speaks volumes\"."
+        }
+      }
+    ],
+    "grammar": [
+      {
+        "id": "en-exp-gr-a0-1",
+        "module_id": "en-exp-a0-1",
+        "level": "A0",
+        "pattern": "To Be (am / is / are) & Preposisi Waktu (at / on / in)",
+        "meaning_id": "Menyatakan keadaan diri dan menyebut jam, hari, serta bagian hari",
+        "formula": "I am | He/She/It is | You/We/They are | at + jam/night · on + hari · in + morning/afternoon",
+        "explanation_id": "Gunakan To Be untuk menghubungkan subjek dengan kata sifat atau waktu (I am late, Dinner is ready). Untuk waktu: pakai \"at\" sebelum jam atau night, \"on\" sebelum nama hari, dan \"in the\" sebelum morning/afternoon/evening.",
+        "common_mistakes_id": "Penutur Indonesia sering menghilangkan To Be (salah: \"I late\", benar: \"I am late\") atau memakai \"in Monday\" (benar: \"on Monday\")."
+      },
+      {
+        "id": "en-exp-gr-a0-2",
+        "module_id": "en-exp-a0-2",
+        "level": "A0",
+        "pattern": "Articles (a / an / the) & Possessive Adjectives (my, your, his, her)",
+        "meaning_id": "Menunjuk benda tunggal umum/khusus serta kepemilikan",
+        "formula": "a + bunyi konsonan | an + bunyi vokal | the + benda spesifik | my/your/his/her/our/their + Noun",
+        "explanation_id": "Kata benda tunggal yang bisa dihitung di bahasa Inggris wajib didahului penentu seperti a/an/the atau my/his/her. Pilih \"an\" berdasarkan bunyi vokal, bukan sekadar huruf (contoh: an hour).",
+        "common_mistakes_id": "Jangan membiarkan benda tunggal berdiri tanpa penentu (salah: \"She wears green jacket\", benar: \"She wears a green jacket\")."
+      },
+      {
+        "id": "en-exp-gr-c1-1",
+        "module_id": "en-exp-c1-1",
+        "level": "C1",
+        "pattern": "Participle Clauses & Nominalization",
+        "meaning_id": "Memadatkan dua klausa menjadi kalimat akademis yang ringkas dan objektif",
+        "formula": "V-ing / V3 Clause, Main Clause | Verb/Adjective -> Abstract Noun (analyze -> analysis)",
+        "explanation_id": "Dalam tulisan akademis C1, Participle Clauses (mis. \"Drawing a valid inference requires...\") dan nominalisasi mengubah kalimat percakapan panjang menjadi argumen padat yang fokus pada konsep.",
+        "common_mistakes_id": "Pastikan subjek klausa utama cocok dengan pelaku pada participle clause agar tidak terjadi dangling modifier."
+      },
+      {
+        "id": "en-exp-gr-c1-2",
+        "module_id": "en-exp-c1-2",
+        "level": "C1",
+        "pattern": "Cleft Sentences (It is... that / What... is) & Modals of Deduction",
+        "meaning_id": "Menekankan poin strategis tertentu dan menyatakan deduksi logis di rapat",
+        "formula": "What we need is + Noun/Infinitive | It is X that + Verb | must have / might have + V3",
+        "explanation_id": "Cleft sentences menyorot bagian terpenting dari sebuah keputusan bisnis (mis. \"What matters most is accountability\"). Modal deduksi (must/may/could + have V3) dipakai untuk mengevaluasi sebab kejadian secara diplomatis.",
+        "common_mistakes_id": "Hindari memakai \"must not have\" untuk kesimpulan negatif logis; gunakan \"cannot have + V3\" (mis. \"They cannot have missed the clause\")."
+      },
+      {
+        "id": "en-exp-gr-c2-1",
+        "module_id": "en-exp-c2-1",
+        "level": "C2",
+        "pattern": "Negative Inversion & Formal Subjunctive Mood",
+        "meaning_id": "Memberi penekanan retoris kuat dan tuntutan formal tingkat tinggi",
+        "formula": "Not only + Aux + S + V | Rarely/Never + Aux + S + V | insist/stipulate that + S + V1 (bare)",
+        "explanation_id": "Meletakkan kata keterangan negatif di awal kalimat memicu pembalikan subjek dan kata bantu (mis. \"Rarely do innovators accept the status quo\"). Pada subjunctive formal, kata kerja tetap bentuk dasar tanpa -s (mis. \"The board insists that he remain\").",
+        "common_mistakes_id": "Setelah kata negatif di depan, wajib ada auxiliary sebelum subjek (salah: \"Rarely innovators accept\", benar: \"Rarely do innovators accept\")."
+      },
+      {
+        "id": "en-exp-gr-c2-2",
+        "module_id": "en-exp-c2-2",
+        "level": "C2",
+        "pattern": "Ellipsis, Substitution & Editorial Discourse Markers",
+        "meaning_id": "Menjaga alur esai tetap ringkas tanpa pengulangan kata yang kaku",
+        "formula": "do so / one / ones / neither do I | In hindsight, ... | To all intents and purposes, ...",
+        "explanation_id": "Penulis C2 menghindari pengulangan frasa identik dengan substitution (\"do so\", \"the former/latter\") dan menuntun sikap pembaca lewat discourse markers editorial seperti \"in hindsight\" atau \"by the same token\".",
+        "common_mistakes_id": "Jangan memakai \"do so\" untuk kata kerja keadaan (stative verbs) seperti know atau believe; gunakan untuk kata kerja aksi."
+      }
+    ]
   }
 ];
 })(window);
