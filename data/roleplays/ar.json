@@ -1,0 +1,1941 @@
+{
+  "A0": [
+    {
+      "id": "rp-ar-A0-1",
+      "level": "A0",
+      "title": "Perkenalan Pertama",
+      "situation": "Dua kenalan baru saling menyapa dan menanyakan nama di ruang kelas.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelajar baru",
+        "B": "Teman sekelas"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "السَّلَامُ عَلَيْكُمْ!",
+          "romaji": "As-salāmu ‘alaykum!",
+          "translation_id": "Assalamualaikum!",
+          "notes": "Salam pembuka yang sopan dan sangat umum dipakai kapan saja."
+        },
+        {
+          "role": "B",
+          "native": "وَعَلَيْكُمُ السَّلَامُ! مَا اسْمُكَ؟",
+          "romaji": "Wa ‘alaykumus-salām! Mā ismuka?",
+          "translation_id": "Waalaikumsalam! Siapa namamu?",
+          "notes": "'Mā ismuka?' ditujukan untuk laki-laki; untuk perempuan gunakan 'Mā ismuki?'."
+        },
+        {
+          "role": "A",
+          "native": "اِسْمِي طَارِقٌ. وَأَنْتَ؟",
+          "romaji": "Ismī Ṭāriq. Wa anta?",
+          "translation_id": "Nama saya Tariq. Dan kamu?",
+          "notes": "'Ismī' berarti 'nama saya', akhiran '-ī' menunjukkan kepemilikan."
+        },
+        {
+          "role": "B",
+          "native": "اِسْمِي سَامِي. أَهْلًا بِكَ!",
+          "romaji": "Ismī Sāmī. Ahlan bika!",
+          "translation_id": "Nama saya Sami. Senang bertemu denganmu!",
+          "notes": "'Ahlan bika' adalah ungkapan penyambutan yang hangat."
+        },
+        {
+          "role": "A",
+          "native": "أَهْلًا وَسَهْلًا، تَشَرَّفْتُ بِمَعْرِفَتِكَ.",
+          "romaji": "Ahlan wa sahlan, tasharraftu bima‘rifatika.",
+          "translation_id": "Senang bertemu juga, suatu kehormatan mengenalmu.",
+          "notes": "Ungkapan sopan standar setelah saling menyebut nama."
+        },
+        {
+          "role": "B",
+          "native": "إِلَى اللِّقَاءِ لَاحِقًا!",
+          "romaji": "Ilal-liqā’ lāḥiqan!",
+          "translation_id": "Sampai jumpa nanti!",
+          "notes": "'Ilal-liqā’' adalah salam perpisahan paling dasar dalam bahasa Arab."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-A0-2",
+      "level": "A0",
+      "title": "Meminta Segelas Air",
+      "situation": "Seorang tamu meminta segelas air minum kepada tuan rumah.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu",
+        "B": "Tuan rumah"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "عَفْوًا، أَنَا عَطْشَانُ قَلِيلًا.",
+          "romaji": "‘Afwan, anā ‘aṭshānu qalīlan.",
+          "translation_id": "Permisi, saya agak haus.",
+          "notes": "Untuk pembicara perempuan, kata sifatnya menjadi '‘aṭshā'."
+        },
+        {
+          "role": "B",
+          "native": "هَلْ تُرِيدُ مَاءً؟",
+          "romaji": "Hal turīdu mā’an?",
+          "translation_id": "Apakah kamu mau air?",
+          "notes": "Kata 'Hal' di awal kalimat membentuk pertanyaan ya atau tidak."
+        },
+        {
+          "role": "A",
+          "native": "نَعَمْ، كُوبَ مَاءٍ مِنْ فَضْلِكَ.",
+          "romaji": "Na‘am, kūba mā’in min faḍlika.",
+          "translation_id": "Ya, segelas air tolong.",
+          "notes": "'Min faḍlika' berarti 'tolong' atau 'dengan kebaikanmu'."
+        },
+        {
+          "role": "B",
+          "native": "بَارِدًا أَمْ عَادِيًّا؟",
+          "romaji": "Bāridan am ‘ādiyyan?",
+          "translation_id": "Dingin atau biasa?",
+          "notes": "'Am' digunakan untuk memberi dua pilihan dalam kalimat tanya."
+        },
+        {
+          "role": "A",
+          "native": "بَارِدًا، شُكْرًا جَزِيلًا.",
+          "romaji": "Bāridan, shukran jazīlan.",
+          "translation_id": "Dingin, terima kasih banyak.",
+          "notes": "'Shukran jazīlan' berarti terima kasih banyak."
+        },
+        {
+          "role": "B",
+          "native": "عَفْوًا، تَفَضَّلْ.",
+          "romaji": "‘Afwan, tafaḍḍal.",
+          "translation_id": "Sama-sama, silakan.",
+          "notes": "'Tafaḍḍal' dipakai saat mempersilakan atau menyerahkan sesuatu."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-A0-3",
+      "level": "A0",
+      "title": "Menanyakan Asal Negara",
+      "situation": "Dua peserta kursus singkat saling bertanya dari mana mereka berasal.",
+      "register": "casual",
+      "roles": {
+        "A": "Peserta A",
+        "B": "Peserta B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "مَرْحَبًا! كَيْفَ حَالُكِ؟",
+          "romaji": "Marḥaban! Kayfa ḥāluki?",
+          "translation_id": "Halo! Apa kabarmu?",
+          "notes": "Akhiran '-ki' dipakai saat menyapa lawan bicara perempuan."
+        },
+        {
+          "role": "B",
+          "native": "بِخَيْرٍ، وَالْحَمْدُ لِلَّهِ. مِنْ أَيْنَ أَنْتِ؟",
+          "romaji": "Bikhayr, wal-ḥamdu lillāh. Min ayna anti?",
+          "translation_id": "Baik, alhamdulillah. Dari mana asalmu?",
+          "notes": "'Min ayna' berarti 'dari mana'."
+        },
+        {
+          "role": "A",
+          "native": "أَنَا مِنْ إِنْدُونِيسْيَا. وَأَنْتِ؟",
+          "romaji": "Anā min Indūnīsyā. Wa anti?",
+          "translation_id": "Saya dari Indonesia. Kalau kamu?",
+          "notes": "'Min' menunjukkan asal tempat atau negara."
+        },
+        {
+          "role": "B",
+          "native": "أَنَا مِنْ مِصْرَ، مِنَ الْقَاهِرَةِ.",
+          "romaji": "Anā min Miṣra, minal-Qāhirah.",
+          "translation_id": "Saya dari Mesir, dari Kairo.",
+          "notes": "Penyebutan negara diikuti kota asal dengan 'min'."
+        },
+        {
+          "role": "A",
+          "native": "الْقَاهِرَةُ جَمِيلَةٌ جِدًّا!",
+          "romaji": "Al-Qāhiratu jamīlatun jiddan!",
+          "translation_id": "Kairo sangat indah!",
+          "notes": "Nama kota umumnya diperlakukan sebagai muannas (feminin) dalam bahasa Arab."
+        },
+        {
+          "role": "B",
+          "native": "شُكْرًا! مَرْحَبًا بِكِ فِي مِصْرَ.",
+          "romaji": "Shukran! Marḥaban biki fī Miṣra.",
+          "translation_id": "Terima kasih! Selamat datang di Mesir.",
+          "notes": "'Marḥaban biki' adalah sambutan hangat untuk tamu perempuan."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-A0-4",
+      "level": "A0",
+      "title": "Membeli Teh Panas",
+      "situation": "Pelanggan memesan secangkir teh sederhana di kedai minuman.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Penjual"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "صَبَاحُ الْخَيْرِ!",
+          "romaji": "Ṣabāḥul-khayr!",
+          "translation_id": "Selamat pagi!",
+          "notes": "Sapaan standar di pagi hari."
+        },
+        {
+          "role": "B",
+          "native": "صَبَاحُ النُّورِ! مَاذَا تُرِيدُ؟",
+          "romaji": "Ṣabāḥun-nūr! Mādhā turīdu?",
+          "translation_id": "Selamat pagi! Anda mau pesan apa?",
+          "notes": "'Ṣabāḥun-nūr' adalah balasan klasik untuk 'Ṣabāḥul-khayr'."
+        },
+        {
+          "role": "A",
+          "native": "أُرِيدُ شَايًا سَاخِنًا، مِنْ فَضْلِكَ.",
+          "romaji": "Urīdu shāyan sākhinan, min faḍlika.",
+          "translation_id": "Saya mau teh panas, tolong.",
+          "notes": "Kata sifat 'sākhin' (panas) diletakkan setelah kata benda 'shāy'."
+        },
+        {
+          "role": "B",
+          "native": "حَاضِرٌ. بِالسُّكَّرِ أَمْ بِدُونِهِ؟",
+          "romaji": "Ḥāḍir. Bis-sukkari am bidūnihi?",
+          "translation_id": "Baik. Pakai gula atau tanpa gula?",
+          "notes": "'Bi-' berarti dengan, 'bidūni' berarti tanpa."
+        },
+        {
+          "role": "A",
+          "native": "بِقَلِيلٍ مِنَ السُّكَّرِ. كَمِ السِّعْرُ؟",
+          "romaji": "Biqalīlin minas-sukkar. Kamis-si‘r?",
+          "translation_id": "Dengan sedikit gula. Berapa harganya?",
+          "notes": "'Kamis-si‘r?' adalah cara singkat menanyakan harga."
+        },
+        {
+          "role": "B",
+          "native": "خَمْسَةُ دَرَاهِمَ. تَفَضَّلْ.",
+          "romaji": "Khamsatu darāhim. Tafaḍḍal.",
+          "translation_id": "Lima dirham. Silakan.",
+          "notes": "Penyebutan angka 3 sampai 10 diikuti bentuk jamak kata bendanya."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-A0-5",
+      "level": "A0",
+      "title": "Minta Maaf Datang Terlambat",
+      "situation": "Seorang teman meminta maaf karena terlambat lima menit.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman yang terlambat",
+        "B": "Teman yang menunggu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "آسِفٌ، تَأَخَّرْتُ قَلِيلًا.",
+          "romaji": "Āsifun, ta’akhkhartu qalīlan.",
+          "translation_id": "Maaf, saya terlambat sedikit.",
+          "notes": "'Āsif' dipakai oleh laki-laki; untuk perempuan gunakan 'Āsifah'."
+        },
+        {
+          "role": "B",
+          "native": "لَا بَأْسَ، وَصَلْتُ قَبْلَ قَلِيلٍ أَيْضًا.",
+          "romaji": "Lā ba’sa, waṣaltu qabla qalīlin ayḍan.",
+          "translation_id": "Tidak apa-apa, saya juga baru saja tiba.",
+          "notes": "'Lā ba’sa' berarti 'tidak masalah / tidak apa-apa'."
+        },
+        {
+          "role": "A",
+          "native": "هَلِ انْتَظَرْتَ كَثِيرًا؟",
+          "romaji": "Hal intaẓarta kathīran?",
+          "translation_id": "Apakah kamu menunggu lama?",
+          "notes": "'Intaẓarta' adalah bentuk lampau kata kerja 'menunggu'."
+        },
+        {
+          "role": "B",
+          "native": "لَا، خَمْسَ دَقَائِقَ فَقَطْ.",
+          "romaji": "Lā, khamsa daqā’iqa faqaṭ.",
+          "translation_id": "Tidak, lima menit saja.",
+          "notes": "'Faqaṭ' berarti 'hanya/saja'."
+        },
+        {
+          "role": "A",
+          "native": "مُمْتَازٌ! هَيَّا نَذْهَبْ.",
+          "romaji": "Mumtāz! Hayyā nadhhab.",
+          "translation_id": "Bagus! Ayo kita pergi.",
+          "notes": "'Hayyā' digunakan untuk mengajak melakukan sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "هَيَّا بِنَا!",
+          "romaji": "Hayyā binā!",
+          "translation_id": "Ayo kita berangkat!",
+          "notes": "Ungkapan singkat yang akrab saat mulai melangkah."
+        }
+      ]
+    }
+  ],
+  "A1": [
+    {
+      "id": "rp-ar-A1-1",
+      "level": "A1",
+      "title": "Membeli Buah di Pasar",
+      "situation": "Pembeli menanyakan harga jeruk per kilogram di kios buah.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Penjual buah"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "مَسَاءُ الْخَيْرِ يَا عَمِّي، بِكَمْ كِيلُو الْبُرْتُقَالِ؟",
+          "romaji": "Masā’ul-khayr yā ‘ammī, bikam kīlū al-burtuqāl?",
+          "translation_id": "Selamat sore Pak, berapa harga sekilo jeruk?",
+          "notes": "'Yā ‘ammī' (wahai pamanku) adalah sapaan ramah kepada penjual yang lebih tua."
+        },
+        {
+          "role": "B",
+          "native": "مَسَاءُ النُّورِ! الْكِيلُو بِعَشَرَةِ جُنَيْهَاتٍ، وَهُوَ طَازَجٌ وَحُلْوٌ.",
+          "romaji": "Masā’un-nūr! Al-kīlū bi‘asharati junayhāt, wa huwa ṭāzajun wa ḥulw.",
+          "translation_id": "Selamat sore! Sekilonya sepuluh pound, segar dan manis.",
+          "notes": "'Ṭāzaj' berarti segar."
+        },
+        {
+          "role": "A",
+          "native": "جَيِّدٌ، أَعْطِنِي كِيلُوَيْنِ مِنْ فَضْلِكَ.",
+          "romaji": "Jayyid, a‘ṭinī kīlūwayni min faḍlik.",
+          "translation_id": "Bagus, beri saya dua kilo tolong.",
+          "notes": "Akhiran '-ayni' menunjukkan bentuk ganda (dua kilo)."
+        },
+        {
+          "role": "B",
+          "native": "تَفَضَّلْ، هَلْ تُرِيدُ شَيْئًا آخَرَ كَالْمَوْزِ أَوِ التُّفَّاحِ؟",
+          "romaji": "Tafaḍḍal, hal turīdu shay’an ākhara kal-mawzi awit-tuffāḥ?",
+          "translation_id": "Silakan, mau sesuatu yang lain seperti pisang atau apel?",
+          "notes": "'Ka-' di awal kata benda berarti 'seperti'."
+        },
+        {
+          "role": "A",
+          "native": "لَا شُكْرًا، هَذَا يَكْفِي الْيَوْمَ. تَفَضَّلِ الْمَبْلَغَ.",
+          "romaji": "Lā shukran, hādhā yakfī al-yawm. Tafaḍḍalil-mablagh.",
+          "translation_id": "Tidak, terima kasih, ini cukup untuk hari ini. Ini uangnya.",
+          "notes": "'Yakfī' berarti sudah cukup."
+        },
+        {
+          "role": "B",
+          "native": "شُكْرًا لَكَ، بِالْهَنَاءِ وَالشِّفَاءِ!",
+          "romaji": "Shukran laka, bil-hanā’i wash-shifā’!",
+          "translation_id": "Terima kasih, semoga nikmat dan membawa kesehatan!",
+          "notes": "Doa khas Arab saat membeli atau menyantap makanan."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-A1-2",
+      "level": "A1",
+      "title": "Menanyakan Jam dan Jadwal Makan",
+      "situation": "Dua teman sekelas menanyakan waktu dan merencanakan makan siang.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "كَمِ السَّاعَةُ الْآنَ يَا أَحْمَدُ؟",
+          "romaji": "Kamis-sā‘atul-āna yā Aḥmad?",
+          "translation_id": "Jam berapa sekarang, Ahmad?",
+          "notes": "'Kamis-sā‘ah' adalah bentuk baku untuk menanyakan pukul berapa."
+        },
+        {
+          "role": "B",
+          "native": "السَّاعَةُ الْآنَ الثَّانِيَةَ عَشْرَةَ إِلَّا الرُّبْعَ.",
+          "romaji": "As-sā‘atul-āna ath-thāniyata ‘ashrata illar-rub‘.",
+          "translation_id": "Sekarang jam dua belas kurang seperempat.",
+          "notes": "'Illar-rub‘' berarti kurang lima belas menit."
+        },
+        {
+          "role": "A",
+          "native": "مَتَى يَنْتَهِي دَرْسُنَا؟ أَنَا جَائِعٌ.",
+          "romaji": "Matā yantahī darsunā? Anā jā’i‘.",
+          "translation_id": "Kapan pelajaran kita selesai? Saya lapar.",
+          "notes": "'Matā' berarti kapan; 'jā’i‘' berarti lapar."
+        },
+        {
+          "role": "B",
+          "native": "بَعْدَ خَمْسَ عَشْرَةَ دَقِيقَةً، فِي الثَّانِيَةِ عَشْرَةَ تَمَامًا.",
+          "romaji": "Ba‘da khamsa ‘ashrata daqīqah, fīth-thāniyati ‘ashrata tamāman.",
+          "translation_id": "Setelah lima belas menit lagi, tepat jam dua belas.",
+          "notes": "'Tamāman' berarti tepat (pas)."
+        },
+        {
+          "role": "A",
+          "native": "إِذَنْ نَذْهَبُ إِلَى الْمَطْعَمِ مَعًا بَعْدَ الدَّرْسِ، مَا رَأْيُكَ؟",
+          "romaji": "Idhan nadhhabu ilal-maṭ‘ami ma‘an ba‘dad-dars, mā ra’yuk?",
+          "translation_id": "Kalau begitu kita pergi ke kantin bersama setelah kelas, bagaimana menurutmu?",
+          "notes": "'Ma‘an' berarti bersama-sama."
+        },
+        {
+          "role": "B",
+          "native": "فِكْرَةٌ جَيِّدَةٌ! سَنَتَنَاوَلُ الْغَدَاءَ هُنَاكَ.",
+          "romaji": "Fikratun jayyidah! Sanatanāwalul-ghadā’a hunāk.",
+          "translation_id": "Ide bagus! Kita akan makan siang di sana.",
+          "notes": "Awalan 'sa-' pada kata kerja menandakan waktu akan datang segera."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-A1-3",
+      "level": "A1",
+      "title": "Menanyakan Arah ke Masjid",
+      "situation": "Seorang pengunjung bertanya kepada warga lokal di jalan menuju masjid terdekat.",
+      "register": "polite",
+      "roles": {
+        "A": "Pengunjung",
+        "B": "Warga lokal"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "لَوْ سَمَحْتَ، أَيْنَ أَقْرَبُ مَسْجِدٍ مِنْ هُنَا؟",
+          "romaji": "Law samaḥta, ayna aqrabu masjidin min hunā?",
+          "translation_id": "Permisi, di mana masjid terdekat dari sini?",
+          "notes": "'Law samaḥta' adalah ungkapan sopan untuk menyapa orang asing."
+        },
+        {
+          "role": "B",
+          "native": "إِنَّهُ قَرِيبٌ جِدًّا، سِرْ إِلَى الْأَمَامِ مُبَاشَرَةً.",
+          "romaji": "Innahu qarībun jiddan, sir ilal-amāmi mubāsharatan.",
+          "translation_id": "Itu sangat dekat, jalan lurus saja ke depan.",
+          "notes": "'Mubāsharatan' berarti langsung atau lurus terus."
+        },
+        {
+          "role": "A",
+          "native": "ثُمَّ هَلْ أَتَّجِهُ يَمِينًا أَمْ يَسَارًا؟",
+          "romaji": "Thumma hal attajihu yamīnan am yasāran?",
+          "translation_id": "Lalu apakah saya belok kanan atau kiri?",
+          "notes": "'Yamīnan' = ke kanan, 'yasāran' = ke kiri."
+        },
+        {
+          "role": "B",
+          "native": "اِنْعَطِفْ يَسَارًا عِنْدَ الْمَكْتَبَةِ، وَسَتَرَى الْمَسْجِدَ أَمَامَكَ.",
+          "romaji": "In‘aṭif yasāran ‘indal-maktabah, wa sataral-masjida amāmak.",
+          "translation_id": "Belok kiri di dekat toko buku, dan Anda akan melihat masjidnya di depan Anda.",
+          "notes": "'‘Inda' berarti di dekat atau di sisi."
+        },
+        {
+          "role": "A",
+          "native": "شُكْرًا جَزِيلًا عَلَى مُسَاعَدَتِكَ.",
+          "romaji": "Shukran jazīlan ‘alā musā‘adatik.",
+          "translation_id": "Terima kasih banyak atas bantuan Anda.",
+          "notes": "Frasa sopan setelah mendapat petunjuk jalan."
+        },
+        {
+          "role": "B",
+          "native": "لَا شُكْرَ عَلَى وَاجِبٍ، فِي أَمَانِ اللَّهِ.",
+          "romaji": "Lā shukra ‘alā wājib, fī amānillāh.",
+          "translation_id": "Tidak perlu berterima kasih atas kewajiban, semoga dalam lindungan Allah.",
+          "notes": "Balasan santun yang sering dipakai ketika menolong orang."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-A1-4",
+      "level": "A1",
+      "title": "Bercerita tentang Keluarga",
+      "situation": "Dua teman baru bertukar informasi dasar mengenai jumlah saudara dan pekerjaan orang tua.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "كَمْ أَخًا وَأُخْتًا عِنْدَكَ يَا يُوسُفُ؟",
+          "romaji": "Kam akhan wa ukhtan ‘indaka yā Yūsuf?",
+          "translation_id": "Berapa saudara laki-laki dan perempuan yang kamu punya, Yusuf?",
+          "notes": "Kata setelah 'kam' (berapa) selalu berbentuk tunggal berharakat fathatain."
+        },
+        {
+          "role": "B",
+          "native": "عِنْدِي أَخٌ وَاحِدٌ وَأُخْتَانِ. وَأَنْتَ؟",
+          "romaji": "‘Indī akhun wāḥidun wa ukhtān. Wa anta?",
+          "translation_id": "Saya punya satu saudara laki-laki dan dua saudara perempuan. Kalau kamu?",
+          "notes": "'Ukhtān' adalah bentuk mutsanna (dua) dari 'ukht'."
+        },
+        {
+          "role": "A",
+          "native": "أَنَا عِنْدِي أُخْتٌ صَغِيرَةٌ فَقَطْ، عُمْرُهَا عَشْرُ سَنَوَاتٍ.",
+          "romaji": "Anā ‘indī ukhtun ṣaghīratun faqaṭ, ‘umruhā ‘ashru sanawāt.",
+          "translation_id": "Saya cuma punya satu adik perempuan, umurnya sepuluh tahun.",
+          "notes": "'‘Umruhā' berarti umurnya (untuk perempuan)."
+        },
+        {
+          "role": "B",
+          "native": "حَفِظَهَا اللَّهُ! وَمَاذَا يَعْمَلُ وَالِدُكَ؟",
+          "romaji": "Ḥafiẓahallāh! Wa mādhā ya‘malu wāliduk?",
+          "translation_id": "Semoga Allah menjaganya! Dan apa pekerjaan ayahmu?",
+          "notes": "'Wālid' berarti ayah (lebih formal daripada 'ab')."
+        },
+        {
+          "role": "A",
+          "native": "وَالِدِي مُهَنْدِسٌ وَوَالِدَتِي مُعَلِّمَةٌ فِي مَدْرَسَةٍ.",
+          "romaji": "Wālidī muhandisun wa wālidatī mu‘allimatun fī madrasah.",
+          "translation_id": "Ayah saya insinyur dan ibu saya guru di sekolah.",
+          "notes": "Akhiran '-atun' pada profesi menunjukkan bentuk feminin ('mu‘allimah')."
+        },
+        {
+          "role": "B",
+          "native": "مَا شَاءَ اللَّهُ، أُسْرَتُكَ رَائِعَةٌ!",
+          "romaji": "Mā shā’allāh, usratuka rā’i‘ah!",
+          "translation_id": "Masyaallah, keluargamu luar biasa!",
+          "notes": "'Usrah' berarti keluarga inti."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-A1-5",
+      "level": "A1",
+      "title": "Memesan Makanan di Restoran",
+      "situation": "Pelanggan memesan ayam panggang, nasi, dan jus jeruk kepada pelayan restoran.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Pelayan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "مِنْ فَضْلِكَ، هَلْ يُمْكِنُ قَائِمَةُ الطَّعَامِ؟",
+          "romaji": "Min faḍlika, hal yumkinu qā’imatuṭ-ṭa‘ām?",
+          "translation_id": "Tolong, boleh minta daftar menunya?",
+          "notes": "'Qā’imatuṭ-ṭa‘ām' berarti daftar menu makanan."
+        },
+        {
+          "role": "B",
+          "native": "بِالتَّأْكِيدِ، تَفَضَّلِ الْقَائِمَةَ. مَاذَا تُحِبُّ أَنْ تَطْلُبَ؟",
+          "romaji": "Bit-ta’kīd, tafaḍḍalil-qā’imah. Mādhā tuḥibbu an taṭlub?",
+          "translation_id": "Tentu saja, silakan menunya. Anda ingin memesan apa?",
+          "notes": "'Taṭlub' berarti memesan."
+        },
+        {
+          "role": "A",
+          "native": "أُرِيدُ دَجَاجًا مَشْوِيًّا مَعَ الْأَرُزِّ وَالسَّلَطَةِ.",
+          "romaji": "Urīdu dajājan mashwiyyan ma‘al-aruzzi was-salaṭah.",
+          "translation_id": "Saya mau ayam panggang dengan nasi dan salad.",
+          "notes": "'Mashwī' berarti dipanggang."
+        },
+        {
+          "role": "B",
+          "native": "حَاضِرٌ، وَمَاذَا عَنِ الْمَشْرُوبَاتِ؟",
+          "romaji": "Ḥāḍir, wa mādhā ‘anil-mashrūbāt?",
+          "translation_id": "Baik, bagaimana dengan minumannya?",
+          "notes": "'Mādhā ‘an...' digunakan untuk menanyakan bagian berikutnya."
+        },
+        {
+          "role": "A",
+          "native": "عَصِيرَ بُرْتُقَالٍ طَازَجًا مِنْ فَضْلِكَ.",
+          "romaji": "‘Aṣīra burtuqālin ṭāzajan min faḍlik.",
+          "translation_id": "Jus jeruk segar tolong.",
+          "notes": "'‘Aṣīr' berarti jus buah."
+        },
+        {
+          "role": "B",
+          "native": "طَلَبُكَ سَيَكُونُ جَاهِزًا خِلَالَ عَشْرِ دَقَائِقَ.",
+          "romaji": "Ṭalabuka sayakūnu jāhizan khilāla ‘ashri daqā’iq.",
+          "translation_id": "Pesanan Anda akan siap dalam sepuluh menit.",
+          "notes": "'Khilāla' berarti dalam rentang waktu."
+        }
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "id": "rp-ar-A2-1",
+      "level": "A2",
+      "title": "Membahas Cuaca dan Rencana Akhir Pekan",
+      "situation": "Dua teman mengecek cuaca sebelum merencanakan jalan-jalan ke pantai.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "كَيْفَ سَيَكُونُ الطَّقْسُ غَدًا؟ هَلْ سَتُمْطِرُ السَّمَاءُ؟",
+          "romaji": "Kayfa sayakūnuṭ-ṭaqsu ghadan? Hal satumṭirus-samā’?",
+          "translation_id": "Bagaimana cuaca besok? Apakah akan turun hujan?",
+          "notes": "'Aṭ-ṭaqs' berarti cuaca; 'tumṭir' berarti turun hujan."
+        },
+        {
+          "role": "B",
+          "native": "قَرَأْتُ فِي النَّشْرَةِ الْجَوِّيَّةِ أَنَّ الْجَوَّ سَيَكُونُ مُشْمِسًا وَمُعْتَدِلًا.",
+          "romaji": "Qara’tu fīn-nashratil-jawwiyyati annal-jawwa sayakūnu mushmisan wa mu‘tadilan.",
+          "translation_id": "Saya baca di prakiraan cuaca bahwa udaranya bakal cerah dan sejuk.",
+          "notes": "'Mu‘tadil' berarti sedang/sejuk, tidak terlalu panas atau dingin."
+        },
+        {
+          "role": "A",
+          "native": "رَائِعٌ! مَا رَأْيُكَ أَنْ نَذْهَبَ إِلَى الشَّاطِئِ صَبَاحَ الْغَدِ؟",
+          "romaji": "Rā’i‘! Mā ra’yuka an nadhhaba ilash-shāṭi’i ṣabāḥal-ghad?",
+          "translation_id": "Bagus sekali! Bagaimana kalau kita pergi ke pantai besok pagi?",
+          "notes": "'Mā ra’yuka an...' adalah cara alami mengusulkan rencana."
+        },
+        {
+          "role": "B",
+          "native": "مُوَافِقٌ، وَلَكِنْ لَا أَسْتَطِيعُ الْخُرُوجَ قَبْلَ السَّاعَةِ التَّاسِعَةِ.",
+          "romaji": "Muwāfiq, wa lākin lā astaṭī‘ul-khurūja qablas-sā‘atit-tāsi‘ah.",
+          "translation_id": "Setuju, tapi saya belum bisa berangkat sebelum jam sembilan.",
+          "notes": "'Lā astaṭī‘' berarti saya tidak bisa."
+        },
+        {
+          "role": "A",
+          "native": "لَا مُشْكِلَةَ، سَأَمُرُّ عَلَيْكَ بِالسَّيَّارَةِ فِي التَّاسِعَةِ وَالنِّصْفِ.",
+          "romaji": "Lā mushkilah, sa’amurru ‘alayka bis-sayyārati fit-tāsi‘ati wan-niṣf.",
+          "translation_id": "Tidak masalah, aku akan menjemputmu dengan mobil jam setengah sepuluh.",
+          "notes": "'Amurru ‘alayka' berarti mampir menjemputmu."
+        },
+        {
+          "role": "B",
+          "native": "اِتَّفَقْنَا! لَا تَنْسَ إِحْضَارَ النَّظَّارَاتِ الشَّمْسِيَّةِ.",
+          "romaji": "Ittafaqnā! Lā tansa iḥḍāran-naẓẓārātish-shamsiyyah.",
+          "translation_id": "Sepakat! Jangan lupa bawa kacamata hitam.",
+          "notes": "'Ittafaqnā' berarti 'kita sepakat'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-A2-2",
+      "level": "A2",
+      "title": "Mencoba Ukuran Baju di Toko",
+      "situation": "Pembeli mencoba kemeja di toko pakaian dan meminta ukuran yang lebih pas.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Pramuniaga"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "عَفْوًا، هَلْ يُمْكِنُنِي تَجْرِبَةُ هَذَا الْقَمِيصِ الْأَزْرَقِ؟",
+          "romaji": "‘Afwan, hal yumkinunī tajribatu hādhal-qamīṣil-azraq?",
+          "translation_id": "Permisi, bolehkah saya mencoba kemeja biru ini?",
+          "notes": "'Tajribah' berarti mencoba atau menjajal."
+        },
+        {
+          "role": "B",
+          "native": "تَفَضَّلْ، غُرْفَةُ الْقِيَاسِ هُنَاكَ عَلَى الْيَمِينِ. مَا مَقَاسُكَ؟",
+          "romaji": "Tafaḍḍal, ghurfatul-qiyāsi hunāka ‘alal-yamīn. Mā maqāsuk?",
+          "translation_id": "Silakan, ruang pas ada di sebelah kanan sana. Apa ukuran Anda?",
+          "notes": "'Ghurfatul-qiyās' adalah kamar pas; 'maqās' adalah ukuran."
+        },
+        {
+          "role": "A",
+          "native": "عَادَةً أَلْبَسُ مَقَاسَ وَسَطٍ، لَكِنَّ هَذَا ضَيِّقٌ قَلِيلًا عِنْدَ الْكَتِفَيْنِ.",
+          "romaji": "‘Ādatan albasu maqāsa wasaṭ, lākinna hādhā ḍayyiqun qalīlan ‘indal-katifayn.",
+          "translation_id": "Biasanya saya pakai ukuran M, tapi yang ini agak sempit di bagian bahu.",
+          "notes": "'Ḍayyiq' berarti sempit atau ketat."
+        },
+        {
+          "role": "B",
+          "native": "اِنْتَظِرْ لَحْظَةً، سَأُحْضِرُ لَكَ الْمَقَاسَ الْكَبِيرَ.",
+          "romaji": "Intaẓir laḥẓatan, sa’uḥḍiru lakal-maqāsal-kabīr.",
+          "translation_id": "Tunggu sebentar, saya ambilkan ukuran L untuk Anda.",
+          "notes": "Maqās ṣaghīr (S), wasaṭ (M), kabīr (L)."
+        },
+        {
+          "role": "A",
+          "native": "هَذَا الْمَقَاسُ مُنَاسِبٌ جِدًّا وَمُرِيحٌ. هَلْ عَلَيْهِ خَصْمٌ؟",
+          "romaji": "Hādhal-maqāsu munāsibun jiddan wa murīḥ. Hal ‘alayhi khaṣm?",
+          "translation_id": "Ukuran ini sangat pas dan nyaman. Apakah ada diskon untuk ini?",
+          "notes": "'Khaṣm' berarti potongan harga atau diskon."
+        },
+        {
+          "role": "B",
+          "native": "نَعَمْ، هُنَاكَ خَصْمٌ بِنِسْبَةِ عِشْرِينَ بِالْمِائَةِ هَذَا الْأُسْبُوعَ. تَفَضَّلْ إِلَى الصُّنْدُوقِ.",
+          "romaji": "Na‘am, hunāka khaṣmun binisbati ‘ishrīna bil-mi’ati hādhal-usbū‘. Tafaḍḍal ilaṣ-ṣundūq.",
+          "translation_id": "Ya, ada diskon dua puluh persen minggu ini. Silakan menuju ke kasir.",
+          "notes": "'Aṣ-ṣundūq' merujuk pada meja kasir pembayaran."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-A2-3",
+      "level": "A2",
+      "title": "Naik Taksi ke Stasiun",
+      "situation": "Penumpang memberitahu tujuan kepada sopir taksi dan bertanya tentang kondisi jalan.",
+      "register": "polite",
+      "roles": {
+        "A": "Penumpang",
+        "B": "Sopir taksi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "السَّلَامُ عَلَيْكُمْ، إِلَى مَحَطَّةِ الْقِطَارِ الرَّئِيسِيَّةِ مِنْ فَضْلِكَ.",
+          "romaji": "As-salāmu ‘alaykum, ilā maḥaṭṭatil-qiṭārir-ra’īsiyyati min faḍlik.",
+          "translation_id": "Assalamualaikum, ke stasiun kereta utama tolong.",
+          "notes": "'Maḥaṭṭah' berarti stasiun atau terminal."
+        },
+        {
+          "role": "B",
+          "native": "وَعَلَيْكُمُ السَّلَامُ، تَفَضَّلْ. مَتَى مَوْعِدُ قِطَارِكَ؟",
+          "romaji": "Wa ‘alaykumus-salām, tafaḍḍal. Matā maw‘idu qiṭārik?",
+          "translation_id": "Waalaikumsalam, silakan naik. Jam berapa jadwal kereta Anda?",
+          "notes": "'Maw‘id' berarti waktu atau jadwal yang ditetapkan."
+        },
+        {
+          "role": "A",
+          "native": "السَّاعَةَ الرَّابِعَةَ، هَلْ يُوجَدُ زِحَامٌ فِي الطَّرِيقِ الْآنَ؟",
+          "romaji": "As-sā‘atar-rābi‘ah, hal yūjadu ziḥāmun fiṭ-ṭarīqil-ān?",
+          "translation_id": "Jam empat, apakah jalanan macet sekarang?",
+          "notes": "'Ziḥām' berarti kemacetan atau keramaian."
+        },
+        {
+          "role": "B",
+          "native": "قَلِيلًا فَقَطْ، لَكِنَّنَا سَنَسْلُكُ الطَّرِيقَ السَّرِيعَ وَنَصِلُ خِلَالَ عِشْرِينَ دَقِيقَةً.",
+          "romaji": "Qalīlan faqaṭ, lākinnanā sanaslukut-ṭarīqas-sarī‘a wa naṣilu khilāla ‘ishrīna daqīqah.",
+          "translation_id": "Sedikit saja, tapi kita akan lewat jalan tol dan tiba dalam dua puluh menit.",
+          "notes": "'Aṭ-ṭarīqus-sarī‘' berarti jalan bebas hambatan."
+        },
+        {
+          "role": "A",
+          "native": "مُمْتَازٌ، مِنْ فَضْلِكَ أَنْزِلْنِي أَمَامَ الْبَوَّابَةِ الشَّمَالِيَّةِ.",
+          "romaji": "Mumtāz, min faḍlika anzilnī amāmal-bawwābatish-shamāliyyah.",
+          "translation_id": "Bagus, tolong turunkan saya di depan gerbang utara.",
+          "notes": "'Anzilnī' berarti turunkan saya."
+        },
+        {
+          "role": "B",
+          "native": "أَبْشِرْ، سَنَصِلُ قَبْلَ الْمَوْعِدِ بِوَقْتٍ كَافٍ.",
+          "romaji": "Abshir, sanaṣilu qablal-maw‘idi biwaqtin kāfin.",
+          "translation_id": "Baik sekali, kita akan tiba dengan waktu yang cukup sebelum jadwal.",
+          "notes": "'Abshir' adalah ungkapan sopan yang berarti 'siap, kabar baik untuk Anda'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-A2-4",
+      "level": "A2",
+      "title": "Membicarakan Hobi dan Waktu Luang",
+      "situation": "Dua teman berdiskusi tentang aktivitas favorit mereka di akhir pekan.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "مَا هِوَايَتُكَ الْمُفَضَّلَةُ فِي وَقْتِ الْفَرَاغِ؟",
+          "romaji": "Mā hiwāyatukal-mufaḍḍalatu fī waqtil-farāgh?",
+          "translation_id": "Apa hobi favoritmu di waktu luang?",
+          "notes": "'Hiwāyah' berarti hobi; 'waqtil-farāgh' berarti waktu senggang."
+        },
+        {
+          "role": "B",
+          "native": "أُحِبُّ لَعِبَ كُرَةِ الْقَدَمِ وَقِرَاءَةَ الرِّوَايَاتِ. وَأَنْتَ؟",
+          "romaji": "Uḥibbu la‘iba kuratil-qadami wa qirā’atar-riwāyāt. Wa anta?",
+          "translation_id": "Aku suka bermain sepak bola dan membaca novel. Kalau kamu?",
+          "notes": "'Riwāyāt' adalah bentuk jamak dari 'riwāyah' (novel)."
+        },
+        {
+          "role": "A",
+          "native": "أَنَا أُفَضِّلُ الطَّبْخَ وَالتَّصْوِيرَ الفُوتُوغْرَافِيَّ.",
+          "romaji": "Anā ufaḍḍiluṭ-ṭabkha wat-taṣwīral-fūtūghrāfī.",
+          "translation_id": "Aku lebih suka memasak dan fotografi.",
+          "notes": "'Ufaḍḍil' berarti saya lebih menyukai."
+        },
+        {
+          "role": "B",
+          "native": "حَقًّا؟ مَا هِيَ الْأَكْلَةُ الَّتِي تُتْقِنُ طَبْخَهَا؟",
+          "romaji": "Ḥaqqan? Mā hiyal-aklatul-latī tutqinu ṭabkhahā?",
+          "translation_id": "Benarkah? Makanan apa yang paling mahir kamu masak?",
+          "notes": "'Tutqin' berarti menguasai atau mengerjakan dengan sangat baik."
+        },
+        {
+          "role": "A",
+          "native": "أُجِيدُ إِعْدَادَ الْكَبْسَةِ وَالْمَشْوِيَّاتِ. يُمْكِنُنِي دَعْوَتُكَ يَوْمَ الْجُمُعَةِ!",
+          "romaji": "Ujīdu i‘dādal-kabsati wal-mashwiyyāt. Yumkinunī da‘watuka yawmal-jumu‘ah!",
+          "translation_id": "Aku pandai membuat kabsah dan hidangan panggang. Aku bisa mengundangmu hari Jumat!",
+          "notes": "'Da‘wah' berarti undangan."
+        },
+        {
+          "role": "B",
+          "native": "يَا سَلَامُ! أَنَا مُتَحَمِّسٌ جِدًّا لِتَذَوُّقِ طَبْخِكَ.",
+          "romaji": "Yā salām! Anā mutaḥammisun jiddan litadhawwuqi ṭabkhik.",
+          "translation_id": "Wah mantap! Aku sangat bersemangat untuk mencicipi masakanmu.",
+          "notes": "'Mutaḥammis' berarti antusias atau bersemangat."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-A2-5",
+      "level": "A2",
+      "title": "Memesan Kamar Hotel",
+      "situation": "Pelancong memesan satu kamar tunggal di hotel untuk dua malam.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu",
+        "B": "Petugas resepsionis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "مَسَاءُ الْخَيْرِ، هَلْ تُوجَدُ غُرْفَةٌ مُفْرَدَةٌ لِلَيْلَتَيْنِ؟",
+          "romaji": "Masā’ul-khayr, hal tūjadu ghurfatun mufradatun lilaylatayn?",
+          "translation_id": "Selamat malam, apakah ada kamar tunggal yang tersedia untuk dua malam?",
+          "notes": "'Ghurfah mufradah' berarti single room; 'lilaylatayn' berarti untuk dua malam."
+        },
+        {
+          "role": "B",
+          "native": "نَعَمْ، لَدَيْنَا غُرْفَةٌ فِي الطَّابِقِ الثَّالِثِ تَطُلُّ عَلَى الْحَدِيقَةِ.",
+          "romaji": "Na‘am, ladaynā ghurfatun fiṭ-ṭābiqith-thālithi taṭullu ‘alal-ḥadīqah.",
+          "translation_id": "Ya, kami punya kamar di lantai tiga yang menghadap ke taman.",
+          "notes": "'Taṭullu ‘alā' berarti menghadap ke pemandangan tertentu."
+        },
+        {
+          "role": "A",
+          "native": "جَمِيلٌ. كَمْ سِعْرُ اللَّيْلَةِ الْوَاحِدَةِ؟ وَهَلْ يَشْمَلُ الْإِفْطَارَ؟",
+          "romaji": "Jamīl. Kam si‘rul-laylatil-wāḥidah? Wa hal yashmalul-ifṭār?",
+          "translation_id": "Bagus. Berapa tarif satu malam? Dan apakah sudah termasuk sarapan?",
+          "notes": "'Yashmalu' berarti mencakup atau termasuk."
+        },
+        {
+          "role": "B",
+          "native": "السِّعْرُ ثَلَاثُمِائَةِ رِيَالٍ لِلَّيْلَةِ، وَيَشْمَلُ بُوفِيهَ الْإِفْطَارِ وَالْإِنْتَرْنِت.",
+          "romaji": "As-si‘ru thalāthumi’ati riyālin lil-laylah, wa yashmalu būfīhal-ifṭāri wal-intarnit.",
+          "translation_id": "Tarifnya tiga ratus riyal per malam, sudah termasuk sarapan prasmanan dan internet.",
+          "notes": "Informasi fasilitas umum hotel dalam bahasa Arab modern."
+        },
+        {
+          "role": "A",
+          "native": "مُمْتَازٌ، سَأَحْجِزُهَا. هَلْ تَحْتَاجُ إِلَى جَوَازِ السَّفَرِ؟",
+          "romaji": "Mumtāz, sa’aḥjizuhā. Hal taḥtāju ilā jawāzis-safar?",
+          "translation_id": "Bagus sekali, saya pesan kamar itu. Apakah Anda memerlukan paspor?",
+          "notes": "'Jawāzus-safar' berarti paspor."
+        },
+        {
+          "role": "B",
+          "native": "نَعَمْ مِنْ فَضْلِكَ لِتَسْجِيلِ الْبَيَانَاتِ. وَهَذَا مِفْتَاحُ غُرْفَتِكَ.",
+          "romaji": "Na‘am min faḍlika litasjīlil-bayānāt. Wa hādhā miftāḥu ghurfatik.",
+          "translation_id": "Ya tolong untuk pencatatan data. Dan ini kunci kamar Anda.",
+          "notes": "'Tasjīlul-bayānāt' berarti pendaftaran data tamu."
+        }
+      ]
+    }
+  ],
+  "B1": [
+    {
+      "id": "rp-ar-B1-1",
+      "level": "B1",
+      "title": "Mengatasi Masalah AC di Kamar Hotel",
+      "situation": "Tamu hotel menghubungi resepsionis karena pendingin ruangan kamarnya tidak dingin dan meminta kamar pengganti.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu hotel",
+        "B": "Resepsionis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "مرحبًا، أتحدث من الغرفة ٤٠٥. يبدو أن مكيف الهواء في غرفتي لا يبرد بشكل جيد رغم أنني ضبطته على درجة منخفضة.",
+          "romaji": "Marḥaban, ataḥaddathu minal-ghurfah 405. Yabdū anna mukayyifal-hawā’i fī ghurfatī lā yubarridu bishaklin jayyidin raghma annanī ḍabaṭtuhu ‘alā darajatin munkhafiḍah.",
+          "translation_id": "Halo, saya menelepon dari kamar 405. Sepertinya AC di kamar saya tidak mendingin dengan baik padahal sudah saya atur ke suhu rendah.",
+          "notes": "'Mukayyiful-hawā’' berarti pendingin udara (AC); 'raghma anna' berarti meskipun."
+        },
+        {
+          "role": "B",
+          "native": "نعتذر بشدة عن هذا الإزعاج يا سيدي. سأرسل فني الصيانة فورًا لفحص الجهاز.",
+          "romaji": "Na‘tadhiru bishiddatin ‘an hādhal-iz‘āji yā sayyidī. Sa’ursilu fanniyyaṣ-ṣiyānati fawran lifaḥṣil-jihāz.",
+          "translation_id": "Kami mohon maaf sebesar-besarnya atas ketidaknyamanan ini, Pak. Saya akan segera mengirim teknisi perawatan untuk memeriksa unitnya.",
+          "notes": "'Fannī aṣ-ṣiyānah' berarti teknisi pemeliharaan."
+        },
+        {
+          "role": "A",
+          "native": "شكرًا لك، ولكنني مرهق من السفر وأرغب في النوم مبكرًا. كم من الوقت سيستغرق الإصلاح؟",
+          "romaji": "Shukran laka, wa lākinnanī murhaqun minas-safari wa arghabu fin-nawmi mubakkiran. Kam minal-waqti sayastaghriqul-iṣlāḥ?",
+          "translation_id": "Terima kasih, namun saya lelah sehabis perjalanan dan ingin tidur lebih awal. Berapa lama perbaikannya akan memakan waktu?",
+          "notes": "'Murhaq' berarti sangat lelah; 'yastaghriqu' berarti memakan waktu."
+        },
+        {
+          "role": "B",
+          "native": "إذا كان العطل يحتاج إلى وقت، فبإمكاني نقلك مباشرة إلى غرفة مماثلة في الطابق الخامس دون أي تكلفة إضافية.",
+          "romaji": "Idhā kānal-‘uṭlu yaḥtāju ilā waqtin, fabi’imkānī naqluka mubāsharatan ilā ghurfatin mumāthilatin fiṭ-ṭābiqil-khāmisi dūna ayyi taklifatin iḍāfiyyah.",
+          "translation_id": "Jika kerusakannya butuh waktu, saya bisa langsung memindahkan Anda ke kamar serupa di lantai lima tanpa biaya tambahan apa pun.",
+          "notes": "'‘Uṭl' berarti kerusakan teknis; 'dūna ayyi taklifah' berarti tanpa biaya."
+        },
+        {
+          "role": "A",
+          "native": "هذا حل عملي جدًا. أفضل الانتقال الآن إذا كانت الغرفة الجديدة جاهزة وهادئة.",
+          "romaji": "Hādhā ḥallun ‘amaliyyun jiddan. Ufaḍḍilul-intiqāla al-āna idhā kānatil-ghurfatul-jadīdatu jāhizatan wa hādi’ah.",
+          "translation_id": "Itu solusi yang sangat praktis. Saya lebih memilih pindah sekarang jika kamar barunya sudah siap dan tenang.",
+          "notes": "'Ḥallun ‘amaliyyun' berarti solusi yang praktis."
+        },
+        {
+          "role": "B",
+          "native": "إنها جاهزة تمامًا، وسيرفقك عامل الحقائب خلال دقائق لتسليمك المفتاح الجديد.",
+          "romaji": "Innahā jāhizatun tamāman, wa sayurāfiquka ‘āmilul-ḥaqā’ibi khilāla daqā’iqa litaslīmikal-miftāḥal-jadīd.",
+          "translation_id": "Sudah sepenuhnya siap, dan petugas barang akan mendampingi Anda dalam beberapa menit untuk menyerahkan kunci baru.",
+          "notes": "'Sayurāfiquka' berarti akan menemani atau mendampingi Anda."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-B1-2",
+      "level": "B1",
+      "title": "Konsultasi di Klinik Kesehatan",
+      "situation": "Pasien menjelaskan gejala alergi ringan kepada dokter dan menanyakan pantangan makanan.",
+      "register": "polite",
+      "roles": {
+        "A": "Pasien",
+        "B": "Dokter"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "مرحبًا يا دكتور، منذ يومين أشعر بحكة في جلدي وظهور بقع حمراء خفيفة على ذراعي.",
+          "romaji": "Marḥaban yā duktūr, mundhu yawmayni ash‘uru biḥakkatin fī jildī wa ẓuhūri buqa‘in ḥamrā’a khafīfatin ‘alā dhirā‘ī.",
+          "translation_id": "Halo Dokter, sejak dua hari lalu saya merasa gatal di kulit dan muncul bercak merah ringan di lengan saya.",
+          "notes": "'Ḥakkah' berarti rasa gatal; 'buqa‘ ḥamrā’' berarti bercak merah."
+        },
+        {
+          "role": "B",
+          "native": "هل تناولت أي طعام جديد مؤخرًا، أو استخدمت نوعًا مختلفًا من الصابون أو المنظفات؟",
+          "romaji": "Hal tanāwalta ayya ṭa‘āmin jadīdin mu’akhkharan, aw istakhdamta naw‘an mukhtalifan minaṣ-ṣābūni awil-munaẓẓifāt?",
+          "translation_id": "Apakah Anda mengonsumsi makanan baru akhir-akhir ini, atau memakai jenis sabun atau deterjen yang berbeda?",
+          "notes": "'Mu’akhkharan' berarti belakangan ini."
+        },
+        {
+          "role": "A",
+          "native": "نعم، تناولت المأكولات البحرية في مطعم جديد قبل ظهور الأعراض بساعات قليلة.",
+          "romaji": "Na‘am, tanāwaltul-ma’kūlātil-baḥriyyata fī maṭ‘amin jadīdin qabla ẓuhūril-a‘rāḍi bisā‘ātin qalīlah.",
+          "translation_id": "Ya, saya makan hidangan laut di restoran baru beberapa jam sebelum gejala muncul.",
+          "notes": "'Al-ma’kūlātul-baḥriyyah' berarti makanan laut (seafood)."
+        },
+        {
+          "role": "B",
+          "native": "من المرجح أن يكون هذا رد فعل تحسسيًا بسيطًا. هل تعاني من ضيق في التنفس أو دوار؟",
+          "romaji": "Minal-murajjaḥi an yakūna hādhā radda fi‘lin taḥassusiyyan basīṭan. Hal tu‘ānī min ḍīqin fit-tanaffusi aw duwār?",
+          "translation_id": "Kemungkinan besar ini reaksi alergi ringan. Apakah Anda mengalami sesak napas atau pusing?",
+          "notes": "'Minal-murajjaḥ' berarti kemungkinan besar."
+        },
+        {
+          "role": "A",
+          "native": "الحمد لله لا، التنفس طبيعي تمامًا، لكن الحكة مزعجة خاصة أثناء الليل.",
+          "romaji": "Al-ḥamdu lillāh lā, at-tanaffusu ṭabī‘iyyun tamāman, lākinnal-ḥakkata muz‘ijatun khāṣṣatan athnā’al-layl.",
+          "translation_id": "Alhamdulillah tidak, napas normal sekali, tapi rasa gatalnya mengganggu terutama di malam hari.",
+          "notes": "'Athnā’' berarti selama atau di tengah berlangsungnya sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "جيد. سأصف لك مرهمًا مهدئًا وحبوبًا مضادة للحساسية لمدة خمسة أيام، وتجنب المأكولات البحرية حاليًا.",
+          "romaji": "Jayyid. Sa’aṣifu laka marhaman muhaddi’an wa ḥubūban muḍāddatan lil-ḥasāsiyyati limuddati khamsati ayyām, wa tajannabil-ma’kūlātil-baḥriyyata ḥāliyyān.",
+          "translation_id": "Bagus. Saya akan meresepkan salep penenang dan tablet antialergi selama lima hari, serta hindari makanan laut untuk sementara.",
+          "notes": "'Marham' = salep, 'ḥubūb' = pil/tablet, 'tajannab' = hindarilah."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-B1-3",
+      "level": "B1",
+      "title": "Mengirim Paket di Kantor Pos",
+      "situation": "Pengirim ingin mengirim paket buku ke luar negeri dan menanyakan pilihan layanan pengiriman.",
+      "register": "polite",
+      "roles": {
+        "A": "Pengirim",
+        "B": "Petugas pos"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "السلام عليكم، أريد إرسال هذا الصندوق إلى جاكرتا. ما هي الخيارات المتاحة؟",
+          "romaji": "As-salāmu ‘alaykum, urīdu irsāla hādhaṣ-ṣundūqi ilā Jākartā. Mā hiyal-khiyārātul-mutāḥah?",
+          "translation_id": "Assalamualaikum, saya ingin mengirim kotak ini ke Jakarta. Pilihan apa saja yang tersedia?",
+          "notes": "'Al-khiyārātul-mutāḥah' berarti pilihan yang tersedia."
+        },
+        {
+          "role": "B",
+          "native": "وعليكم السلام. لدينا البريد العادي ويستغرق نحو أسبوعين، والبريد السريع خلال أربعة أيام عمل.",
+          "romaji": "Wa ‘alaykumus-salām. Ladaynāl-barīdul-‘ādiyyu wa yastaghriqu naḥwa usbū‘ayn, wal-barīdus-sarī‘u khilāla arba‘ati ayyāmi ‘amal.",
+          "translation_id": "Waalaikumsalam. Kami ada pos reguler sekitar dua minggu, dan pos kilat dalam empat hari kerja.",
+          "notes": "'Ayyāmi ‘amal' berarti hari kerja."
+        },
+        {
+          "role": "A",
+          "native": "كم تبلغ تكلفة البريد السريع لهذا الوزن؟ بداخله أربعة كتب فقط.",
+          "romaji": "Kam tablughu taklifatul-barīdis-sarī‘i lihādhal-wazn? Bidākhilihi arba‘atu kutubin faqaṭ.",
+          "translation_id": "Berapa biaya pos kilat untuk berat segini? Di dalamnya hanya ada empat buku.",
+          "notes": "'Kam tablughu taklifatu...' adalah cara baku menanyakan total biaya."
+        },
+        {
+          "role": "B",
+          "native": "دعني أزنه أولًا. وزنه كيلوغرامان ونصف، لذا فالتكلفة مئة وثمانون ريالًا مع رقم التتبع.",
+          "romaji": "Da‘nī azinuhu awwalan. Waznuhu kīlūghrāmāni wa niṣf, lidhā fat-taklifatu mi’atun wa thamānūna riyālan ma‘a raqmit-tatabbu‘.",
+          "translation_id": "Biar saya timbang dulu. Beratnya dua setengah kilogram, jadi biayanya seratus delapan puluh riyal termasuk nomor pelacakan.",
+          "notes": "'Raqmut-tatabbu‘' berarti nomor resi pelacakan."
+        },
+        {
+          "role": "A",
+          "native": "مناسب لي. هل يجب أن أملأ استمارة الجمارك قبل الدفع؟",
+          "romaji": "Munāsibun lī. Hal yajibu an amla’a istimāratal-jamāriki qablad-daf‘?",
+          "translation_id": "Cocok bagi saya. Apakah saya harus mengisi formulir bea cukai sebelum membayar?",
+          "notes": "'Istimāratul-jamārik' berarti formulir kepabeanan."
+        },
+        {
+          "role": "B",
+          "native": "نعم، تفضل هذه الاستمارة. اكتب عنوان المستلم بوضوح وسأتمم الإجراء فور انتهائك.",
+          "romaji": "Na‘am, tafaḍḍal hādhihil-istimārah. Uktub ‘unwānal-mustalimi biwuḍūḥin wa sa’utammimul-ijrā’a fawra intihā’ik.",
+          "translation_id": "Ya, silakan formulir ini. Tulis alamat penerima dengan jelas dan saya akan selesaikan prosesnya begitu Anda selesai.",
+          "notes": "'Al-mustalim' berarti pihak penerima paket."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-B1-4",
+      "level": "B1",
+      "title": "Membagi Tugas Presentasi Kelompok",
+      "situation": "Dua mahasiswa menyepakati pembagian tugas untuk presentasi mata kuliah sejarah.",
+      "register": "casual",
+      "roles": {
+        "A": "Mahasiswa A",
+        "B": "Mahasiswa B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "يا عمر، اقترب موعد عرضنا التقديمي الأسبوع القادم، ولم نوزع المهام بعد.",
+          "romaji": "Yā ‘Umar, iqtaraba maw‘idu ‘arḍināt-taqdīmiyyil-usbū‘al-qādim, wa lam nuwazzi‘il-mahāmma ba‘d.",
+          "translation_id": "Umar, jadwal presentasi kita minggu depan sudah dekat, dan kita belum membagi tugas.",
+          "notes": "'Al-‘arḍut-taqdīmī' berarti presentasi."
+        },
+        {
+          "role": "B",
+          "native": "صحيح، أنا أستطيع جمع المصادر التاريخية وإعداد الملخص، فهل يمكنك تصميم الشرائح؟",
+          "romaji": "Ṣaḥīḥ, anā astaṭī‘u jam‘al-maṣādirit-tārīkhiyyati wa i‘dādal-mulakhkhaṣ, fahal yumkinuka taṣmīmush-sharā’iḥ?",
+          "translation_id": "Benar, aku bisa mengumpulkan referensi sejarah dan menyusun ringkasannya, jadi bisakah kamu mendesain salindianya?",
+          "notes": "'Ash-sharā’iḥ' berarti slide presentasi."
+        },
+        {
+          "role": "A",
+          "native": "بكل سرور، ولكنني أحتاج إلى النقاط الأساسية قبل يوم الخميس حتى يكون لدي وقت كافٍ للتنسيق.",
+          "romaji": "Bikulli surūr, wa lākinnanī aḥtāju ilan-niqāṭil-asāsiyyati qabla yawmil-khamīsi ḥattā yakūna ladayya waqtun kāfin lit-tansīq.",
+          "translation_id": "Dengan senang hati, tapi aku butuh poin-poin utamanya sebelum hari Kamis supaya punya cukup waktu untuk menata tampilannya.",
+          "notes": "'Bikulli surūr' berarti dengan segala senang hati."
+        },
+        {
+          "role": "B",
+          "native": "مفهوم، سأرسل لك المسودة مساء الأربعاء، وبعد ذلك نلتقي للتدرب على الإلقاء معًا.",
+          "romaji": "Mafhūm, sa’ursilu lakal-musawwadata masā’al-arbi‘ā’, wa ba‘da dhālika naltaqī lit-tadarrubi ‘alal-ilqā’i ma‘an.",
+          "translation_id": "Dimengerti, aku kirim drafnya Rabu malam, setelah itu kita ketemu untuk latihan penyampaian bersama.",
+          "notes": "'Al-musawwadah' berarti draf tulisan."
+        },
+        {
+          "role": "A",
+          "native": "ممتاز، التدرب مهم جدًا حتى لا نتجاوز العشر دقائق المحددة لنا.",
+          "romaji": "Mumtāz, at-tadarrubu muhimmun jiddan ḥattā lā natajāwazal-‘ashra daqā’iqal-muḥaddadata lanā.",
+          "translation_id": "Bagus sekali, latihan sangat penting supaya kita tidak melewati batas sepuluh menit yang ditentukan.",
+          "notes": "'Lā natajāwaz' berarti agar kita tidak melampaui."
+        },
+        {
+          "role": "B",
+          "native": "بالتأكيد، سأحرص على أن يكون الجزء الخاص بي مختصرًا وواضحًا.",
+          "romaji": "Bit-ta’kīd, sa’aḥriṣu ‘alā an yakūnal-juz’ul-khāṣṣu bī mukhtaṣaran wa wāḍiḥan.",
+          "translation_id": "Tentu, aku akan pastikan bagianku ringkas dan jelas.",
+          "notes": "'Aḥriṣu ‘alā' berarti saya berupaya sungguh-sungguh menjaga agar..."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-B1-5",
+      "level": "B1",
+      "title": "Membeli Tiket Kereta dan Memilih Kursi",
+      "situation": "Pelancong membeli tiket kereta antarkota di loket dan menanyakan fasilitas gerbong.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelancong",
+        "B": "Petugas loket"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "صباح الخير، أريد حجز تذكرة ذهاب وعودة إلى الإسكندرية ليوم غد.",
+          "romaji": "Ṣabāḥul-khayr, urīdu ḥajza tadhkirati dhahābin wa ‘awdatin ilal-Iskandariyyati liyawmi ghad.",
+          "translation_id": "Selamat pagi, saya ingin memesan tiket pergi-pulang ke Iskandariyah untuk besok.",
+          "notes": "'Dhahāb wa ‘awdah' berarti tiket pulang-pergi (round trip)."
+        },
+        {
+          "role": "B",
+          "native": "صباح النور. لدينا قطار في الثامنة صباحًا وآخر في الحادية عشرة. أيهما تفضل؟",
+          "romaji": "Ṣabāḥun-nūr. Ladaynā qiṭārun fīth-thāminati ṣabāḥan wa ākharu fil-ḥādiyati ‘ashrah. Ayyuhumā tufaḍḍil?",
+          "translation_id": "Selamat pagi. Kami punya kereta jam delapan pagi dan satu lagi jam sebelas. Mana yang Anda pilih?",
+          "notes": "'Ayyuhumā' dipakai untuk memilih di antara dua opsi."
+        },
+        {
+          "role": "A",
+          "native": "أفضل قطار الثامنة صباحًا، وهل يمكنني اختيار مقعد بجانب النافذة في الدرجة الأولى؟",
+          "romaji": "Ufaḍḍilu qiṭārath-thāminati ṣabāḥan, wa hal yumkinunī ikhtiyāru maq‘adin bijānibin-nāfidhati fid-darajatil-ūlā?",
+          "translation_id": "Saya pilih kereta jam delapan pagi, dan bisakah saya memilih kursi dekat jendela di kelas satu?",
+          "notes": "'Bijānibin-nāfidhah' berarti di samping jendela."
+        },
+        {
+          "role": "B",
+          "native": "نعم، لا يزال هناك مقعد شاغر بجوار النافذة. والعودة هل تريدها في المساء؟",
+          "romaji": "Na‘am, lā yazālu hunāka maq‘adun shāghirun bijiwārin-nāfidhah. Wal-‘awdatu hal turīduhā fil-masā’?",
+          "translation_id": "Ya, masih ada kursi kosong di sebelah jendela. Untuk kepulangannya apakah Anda mau di sore atau malam hari?",
+          "notes": "'Shāghir' berarti masih kosong atau tersedia."
+        },
+        {
+          "role": "A",
+          "native": "نعم، في السادسة مساءً إذا كان متاحًا، وكم يستغرق القطار للوصول؟",
+          "romaji": "Na‘am, fīs-sādisati masā’an idhā kāna mutāḥan, wa kam yastaghriqul-qiṭāru lil-wuṣūl?",
+          "translation_id": "Ya, jam enam sore jika tersedia, dan berapa lama kereta menempuh perjalanan?",
+          "notes": "'Lil-wuṣūl' berarti untuk tiba di tujuan."
+        },
+        {
+          "role": "B",
+          "native": "ساعتين ونصف تقريبًا. تفضل التذكرتين، نتمنى لك رحلة سعيدة.",
+          "romaji": "Sā‘atayni wa niṣfan taqrīban. Tafaḍḍalit-tadhkiratayn, natamannā laka riḥlatan sa‘īdah.",
+          "translation_id": "Sekitar dua setengah jam. Ini kedua tiketnya, semoga perjalanan Anda menyenangkan.",
+          "notes": "'At-tadhkiratayn' adalah bentuk ganda dari tiket."
+        }
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "id": "rp-ar-B2-1",
+      "level": "B2",
+      "title": "Membahas Penyesuaian Tenggat Proyek",
+      "situation": "Manajer dan staf membahas penjadwalan ulang proyek karena permintaan tambahan dari klien.",
+      "register": "polite",
+      "roles": {
+        "A": "Manajer proyek",
+        "B": "Analis sistem"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "يا كريم، أرسل العميل ملاحظات جديدة على واجهة التطبيق هذا الصباح، فهل نستطيع تسليم النسخة المعدلة يوم الجمعة؟",
+          "romaji": "Yā Karīm, arsalal-‘amīlu mulāḥaẓātin jadīdatan ‘alā wājahatit-taṭbīqi hādhaṣ-ṣabāḥ, fahal nastaṭī‘u taslīman-nuskhatil-mu‘addalati yawmal-jumu‘ah?",
+          "translation_id": "Karim, klien mengirim catatan baru untuk antarmuka aplikasi pagi ini, apakah kita sanggup menyerahkan versi revisinya hari Jumat?",
+          "notes": "'Wājahatut-taṭbīq' berarti antarmuka aplikasi (UI)."
+        },
+        {
+          "role": "B",
+          "native": "راجعت التعديلات المطلوبة، وهي ليست معقدة برمجيًا، لكنها تتطلب إعادة اختبار جميع المسارات للتأكد من عدم ظهور أخطاء.",
+          "romaji": "Rāja‘tut-ta‘dīlātil-maṭlūbah, wa hiya laysat mu‘aqqadatan barmajiyyan, lākinnahā tataṭallabu i‘ādata ikhtibāri jamī‘il-masārāti lit-ta’akkudi min ‘adami ẓuhūri akhṭā’.",
+          "translation_id": "Saya sudah meninjau perubahan yang diminta, secara pemrograman tidak rumit, tetapi menuntut pengujian ulang seluruh alur agar memastikan tidak muncul galat.",
+          "notes": "'Tataṭallabu' berarti menuntut atau memerlukan."
+        },
+        {
+          "role": "A",
+          "native": "إذا خصصت لك زميلًا من فريق ضمان الجودة لمساعدتك في الاختبار، فهل سيسرع ذلك وتيرة العمل؟",
+          "romaji": "Idhā khaṣṣaṣtu laka zamīlan min farīqi ḍamānil-jawdati limusā‘adatika fil-ikhtibār, fahal sayusarri‘u dhālika watīratal-‘amal?",
+          "translation_id": "Jika saya tugaskan satu rekan dari tim penjaminan mutu untuk membantumu menguji, apakah itu akan mempercepat ritme kerja?",
+          "notes": "'Ḍamānul-jawdah' berarti Quality Assurance (QA)."
+        },
+        {
+          "role": "B",
+          "native": "بالتأكيد، تقسيم مهام الاختبار سيوفر علينا يومًا كاملًا على الأقل، وبذلك يصبح التسليم يوم الجمعة واقعيًا جدًا.",
+          "romaji": "Bit-ta’kīd, taqsīmu mahāmmil-ikhtibāri sayuwaffiru ‘alaynā yawman kāamilan ‘alal-aqall, wa bidhālika yuṣbiḥut-taslīmu yawmal-jumu‘ati wāqi‘iyyan jiddan.",
+          "translation_id": "Tentu saja, membagi tugas pengujian akan menghemat setidaknya satu hari penuh bagi kita, sehingga penyerahan hari Jumat menjadi sangat realistis.",
+          "notes": "'‘Alal-aqall' berarti 'setidaknya / minimal'."
+        },
+        {
+          "role": "A",
+          "native": "ممتاز، سأبلغ منسقة الفريق بذلك حالًا. لنحدد اجتماع متابعة قصيرًا غدًا عند الظهيرة لمراجعة التقدم.",
+          "romaji": "Mumtāz, sa’uballighu munassiqatal-farīqi bidhālika ḥālan. Linuḥaddid ijtimā‘a mutāba‘atin qaṣīran ghadan ‘indaẓ-ẓahīrati limurāja‘atit-taqaddum.",
+          "translation_id": "Bagus, saya beri tahu koordinator tim sekarang juga. Mari jadwalkan rapat tindak lanjut singkat besok siang untuk meninjau progres.",
+          "notes": "'Ijtimā‘u mutāba‘ah' berarti rapat pemantauan atau follow-up."
+        },
+        {
+          "role": "B",
+          "native": "حسنًا، سأبدأ بتعديل الكود البرمجي الآن وسأشاركك التقرير الأولي قبل نهاية الدوام.",
+          "romaji": "Ḥasanan, sa’abda’u bita‘dīlil-kūdil-barmajiyyil-āna wa sa’ushārikukat-taqrīral-awwaliyya qabla nihāyatid-dawām.",
+          "translation_id": "Baik, saya akan mulai mengubah kode programnya sekarang dan membagikan laporan awalnya sebelum jam kerja berakhir.",
+          "notes": "'Nihāyatud-dawām' berarti berakhirnya jam kerja kantor."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-B2-2",
+      "level": "B2",
+      "title": "Menyewa Apartemen Tahunan",
+      "situation": "Calon penyewa bernegosiasi dengan agen properti mengenai klausul kontrak dan biaya perawatan apartemen.",
+      "register": "polite",
+      "roles": {
+        "A": "Calon penyewa",
+        "B": "Agen properti"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "الشقة مشرقة وموقعها مناسب لقربي من مقر عملي، لكنني أود الاستفسار عن بنود العقد قبل اتخاذ القرار.",
+          "romaji": "Ash-shaqqatu mushriqatun wa mawqi‘uhā munāsibun liqurbī min maqarri ‘amalī, lākinnanī awaddul-istifsāra ‘an bunūdil-‘aqdi qabla ittikhādhil-qarār.",
+          "translation_id": "Apartemennya terang dan lokasinya cocok karena dekat dengan kantor saya, tetapi saya ingin menanyakan pasal-pasal kontrak sebelum mengambil keputusan.",
+          "notes": "'Bunūdul-‘aqd' berarti klausul atau pasal perjanjian."
+        },
+        {
+          "role": "B",
+          "native": "بالتأكيد، العقد سنوي ويشمل رسوم صيانة المبنى والأمن، بينما يتحمل المستأجر فواتير الكهرباء والماء والإنترنت.",
+          "romaji": "Bit-ta’kīd, al-‘aqdu sanawiyyun wa yashmalu rusūma ṣiyānatil-mabnā wal-amn, baynamā yataḥammalul-musta’jiru fawātīral-kahrabā’i wal-mā’i wal-intarnit.",
+          "translation_id": "Tentu, kontraknya tahunan dan mencakup biaya pemeliharaan gedung serta keamanan, sedangkan penyewa menanggung tagihan listrik, air, dan internet.",
+          "notes": "'Al-musta’jir' adalah penyewa; 'rusūmuṣ-ṣiyānah' adalah iuran pemeliharaan."
+        },
+        {
+          "role": "A",
+          "native": "ما هو مبلغ التأمين المطلوب؟ وهل يرد بالكامل عند انتهاء مدة الإيجار؟",
+          "romaji": "Mā huwa mablaghut-ta’mīnil-maṭlūb? Wa hal yuraddu bil-kāmili ‘inda intihā’i muddatil-ījār?",
+          "translation_id": "Berapa nominal uang jaminan yang diminta? Dan apakah dikembalikan utuh saat masa sewa berakhir?",
+          "notes": "'Mablaghut-ta’mīn' berarti uang deposit jaminan."
+        },
+        {
+          "role": "B",
+          "native": "التأمين يعادل إيجار شهر واحد، ويعاد بالكامل بشرط تسليم الشقة بحالتها الأصلية دون أضرار.",
+          "romaji": "At-ta’mīnu yu‘ādilu ījāra shahrin wāḥid, wa yu‘ādu bil-kāmili bisharṭi taslīmish-shaqqati biḥālatihal-aṣliyyati dūna aḍrār.",
+          "translation_id": "Depositnya setara sewa satu bulan, dan dikembalikan penuh dengan syarat unit diserahkan dalam kondisi semula tanpa kerusakan.",
+          "notes": "'Bisharṭi' berarti 'dengan syarat'."
+        },
+        {
+          "role": "A",
+          "native": "مفهوم. وبما أنني أنوي الاستقرار لفترة طويلة، فهل يقبل المالك تخفيض الإيجار قليلًا عند الدفع السنوي دفعة واحدة؟",
+          "romaji": "Mafhūm. Wa bimā annanī anwīl-istiqrāra lifatratin ṭawīlah, fahal yaqbalul-māliku takhfīḍal-ījāri qalīlan ‘indad-daf‘is-sanawiyyi daf‘atan wāḥidah?",
+          "translation_id": "Dimengerti. Mengingat saya berniat tinggal jangka panjang, apakah pemilik bersedia menurunkan sewa sedikit jika dibayar lunas sekaligus setahun?",
+          "notes": "'Daf‘atan wāḥidah' berarti dibayar sekaligus dalam satu kali pembayaran."
+        },
+        {
+          "role": "B",
+          "native": "سأتواصل مع المالك اليوم وأقترح عليه خصم خمسة بالمئة، وسأخبرك برده غدًا صباحًا.",
+          "romaji": "Sa’atawāṣalu ma‘al-mālikil-yawma wa aqtariḥu ‘alayhi khaṣma khamsatin bil-mi’ah, wa sa’ukhbiruka biraddihi ghadan ṣabāḥan.",
+          "translation_id": "Saya akan hubungi pemilik hari ini dan mengusulkan potongan lima persen, lalu besok pagi saya kabari jawabannya.",
+          "notes": "'Aqtariḥu ‘alayhi' berarti saya mengusulkan kepadanya."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-B2-3",
+      "level": "B2",
+      "title": "Mengembalikan Barang Elektronik yang Rusak",
+      "situation": "Pelanggan mengajukan penukaran barang di gerai layanan purnajual karena perangkat tidak menyala.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Petugas layanan pelanggan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "السلام عليكم، اشتريت هذا الجهاز اللوحي من فرعكم قبل ثلاثة أيام، لكنه يتوقف عن العمل فجأة بعد شحنه.",
+          "romaji": "As-salāmu ‘alaykum, ishtaraytu hādhal-jihāzal-lawḥiyya min far‘ikum qabla thalāthati ayyām, lākinnahu yatawaqqafu ‘anil-‘amali faj’atan ba‘da shaḥnihi.",
+          "translation_id": "Assalamualaikum, saya membeli komputer tablet ini dari cabang Anda tiga hari lalu, tetapi tiba-tiba mati sendiri setelah diisi daya.",
+          "notes": "'Al-jihāzul-lawḥī' berarti tablet komputer."
+        },
+        {
+          "role": "B",
+          "native": "نأسف لذلك يا فندم. هل ما زالت معك فاتورة الشراء والعلبة الأصلية بجميع ملحقاتها؟",
+          "romaji": "Na’safu lidhālika yā fandim. Hal mā zālat ma‘aka fāturatush-shirā’i wal-‘ulbatul-aṣliyyatu bijamī‘i mulḥaqātihā?",
+          "translation_id": "Kami mohon maaf atas hal itu, Pak. Apakah nota pembelian serta kotak aslinya beserta semua aksesori masih ada pada Anda?",
+          "notes": "'Fātūratush-shirā’' berarti struk/faktur pembelian."
+        },
+        {
+          "role": "A",
+          "native": "نعم، كل شيء موجود وسليم، ولم يتعرض الجهاز لأي سقوط أو بلل. أريد استبداله بجهاز جديد.",
+          "romaji": "Na‘am, kullu shay’in mawjūdun wa salīm, wa lam yata‘arraḍil-jihāzu li’ayyi suqūṭin aw balal. Urīdu istibdālahu bijihāzin jadīd.",
+          "translation_id": "Ya, semuanya ada dan utuh, perangkat ini juga tidak pernah jatuh atau terkena air. Saya ingin menukarnya dengan unit baru.",
+          "notes": "'Istibdāl' berarti penggantian atau penukaran barang."
+        },
+        {
+          "role": "B",
+          "native": "بحسب سياسة المتجر، يحق لك الاستبدال الفوري خلال سبعة أيام بعد فحص سريع من القسم الفني هنا.",
+          "romaji": "Biḥasabi siyāsatil-matjar, yaḥiqqu lakal-istibdālul-fawriyyu khilāla sab‘ati ayyāmin ba‘da faḥṣin sarī‘in minal-qismil-fanniyyi hunā.",
+          "translation_id": "Sesuai kebijakan toko, Anda berhak mendapat penukaran langsung dalam tujuh hari setelah pengecekan singkat dari bagian teknis di sini.",
+          "notes": "'Yaḥiqqu laka' berarti Anda berhak secara aturan."
+        },
+        {
+          "role": "A",
+          "native": "جيد، وهل يمكنك تجربة الجهاز البديل أمامي قبل أن أغادر للتأكد من سلامة البطارية؟",
+          "romaji": "Jayyid, wa hal yumkinuka tajribatul-jihāzil-badīli amāmī qabla an ughādira lit-ta’akkudi min salāmatil-baṭṭāriyyah?",
+          "translation_id": "Bagus, dan bisakah Anda mengetes unit penggantinya di depan saya sebelum saya pulang guna memastikan kondisi baterainya?",
+          "notes": "'Qabla an ughādira' berarti sebelum saya berangkat pergi."
+        },
+        {
+          "role": "B",
+          "native": "بكل تأكيد، الجهاز الجديد يعمل بكفاءة تامة، والضمان يمتد لعام كامل من تاريخ اليوم.",
+          "romaji": "Bikulli ta’kīd, al-jihāzul-jadīdu ya‘malu bikafā’atin tāmmah, waḍ-ḍamānu yamtaddu li‘āmin kāmilin min tārīkhil-yawm.",
+          "translation_id": "Tentu saja, unit baru ini berfungsi dengan sempurna, dan garansinya berlaku satu tahun penuh terhitung hari ini.",
+          "notes": "'Aḍ-ḍamān' berarti garansi produk."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-B2-4",
+      "level": "B2",
+      "title": "Menjaga Keseimbangan Pola Hidup",
+      "situation": "Dua sahabat berbincang tentang cara memperbaiki kualitas tidur dan rutin berolahraga.",
+      "register": "casual",
+      "roles": {
+        "A": "Sahabat A",
+        "B": "Sahabat B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ألاحظ أن نشاطك تحسن كثيرًا هذه الفترة، هل بدأت تتبع نظامًا صحيًا جديدًا؟",
+          "romaji": "Ulāḥiẓu anna nashāṭaka taḥassana kathīran hādhihil-fatrah, hal bada’ta tattabi‘u niẓāman ṣiḥḥiyyan jadīdan?",
+          "translation_id": "Kuperhatikan staminamu membaik pesat belakangan ini, kamu mulai mengikuti pola hidup sehat yang baru ya?",
+          "notes": "'Nashāṭ' merujuk pada energi atau kebugaran tubuh."
+        },
+        {
+          "role": "B",
+          "native": "بالفعل، فقد أدركت أن السهر المتكرر أمام الشاشات كان يسبب لي إرهاقًا مزمنًا وضعفًا في التركيز.",
+          "romaji": "Bil-fi‘l, faqad adraktu annas-saharal-mutakarrira amāmash-shāshāti kāna yusabbibu lī irhāqan muzminan wa ḍa‘fan fit-tarkīz.",
+          "translation_id": "Betul, aku sadar bahwa begadang terus-menerus di depan layar telah membuatku kelelahan kronis dan susah fokus.",
+          "notes": "'As-sahar' berarti begadang di malam hari."
+        },
+        {
+          "role": "A",
+          "native": "أمر بنفس المشكلة تقريبًا، فكيف نجحت في تغيير عاداتك اليومية بهذه السلاسة؟",
+          "romaji": "Amurru binafsil-mushkilati taqrīban, fakayfa najaḥta fī taghyīri ‘ādātikal-yawmiyyati bihādhihis-salāsah?",
+          "translation_id": "Aku mengalami masalah yang hampir sama, bagaimana kamu berhasil mengubah kebiasaan harianmu semulus itu?",
+          "notes": "'Bihādhihis-salāsah' berarti dengan kelancaran atau kemudahan seperti ini."
+        },
+        {
+          "role": "B",
+          "native": "السر في البداية التدريجية؛ أوقفت استخدام الهاتف قبل النوم بساعة، وخصصت نصف ساعة للمشي بعد العصر.",
+          "romaji": "As-sirru fil-bidāyatit-tadrījiyyah; awqaftu istikhdāmal-hātifi qablan-nawmi bisā‘ah, wa khaṣṣaṣtu niṣfa sā‘atin lil-mashyi ba‘dal-‘aṣr.",
+          "translation_id": "Rahasianya ada pada langkah bertahap; kuhentikan pemakaian ponsel sejam sebelum tidur, dan kusisihkan setengah jam untuk berjalan kaki sore hari.",
+          "notes": "'Tadrījiyyah' berarti secara bertahap dan konsisten."
+        },
+        {
+          "role": "A",
+          "native": "يبدو لي أن هذه الخطوات قابلة للتطبيق فعلًا دون ضغط كبير. سأبدأ بتطبيقها منذ الليلة.",
+          "romaji": "Yabdū lī anna hādhihil-khuṭuwāti qābilatun lit-taṭbīqi fi‘lan dūna ḍaghṭin kabīr. Sa’abda’u bitaṭbīqihā mundhul-laylah.",
+          "translation_id": "Kelihatannya langkah-langkah ini memang realistis dijalankan tanpa beban berat. Aku akan mulai menerapkannya sejak malam ini.",
+          "notes": "'Qābilah lit-taṭbīq' berarti dapat diterapkan secara nyata."
+        },
+        {
+          "role": "B",
+          "native": "أحسنت، وإذا أردت رفيقًا للمشي، فيمكننا الالتقاء في الحديقة العامة ثلاث مرات أسبوعيًا.",
+          "romaji": "Aḥsanta, wa idhā aradta rafīqan lil-mashy, fayumkinunāl-iltiqā’u fil-ḥadīqatil-‘āmmati thalātha marrātin usbū‘iyyan.",
+          "translation_id": "Bagus, kalau kamu butuh teman jalan kaki, kita bisa bertemu di taman kota tiga kali seminggu.",
+          "notes": "'Rafīq' berarti rekan atau teman seperjalanan."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-B2-5",
+      "level": "B2",
+      "title": "Menyusun Rencana Perjalanan Satu Hari",
+      "situation": "Dua teman menyusun rute wisata sejarah dan kuliner agar efisien dalam satu hari.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "بما أن أمامنا يومًا واحدًا فقط في مدينة فاس، ما هي المعالم التي ينبغي أن نعطيها الأولوية؟",
+          "romaji": "Bimā anna amāmanā yawman wāḥidan faqaṭ fī madīnati Fās, mā hiyal-ma‘ālimul-latī yanbaghī an nu‘ṭiyahāl-awlawiyyah?",
+          "translation_id": "Mengingat kita cuma punya satu hari di Kota Fez, tempat bersejarah mana saja yang sebaiknya kita prioritaskan?",
+          "notes": "'Ma‘ālim' berarti markah tanah atau destinasi ikonik."
+        },
+        {
+          "role": "B",
+          "native": "أقترح أن نزور المدينة القديمة وجامعة القرويين صباحًا قبل اشتداد حرارة الشمس وازدحام الأزقة.",
+          "romaji": "Aqtariḥu an nazūral-madīnatal-qadīmata wa Jāmi‘atal-Qarawiyyīna ṣabāḥan qabla ishtidādi ḥarāratish-shamsi wazdiḥāmil-aziqqah.",
+          "translation_id": "Aku usul kita mengunjungi kota tua dan Universitas Al-Qarawiyyin di pagi hari sebelum matahari terik dan gang-gangnya padat.",
+          "notes": "'Aziqqah' adalah bentuk jamak dari 'zuqāq' (gang sempit kota tua)."
+        },
+        {
+          "role": "A",
+          "native": "رأي صائب، وهل نحتاج إلى مرشد سياحي محلي أم نكتفي بالخريطة الإلكترونية؟",
+          "romaji": "Ra’yun ṣā’ib, wa hal naḥtāju ilā murshidin siyāḥiyyin maḥalliyyin am naktafī bil-kharīṭatil-iliktrūniyyah?",
+          "translation_id": "Saran yang tepat, apakah kita perlu pemandu wisata lokal atau cukup mengandalkan peta digital?",
+          "notes": "'Ra’yun ṣā’ib' berarti pendapat yang jitu."
+        },
+        {
+          "role": "B",
+          "native": "الاستعانة بمرشد مرخص أفضل كثيرًا؛ فالأزقة متشابكة كما أنه سيشرح لنا قصص الحرفيين التقليديين.",
+          "romaji": "Al-isti‘ānatu bimurshidin murakhkhaṣin afḍalu kathīran; fal-aziqqatu mutashābikatun kamā annahu sayashraḥu lanā qiṣaṣal-ḥirafiyyīnat-taqlīdiyyīn.",
+          "translation_id": "Memakai jasa pemandu berizin jauh lebih baik; gang-gangnya saling bersilangan dan dia juga bakal menjelaskan kisah para perajin tradisional.",
+          "notes": "'Mutashābikah' berarti saling terjalin atau berliku seperti labirin."
+        },
+        {
+          "role": "A",
+          "native": "جميل جدًا، وبعد جولة الصباح يمكننا التوقف لتناول الطاجين في أحد المطاعم المطلة على الساحة.",
+          "romaji": "Jamīlun jiddan, wa ba‘da jawlatiṣ-ṣabāḥi yumkinunat-tawaqqufu litanāwuliṭ-ṭājīni fī aḥadil-maṭā‘imil-muṭillati ‘alas-sāḥah.",
+          "translation_id": "Bagus banget, setelah tur pagi kita bisa berhenti menyantap tajin di salah satu restoran yang menghadap alun-alun.",
+          "notes": "'Jawlah' berarti tur keliling singkat."
+        },
+        {
+          "role": "B",
+          "native": "اتفقنا إذن، سأحجز المرشد عبر التطبيق الآن حتى نكون مستعدين للانطلاق في الثامنة.",
+          "romaji": "Ittafaqnā idhan, sa’aḥjizul-murshida ‘abrat-taṭbīqil-āna ḥattā nakūna musta‘iddīna lil-inṭilāqi fīth-thāminah.",
+          "translation_id": "Sepakat kalau begitu, aku pesan pemandunya lewat aplikasi sekarang supaya besok jam delapan siap berangkat.",
+          "notes": "'Lil-inṭilāq' berarti untuk memulai keberangkatan."
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "id": "rp-ar-C1-1",
+      "level": "C1",
+      "title": "Wawancara Kerja Bidang Komunikasi Digital",
+      "situation": "Pewawancara menggali pengalaman kandidat dalam mengelola strategi konten dan keterbatasan anggaran.",
+      "register": "polite",
+      "roles": {
+        "A": "Pewawancara",
+        "B": "Kandidat"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "مرحبًا بك. لفت انتباهنا في سيرتك الذاتية إدارتك لحملة إطلاق منتج جديد، هل يمكنك توضيح أبرز التحديات التي واجهتها؟",
+          "romaji": "Marḥaban bika. Lafata intibāhanā fī sīratika-dh-dhātiyyati idāratuka liḥamlati iṭlāqi muntajin jadīd, hal yumkinuka tawḍīḥu abrazit-taḥaddiyātil-latī wājahtahā?",
+          "translation_id": "Selamat datang. Yang menarik perhatian kami di CV Anda adalah pengelolaan kampanye peluncuran produk baru, bisakah Anda jelaskan tantangan utama yang Anda hadapi?",
+          "notes": "'Lafata intibāhanā' berarti menarik perhatian kami."
+        },
+        {
+          "role": "B",
+          "native": "شكرًا لكم. كان التحدي الرئيسي هو الموازنة بين محدودية الميزانية الإعلانية والحاجة إلى الوصول السريع إلى شريحة الشباب.",
+          "romaji": "Shukran lakum. Kānat-taḥaddīr-ra’īsiyyu huwal-muwāzanatu bayna maḥdūdiyyatil-mīzāniyyatil-i‘lāniyyati wal-ḥājati ilal-wuṣūlis-sarī‘i ilā sharīḥatish-shabāb.",
+          "translation_id": "Terima kasih. Tantangan utamanya adalah menyeimbangkan keterbatasan anggaran iklan dengan kebutuhan menjangkau segmen anak muda secara cepat.",
+          "notes": "'Al-muwāzanah bayna...' berarti menyeimbangkan dua hal yang berseberangan."
+        },
+        {
+          "role": "A",
+          "native": "وكيف تمكنت من قياس جدوى القنوات المختلفة دون إهدار الموارد المالية؟",
+          "romaji": "Wa kayfa tamakkanta min qiyāsi jadwal-qanawātil-mukhtalifati dūna ihdāril-mawāridil-māliyyah?",
+          "translation_id": "Dan bagaimana Anda berhasil mengukur efektivitas berbagai saluran tanpa memboroskan sumber daya keuangan?",
+          "notes": "'Jadwā' berarti efektivitas atau kelayakan hasil."
+        },
+        {
+          "role": "B",
+          "native": "اعتمدتُ منهجية الاختبار التجريبي المصغر لمدة أسبوعين، ثم أعدتُ توجيه ثمانين بالمئة من الإنفاق نحو المحتوى التفاعلي الذي حقق أعلى معدل تحويل.",
+          "romaji": "I‘tamadtu manhajiyyatal-ikhtibārit-tajrībiyyil-muṣaghghari limuddati usbū‘ayn, thumma a‘adtu tawjīha thamānīna bil-mi’ati minal-infāqi naḥwal-muḥtawat-tafā‘uliyyil-ladhī ḥaqqaqa a‘lā mu‘addali taḥwīl.",
+          "translation_id": "Saya menerapkan metodologi uji coba skala kecil selama dua minggu, lalu mengalihkan delapan puluh persen anggaran ke konten interaktif yang meraih tingkat konversi tertinggi.",
+          "notes": "'Mu‘addalut-taḥwīl' berarti conversion rate."
+        },
+        {
+          "role": "A",
+          "native": "منهجية رصينة بالفعل. بيئة العمل لدينا متسارعة وتتطلب أحيانًا تعديل الخطط في اللحظة الأخيرة، كيف تتعامل مع ذلك؟",
+          "romaji": "Manhajiyyatun raṣīnatun bil-fi‘l. Bī’atul-‘amali ladaynā mutasāri‘atun wa tataṭallabu aḥyānan ta‘dīlal-khuṭaṭi fil-laḥẓatil-akhīrah, kayfa tata‘āmalu ma‘a dhālik?",
+          "translation_id": "Metodologi yang matang sekali. Lingkungan kerja kami serba cepat dan terkadang menuntut penyesuaian rencana di saat terakhir, bagaimana Anda menyikapinya?",
+          "notes": "'Raṣīnah' berarti kokoh, terstruktur, dan meyakinkan."
+        },
+        {
+          "role": "B",
+          "native": "أتعامل مع التغيير بمرونة منظمة؛ إذ أحدد دائمًا خطة بديلة مسبقًا وأركز على تواصل شفاف مع الفريق لتجنب الارتباك.",
+          "romaji": "Ata‘āmalu ma‘at-taghyīri bimurūnatin munaẓẓamah; idh uḥaddidu dā’iman khuṭṭatan badīlatan musbaqan wa urakkizu ‘alā tawāṣulin shaffāfin ma‘al-farīqi litajannubil-irtibāk.",
+          "translation_id": "Saya menyikapi perubahan dengan fleksibilitas yang terorganisasi; saya selalu menyiapkan rencana cadangan sebelumnya dan mengutamakan komunikasi transparan bersama tim guna menghindari kebingungan.",
+          "notes": "'Murūnah munaẓẓamah' berarti keluwesan yang tetap terstruktur."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-C1-2",
+      "level": "C1",
+      "title": "Negosiasi Syarat Kontrak Pemasok",
+      "situation": "Kepala pengadaan bernegosiasi dengan pemasok bahan kemasan mengenai potongan harga volume besar dan jaminan pengiriman.",
+      "register": "polite",
+      "roles": {
+        "A": "Manajer pengadaan",
+        "B": "Perwakilan pemasok"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "أستاذ طارق، جودة العينات التي أرسلتموها مطابقة لمواصفاتنا الفنية، غير أن عرض السعر لا يزال أعلى من سقف ميزانيتنا.",
+          "romaji": "Ustādh Ṭāriq, jawdatul-‘ayyinātil-latī arsaltumūhā muṭābiqatun limuwāṣafātinal-fanniyyah, ghayra anna ‘arḍas-si‘ri lā yazālu a‘lā min saqfi mīzāniyyatinā.",
+          "translation_id": "Pak Tariq, kualitas sampel yang Anda kirim sesuai dengan spesifikasi teknis kami, namun penawaran harganya masih berada di atas batas plafon anggaran kami.",
+          "notes": "'Ghayra anna' adalah penghubung formal yang berarti 'namun / hanya saja'."
+        },
+        {
+          "role": "B",
+          "native": "نتفهم موقفكم تمامًا، لكن ارتفاع أسعار المواد الخام عالميًا خلال الربع الأخير ضيق هامش الربح لدينا إلى الحد الأدنى.",
+          "romaji": "Natafahhamu mawqifakum tamāman, lākinna irtifā‘a as‘āril-mawāddil-khāmi ‘ālamiyyan khilālar-rub‘il-akhīri ḍayyaqa hāmishar-ribḥi ladaynā ilal-ḥaddil-adnā.",
+          "translation_id": "Kami sepenuhnya memahami posisi Anda, tetapi kenaikan harga bahan baku global sepanjang kuartal terakhir telah menyempitkan margin laba kami hingga batas minimum.",
+          "notes": "'Hāmishur-ribḥ' berarti margin keuntungan."
+        },
+        {
+          "role": "A",
+          "native": "نقدر تلك الضغوط، غير أننا نعتزم التعاقد على توريد سنوي منتظم بكميات تتجاوز عشرة آلاف وحدة شهريًا.",
+          "romaji": "Nuqaddiru tilkaḍ-ḍughūṭ, ghayra annanā na‘tazimu at-ta‘āquda ‘alā tawrīdin sanawiyyin muntaẓimin bikammiyyātin tatajāwazu ‘asharata ālāfi waḥdatin shahriyyan.",
+          "translation_id": "Kami menghargai tekanan tersebut, namun kami berencana mengikat kontrak pasokan tahunan berkala dengan volume melampaui sepuluh ribu unit per bulan.",
+          "notes": "'Na‘tazimu' berarti kami berniat kuat atau berencana."
+        },
+        {
+          "role": "B",
+          "native": "في ظل هذا الالتزام طويل الأمد، يمكنني اعتماد خصم تدريجي بنسبة ستة بالمئة، شريطة الالتزام بدفعة مقدمة بنسبة ثلاثين بالمئة.",
+          "romaji": "Fī ẓilli hādhal-iltizāmi ṭawīlil-amad, yumkinunī i‘timādu khaṣmin tadrījiyyin binisbati sittatin bil-mi’ah, sharīṭatal-iltizāmi biduf‘atin muqaddamatin binisbati thalāthīna bil-mi’ah.",
+          "translation_id": "Mengingat komitmen jangka panjang ini, saya dapat menyetujui diskon berjenjang sebesar enam persen, dengan syarat pembayaran uang muka sebesar tiga puluh persen.",
+          "notes": "'Fī ẓilli...' berarti 'dalam konteks/situasi...'."
+        },
+        {
+          "role": "A",
+          "native": "هذا مقترح بناء، ونحن مستعدون لقبول الدفعة المقدمة مقابل إدراج بند جزائي واضح يضمن عدم تأخر الشحنات عن مواعيدها.",
+          "romaji": "Hādhā muqtaraḥun bannā’, wa naḥnu musta‘iddūna liqabūlid-duf‘atil-muqaddamati muqābila idrāji bandin jazā’iyyin wāḍiḥin yaḍmanu ‘adama ta’akhkhurish-shuḥnāti ‘an mawā‘īdihā.",
+          "translation_id": "Ini usulan yang konstruktif, dan kami siap menerima uang muka tersebut dengan imbalan pencantuman klausul penalti yang jelas guna menjamin pengiriman tidak terlambat dari jadwal.",
+          "notes": "'Band jazā’ī' berarti klausul denda atau penalti kontrak."
+        },
+        {
+          "role": "B",
+          "native": "شرط عادل ويعكس جدية الشراكة. سأحيل المسودة إلى الدائرة القانونية لإعداد النسخة النهائية وتوقيعها مطلع الأسبوع المقبل.",
+          "romaji": "Sharṭun ‘ādilun wa ya‘kisu jiddiyyatash-sharākah. Sa’uḥīlul-musawwadata ilad-dā’iratil-qānūniyyati li’i‘dādin-nuskhatin-nihā’iyyati wa tawqī‘ihā maṭla‘al-usbū‘il-muqbil.",
+          "translation_id": "Syarat yang adil dan mencerminkan keseriusan kemitraan. Saya akan teruskan drafnya ke departemen hukum untuk penyusunan naskah final dan penandatanganan awal pekan depan.",
+          "notes": "'Maṭla‘al-usbū‘' berarti awal minggu."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-C1-3",
+      "level": "C1",
+      "title": "Menyelesaikan Miskomunikasi Antar-Divisi",
+      "situation": "Dua koordinator divisi meluruskan kesalahpahaman soal keterlambatan pengiriman data laporan bulanan.",
+      "register": "polite",
+      "roles": {
+        "A": "Koordinator divisi data",
+        "B": "Koordinator divisi pemasaran"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ياسمين، لاحظتُ أثناء اجتماع الإدارة أن أرقام المبيعات الإقليمية لم تدرج في التقرير الشهري؛ هل حدث لبس في تحديد الجهة المسؤولة؟",
+          "romaji": "Yāsamīn, lāḥaẓtu athnā’a ijtimā‘il-idārati anna arqāmal-mabī‘ātil-iqlīmiyyati lam tudraj fit-taqrīrish-shahrī; hal ḥadatha labsun fī taḥdīdil-jihatil-mas’ūlah?",
+          "translation_id": "Yasmin, tadi saat rapat manajemen saya perhatikan angka penjualan regional belum masuk dalam laporan bulanan; apakah terjadi kesalahpahaman dalam penentuan pihak penanggung jawab?",
+          "notes": "'Labs' berarti kerancuan atau kesalahpahaman."
+        },
+        {
+          "role": "B",
+          "native": "بصراحة نعم، فقد افترضتُ أن فريق العمليات يرفع البيانات مباشرة إلى النظام المركزي، ولذلك لم أرسلها يدويًا.",
+          "romaji": "Biṣarāḥatin na‘am, faqad iftaraḍtu anna farīqal-‘amaliyyāti yarfa‘ul-bayānāti mubāsharatan ilan-niẓāmil-markazī, wa lidhālika lam ursilhā yadawiyyan.",
+          "translation_id": "Terus terang ya, saya berasumsi tim operasional mengunggah datanya langsung ke sistem pusat, sehingga saya tidak mengirimkannya secara manual.",
+          "notes": "'Iftaraḍtu' berarti saya berasumsi atau menduga."
+        },
+        {
+          "role": "A",
+          "native": "أتضح الأمر إذن. في الواقع كانت هناك ثغرة في آلية المزامنة منذ التحديث الأخير للنظام، مما أدى إلى تعليق ملفاتكم.",
+          "romaji": "Ittaḍaḥal-amru idhan. Fil-wāqi‘i kānat hunāka thaghratun fī āliyyatil-muzāmanati mundhut-taḥdīthil-akhīri lin-niẓām, mimmā addā ilā ta‘līqi malaffātikum.",
+          "translation_id": "Sekarang jelas duduk perkaranya. Sebenarnya ada celah pada mekanisme sinkronisasi sejak pembaruan sistem terakhir, yang membuat berkas kalian tertahan.",
+          "notes": "'Ittaḍaḥal-amru' berarti masalahnya menjadi terang benderang."
+        },
+        {
+          "role": "B",
+          "native": "شكرًا لتوضيح السبب التقني. سأقوم بمراجعة الأرقام وتصديرها إليك خلال ساعتين لتدارك النقص قبل إغلاق التقرير.",
+          "romaji": "Shukran litawḍīḥis-sababit-tiqnī. Sa’aqūmu bimurāja‘atil-arqāmi wa taṣdīrihā ilayka khilāla sā‘atayni litadārukin-naqṣi qabla ighlāqit-taqrīr.",
+          "translation_id": "Terima kasih sudah menjelaskan penyebab teknisnya. Saya akan meninjau angka-angka tersebut dan mengekspornya kepada Anda dalam dua jam untuk menambal kekurangan sebelum laporan ditutup.",
+          "notes": "'Litadārukin-naqṣ' berarti untuk mengejar atau melengkapi kekurangan."
+        },
+        {
+          "role": "A",
+          "native": "ممتاز، ولتفادي تكرار هذا الخلل مستقبلًا، أقترح اعتماد قائمة تحقق مشتركة وإشعار فوري فور استلام البيانات.",
+          "romaji": "Mumtāz, wa litafādī tikrāri hādhal-khalali mustaqbalan, aqtariḥu i‘timāda qā’imati taḥaqquqin mushtarakatin wa ish‘ārin fawriyyin fawra istilāmil-bayānāt.",
+          "translation_id": "Bagus sekali, dan untuk mencegah terulangnya kendala ini di masa depan, saya usul kita gunakan daftar periksa bersama dan notifikasi langsung begitu data diterima.",
+          "notes": "'Litafādī' berarti untuk menghindari."
+        },
+        {
+          "role": "B",
+          "native": "أؤيد ذلك تمامًا، سأعمم هذا الإجراء على منسقي الفروع اليوم حتى يسير العمل بانسيابية أكبر.",
+          "romaji": "U’ayyidu dhālika tamāman, sa’u‘ammimu hādhal-ijrā’a ‘alā munassiqīl-furū‘il-yawma ḥattā yasīral-‘amalu binsiyābiyyatin akbar.",
+          "translation_id": "Saya sangat mendukung itu, akan saya edarkan prosedur ini ke para koordinator cabang hari ini agar alur kerja berjalan lebih mulus.",
+          "notes": "'Insyābiyyah' berarti kelancaran atau alur kerja yang mulus."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-C1-4",
+      "level": "C1",
+      "title": "Membahas Kebijakan Kerja Hibrida",
+      "situation": "Dua profesional bertukar pandangan mengenai dampak sistem kerja hibrida terhadap produktivitas dan budaya tim.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan profesional A",
+        "B": "Rekan profesional B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "سمعتُ أن مؤسستكم بدأت تطبيق نظام العمل الهجين، فهل لاحظتَ فرقًا ملموسًا في أداء الفريق؟",
+          "romaji": "Sami‘tu anna mu’assasatakum bada’at taṭbīqa niẓāmil-‘amalil-hajīn, fahal lāḥaẓta farqan malmūsan fī adā’il-farīq?",
+          "translation_id": "Kudengar kantormu mulai menerapkan sistem kerja hibrida, apakah kamu melihat perbedaan nyata pada kinerja tim?",
+          "notes": "'Al-‘amalul-hajīn' berarti kerja hibrida (gabungan kantor dan rumah)."
+        },
+        {
+          "role": "B",
+          "native": "بالتأكيد، فقد انخفض الإجهاد الناتج عن الازدحام المروري، وارتفع مستوى التركيز في المهام التي تتطلب تفكيرًا عميقًا.",
+          "romaji": "Bit-ta’kīd, faqadin-khafaḍal-ijhādun-nātiju ‘anil-izdiḥāmil-murūrī, wartafa‘a mustawat-tarkīzi fil-mahāmmil-latī tataṭallabu tafkīran ‘amīqan.",
+          "translation_id": "Tentu saja, kelelahan akibat kemacetan lalu lintas menurun, dan tingkat fokus pada tugas yang menuntut pemikiran mendalam meningkat.",
+          "notes": "'Ijhād' berarti stres atau kelelahan."
+        },
+        {
+          "role": "A",
+          "native": "ولكن ألا تخشى أن يضعف غياب اللقاءات اليومية التلقائية روح الانتماء وتبادل الأفكار العفوي بين الموظفين؟",
+          "romaji": "Wa lākin alā takhshā an yaḍ‘ufa ghiyābul-liqā’ātil-yawmiyyatit-tilqā’iyyati rūḥal-intimā’i wa tabādulal-afkāril-‘afwiyyi baynal-muwaẓẓafīn?",
+          "translation_id": "Tapi tidakkah kamu khawatir absennya pertemuan harian yang spontan bisa melemahkan rasa memiliki dan pertukaran ide alami antarpegawai?",
+          "notes": "'Rūḥul-intimā’' berarti rasa memiliki atau keterikatan terhadap tim."
+        },
+        {
+          "role": "B",
+          "native": "هذه نقطة جوهرية، ولذلك أبقينا يومي الثلاثاء والأربعاء للحضور الإلزامي لورش العصف الذهني والمتابعة المباشرة.",
+          "romaji": "Hādhihi nuqṭatun jawhariyyah, wa lidhālika abqaynā yawmayith-thulāthā’i wal-arbi‘ā’a lil-ḥuḍūril-ilzāmiyyi liwarashil-‘aṣfidh-dhihniyyi wal-mutāba‘atil-mubāsharah.",
+          "translation_id": "Itu poin mendasar, makanya kami tetap mewajibkan kehadiran hari Selasa dan Rabu khusus untuk lokakarya curah gagasan dan koordinasi langsung.",
+          "notes": "'Al-‘aṣfudh-dhihnī' adalah terjemahan baku untuk brainstorming."
+        },
+        {
+          "role": "A",
+          "native": "يبدو أن التوازن بين المرونة والانضباط المؤسسي هو المعادلة الأنجح بدلًا من التطرف نحو أحد الخيارين.",
+          "romaji": "Yabdū annat-tawāzuna baynal-murūnati wal-inḍibāṭil-mu’assasī huwal-mu‘ādalatul-anjaḥu badalan minat-taṭarrufi naḥwa aḥadil-khiyārayn.",
+          "translation_id": "Tampaknya keseimbangan antara fleksibilitas dan kedisiplinan organisasi adalah formula paling berhasil ketimbang bersikap ekstrem ke salah satu pilihan.",
+          "notes": "'Al-inḍibāṭul-mu’assasī' berarti disiplin kelembagaan."
+        },
+        {
+          "role": "B",
+          "native": "بالضبط، والنتيجة الأهم هي أن تقييم الأداء بات يعتمد على المخرجات الفعلية لا على مجرد ساعات الجلوس خلف المكتب.",
+          "romaji": "Biḍ-ḍabṭ, wan-natījatul-ahammu hiya anna taqyīmal-adā’i bāta ya‘tamidu ‘alal-mukhrajātil-fi‘liyyati lā ‘alā mujarradi sā‘ātil-julūsi khalfal-maktab.",
+          "translation_id": "Tepat sekali, dan hasil terpentingnya adalah evaluasi kinerja kini bertumpu pada capaian nyata, bukan sekadar jam duduk di balik meja.",
+          "notes": "'Al-mukhrajātul-fi‘liyyah' berarti hasil atau output kerja yang nyata."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-C1-5",
+      "level": "C1",
+      "title": "Mengulas Pameran Seni Kontemporer",
+      "situation": "Dua pengunjung mendiskusikan kekuatan kuratorial dan karya instalasi di sebuah pameran seni.",
+      "register": "casual",
+      "roles": {
+        "A": "Pengunjung A",
+        "B": "Pengunjung B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ما رأيك في القاعة الرئيسية التي دمجت بين الخط العربي الكلاسيكي والإسقاط الضوئي التفاعلي؟",
+          "romaji": "Mā ra’yuka fil-qā‘atir-ra’īsiyyatil-latī damajat baynal-khaṭṭil-‘arabiyyil-klāsīkiyyi wal-isqāṭiḍ-ḍaw’iyyit-tafā‘ulī?",
+          "translation_id": "Bagaimana pendapatmu tentang ruang utama yang memadukan kaligrafi Arab klasik dengan proyeksi cahaya interaktif?",
+          "notes": "'Al-isqāṭuḍ-ḍaw’ī' berarti proyeksi cahaya visual."
+        },
+        {
+          "role": "B",
+          "native": "كانت تجربة بصرية لافتة حقًا؛ فحركة الحروف مع خطوات الزوار أضفت حيوية معاصرة على تراث عريق.",
+          "romaji": "Kānat tajribatan baṣariyyatan lāfitatan ḥaqqan; faḥarakatul-ḥurūfi ma‘a khaṭawātiz-zuwwāri aḍfat ḥayawiyyatan mu‘āṣiratan ‘alā turāthin ‘arīq.",
+          "translation_id": "Itu pengalaman visual yang sungguh memikat; gerak huruf mengikuti langkah pengunjung memberi napas kontemporer pada warisan yang luhur.",
+          "notes": "'Aḍfat' berarti menambahkan nuansa atau kualitas tertentu."
+        },
+        {
+          "role": "A",
+          "native": "أتفق معك، غير أن الأعمال التركيبية في الجناح العلوي بدت لي غامضة قليلًا وتفتقر إلى سياق تفسيري كافٍ.",
+          "romaji": "Attafiqu ma‘ak, ghayra annal-a‘mālat-tarkībiyyata fil-janāḥil-‘ulwiyyi badat lī ghāmiḍatan qalīlan wa taftaqiru ilā siyāqin tafsīriyyin kāfin.",
+          "translation_id": "Aku setuju, hanya saja karya instalasi di sayap atas tampak agak terlalu samar bagiku dan kurang konteks penjelasan yang memadai.",
+          "notes": "'Al-a‘mālut-tarkībiyyah' berarti karya seni instalasi."
+        },
+        {
+          "role": "B",
+          "native": "صحيح، يبدو أن الفنان تعمد ترك مساحة واسعة للتأويل الذاتي، وإن كان ذلك قد يربك المتلقي غير المتخصص.",
+          "romaji": "Ṣaḥīḥ, yabdū annal-fannāna ta‘ammada tarka misāḥatin wāsi‘atin lit-ta’wīlidh-dhātī, wa in kāna dhālika qad yurbikul-mutalaqqī ghayral-mutakhaṣṣiṣ.",
+          "translation_id": "Benar, tampaknya sang seniman sengaja menyisakan ruang luas untuk penafsiran pribadi, meski hal itu bisa membingungkan penikmat nonspesialis.",
+          "notes": "'At-ta’wīludh-dhātī' berarti interpretasi subjektif."
+        },
+        {
+          "role": "A",
+          "native": "لكن يحسب للمنظمين توفير الدليل الصوتي عبر رمز الاستجابة السريعة، مما عوض جزءًا من ذلك الغموض.",
+          "romaji": "Lākin yuḥsabu lil-munaẓẓimīna tawfīrud-dalīliṣ-ṣawtiyyi ‘abra ramzil-istijābatis-sarī‘ah, mimmā ‘awwaḍa juz’an min dhālikal-ghumūḍ.",
+          "translation_id": "Namun patut diapresiasi pihak penyelenggara menyediakan panduan audio lewat kode QR, yang menebus sebagian kerumitan itu.",
+          "notes": "'Yuḥsabu li...' berarti layak dicatat sebagai nilai plus bagi seseorang."
+        },
+        {
+          "role": "B",
+          "native": "بلا شك، المعرض في مجمله يستحق الزيارة. هيا نلقِ نظرة على متجر المطبوعات الفنية قبل المغادرة.",
+          "romaji": "Bilā shakk, al-ma‘riḍu fī mujmalihi yastaḥiqquz-ziyārah. Hayyā nulqi naẓratan ‘alā matjaril-maṭbū‘ātil-fanniyyati qablal-mughādarah.",
+          "translation_id": "Tak diragukan, pameran ini secara keseluruhan layak dikunjungi. Ayo kita lihat toko buku seni sebentar sebelum pulang.",
+          "notes": "'Fī mujmalihi' berarti secara keseluruhan atau garis besar."
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "id": "rp-ar-C2-1",
+      "level": "C2",
+      "title": "Debat Revitalisasi Kawasan Bersejarah",
+      "situation": "Dua pakar tata kota berdiskusi dalam simposium tentang keseimbangan antara pelestarian warisan arsitektur dan tuntutan investasi modern.",
+      "register": "polite",
+      "roles": {
+        "A": "Pakar tata kota",
+        "B": "Arsitek konservasi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "دكتور حسن، لا يزال الجدل قائمًا حول مشروع إعادة تأهيل الحي الصناعي القديم، بين من ينادي بهدمه لإقامة أبراج تجارية ومن يتمسك بإبقائه معلمًا تراثيًا.",
+          "romaji": "Duktūr Ḥasan, lā yazālul-jadalu qā’iman ḥawla mashrū‘i i‘ādati ta’hīlil-ḥayyiṣ-ṣinā‘iyyil-qadīm, bayna man yunādī bihadmīhi li’iqāmati abrājin tijāriyyatin wa man yatamassaku bi’ibqā’ihi ma‘laman turāthiyyan.",
+          "translation_id": "Doktor Hasan, perdebatan mengenai proyek revitalisasi kawasan industri lama masih berlangsung, antara pihak yang menyerukan pembongkaran demi menara komersial dan pihak yang bersikukuh mempertahankannya sebagai cagar sejarah.",
+          "notes": "'I‘ādatut-ta’hīl' berarti rehabilitasi atau revitalisasi kawasan."
+        },
+        {
+          "role": "B",
+          "native": "إن الاجتثاث العمراني يطمس الذاكرة الجمعية للمدينة؛ وبوسعنا توظيف الهياكل القائمة عبر إعادة الاستخدام التكيفي لتحويلها إلى فضاءات ثقافية وبيئية.",
+          "romaji": "Innal-ijtithāthal-‘umrāniyya yaṭmisudh-dhākiratal-jam‘iyyata lil-madīnah; wa biwus‘inā tawẓīful-hayākilil-qā’imati ‘abra i‘ādatil-istikhdāmit-takayyufiyyi litaḥwīlihā ilā faḍā’ātin thaqāfiyyatin wa bī’iyyah.",
+          "translation_id": "Pencabutan struktur kota secara total akan menghapus memori kolektif masyarakat; padahal kita mampu mendayagunakan bangunan yang ada lewat adaptive reuse untuk menjadikannya ruang budaya dan ekologis.",
+          "notes": "'Yaṭmisu' berarti menghapus jejak; 'adh-dhākiratul-jam‘iyyah' adalah memori kolektif."
+        },
+        {
+          "role": "A",
+          "native": "طرح وجيه، بيد أن المستثمرين يخشون ألا تدر المرافق الثقافية عوائد مالية تكفل استدامة الصيانة على المدى البعيد.",
+          "romaji": "Ṭarḥun wajīh, bayda annal-mustathmirīna yakhshawna allā tudirral-marāfiquth-thaqāfiyyatu ‘awā’ida māliyyatan takfulu istidāmaṭaṣ-ṣiyānati ‘alal-madal-ba‘īd.",
+          "translation_id": "Gagasan yang bernas, namun para investor khawatir fasilitas budaya tidak akan menghasilkan pemasukan finansial yang menjamin keberlanjutan perawatan jangka panjang.",
+          "notes": "'Bayda anna' adalah ungkapan sastra-formal yang berarti 'namun demikian'."
+        },
+        {
+          "role": "B",
+          "native": "لا ينبغي حصر المسألة في ثنائية الربح أو التراث؛ إذ تبرهن التجارب الدولية أن الأحياء التراثية المتجددة تجتذب سياحة نوعية تنعش الاقتصاد المحيط بها.",
+          "romaji": "Lā yanbaghī ḥaṣrul-mas’alati fī thunā’iyyatir-ribḥi awit-turāth; idh tubarhinut-tajāribud-duwaliyyatu annal-aḥyā’at-turāthiyyatal-mutajaddidata tajtadhibu siyāḥatan naw‘iyyatan tun‘ishul-iqtiṣādal-muḥīṭa bihā.",
+          "translation_id": "Persoalan ini tidak sepatutnya dipersempit menjadi dikotomi profit versus warisan; pengalaman internasional membuktikan kawasan bersejarah yang diremajakan justru menarik wisata berkualitas yang menggairahkan ekonomi di sekitarnya.",
+          "notes": "'Thunā’iyyah' berarti dikotomi atau polarisasi dua kubu."
+        },
+        {
+          "role": "A",
+          "native": "وهذا يقتضي إشراك السكان المحليين في صياغة الخطة، كي لا يتحول المشروع إلى واجهة استهلاكية عابرة تنفصل عن نسيج المجتمع.",
+          "romaji": "Wa hādhā yaqtaḍī ishrākas-sukkānil-maḥalliyyīna fī ṣiyāghatil-khuṭṭah, kay lā yataḥawwalal-mashrū‘u ilā wājahatin istihlākiyyatin ‘ābiratin tanfaṣilu ‘an nasījil-mujtama‘.",
+          "translation_id": "Hal ini menuntut pelibatan warga setempat dalam merumuskan rencana, agar proyek tidak berubah menjadi etalase konsumtif sesaat yang terputus dari tenunan sosial masyarakat.",
+          "notes": "'Nasījul-mujtama‘' berarti jalinan atau struktur sosial masyarakat."
+        },
+        {
+          "role": "B",
+          "native": "أوافقك الرأي تمامًا؛ فالعمران الأصيل هو الذي يزاوج بين صون الهوية وتلبية تطلعات الأجيال المعاصرة. سأضمن هذه الرؤية في التوصيات الختامية.",
+          "romaji": "Uwāfiqukar-ra’ya tamāman; fal-‘umrānull-aṣīlu huwal-ladhī yuzāwiju bayna ṣawnil-huwiyyati wa talbiyati taṭallu‘ātil-ajyālil-mu‘āṣirah. Sa’uḍamminu hādhihir-ru’yata fit-tawṣiyātil-khitāmiyyah.",
+          "translation_id": "Saya sepakat sepenuhnya; arsitektur yang autentik ialah yang memadukan penjagaan identitas dengan pemenuhan aspirasi generasi masa kini. Akan saya muat pandangan ini dalam rekomendasi penutup.",
+          "notes": "'Yuzāwiju bayna...' berarti memadukan secara harmonis dua nilai utama."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-C2-2",
+      "level": "C2",
+      "title": "Kolaborasi Riset Linguistik dan Kecerdasan Buatan",
+      "situation": "Dua akademisi membahas kendala pemrosesan teks klasik Arab pada model bahasa besar dan merancang solusi lintas disiplin.",
+      "register": "polite",
+      "roles": {
+        "A": "Peneliti kecerdasan buatan",
+        "B": "Profesor linguistik Arab"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "أستاذة ليلى، يواجه النموذج اللغوي لدينا إخفاقًا متكررًا عند تحليل النصوص التراثية، ويبدو أن مكمن الخلل يعود إلى غياب الضبط الدلالي في مدونات التدريب.",
+          "romaji": "Ustādhah Laylā, yuwājihun-namūdhajul-lughawiyyu ladaynā ikhfāqan mutakarriran ‘inda taḥlīlin-nuṣūṣit-turāthiyyah, wa yabdū anna makmanal-khalali ya‘ūdu ilā ghiyābiḍ-ḍabṭid-dalāliyyi fī mudawwanātit-tadrīb.",
+          "translation_id": "Profesor Laila, model bahasa kami mengalami kegagalan berulang saat menganalisis teks-teks klasik, dan tampaknya pangkal masalahnya berpangkal pada ketiadaan anotasi semantik dalam korpus pelatihan.",
+          "notes": "'Makmanul-khalal' berarti titik letak kesalahan mendasar; 'mudawwanāt' berarti korpus bahasa."
+        },
+        {
+          "role": "B",
+          "native": "ذلك متوقع؛ فالاشتقاق الصرفي في العربية وتعدد الدلالات السياقية يجعلان الاعتماد الحصري على الإحصاء الخوارزمي قاصرًا عن التقاط المجاز والإضمار.",
+          "romaji": "Dhālika mutawaqqa‘; fal-ishtiqāquṣ-ṣarfiyyu fil-‘arabiyyati wa ta‘addudud-dalālātis-siyāqiyyati yaj‘alānil-i‘timādal-ḥaṣriyya ‘alal-iḥṣā’il-khawārizmiyyi qāṣiran ‘anil-tiqāṭil-majāzi wal-iḍmār.",
+          "translation_id": "Hal itu wajar terjadi; derivasi morfologis bahasa Arab serta keragaman makna kontekstual membuat ketergantungan mutlak pada statistik algoritmik tidak memadai untuk menangkap metafora dan makna tersirat.",
+          "notes": "'Al-majāz wal-iḍmār' merujuk pada gaya bahasa kiasan dan makna eliptis/implisit."
+        },
+        {
+          "role": "A",
+          "native": "ولهذا السبب تحديدًا نلتمس مشاركة قسم اللسانيات لانتقاء عينة موثوقة ومشكولة تشكيلاً دقيقًا بوصفها مرجعًا معياريًا للتقييم.",
+          "romaji": "Wa lihādhas-sababi taḥdīdan naltamisu mushārakata qismil-lisāniyyāti lintiqā’i ‘ayyinatin mawthūqatin wa mashkūlatin tashkīlan daqīqan biwaṣfihā marji‘an mi‘yāriyyan lit-taqyīm.",
+          "translation_id": "Justru karena alasan itulah kami memohon keterlibatan departemen linguistik untuk menyeleksi sampel tepercaya yang berharakat presisi sebagai rujukan standar evaluasi.",
+          "notes": "'Naltamisu' adalah ungkapan akademis halus untuk mengajukan permohonan kerja sama."
+        },
+        {
+          "role": "B",
+          "native": "يسعدنا انتداب ثلاثة باحثين في مرحلة الدكتوراه لهذه المهمة، شريطة أن تعكس البنية البرمجية للنموذج الفروق الدقيقة بين الحقيقة والمجاز.",
+          "romaji": "Yas‘udunā intidābu thalāthati bāḥithīna fī marḥalatid-duktūrāh lihādhihil-muhimmah, sharīṭata an ta‘kisal-bunyatul-barmajiyyatu lin-namūdhajil-furūqad-daqīqata baynal-ḥaqīqati wal-majāz.",
+          "translation_id": "Dengan senang hati kami menugaskan tiga peneliti doktoral untuk tugas ini, asalkan arsitektur perangkat lunak modelnya juga mampu merefleksikan pembedaan halus antara makna harfiah dan kiasan.",
+          "notes": "'Intidāb' berarti penugasan resmi tenaga ahli."
+        },
+        {
+          "role": "A",
+          "native": "هذا هو جوهر التكامل المعرفي الذي نصبو إليه: تحويل البصيرة البلاغية إلى مؤشرات حسابية قابلة للقياس والتحقق.",
+          "romaji": "Hādhā huwa jawharut-takāmulil-ma‘rifiyyil-ladhī naṣbū ilayh: taḥwīlul-baṣīratil-balāghiyyati ilā mu’ashshirātin ḥisābiyyatin qābilatin lil-qiyāsi wat-taḥaqquq.",
+          "translation_id": "Itulah inti integrasi keilmuan yang kami cita-citakan: menerjemahkan ketajaman retorika menjadi indikator komputasional yang terukur dan dapat diverifikasi.",
+          "notes": "'Naṣbū ilayh' berarti yang kami dambakan atau tuju."
+        },
+        {
+          "role": "B",
+          "native": "إذن فلنعقد حلقة عمل مشتركة مطلع الشهر القادم لوضع بروتوكول الترميز اللغوي والجدول الزمني للمشروع.",
+          "romaji": "Idhan falna‘qid ḥalaqata ‘amalin mushtarakatan maṭla‘ash-shahril-qādimi liwaḍ‘i brūtūkūlit-tarmīzil-lughawiyyi wal-jadwaliz-zamaniyyi lil-mashrū‘.",
+          "translation_id": "Kalau begitu mari kita adakan lokakarya bersama awal bulan depan untuk menyusun protokol pengodean linguistik serta linimasa proyeknya.",
+          "notes": "'Brūtūkūlut-tarmīz' berarti protokol anotasi atau pengkodean data."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-C2-3",
+      "level": "C2",
+      "title": "Manajemen Krisis Reputasi Korporasi",
+      "situation": "Direktur komunikasi dan kepala operasional merumuskan sikap resmi perusahaan atas gangguan layanan berskala luas.",
+      "register": "polite",
+      "roles": {
+        "A": "Direktur komunikasi",
+        "B": "Kepala operasional"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "تتصاعد حدة الانتقادات في الرأي العام إثر تعطل المنصة الليلة الماضية، وإن لم نصدر بيانًا حاسمًا قبل الظهر فقد تتآكل ثقة العملاء بصورة يصعب ترميمها.",
+          "romaji": "Tataṣā‘adu ḥiddatul-intiqādāti fir-ra’yil-‘āmmi ithra ta‘aṭṭulil-minaṣṣatil-laylatal-māḍiyah, wa in lam nuṣdir bayānan ḥāsiman qablaẓ-ẓuhri faqad tata’ākalu thiqatul-‘umalā’i biṣūratin yaṣ‘ubu tarmīmuhā.",
+          "translation_id": "Intensitas kritik publik terus meningkat menyusul lumpuhnya platform semalam, dan jika kita tidak menerbitkan pernyataan tegas sebelum tengah hari, kepercayaan pelanggan dikhawatirkan tergerus hingga sulit dipulihkan.",
+          "notes": "'Tata’ākalu thiqatul-‘umalā’' berarti terkikisnya kepercayaan pelanggan."
+        },
+        {
+          "role": "B",
+          "native": "واصل الفريق الهندسي العمل طوال الليل لتحديد موطن الخلل، غير أن التحقق من سلامة البيانات في الخوادم الطرفية لا يزال يستلزم ساعتين إضافيتين.",
+          "romaji": "Wāṣalal-farīqul-handasiyyul-‘amala ṭawālal-layli litaḥdīdi mawṭinil-khalal, ghayra annat-taḥaqquqa min salāmatil-bayānāti fil-khawādimiṭ-ṭarafiyyati lā yazālu yastalzimu sā‘atayni iḍāfiyyatayn.",
+          "translation_id": "Tim teknik bekerja sepanjang malam untuk melacak sumber gangguan, namun verifikasi keutuhan data di peladen pinggiran masih memerlukan dua jam tambahan.",
+          "notes": "'Mawṭinul-khalal' berarti titik asal kerusakan."
+        },
+        {
+          "role": "A",
+          "native": "في إدارة الأزمات، المراوغة أو التنصل من المسؤولية يضاعفان الضرر. علينا الاعتذار بشفافية وتوضيح الأسباب الجذرية ومسار المعالجة الراهن.",
+          "romaji": "Fī idāratil-azamāt, al-murāwaghatu awit-tanaṣṣulu minal-mas’ūliyyati yuḍā‘ifāniḍ-ḍarar. ‘Alaynāl-i‘tidhāru bishafāfiyyatin wa tawḍīḥul-asbābil-jadhriyyati wa masāril-mu‘ālajatir-rāhin.",
+          "translation_id": "Dalam manajemen krisis, sikap mengelak atau lepas tangan justru melipatgandakan kerugian. Kita wajib meminta maaf secara transparan serta memaparkan akar penyebab dan langkah penanganan terkini.",
+          "notes": "'At-tanaṣṣul minal-mas’ūliyyah' berarti menghindar dari tanggung jawab."
+        },
+        {
+          "role": "B",
+          "native": "أشاطرك الرأي، ولضمان مصداقية الموقف، أقرت الإدارة العليا حزمة تعويضات عادلة للمتضررين تترجم التزامنا العملي تجاههم.",
+          "romaji": "Ushāṭirukar-ra’y, wa liḍamāni miṣdāqiyyatil-mawqif, aqarratil-idāratul-‘ulyā ḥuzmata ta‘wīḍātin ‘ādilatan lil-mutaḍarrirīna tutarjimu iltizāmanal-‘amaliyya tijāhahum.",
+          "translation_id": "Saya sependapat, dan demi menjamin kredibilitas sikap kita, pimpinan puncak telah menyetujui paket kompensasi yang adil bagi pihak terdampak guna membuktikan komitmen nyata kita terhadap mereka.",
+          "notes": "'Ushāṭirukar-ra’y' adalah ungkapan elegan untuk menyatakan kesamaan pandangan."
+        },
+        {
+          "role": "A",
+          "native": "اقتران المصارحة بتعويض ملموس قد يحول هذه المحنة إلى اختبار ناجح لمتانة مؤسستنا. سأشرع فورًا في صياغة نص البيان.",
+          "romaji": "Iqtirānul-muṣāraḥati bita‘wīḍin malmūsin qad yuḥawwilu hādhihil-miḥnata ilā ikhtibārin nājiḥin limatānati mu’assasatinā. Sa’ashra‘u fawran fī ṣiyāghati naṣṣil-bayān.",
+          "translation_id": "Perpaduan keterbukaan dengan kompensasi konkret dapat mengubah cobaan ini menjadi ujian yang berhasil bagi ketangguhan institusi kita. Saya segera mulai merumuskan teks pernyataan.",
+          "notes": "'Iqtirān' berarti keterpaduan dua hal yang saling menguatkan."
+        },
+        {
+          "role": "B",
+          "native": "بوركت جهودك، وقد نسقتُ مع المستشار القانوني لمراجعة الصيغة النهائية على وجه الاستعجال فور انتهائك.",
+          "romaji": "Būrikat juhūduk, wa qad nassaqtu ma‘al-mustashāril-qānūniyyi limurāja‘atiṣ-ṣīghatin-nihā’iyyati ‘alā wajhil-isti‘jāli fawra intihā’ik.",
+          "translation_id": "Terima kasih atas upaya Anda, dan saya sudah berkoordinasi dengan penasihat hukum untuk meninjau rumusan finalnya secara kilat begitu Anda selesai.",
+          "notes": "'‘Alā wajhil-isti‘jāl' berarti secara mendesak dan diprioritaskan."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-C2-4",
+      "level": "C2",
+      "title": "Kritik Sastra terhadap Novel Modern",
+      "situation": "Dua kritikus sastra membedah struktur naratif dan kedalaman psikologis sebuah novel pemenang penghargaan.",
+      "register": "casual",
+      "roles": {
+        "A": "Kritikus sastra A",
+        "B": "Kritikus sastra B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "هل فرغتَ من قراءة الرواية الفائزة بالجائزة الكبرى هذا العام؟ شعرتُ أن التوتر السردي في ثلثها الأخير قد تراخى على نحو ملحوظ.",
+          "romaji": "Hal faraghta min qirā’atir-riwāyatil-fā’izati bil-jā’izatil-kubrā hādhal-‘ām? Sha‘artu annat-tawatturas-sardiyya fī thulthihal-akhīri qad tarākhā ‘alā naḥwin malḥūẓ.",
+          "translation_id": "Apakah kamu sudah rampung membaca novel peraih penghargaan utama tahun ini? Aku merasa ketegangan naratif pada sepertiga terakhirnya mengendur secara mencolok.",
+          "notes": "'At-tawatturus-sardī' berarti ketegangan atau dinamika alur penceritaan."
+        },
+        {
+          "role": "B",
+          "native": "على النقيض تمامًا، أرى أن الكاتب تعمد إبطاء الإيقاع ليجسد شعور البطل بالعجز أمام تحولات عصر عاصف لا يملك زمامه.",
+          "romaji": "‘Alan-naqīḍi tamāman, arā annal-kātiba ta‘ammada ibṭā’al-īqā‘i liyujassida shu‘ūral-baṭali bil-‘ajzi amāma taḥawwulāti ‘aṣrin ‘āṣifin lā yamliku zimāmahu.",
+          "translation_id": "Justru berlawanan sama sekali, kupandang penulis sengaja memperlambat tempo untuk mengejawantahkan rasa tak berdaya sang tokoh di hadapan pergolakan zaman yang tak mampu dikendalikannya.",
+          "notes": "'Lā yamliku zimāmahu' adalah ungkapan idiomatis yang berarti tidak memegang kendalinya."
+        },
+        {
+          "role": "A",
+          "native": "المقصد الفني نبيل بلا ريب، غير أن تعدد الخطوط السردية أفضى إلى خاتمة متعجلة تركت عدة إشارات تمهيدية معلقة دون حسم.",
+          "romaji": "Al-maqṣadul-fanniyyu nabīlun bilā rayb, ghayra anna ta‘addudal-khuṭūṭis-sardiyyati afḍā ilā khātimatin muta‘ajjilatin tarakat ‘iddata ishārātin tamhīdiyyatin mu‘allaqatan dūna ḥasm.",
+          "translation_id": "Maksud artistiknya mulia tak diragukan lagi, namun banyaknya alur paralel berujung pada penutup yang tergesa sehingga menyisakan beberapa isyarat awal menggantung tanpa penyelesaian.",
+          "notes": "'Bilā rayb' berarti tanpa keraguan."
+        },
+        {
+          "role": "B",
+          "native": "أقر بوجود ثغرة في إحكام الحبكة، بيد أن رصانة اللغة ودقة التشريح النفسي للشخصيات تضعان العمل في مصاف الروايات الرفيعة.",
+          "romaji": "Uqirru biwujūdi thaghratin fī iḥkāmil-ḥabkah, bayda anna raṣānatal-lughati wa diqqatat-tashrīḥin-nafsiyyi lish-shakhṣiyyāti taḍa‘ānil-‘amala fī maṣāffir-riwāyātir-rafī‘ah.",
+          "translation_id": "Kuakui ada celah dalam kerapatan plotnya, namun bobot bahasa dan ketajaman bedah psikologis para tokohnya menempatkan karya ini di jajaran novel bermutu tinggi.",
+          "notes": "'Iḥkāmul-ḥabkah' berarti ketatnya jalinan plot."
+        },
+        {
+          "role": "A",
+          "native": "لا مراء في ذلك، ولا سيما مشهد مائدة الأسرة الممتد على عشر صفحات؛ فقد جاء مكتوبًا باقتصاد لغوي مدهش يقطر دلالة.",
+          "romaji": "Lā mirā’a fī dhālik, wa lā siyyamā mashhadu mā’idatil-usratil-mumtaddu ‘alā ‘ashri ṣafaḥāt; faqad jā’a maktūban biqtiṣādin lughawiyyin mudhishin yaqṭuru dalālah.",
+          "translation_id": "Tak ada bantahan soal itu, terlebih adegan meja makan keluarga yang membentang sepuluh halaman; adegan itu ditulis dengan penghematan kata yang memukau namun sarat makna.",
+          "notes": "'Lā mirā’a fī dhālik' adalah ungkapan sastra untuk 'tak terbantahkan'."
+        },
+        {
+          "role": "B",
+          "native": "الأعمال الحية هي التي تثير تباينًا في التلقي. فلنجعلها محور ندوتنا النقدية القادمة لنرصد تعدد القراءات حولها.",
+          "romaji": "Al-a‘mālul-ḥayyatu hiyal-latī tuthīru tabāyunan fit-talaqqī. Falnaj‘alhā miḥwara nadwatinan-naqdiyyatil-qādimati linarṣuda ta‘addudal-qirā’āti ḥawlahā.",
+          "translation_id": "Karya yang hidup memang yang memantik keragaman tanggapan. Mari kita jadikan novel ini poros diskusi kritik berikutnya untuk menelaah beragam pembacaan atasnya.",
+          "notes": "'Tabāyun fit-talaqqī' berarti perbedaan respons dari para pembaca."
+        }
+      ]
+    },
+    {
+      "id": "rp-ar-C2-5",
+      "level": "C2",
+      "title": "Kerja Sama Transisi Energi Terbarukan",
+      "situation": "Dua delegasi forum ekonomi internasional membahas peluang alih teknologi energi surya dan hilirisasi industri hijau.",
+      "register": "polite",
+      "roles": {
+        "A": "Delegasi Indonesia",
+        "B": "Perwakilan konsorsium energi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "سعادة المدير، تمضي بلادنا قدمًا في مسار التحول الطاقي، وتبرز لدينا حاجة ملحة إلى تقنيات الطاقة الشمسية الموزعة وأنظمة التخزين عالية الكفاءة.",
+          "romaji": "Sa‘ādatal-mudīr, tamḍī bilādunā quduman fī masārit-taḥawwuliṭ-ṭāqī, wa tabruzu ladaynā ḥājatun muliḥḥatun ilā tiqniyyātiṭ-ṭāqatish-shamsiyyatil-muwazza‘ati wa anẓimatit-takhzīni ‘āliyatil-kafā’ah.",
+          "translation_id": "Yang terhormat Direktur, negara kami melangkah maju dalam jalur transisi energi, dan muncul kebutuhan mendesak akan teknologi surya terdistribusi serta sistem penyimpanan daya berefisiensi tinggi.",
+          "notes": "'At-taḥawwuluṭ-ṭāqī' berarti transisi energi."
+        },
+        {
+          "role": "B",
+          "native": "تمتلك إندونيسيا مقومات طبيعية استثنائية من سطوع شمسي ومعادن استراتيجية، مما يخلق تكاملًا مثاليًا مع خبراتنا في الصناعات التحويلية النظيفة.",
+          "romaji": "Tamtaliku Indūnīsyā muqawwimātin ṭabī‘iyyatan istithnā’iyyatan min suṭū‘in shamsiyyin wa ma‘ādina istirātījiyyah, mimmā yakhluqu takāmulan mithāliyyan ma‘a khibarātinā fiṣ-ṣinā‘ātit-taḥwīliyyatin-naẓīfah.",
+          "translation_id": "Indonesia memiliki potensi alam yang luar biasa berupa intensitas surya dan mineral strategis, yang menciptakan kesalinglengkapan ideal dengan keahlian kami di industri manufaktur bersih.",
+          "notes": "'Muqawwimāt' berarti aset atau faktor pendukung dasar."
+        },
+        {
+          "role": "A",
+          "native": "غير أن الاقتصار على استيراد المعدات لا يرسخ القيمة المضافة محليًا؛ لذا نولي أهمية قصوى لتوطين التصنيع وتأهيل الكوادر الهندسية الوطنية.",
+          "romaji": "Ghayra annal-iqtiṣāra ‘alā istīrādil-mu‘addāti lā yurassikhul-qīmatal-muḍāfata maḥalliyyan; lidhā nulī ahammiyyatan quṣwā litawṭīnit-taṣnī‘i wa ta’hīlil-kawādiril-handasiyyatil-waṭaniyyah.",
+          "translation_id": "Namun ketergantungan semata pada impor peralatan tidak akan mengokohkan nilai tambah di dalam negeri; oleh sebab itu kami memprioritaskan lokalisasi manufaktur dan penyiapan tenaga teknik nasional.",
+          "notes": "'Tawṭīnut-taṣnī‘' berarti lokalisasi produksi industri."
+        },
+        {
+          "role": "B",
+          "native": "تنسجم هذه الرؤية تمامًا مع استراتيجيتنا التوسعية؛ إذ نؤمن بأن استدامة الاستثمارات رهن بنقل المعرفة وتحقيق المنفعة المتبادلة.",
+          "romaji": "Tansajimu hādhihir-ru’yatu tamāman ma‘a istirātījiyyatinat-tawassu‘iyyah; idh nu’minu bi’anna istidāmatal-istithmārāti rahnun binaqlil-ma‘rifati wa taḥqīqil-manfa‘atil-mutabādalah.",
+          "translation_id": "Visi tersebut selaras sepenuhnya dengan strategi ekspansi kami; kami meyakini keberlanjutan investasi bergantung pada alih pengetahuan dan pencapaian manfaat timbal balik.",
+          "notes": "'Rahnun bi...' berarti bergantung atau terikat pada syarat tertentu."
+        },
+        {
+          "role": "A",
+          "native": "فإذا استطعنا تدشين مركز مشترك للبحث والتطوير داخل المناطق الصناعية الخضراء، فسيعزز ذلك مرونة سلاسل الإمداد الإقليمية.",
+          "romaji": "Fa’idhā istaṭa‘nā tadshīna markazin mushtarakin lil-baḥthi wat-taṭwīri dākhilal-manāṭiqiṣ-ṣinā‘iyyatil-khaḍrā’, fasayu‘azzizu dhālika murūnata salāsilil-imdādil-iqlīmiyyah.",
+          "translation_id": "Jika kita dapat meresmikan pusat riset dan pengembangan bersama di dalam kawasan industri hijau, hal itu akan memperkuat ketahanan rantai pasok regional.",
+          "notes": "'Salāsilul-imdād' berarti rantai pasok (supply chains)."
+        },
+        {
+          "role": "B",
+          "native": "نتطلع عقب القمة إلى إيفاد بعثة فنية إلى جاكرتا لبحث التفاصيل التنفيذية وترجمة هذه التفاهمات إلى مشاريع ملموسة.",
+          "romaji": "Nataṭalla‘u ‘aqibal-qimmati ilā īfādi ba‘thatin fanniyyatin ilā Jākartā libaḥthit-tafāṣīlit-tanfīdhiyyati wa tarjamati hādhihit-tafāhumāti ilā mashārī‘a malmūsah.",
+          "translation_id": "Usai KTT nanti kami menantikan pengiriman delegasi teknis ke Jakarta untuk membahas rincian eksekusi dan menerjemahkan kesepahaman ini menjadi proyek-proyek nyata.",
+          "notes": "'Īfādu ba‘thah' berarti pengiriman utusan atau misi resmi."
+        }
+      ]
+    }
+  ]
+}

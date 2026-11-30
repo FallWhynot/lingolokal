@@ -1,0 +1,1941 @@
+{
+  "A0": [
+    {
+      "id": "rp-en-A0-1",
+      "level": "A0",
+      "title": "Perkenalan Singkat di Kelas",
+      "situation": "Dua siswa baru saling berkenalan sebelum kelas bahasa Inggris dimulai.",
+      "register": "polite",
+      "roles": {
+        "A": "Siswa Baru A",
+        "B": "Siswa Baru B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hello! My name is Budi.",
+          "romaji": "",
+          "translation_id": "Halo! Nama saya Budi.",
+          "notes": "Gunakan 'My name is...' untuk memperkenalkan diri dengan sederhana."
+        },
+        {
+          "role": "B",
+          "native": "Hi, Budi! Nice to meet you. Where are you from?",
+          "romaji": "",
+          "translation_id": "Hai, Budi! Senang bertemu denganmu. Kamu berasal dari mana?",
+          "notes": "'Nice to meet you' adalah ungkapan standar saat pertama bertemu."
+        },
+        {
+          "role": "A",
+          "native": "I am from Bandung. And you?",
+          "romaji": "",
+          "translation_id": "Saya dari Bandung. Kalau kamu?",
+          "notes": "'And you?' sangat praktis untuk bertanya balik tanpa mengulang kalimat."
+        },
+        {
+          "role": "B",
+          "native": "I am from Surabaya. Is this your first class?",
+          "romaji": "",
+          "translation_id": "Saya dari Surabaya. Apakah ini kelas pertamamu?",
+          "notes": "'Is this...?' dipakai untuk pertanyaan ya/tidak dengan kata benda."
+        },
+        {
+          "role": "A",
+          "native": "Yes, it is. I am a little nervous.",
+          "romaji": "",
+          "translation_id": "Ya, benar. Saya sedikit gugup.",
+          "notes": "Jawaban singkat 'Yes, it is' sudah cukup sopan dan alami."
+        },
+        {
+          "role": "B",
+          "native": "No problem! Let us sit together.",
+          "romaji": "",
+          "translation_id": "Tidak masalah! Ayo kita duduk bersama.",
+          "notes": "'Let us' (sering disingkat 'Let's') berarti ajakan 'ayo'."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-A0-2",
+      "level": "A0",
+      "title": "Memesan Air Mineral di Kafe",
+      "situation": "Seorang pelanggan membeli sebotol air mineral di konter kafe.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Kasir Kafe"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Excuse me. One bottle of water, please.",
+          "romaji": "",
+          "translation_id": "Permisi. Satu botol air mineral, ya.",
+          "notes": "Tambahkan 'please' di akhir permintaan agar terdengar sopan."
+        },
+        {
+          "role": "B",
+          "native": "Sure. Cold or room temperature?",
+          "romaji": "",
+          "translation_id": "Tentu. Dingin atau suhu ruangan?",
+          "notes": "'Room temperature' artinya air biasa tanpa es/pendingin."
+        },
+        {
+          "role": "A",
+          "native": "Cold, please. How much is it?",
+          "romaji": "",
+          "translation_id": "Dingin saja. Berapa harganya?",
+          "notes": "'How much is it?' dipakai untuk menanyakan harga satu barang."
+        },
+        {
+          "role": "B",
+          "native": "It is two dollars. Cash or card?",
+          "romaji": "",
+          "translation_id": "Harganya dua dolar. Tunai atau kartu?",
+          "notes": "Kasir sering menanyakan metode bayar dengan dua pilihan singkat."
+        },
+        {
+          "role": "A",
+          "native": "Cash, please. Here you go.",
+          "romaji": "",
+          "translation_id": "Tunai saja. Ini uangnya.",
+          "notes": "'Here you go' diucapkan saat menyerahkan uang atau barang."
+        },
+        {
+          "role": "B",
+          "native": "Thank you. Have a nice day!",
+          "romaji": "",
+          "translation_id": "Terima kasih. Semoga harimu menyenangkan!",
+          "notes": "Ucapan penutup yang sangat umum dari kasir."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-A0-3",
+      "level": "A0",
+      "title": "Menanyakan Jam ke Teman",
+      "situation": "Dua teman sekelas mengecek waktu karena khawatir terlambat masuk kelas.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hey, Dina. Do you have the time?",
+          "romaji": "",
+          "translation_id": "Hei, Dina. Kamu tahu jam berapa sekarang?",
+          "notes": "'Do you have the time?' berarti menanyakan jam saat ini."
+        },
+        {
+          "role": "B",
+          "native": "Wait. Let me check my phone. It is eight forty-five.",
+          "romaji": "",
+          "translation_id": "Tunggu. Biar aku cek ponselku. Sekarang jam delapan empat lima.",
+          "notes": "Jam bisa dibaca langsung angka jam lalu menit, seperti 'eight forty-five'."
+        },
+        {
+          "role": "A",
+          "native": "Oh, no! Our class starts at nine.",
+          "romaji": "",
+          "translation_id": "Oh, tidak! Kelas kita mulai jam sembilan.",
+          "notes": "Gunakan kata depan 'at' sebelum menyebutkan jam spesifik."
+        },
+        {
+          "role": "B",
+          "native": "Do not worry. Is the room on the second floor?",
+          "romaji": "",
+          "translation_id": "Jangan khawatir. Apakah ruangannya di lantai dua?",
+          "notes": "Untuk lantai gedung, gunakan 'on the second floor'."
+        },
+        {
+          "role": "A",
+          "native": "Yes, room two zero four. Let us walk fast.",
+          "romaji": "",
+          "translation_id": "Ya, ruang dua nol empat. Ayo kita jalan cepat.",
+          "notes": "Nomor ruangan sering dibaca per digit atau per pasang angka."
+        },
+        {
+          "role": "B",
+          "native": "Okay, I am ready. Let us go!",
+          "romaji": "",
+          "translation_id": "Oke, aku siap. Ayo berangkat!",
+          "notes": "'I am ready' dipakai untuk menyatakan sudah siap."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-A0-4",
+      "level": "A0",
+      "title": "Mencari Toilet di Mal",
+      "situation": "Pengunjung mal bertanya kepada petugas keamanan letak toilet terdekat.",
+      "register": "polite",
+      "roles": {
+        "A": "Pengunjung",
+        "B": "Petugas Mal"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Excuse me, sir. Where is the restroom?",
+          "romaji": "",
+          "translation_id": "Permisi, Pak. Di mana toiletnya?",
+          "notes": "'Restroom' terdengar lebih sopan daripada 'toilet' di tempat umum."
+        },
+        {
+          "role": "B",
+          "native": "Go straight, then turn left. Can you see that green sign?",
+          "romaji": "",
+          "translation_id": "Jalan lurus, lalu belok kiri. Bisa lihat papan hijau itu?",
+          "notes": "'Go straight' artinya jalan lurus ke depan."
+        },
+        {
+          "role": "A",
+          "native": "Yes, I see it. Is it near the elevator?",
+          "romaji": "",
+          "translation_id": "Ya, saya melihatnya. Apakah dekat lift?",
+          "notes": "'Elevator' adalah istilah umum bahasa Inggris Amerika untuk lift."
+        },
+        {
+          "role": "B",
+          "native": "Yes, right next to the elevator. Do you need anything else?",
+          "romaji": "",
+          "translation_id": "Ya, tepat di sebelah lift. Ada hal lain yang Anda butuhkan?",
+          "notes": "'Right next to' menegaskan posisi tepat di sebelah."
+        },
+        {
+          "role": "A",
+          "native": "No, that is all. Thank you very much.",
+          "romaji": "",
+          "translation_id": "Tidak, itu saja. Terima kasih banyak.",
+          "notes": "'That is all' sopan dipakai untuk menutup permintaan bantuan."
+        },
+        {
+          "role": "B",
+          "native": "You are welcome. Take care!",
+          "romaji": "",
+          "translation_id": "Sama-sama. Hati-hati!",
+          "notes": "'You are welcome' adalah balasan standar untuk 'Thank you'."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-A0-5",
+      "level": "A0",
+      "title": "Sapaan Pagi dengan Tetangga",
+      "situation": "Dua tetangga bertemu sebentar di halaman depan saat pagi hari.",
+      "register": "casual",
+      "roles": {
+        "A": "Tetangga A",
+        "B": "Tetangga B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Good morning, Maya! How are you today?",
+          "romaji": "",
+          "translation_id": "Selamat pagi, Maya! Apa kabarmu hari ini?",
+          "notes": "'How are you today?' dipakai untuk menyapa dengan ramah."
+        },
+        {
+          "role": "B",
+          "native": "Good morning! I am good, thanks. Are you going to work?",
+          "romaji": "",
+          "translation_id": "Selamat pagi! Aku baik, terima kasih. Kamu mau berangkat kerja?",
+          "notes": "Dalam percakapan santai, 'I am good' sangat wajar dipakai."
+        },
+        {
+          "role": "A",
+          "native": "Yes, I am. The weather is very nice today.",
+          "romaji": "",
+          "translation_id": "Ya, betul. Cuacanya sangat bagus hari ini.",
+          "notes": "Membahas cuaca adalah topik pembuka paling aman."
+        },
+        {
+          "role": "B",
+          "native": "It really is! Do you have your umbrella?",
+          "romaji": "",
+          "translation_id": "Betul sekali! Kamu bawa payung tidak?",
+          "notes": "'It really is!' dipakai untuk menyetujui pernyataan lawan bicara."
+        },
+        {
+          "role": "A",
+          "native": "Yes, it is in my bag. See you tonight!",
+          "romaji": "",
+          "translation_id": "Ya, ada di dalam tasku. Sampai jumpa nanti malam!",
+          "notes": "'See you tonight' dipakai jika berencana bertemu lagi malam nanti."
+        },
+        {
+          "role": "B",
+          "native": "See you! Have a good day at work.",
+          "romaji": "",
+          "translation_id": "Sampai jumpa! Semoga harimu menyenangkan di kantor.",
+          "notes": "Balasan singkat 'See you!' cocok untuk perpisahan santai."
+        }
+      ]
+    }
+  ],
+  "A1": [
+    {
+      "id": "rp-en-A1-1",
+      "level": "A1",
+      "title": "Memesan Kopi dan Roti di Kafe",
+      "situation": "Seorang pelanggan memesan minuman dingin dan roti di kafe dekat stasiun.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Barista"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hello! I would like an iced latte and a cheese croissant, please.",
+          "romaji": "",
+          "translation_id": "Halo! Saya mau pesan satu es latte dan satu croissant keju.",
+          "notes": "'I would like...' jauh lebih sopan daripada 'I want...' saat memesan."
+        },
+        {
+          "role": "B",
+          "native": "Sure! What size would you like for the latte, medium or large?",
+          "romaji": "",
+          "translation_id": "Tentu! Ukuran apa yang Anda mau untuk lattenya, sedang atau besar?",
+          "notes": "Barista hampir selalu menanyakan ukuran gelas setelah pesanan minuman."
+        },
+        {
+          "role": "A",
+          "native": "Medium, please. Also, can I have less sugar?",
+          "romaji": "",
+          "translation_id": "Ukuran sedang saja. Lalu, boleh dikurangi gulanya?",
+          "notes": "Gunakan 'less sugar' atau 'less ice' untuk permintaan khusus minuman."
+        },
+        {
+          "role": "B",
+          "native": "Of course. Is that for here or to go?",
+          "romaji": "",
+          "translation_id": "Tentu saja. Ini untuk makan di sini atau dibawa pulang?",
+          "notes": "'For here or to go?' berarti makan di tempat atau dibungkus."
+        },
+        {
+          "role": "A",
+          "native": "To go, please. I will pay by card.",
+          "romaji": "",
+          "translation_id": "Dibawa pulang saja. Saya bayar pakai kartu.",
+          "notes": "'Pay by card' atau 'pay with cash' adalah frasa pembayaran dasar."
+        },
+        {
+          "role": "B",
+          "native": "Great, please tap your card here. Your order will be ready in three minutes.",
+          "romaji": "",
+          "translation_id": "Baik, silakan tempel kartu Anda di sini. Pesanan Anda siap dalam tiga menit.",
+          "notes": "'Tap your card' dipakai untuk pembayaran kartu nirkontak."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-A1-2",
+      "level": "A1",
+      "title": "Membeli Tiket Kereta ke Pusat Kota",
+      "situation": "Wisatawan membeli tiket kereta di loket stasiun dan menanyakan peron keberangkatan.",
+      "register": "polite",
+      "roles": {
+        "A": "Penumpang",
+        "B": "Petugas Loket"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Good afternoon. Can I buy one ticket to Central Station, please?",
+          "romaji": "",
+          "translation_id": "Selamat siang. Bisa saya beli satu tiket ke Stasiun Pusat?",
+          "notes": "'Can I buy...' adalah cara sopan membeli tiket di loket."
+        },
+        {
+          "role": "B",
+          "native": "Certainly. Do you want a single ticket or a return ticket?",
+          "romaji": "",
+          "translation_id": "Tentu. Anda mau tiket sekali jalan atau pulang pergi?",
+          "notes": "'Single' berarti sekali jalan, sedangkan 'return' (atau round-trip) berarti pulang pergi."
+        },
+        {
+          "role": "A",
+          "native": "A single ticket, please. When is the next train?",
+          "romaji": "",
+          "translation_id": "Tiket sekali jalan saja. Kapan kereta berikutnya berangkat?",
+          "notes": "'The next train' mengacu pada kereta terdekat yang akan tiba."
+        },
+        {
+          "role": "B",
+          "native": "It leaves in ten minutes, at two fifteen. Which seat do you prefer, window or aisle?",
+          "romaji": "",
+          "translation_id": "Berangkat sepuluh menit lagi, jam dua lewat lima belas. Anda pilih kursi dekat jendela atau lorong?",
+          "notes": "'Aisle' dibaca 'ail' (huruf 's' tidak diucapkan), artinya lorong."
+        },
+        {
+          "role": "A",
+          "native": "A window seat, please. Which platform should I go to?",
+          "romaji": "",
+          "translation_id": "Kursi dekat jendela saja. Saya harus pergi ke peron mana?",
+          "notes": "'Platform' adalah peron tempat menunggu kereta."
+        },
+        {
+          "role": "B",
+          "native": "Platform four, just down the stairs on your right. Have a safe trip!",
+          "romaji": "",
+          "translation_id": "Peron empat, turun tangga di sebelah kanan Anda. Semoga perjalanan Anda aman!",
+          "notes": "'Have a safe trip' adalah ucapan perpisahan umum untuk pelancong."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-A1-3",
+      "level": "A1",
+      "title": "Menanyakan Arah ke Apotek",
+      "situation": "Seseorang bertanya kepada pejalan kaki letak apotek terdekat di sekitar jalan utama.",
+      "register": "polite",
+      "roles": {
+        "A": "Penanya",
+        "B": "Warga Lokal"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Excuse me, is there a pharmacy near here?",
+          "romaji": "",
+          "translation_id": "Permisi, apakah ada apotek di dekat sini?",
+          "notes": "'Is there a... near here?' pola wajib untuk mencari tempat sekitar."
+        },
+        {
+          "role": "B",
+          "native": "Yes, there is one on Oak Street. Are you walking?",
+          "romaji": "",
+          "translation_id": "Ya, ada satu di Jalan Oak. Apakah Anda berjalan kaki?",
+          "notes": "Gunakan 'on' sebelum nama jalan, seperti 'on Oak Street'."
+        },
+        {
+          "role": "A",
+          "native": "Yes, I am walking. How far is it from here?",
+          "romaji": "",
+          "translation_id": "Ya, saya berjalan kaki. Seberapa jauh dari sini?",
+          "notes": "'How far is it?' dipakai untuk menanyakan jarak atau lama tempuh."
+        },
+        {
+          "role": "B",
+          "native": "About five minutes on foot. Walk straight to the traffic light, then turn right.",
+          "romaji": "",
+          "translation_id": "Sekitar lima menit jalan kaki. Jalan lurus ke lampu merah, lalu belok kanan.",
+          "notes": "'On foot' artinya berjalan kaki."
+        },
+        {
+          "role": "A",
+          "native": "Turn right at the traffic light. Is it open now?",
+          "romaji": "",
+          "translation_id": "Belok kanan di lampu merah. Apakah sekarang buka?",
+          "notes": "Mengulang arahan singkat membantu memastikan kita paham."
+        },
+        {
+          "role": "B",
+          "native": "Yes, it is open until nine at night. You cannot miss it!",
+          "romaji": "",
+          "translation_id": "Ya, buka sampai jam sembilan malam. Pasti langsung kelihatan!",
+          "notes": "'You cannot miss it' artinya tempatnya sangat mudah ditemukan."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-A1-4",
+      "level": "A1",
+      "title": "Mengajak Teman Makan Siang",
+      "situation": "Dua rekan kerja berdiskusi singkat tentang rencana makan siang bersama.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan A",
+        "B": "Rekan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hey, Kevin! Are you free for lunch today?",
+          "romaji": "",
+          "translation_id": "Hei, Kevin! Apakah kamu ada waktu untuk makan siang hari ini?",
+          "notes": "'Are you free for...?' adalah cara santai mengajak teman."
+        },
+        {
+          "role": "B",
+          "native": "Sure, I am hungry! What do you want to eat?",
+          "romaji": "",
+          "translation_id": "Tentu, aku sudah lapar! Kamu mau makan apa?",
+          "notes": "Jawaban 'Sure' menunjukkan antusiasme secara santai."
+        },
+        {
+          "role": "A",
+          "native": "How about noodles? There is a new place behind our office.",
+          "romaji": "",
+          "translation_id": "Bagaimana kalau mi? Ada tempat baru di belakang kantor kita.",
+          "notes": "'How about...?' sangat berguna untuk mengusulkan ide."
+        },
+        {
+          "role": "B",
+          "native": "That sounds good! What time should we meet?",
+          "romaji": "",
+          "translation_id": "Kedengarannya enak! Jam berapa kita ketemu?",
+          "notes": "'That sounds good' berarti 'ide yang bagus'."
+        },
+        {
+          "role": "A",
+          "native": "Let us meet in the lobby at twelve thirty.",
+          "romaji": "",
+          "translation_id": "Kita ketemu di lobi jam dua belas tiga puluh.",
+          "notes": "Gunakan 'at' untuk waktu dan 'in' untuk ruangan/area tertutup seperti lobi."
+        },
+        {
+          "role": "B",
+          "native": "Deal! See you in the lobby at twelve thirty.",
+          "romaji": "",
+          "translation_id": "Setuju! Sampai ketemu di lobi jam dua belas tiga puluh.",
+          "notes": "'Deal!' sering dipakai sebagai tanda sepakat dalam obrolan santai."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-A1-5",
+      "level": "A1",
+      "title": "Check-in Sederhana di Hotel",
+      "situation": "Tamu hotel melakukan registrasi kedatangan di meja resepsionis.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu Hotel",
+        "B": "Resepsionis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Good evening. I have a reservation under the name Andi Pratama.",
+          "romaji": "",
+          "translation_id": "Selamat malam. Saya punya reservasi atas nama Andi Pratama.",
+          "notes": "'Under the name...' dipakai untuk menyebutkan nama pemesan."
+        },
+        {
+          "role": "B",
+          "native": "Welcome, Mr. Pratama! May I see your passport, please?",
+          "romaji": "",
+          "translation_id": "Selamat datang, Pak Pratama! Boleh saya lihat paspor Anda?",
+          "notes": "'May I see...?' lebih sopan daripada 'Show me...'."
+        },
+        {
+          "role": "A",
+          "native": "Here it is. Is breakfast included in my room?",
+          "romaji": "",
+          "translation_id": "Ini paspornya. Apakah sarapan sudah termasuk di kamar saya?",
+          "notes": "'Is breakfast included?' kalimat penting saat check-in hotel."
+        },
+        {
+          "role": "B",
+          "native": "Yes, breakfast is from six thirty to ten on the first floor.",
+          "romaji": "",
+          "translation_id": "Ya, sarapan tersedia dari jam setengah tujuh sampai sepuluh di lantai satu.",
+          "notes": "Perhatikan pola 'from... to...' untuk rentang waktu."
+        },
+        {
+          "role": "A",
+          "native": "Thank you. What is my room number?",
+          "romaji": "",
+          "translation_id": "Terima kasih. Berapa nomor kamar saya?",
+          "notes": "'Room number' selalu memakai kata tanya 'What', bukan 'How many'."
+        },
+        {
+          "role": "B",
+          "native": "You are in room five zero eight. Here is your key card. Enjoy your stay!",
+          "romaji": "",
+          "translation_id": "Anda di kamar lima nol delapan. Ini kartu kunci Anda. Selamat beristirahat!",
+          "notes": "'Enjoy your stay' adalah ucapan ramah khas petugas hotel."
+        }
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "id": "rp-en-A2-1",
+      "level": "A2",
+      "title": "Menukar Ukuran Baju di Toko",
+      "situation": "Pembeli kembali ke toko pakaian untuk menukar ukuran jaket yang kekecilan.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Staf Toko"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hi, I bought this jacket yesterday, but it is a bit too small for me.",
+          "romaji": "",
+          "translation_id": "Hai, saya beli jaket ini kemarin, tapi agak kekecilan buat saya.",
+          "notes": "'A bit too small' terdengar lebih halus daripada langsung bilang 'too small'."
+        },
+        {
+          "role": "B",
+          "native": "No problem at all. Do you have the receipt with you?",
+          "romaji": "",
+          "translation_id": "Tidak masalah sama sekali. Apakah Anda membawa struk belanjanya?",
+          "notes": "'Receipt' dibaca 'ri-siit' (huruf 'p' tidak dibaca)."
+        },
+        {
+          "role": "A",
+          "native": "Yes, here it is. Can I exchange it for a size large?",
+          "romaji": "",
+          "translation_id": "Ya, ini struknya. Bisakah saya tukar dengan ukuran L?",
+          "notes": "Gunakan 'exchange A for B' untuk menukar barang."
+        },
+        {
+          "role": "B",
+          "native": "Let me check our stock in the back. Wait just a moment, please.",
+          "romaji": "",
+          "translation_id": "Biar saya cek stok kami di gudang belakang. Tunggu sebentar ya.",
+          "notes": "'In the back' merujuk pada ruang penyimpanan toko."
+        },
+        {
+          "role": "A",
+          "native": "Sure, take your time. I really like this color.",
+          "romaji": "",
+          "translation_id": "Baik, silakan saja. Saya sangat suka warna ini.",
+          "notes": "'Take your time' artinya tidak usah terburu-buru."
+        },
+        {
+          "role": "B",
+          "native": "Good news, we have one large left! Let me process the exchange at the counter.",
+          "romaji": "",
+          "translation_id": "Kabar baik, masih tersisa satu ukuran L! Biar saya proses penukarannya di kasir.",
+          "notes": "'Have one left' berarti tersisa satu buah."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-A2-2",
+      "level": "A2",
+      "title": "Membuat Janji Dokter Gigi",
+      "situation": "Pasien menelepon klinik gigi untuk menjadwalkan pemeriksaan karena sakit gigi.",
+      "register": "polite",
+      "roles": {
+        "A": "Pasien",
+        "B": "Admin Klinik"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hello, I would like to make an appointment with Dr. Sarah this week.",
+          "romaji": "",
+          "translation_id": "Halo, saya ingin membuat janji temu dengan Dr. Sarah minggu ini.",
+          "notes": "Kolokasi yang tepat adalah 'make an appointment', bukan 'do an appointment'."
+        },
+        {
+          "role": "B",
+          "native": "Certainly. Is it for a regular check-up or do you have any pain?",
+          "romaji": "",
+          "translation_id": "Tentu. Apakah untuk pemeriksaan rutin atau Anda merasa sakit?",
+          "notes": "'Regular check-up' berarti kontrol kesehatan berkala."
+        },
+        {
+          "role": "A",
+          "native": "I have had a toothache since Monday, especially when I drink cold water.",
+          "romaji": "",
+          "translation_id": "Saya sakit gigi sejak hari Senin, terutama saat minum air dingin.",
+          "notes": "'I have had... since...' dipakai untuk kondisi yang mulai di masa lalu dan masih berlanjut."
+        },
+        {
+          "role": "B",
+          "native": "I see. We have an opening on Thursday at three p.m. Does that work for you?",
+          "romaji": "",
+          "translation_id": "Begitu ya. Kami ada slot kosong hari Kamis jam tiga sore. Apakah cocok untuk Anda?",
+          "notes": "'Does that work for you?' cara alami menanyakan kecocokan jadwal."
+        },
+        {
+          "role": "A",
+          "native": "Thursday at three works great. Should I arrive a little earlier?",
+          "romaji": "",
+          "translation_id": "Kamis jam tiga cocok sekali. Apakah saya perlu datang sedikit lebih awal?",
+          "notes": "'Works great' artinya jadwalnya pas."
+        },
+        {
+          "role": "B",
+          "native": "Yes, please come ten minutes early to fill out a short form. See you Thursday!",
+          "romaji": "",
+          "translation_id": "Ya, silakan datang sepuluh menit lebih awal untuk mengisi formulir singkat. Sampai jumpa Kamis!",
+          "notes": "'Fill out a form' artinya mengisi formulir."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-A2-3",
+      "level": "A2",
+      "title": "Bercerita Tentang Akhir Pekan",
+      "situation": "Dua sahabat mengobrol tentang kegiatan mereka selama akhir pekan kemarin.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hey, how was your weekend? Did you do anything fun?",
+          "romaji": "",
+          "translation_id": "Hei, bagaimana akhir pekanmu? Kamu melakukan sesuatu yang seru?",
+          "notes": "Gunakan past tense 'how was' dan 'did you do' karena akhir pekan sudah berlalu."
+        },
+        {
+          "role": "B",
+          "native": "It was awesome! I went hiking with my cousin on Saturday morning.",
+          "romaji": "",
+          "translation_id": "Seru banget! Aku pergi mendaki bersama sepupuku Sabtu pagi.",
+          "notes": "'Went hiking' adalah bentuk lampau dari 'go hiking'."
+        },
+        {
+          "role": "A",
+          "native": "Nice! Was the weather okay? It rained a lot in the city.",
+          "romaji": "",
+          "translation_id": "Keren! Cuacanya aman? Di kota kemarin hujan deras.",
+          "notes": "Membandingkan situasi membuat obrolan terasa lebih akrab."
+        },
+        {
+          "role": "B",
+          "native": "Luckily, it stayed sunny until noon, so we got great photos at the top.",
+          "romaji": "",
+          "translation_id": "Untungnya cerah terus sampai tengah hari, jadi kami dapat foto bagus di puncak.",
+          "notes": "'Luckily' membantu menyambungkan cerita dengan mulus."
+        },
+        {
+          "role": "A",
+          "native": "You have to show me the pictures! Maybe I can join you next time.",
+          "romaji": "",
+          "translation_id": "Kamu harus tunjukkan fotonya ke aku! Mungkin lain kali aku bisa ikut.",
+          "notes": "'Next time' dipakai untuk rencana masa depan yang belum ditentukan tanggalnya."
+        },
+        {
+          "role": "B",
+          "native": "Definitely! I will send the photos to our group chat tonight.",
+          "romaji": "",
+          "translation_id": "Pasti! Aku kirim foto-fotonya ke grup chat kita malam ini.",
+          "notes": "'Definitely' menyatakan persetujuan yang kuat dan ramah."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-A2-4",
+      "level": "A2",
+      "title": "Melaporkan Wi-Fi Lambat di Resepsionis",
+      "situation": "Tamu hotel melapor ke meja depan karena koneksi internet di kamarnya sering putus.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu Hotel",
+        "B": "Staf Resepsionis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Excuse me, I am having trouble with the Wi-Fi in room four twelve.",
+          "romaji": "",
+          "translation_id": "Permisi, saya mengalami kendala dengan Wi-Fi di kamar empat dua belas.",
+          "notes": "'Having trouble with...' cara sopan melaporkan masalah teknis."
+        },
+        {
+          "role": "B",
+          "native": "I am sorry to hear that. Is the signal weak, or does it keep disconnecting?",
+          "romaji": "",
+          "translation_id": "Maaf mendengarnya. Apakah sinyalnya lemah, atau terus-terusan putus?",
+          "notes": "'Keep + -ing' menyatakan kejadian yang berulang-ulang."
+        },
+        {
+          "role": "A",
+          "native": "It keeps disconnecting every few minutes, and I have an online meeting soon.",
+          "romaji": "",
+          "translation_id": "Terus putus setiap beberapa menit, padahal sebentar lagi saya ada rapat daring.",
+          "notes": "Menjelaskan alasan membantu staf menentukan prioritas bantuan."
+        },
+        {
+          "role": "B",
+          "native": "Let me restart the router on your floor right away. Could you also try our guest network?",
+          "romaji": "",
+          "translation_id": "Biar saya mulai ulang router di lantai Anda sekarang juga. Bisa coba jaringan tamu kami juga?",
+          "notes": "'Right away' berarti segera tanpa menunda."
+        },
+        {
+          "role": "A",
+          "native": "Sure, I will try that. What is the password for the guest network?",
+          "romaji": "",
+          "translation_id": "Baik, akan saya coba. Apa kata sandi untuk jaringan tamu itu?",
+          "notes": "'Guest network' adalah jaringan cadangan untuk pengunjung."
+        },
+        {
+          "role": "B",
+          "native": "It is printed on your key folder, all lowercase. Let me know if it still drops.",
+          "romaji": "",
+          "translation_id": "Tercetak di sampul kartu kunci Anda, huruf kecil semua. Kabari saya kalau masih putus.",
+          "notes": "'Lowercase' artinya huruf kecil, kebalikan dari 'uppercase'."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-A2-5",
+      "level": "A2",
+      "title": "Berbelanja Bahan Masak di Pasar",
+      "situation": "Pembeli memilih buah dan sayuran segar di kios pasar akhir pekan.",
+      "register": "casual",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Penjual Sayur"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hi! These tomatoes look really fresh. Are they sweet?",
+          "romaji": "",
+          "translation_id": "Hai! Tomat-tomat ini kelihatan segar sekali. Apakah rasanya manis?",
+          "notes": "'Look + kata sifat' berarti tampak seperti sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "Yes, we picked them early this morning! Are you making salad or soup?",
+          "romaji": "",
+          "translation_id": "Ya, kami memetiknya tadi pagi! Kamu mau bikin salad atau sup?",
+          "notes": "Penjual sering bertanya tujuan memasak untuk menyarankan tingkat kematangan."
+        },
+        {
+          "role": "A",
+          "native": "I am making pasta sauce, so soft and ripe ones are fine.",
+          "romaji": "",
+          "translation_id": "Aku mau bikin saus pasta, jadi yang agak lunak dan matang tidak apa-apa.",
+          "notes": "'Ones' menggantikan kata benda jamak 'tomatoes' agar tidak berulang."
+        },
+        {
+          "role": "B",
+          "native": "Then take these darker red ones. How many kilos do you need?",
+          "romaji": "",
+          "translation_id": "Kalau begitu ambil yang merah tua ini. Kamu butuh berapa kilo?",
+          "notes": "Gunakan 'How many' karena 'kilos' bisa dihitung."
+        },
+        {
+          "role": "A",
+          "native": "One kilo is enough, and can I also get a bunch of fresh basil?",
+          "romaji": "",
+          "translation_id": "Satu kilo cukup, dan boleh sekalian satu ikat daun basil segar?",
+          "notes": "'A bunch of' adalah satuan ikat untuk sayuran daun atau herbal."
+        },
+        {
+          "role": "B",
+          "native": "Here you go, I threw in a little extra basil for free. Enjoy cooking!",
+          "romaji": "",
+          "translation_id": "Ini dia, aku kasih ekstra sedikit basil gratis. Selamat memasak!",
+          "notes": "'Threw in' adalah ungkapan santai untuk 'menambahkan sebagai bonus'."
+        }
+      ]
+    }
+  ],
+  "B1": [
+    {
+      "id": "rp-en-B1-1",
+      "level": "B1",
+      "title": "Mengubah Jadwal Rapat Tim",
+      "situation": "Dua rekan kerja mencari waktu pengganti untuk rapat mingguan karena ada bentrok jadwal klien.",
+      "register": "polite",
+      "roles": {
+        "A": "Manajer Proyek",
+        "B": "Desainer Produk"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hi Rina, do you have a minute? We may need to move tomorrow's design review.",
+          "romaji": "",
+          "translation_id": "Hai Rina, ada waktu sebentar? Sepertinya kita perlu menggeser rapat ulasan desain besok.",
+          "notes": "'We may need to...' membuat permintaan perubahan jadwal terdengar lebih halus."
+        },
+        {
+          "role": "B",
+          "native": "Oh, sure. Did something come up with the client?",
+          "romaji": "",
+          "translation_id": "Oh, tentu. Ada urusan mendadak dengan klien?",
+          "notes": "'Come up' adalah phrasal verb umum untuk sesuatu yang muncul tiba-tiba."
+        },
+        {
+          "role": "A",
+          "native": "Yes, they requested an urgent call at ten, which overlaps with our slot.",
+          "romaji": "",
+          "translation_id": "Ya, mereka minta panggilan mendesak jam sepuluh, yang bentrok dengan jadwal kita.",
+          "notes": "'Overlap with' artinya waktunya bertumpuk atau bentrok."
+        },
+        {
+          "role": "B",
+          "native": "Got it. Would Wednesday afternoon work instead, or is your calendar packed?",
+          "romaji": "",
+          "translation_id": "Mengerti. Apakah Rabu sore bisa jadi gantinya, atau jadwalmu penuh?",
+          "notes": "'Calendar is packed' adalah ungkapan kerja untuk jadwal yang sangat padat."
+        },
+        {
+          "role": "A",
+          "native": "Wednesday at two is wide open. That actually gives us extra time to polish the slides.",
+          "romaji": "",
+          "translation_id": "Rabu jam dua kosong melompong. Itu malah memberi kita waktu tambahan untuk merapikan slide.",
+          "notes": "'Wide open' berarti benar-benar kosong tanpa jadwal lain."
+        },
+        {
+          "role": "B",
+          "native": "Perfect, I will update the calendar invite and notify the rest of the team.",
+          "romaji": "",
+          "translation_id": "Sempurna, saya akan perbarui undangan kalendernya dan kabari anggota tim lain.",
+          "notes": "'Notify the rest of the team' terdengar profesional di email maupun obrolan kantor."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-B1-2",
+      "level": "B1",
+      "title": "Mengajukan Pengembalian Paket Rusak",
+      "situation": "Pembeli menghubungi layanan pelanggan toko daring karena cangkir yang dikirim tiba dalam keadaan retak.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Layanan Pelanggan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hello, I received my order today, and unfortunately one of the ceramic mugs arrived cracked.",
+          "romaji": "",
+          "translation_id": "Halo, saya menerima pesanan saya hari ini, dan sayangnya salah satu cangkir keramiknya tiba dalam keadaan retak.",
+          "notes": "'Unfortunately' membantu menyampaikan keluhan dengan nada sopan."
+        },
+        {
+          "role": "B",
+          "native": "I am very sorry about that! Could you share your order number so I can look it up?",
+          "romaji": "",
+          "translation_id": "Saya sangat menyesal atas hal itu! Bisa sebutkan nomor pesanan Anda agar saya periksa?",
+          "notes": "'Look it up' berarti mencari data di sistem."
+        },
+        {
+          "role": "A",
+          "native": "It is LK-8492. I also took a clear photo of the damage right after opening the box.",
+          "romaji": "",
+          "translation_id": "Nomornya LK-8492. Saya juga sudah memfoto kerusakannya dengan jelas tepat setelah membuka kotak.",
+          "notes": "Menyebut bukti foto sejak awal mempercepat proses klaim."
+        },
+        {
+          "role": "B",
+          "native": "Thank you for doing that. Please upload the photo here, and let me know if you prefer a refund or a replacement.",
+          "romaji": "",
+          "translation_id": "Terima kasih sudah melakukannya. Silakan unggah fotonya di sini, dan beri tahu apakah Anda memilih pengembalian dana atau penggantian barang.",
+          "notes": "'Refund' adalah pengembalian uang; 'replacement' adalah kirim barang baru."
+        },
+        {
+          "role": "A",
+          "native": "I would prefer a replacement since it is meant to be a birthday gift.",
+          "romaji": "",
+          "translation_id": "Saya lebih pilih barang pengganti karena ini rencananya untuk kado ulang tahun.",
+          "notes": "'Meant to be' menyatakan tujuan rencana dari suatu barang."
+        },
+        {
+          "role": "B",
+          "native": "Understood. I have arranged an express replacement at no extra cost, and you do not need to return the broken mug.",
+          "romaji": "",
+          "translation_id": "Dipahami. Saya sudah aturkan pengiriman pengganti kilat tanpa biaya tambahan, dan Anda tidak perlu mengembalikan cangkir yang retak.",
+          "notes": "'At no extra cost' artinya gratis tanpa ongkos tambahan."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-B1-3",
+      "level": "B1",
+      "title": "Diskusi Pilihan Restoran untuk Tim",
+      "situation": "Dua rekan kerja memilih tempat makan malam untuk perayaan kecil tim beranggotakan delapan orang.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan A",
+        "B": "Rekan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Where should we book dinner for Friday's team celebration? Any ideas?",
+          "romaji": "",
+          "translation_id": "Kita sebaiknya pesan tempat makan malam di mana untuk perayaan tim hari Jumat? Ada ide?",
+          "notes": "'Book dinner' berarti memesan meja restoran."
+        },
+        {
+          "role": "B",
+          "native": "I was thinking about that new Korean BBQ spot, though we should check if everyone eats meat.",
+          "romaji": "",
+          "translation_id": "Aku sempat kepikiran tempat BBQ Korea yang baru itu, meski kita perlu cek apakah semua makan daging.",
+          "notes": "'Though' di tengah kalimat memberi pertimbangan tambahan secara alami."
+        },
+        {
+          "role": "A",
+          "native": "Good catch! Maya is vegetarian, so a grill-only menu might leave her with very few options.",
+          "romaji": "",
+          "translation_id": "Untung kamu ingat! Maya vegetarian, jadi menu yang khusus panggang-panggangan mungkin bikin pilihannya sedikit sekali.",
+          "notes": "'Good catch!' dipakai untuk memuji seseorang yang sadar akan detail penting."
+        },
+        {
+          "role": "B",
+          "native": "Right. What about the Mediterranean bistro on Maple Avenue? They have plenty of plant-based dishes.",
+          "romaji": "",
+          "translation_id": "Betul. Bagaimana dengan bistro Mediterania di Maple Avenue? Mereka punya banyak hidangan nabati.",
+          "notes": "'Plant-based' adalah istilah modern untuk makanan berbahan tumbuhan."
+        },
+        {
+          "role": "A",
+          "native": "Oh, I have been there once and the atmosphere is great for a group of eight.",
+          "romaji": "",
+          "translation_id": "Oh, aku pernah ke sana sekali dan suasananya cocok sekali untuk rombongan delapan orang.",
+          "notes": "Gunakan present perfect 'I have been there' untuk menceritakan pengalaman."
+        },
+        {
+          "role": "B",
+          "native": "Awesome, I will reserve a table for seven o'clock before it fills up.",
+          "romaji": "",
+          "translation_id": "Mantap, aku akan pesan meja untuk jam tujuh sebelum penuh.",
+          "notes": "'Fill up' berarti penuh terisi oleh pengunjung lain."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-B1-4",
+      "level": "B1",
+      "title": "Konsultasi Gejala Flu Ringan di Apotek",
+      "situation": "Pelanggan meminta saran apoteker untuk obat sakit tenggorokan yang tidak menyebabkan kantuk.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Apoteker"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hello, could you recommend something for a sore throat and a mild cough?",
+          "romaji": "",
+          "translation_id": "Halo, bisakah Anda menyarankan obat untuk sakit tenggorokan dan batuk ringan?",
+          "notes": "'Could you recommend...' sopan dipakai saat meminta saran ahli."
+        },
+        {
+          "role": "B",
+          "native": "Certainly. How long have you had these symptoms, and do you have a fever?",
+          "romaji": "",
+          "translation_id": "Tentu. Sudah berapa lama gejala ini muncul, dan apakah Anda demam?",
+          "notes": "'Symptoms' berarti gejala penyakit."
+        },
+        {
+          "role": "A",
+          "native": "Since yesterday morning, with no fever. However, I need to drive later, so I cannot take anything that makes me sleepy.",
+          "romaji": "",
+          "translation_id": "Sejak kemarin pagi, tanpa demam. Tapi nanti saya harus menyetir, jadi tidak boleh minum yang bikin mengantuk.",
+          "notes": "Menjelaskan aktivitas seperti menyetir penting agar apoteker memilih obat yang aman."
+        },
+        {
+          "role": "B",
+          "native": "In that case, this non-drowsy throat spray and these honey lozenges would be a safer choice.",
+          "romaji": "",
+          "translation_id": "Kalau begitu, semprot tenggorokan bebas kantuk dan permen pelega madu ini pilihan yang lebih aman.",
+          "notes": "'Non-drowsy' adalah label standar obat yang tidak menyebabkan kantuk."
+        },
+        {
+          "role": "A",
+          "native": "That sounds helpful. How often should I use the spray?",
+          "romaji": "",
+          "translation_id": "Kedengarannya membantu. Seberapa sering saya harus memakai semprotnya?",
+          "notes": "'How often...' menanyakan frekuensi dosis."
+        },
+        {
+          "role": "B",
+          "native": "Use two sprays every four hours, and make sure to drink plenty of warm water. If it gets worse after three days, please see a doctor.",
+          "romaji": "",
+          "translation_id": "Gunakan dua semprotan setiap empat jam, dan pastikan minum banyak air hangat. Jika memburuk setelah tiga hari, silakan periksa ke dokter.",
+          "notes": "'See a doctor' lebih alami daripada 'visit a doctor' dalam konteks berobat."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-B1-5",
+      "level": "B1",
+      "title": "Meminta Masukan Desain Presentasi",
+      "situation": "Seorang analis meminta pendapat rekannya tentang draf slide presentasi sebelum rapat besok.",
+      "register": "casual",
+      "roles": {
+        "A": "Analis",
+        "B": "Rekan Kerja"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hey, could you take a quick look at my slides before I send them out?",
+          "romaji": "",
+          "translation_id": "Hei, bisa tolong lihat sebentar slide-ku sebelum aku kirim?",
+          "notes": "'Take a quick look' terdengar ringan dan tidak membebani rekan."
+        },
+        {
+          "role": "B",
+          "native": "Sure! Overall the story flows well, though slide four feels a bit crowded with text.",
+          "romaji": "",
+          "translation_id": "Tentu! Secara keseluruhan alurnya sudah enak, cuma slide empat terasa agak penuh tulisan.",
+          "notes": "Memulai kritik dengan hal positif membuat masukan lebih mudah diterima."
+        },
+        {
+          "role": "A",
+          "native": "I noticed that too, honestly. Do you think I should split it into two slides?",
+          "romaji": "",
+          "translation_id": "Jujur aku juga merasa begitu. Menurutmu sebaiknya aku pecah jadi dua slide?",
+          "notes": "'Split it into...' berarti membagi satu bagian menjadi beberapa bagian."
+        },
+        {
+          "role": "B",
+          "native": "Yes, or turn those bullet points into a simple bar chart so the main takeaway pops out.",
+          "romaji": "",
+          "translation_id": "Ya, atau ubah poin-poin itu jadi grafik batang sederhana supaya kesimpulan utamanya langsung terlihat.",
+          "notes": "'Pop out' artinya menonjol dan mudah ditangkap mata."
+        },
+        {
+          "role": "A",
+          "native": "A chart is much smarter! I will trim the wording and use bigger labels too.",
+          "romaji": "",
+          "translation_id": "Grafik jauh lebih cerdas! Aku akan ringkas kalimatnya dan pakai label lebih besar juga.",
+          "notes": "'Trim the wording' berarti memangkas kata yang tidak perlu."
+        },
+        {
+          "role": "B",
+          "native": "Nice, send me the updated version once you finish and I will double-check the numbers.",
+          "romaji": "",
+          "translation_id": "Mantap, kirim versi terbarunya kalau sudah selesai nanti aku cek ulang angkanya.",
+          "notes": "'Double-check' berarti memeriksa ulang untuk memastikan tidak ada salah ketik."
+        }
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "id": "rp-en-B2-1",
+      "level": "B2",
+      "title": "Negosiasi Tenggat Proyek dengan Klien",
+      "situation": "Konsultan bernegosiasi dengan klien yang meminta penambahan fitur tanpa memperpanjang tenggat.",
+      "register": "polite",
+      "roles": {
+        "A": "Klien",
+        "B": "Konsultan Proyek"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "We would like to include a custom analytics dashboard in this phase, while still launching on the first of next month.",
+          "romaji": "",
+          "translation_id": "Kami ingin memasukkan dasbor analitik khusus pada fase ini, namun tetap meluncur pada tanggal satu bulan depan.",
+          "notes": "Klien menyampaikan permintaan penambahan ruang lingkup ('scope')."
+        },
+        {
+          "role": "B",
+          "native": "We can certainly build that dashboard, though adding it now would affect our QA testing window if we keep the original date.",
+          "romaji": "",
+          "translation_id": "Kami tentu bisa membangun dasbor tersebut, namun menambahkannya sekarang akan memengaruhi masa uji kualitas jika tanggal awal dipertahankan.",
+          "notes": "Menjelaskan dampak teknis lebih efektif daripada langsung menolak."
+        },
+        {
+          "role": "A",
+          "native": "I see your point, but our leadership team is counting on having basic metrics visible at launch.",
+          "romaji": "",
+          "translation_id": "Saya paham maksud Anda, tetapi tim pimpinan kami mengandalkan tersedianya metrik dasar saat peluncuran.",
+          "notes": "'Counting on' artinya menaruh harapan atau bergantung pada sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "What if we launch on schedule with three core metrics, and roll out the custom filters two weeks later?",
+          "romaji": "",
+          "translation_id": "Bagaimana kalau kita meluncur sesuai jadwal dengan tiga metrik inti, lalu merilis filter khusus dua minggu setelahnya?",
+          "notes": "'What if we...' menawarkan kompromi bertahap yang konstruktif."
+        },
+        {
+          "role": "A",
+          "native": "That is a fair compromise. Which three metrics could be ready without delaying testing?",
+          "romaji": "",
+          "translation_id": "Itu kompromi yang adil. Tiga metrik mana yang bisa siap tanpa menunda pengujian?",
+          "notes": "'Fair compromise' mengakui solusi tengah yang menguntungkan kedua pihak."
+        },
+        {
+          "role": "B",
+          "native": "Daily active users, conversion rate, and sign-up drop-off. I will send an updated milestone plan by five today.",
+          "romaji": "",
+          "translation_id": "Pengguna aktif harian, tingkat konversi, dan tingkat batal daftar. Saya akan kirim rencana tonggak proyek terbarunya sebelum jam lima hari ini.",
+          "notes": "'By five today' menegaskan batas waktu pengiriman dokumen tindak lanjut."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-B2-2",
+      "level": "B2",
+      "title": "Evaluasi Kinerja Kampanye Pemasaran",
+      "situation": "Dua anggota tim pemasaran menganalisis mengapa klik iklan tinggi tetapi angka pendaftaran turun.",
+      "register": "polite",
+      "roles": {
+        "A": "Kepala Pemasaran",
+        "B": "Spesialis Akuisisi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Looking at last week's numbers, our ad click-through rate jumped, yet sign-ups actually dipped by twelve percent.",
+          "romaji": "",
+          "translation_id": "Melihat angka minggu lalu, rasio klik iklan kita melonjak, tetapi pendaftaran justru turun dua belas persen.",
+          "notes": "'Yet' dipakai untuk menyoroti kontras yang mengejutkan antar dua metrik."
+        },
+        {
+          "role": "B",
+          "native": "Yes, that gap stood out immediately. When I checked the funnel, most visitors dropped off on the mobile sign-up form.",
+          "romaji": "",
+          "translation_id": "Ya, selisih itu langsung mencolok. Saat saya cek corong konversinya, mayoritas pengunjung berhenti di formulir daftar versi ponsel.",
+          "notes": "'Stand out' berarti terlihat sangat jelas dibanding data lain."
+        },
+        {
+          "role": "A",
+          "native": "Could it be a mismatch between the ad promise and the landing page headline?",
+          "romaji": "",
+          "translation_id": "Mungkinkah ada ketidaksesuaian antara janji di iklan dan judul halaman arahan?",
+          "notes": "'Mismatch' menunjukkan ketidakcocokan pesan antar halaman."
+        },
+        {
+          "role": "B",
+          "native": "Partly, yes, and the form also asks for six fields upfront, which creates unnecessary friction on small screens.",
+          "romaji": "",
+          "translation_id": "Sebagian iya, dan formulirnya juga langsung meminta enam kolom di awal, yang menimbulkan hambatan tidak perlu di layar kecil.",
+          "notes": "'Upfront' berarti diminta sejak paling awal sebelum pengguna yakin."
+        },
+        {
+          "role": "A",
+          "native": "Let us run an A/B test trimming it down to email and password first, and align the headline copy.",
+          "romaji": "",
+          "translation_id": "Mari kita jalankan uji A/B dengan meringkasnya jadi email dan kata sandi dulu, lalu selaraskan teks judulnya.",
+          "notes": "'Trim down to' berarti menyederhanakan hingga bagian inti."
+        },
+        {
+          "role": "B",
+          "native": "Sounds solid. I will set up the test variant with engineering this afternoon and review early results on Thursday.",
+          "romaji": "",
+          "translation_id": "Rencana yang matang. Saya akan siapkan varian ujinya bersama tim teknik siang ini dan meninjau hasil awalnya hari Kamis.",
+          "notes": "'Sounds solid' menyatakan rencana tersebut kuat dan masuk akal."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-B2-3",
+      "level": "B2",
+      "title": "Debat Ramah Soal Kerja Jarak Jauh vs Kantor",
+      "situation": "Dua rekan kerja berdiskusi santai mengenai kelebihan dan kekurangan kebijakan kerja hibrida.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan A",
+        "B": "Rekan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Honestly, I get twice as much deep work done at home without constant hallway interruptions.",
+          "romaji": "",
+          "translation_id": "Jujur saja, aku menyelesaikan kerja fokus dua kali lebih banyak di rumah tanpa gangguan obrolan di lorong kantor.",
+          "notes": "'Deep work' merujuk pada pekerjaan yang butuh konsentrasi penuh."
+        },
+        {
+          "role": "B",
+          "native": "I hear you on focus, though I do miss how quickly we used to solve messy problems just by walking over to someone's desk.",
+          "romaji": "",
+          "translation_id": "Aku paham soal fokusnya, meski aku kangen betapa cepatnya dulu kita membereskan masalah rumit cukup dengan menghampiri meja rekan.",
+          "notes": "'I hear you on...' mengakui poin lawan bicara sebelum memberi sudut pandang lain."
+        },
+        {
+          "role": "A",
+          "native": "True, spontaneous brainstorming is harder over video calls, especially for newer hires trying to learn the ropes.",
+          "romaji": "",
+          "translation_id": "Benar juga, tukar pikiran spontan lebih sulit lewat panggilan video, terutama bagi karyawan baru yang sedang belajar alur kerja.",
+          "notes": "'Learn the ropes' adalah idiom untuk mempelajari dasar pekerjaan baru."
+        },
+        {
+          "role": "B",
+          "native": "Exactly. That is why a fixed two-day office overlap makes way more sense than letting everyone pick random days.",
+          "romaji": "",
+          "translation_id": "Persis. Itulah sebabnya jadwal masuk kantor bersama dua hari tetap jauh lebih masuk akal daripada membiarkan orang memilih hari acak.",
+          "notes": "'Makes way more sense' menekankan perbandingan yang jauh lebih logis."
+        },
+        {
+          "role": "A",
+          "native": "If those two days are reserved for workshops and team syncs, I am completely on board with that.",
+          "romaji": "",
+          "translation_id": "Kalau dua hari itu memang khusus untuk lokakarya dan sinkronisasi tim, aku sepakat sepenuhnya.",
+          "notes": "'On board with' artinya setuju dan mendukung sebuah rencana."
+        },
+        {
+          "role": "B",
+          "native": "Same here. Keep Mondays and Fridays quiet for heads-down work, and use midweek for collaboration.",
+          "romaji": "",
+          "translation_id": "Aku juga. Biarkan Senin dan Jumat tenang untuk kerja fokus, dan pakai pertengahan minggu untuk kolaborasi.",
+          "notes": "'Heads-down work' berarti kerja tekun tanpa rapat."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-B2-4",
+      "level": "B2",
+      "title": "Menangani Keluhan Tagihan Ganda di Bank",
+      "situation": "Nasabah menelepon bank untuk menyanggah transaksi kartu kredit yang tercatat dua kali.",
+      "register": "polite",
+      "roles": {
+        "A": "Nasabah",
+        "B": "Petugas Bank"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Good morning, I noticed a duplicate charge from an airline on my credit card statement yesterday.",
+          "romaji": "",
+          "translation_id": "Selamat pagi, saya melihat ada tagihan ganda dari maskapai penerbangan di tagihan kartu kredit saya kemarin.",
+          "notes": "'Duplicate charge' adalah istilah resmi untuk transaksi terpotong dua kali."
+        },
+        {
+          "role": "B",
+          "native": "I would be glad to look into that for you. Are both transactions posted, or is one still pending?",
+          "romaji": "",
+          "translation_id": "Dengan senang hati saya periksa. Apakah kedua transaksi sudah tercatat resmi, atau salah satunya masih berstatus tertunda?",
+          "notes": "'Posted' berarti sudah masuk pembukuan; 'pending' berarti masih mengendap sementara."
+        },
+        {
+          "role": "A",
+          "native": "Unfortunately, both show as posted for the exact same amount, three hundred forty dollars.",
+          "romaji": "",
+          "translation_id": "Sayangnya, keduanya berstatus tercatat dengan nominal yang sama persis, tiga ratus empat puluh dolar.",
+          "notes": "Membedakan status 'posted' dan 'pending' penting karena 'pending' biasanya hilang otomatis."
+        },
+        {
+          "role": "B",
+          "native": "Since both have settled, I can open a formal billing dispute right now and issue a provisional credit within two business days.",
+          "romaji": "",
+          "translation_id": "Karena keduanya sudah terbukukan, saya bisa buka sengketa tagihan resmi sekarang dan menerbitkan kredit sementara dalam dua hari kerja.",
+          "notes": "'Provisional credit' adalah pengembalian dana sementara selama investigasi bank berlangsung."
+        },
+        {
+          "role": "A",
+          "native": "Thank you, that takes a weight off my mind. Do I need to contact the airline myself as well?",
+          "romaji": "",
+          "translation_id": "Terima kasih, itu sangat melegakan. Apakah saya juga perlu menghubungi pihak maskapai sendiri?",
+          "notes": "'Takes a weight off my mind' adalah ungkapan lega dari kekhawatiran."
+        },
+        {
+          "role": "B",
+          "native": "Not at all, our dispute team handles merchant follow-ups directly, though keeping your booking confirmation handy is always smart.",
+          "romaji": "",
+          "translation_id": "Tidak perlu sama sekali, tim sengketa kami yang menindaklanjuti langsung ke penjual, meski menyimpan bukti konfirmasi pemesanan tetap langkah bijak.",
+          "notes": "'Keep something handy' berarti menyimpannya di tempat yang mudah diakses."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-B2-5",
+      "level": "B2",
+      "title": "Wawancara Kerja Posisi Analis Produk",
+      "situation": "Pewawancara menanyakan pengalaman kandidat dalam menyelesaikan perbedaan pendapat lintas tim.",
+      "register": "polite",
+      "roles": {
+        "A": "Pewawancara",
+        "B": "Kandidat"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Could you tell me about a time you disagreed with a product decision and how you handled it?",
+          "romaji": "",
+          "translation_id": "Bisakah Anda ceritakan momen ketika Anda tidak setuju dengan keputusan produk dan bagaimana Anda menanganinya?",
+          "notes": "Pertanyaan perilaku klasik ini menguji komunikasi dan objektivitas kandidat."
+        },
+        {
+          "role": "B",
+          "native": "Certainly. Last year, our growth team wanted to gate a core feature behind a paywall immediately, whereas I felt it would hurt retention.",
+          "romaji": "",
+          "translation_id": "Tentu. Tahun lalu, tim pertumbuhan ingin langsung mengunci fitur inti di balik langganan berbayar, sedangkan saya merasa itu akan merusak retensi.",
+          "notes": "'Whereas' sangat baik untuk membandingkan dua posisi yang berlawanan."
+        },
+        {
+          "role": "A",
+          "native": "How did you bring your data into that conversation without making it feel personal?",
+          "romaji": "",
+          "translation_id": "Bagaimana Anda membawa data Anda ke diskusi itu tanpa membuatnya terasa seperti serangan pribadi?",
+          "notes": "Pewawancara menggali cara kandidat menjaga hubungan kerja."
+        },
+        {
+          "role": "B",
+          "native": "Instead of arguing opinions, I pulled cohort data showing that users who tried that feature twice were three times more likely to upgrade later.",
+          "romaji": "",
+          "translation_id": "Alih-alih berdebat soal opini, saya menarik data kohort yang menunjukkan pengguna yang mencoba fitur itu dua kali berpeluang tiga kali lebih besar untuk berlangganan nanti.",
+          "notes": "Struktur 'Instead of X, I did Y' menunjukkan kedewasaan profesional."
+        },
+        {
+          "role": "A",
+          "native": "That is compelling evidence. Did the team adjust the rollout based on your findings?",
+          "romaji": "",
+          "translation_id": "Itu bukti yang sangat meyakinkan. Apakah tim mengubah rencana peluncuran berdasarkan temuan Anda?",
+          "notes": "'Compelling evidence' berarti bukti yang kuat dan sulit dibantah."
+        },
+        {
+          "role": "B",
+          "native": "Yes, we compromised by offering two free uses per month before prompting an upgrade, which lifted paid conversions by eighteen percent.",
+          "romaji": "",
+          "translation_id": "Ya, kami berkompromi dengan memberi dua kali pemakaian gratis per bulan sebelum menawarkan peningkatan akun, yang menaikkan konversi berbayar sebesar delapan belas persen.",
+          "notes": "Menutup jawaban wawancara dengan hasil terukur selalu memberi nilai tambah."
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "id": "rp-en-C1-1",
+      "level": "C1",
+      "title": "Menyampaikan Kritik Konstruktif ke Rekan Senior",
+      "situation": "Seorang pemimpin teknik menyampaikan kekhawatiran secara diplomatis mengenai rencana kuartal yang terlalu padat.",
+      "register": "polite",
+      "roles": {
+        "A": "Pemimpin Teknik",
+        "B": "Direktur Produk"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "I appreciate the ambition behind the Q3 roadmap, though I am concerned we may be stretching our engineering bandwidth too thin.",
+          "romaji": "",
+          "translation_id": "Saya mengapresiasi ambisi di balik peta jalan kuartal ketiga ini, namun saya khawatir kapasitas tim teknik kita terlalu dipaksakan.",
+          "notes": "'Stretch bandwidth too thin' berarti membebani kapasitas kerja melampaui batas aman."
+        },
+        {
+          "role": "B",
+          "native": "That is fair feedback. Which specific deliverables feel most vulnerable if we keep all four initiatives in scope?",
+          "romaji": "",
+          "translation_id": "Itu masukan yang objektif. Target spesifik mana yang terasa paling rentan jika kita mempertahankan keempat inisiatif dalam cakupan kerja?",
+          "notes": "'Vulnerable' dalam konteks proyek berarti berisiko gagal atau molor."
+        },
+        {
+          "role": "A",
+          "native": "Primarily the billing migration; it carries hidden dependencies that rarely surface until integration testing begins.",
+          "romaji": "",
+          "translation_id": "Terutama migrasi sistem tagihan; pekerjaan itu menyimpan ketergantungan tersembunyi yang jarang terlihat sampai uji integrasi dimulai.",
+          "notes": "'Surface' dipakai sebagai kata kerja yang berarti muncul ke permukaan."
+        },
+        {
+          "role": "B",
+          "native": "If we defer the referral redesign until Q4, would that create enough breathing room to safeguard reliability?",
+          "romaji": "",
+          "translation_id": "Jika kita menunda perancangan ulang fitur rujukan ke kuartal keempat, apakah itu memberi ruang napas yang cukup untuk menjaga keandalan sistem?",
+          "notes": "'Breathing room' artinya kelonggaran waktu atau tenaga."
+        },
+        {
+          "role": "A",
+          "native": "Significantly so. It would allow us to resolve legacy tech debt alongside the migration rather than accumulating more.",
+          "romaji": "",
+          "translation_id": "Sangat membantu. Itu memungkinkan kita membereskan utang teknis lama berbarengan dengan migrasi alih-alih menumpuknya lagi.",
+          "notes": "'Significantly so' cara ringkas dan formal untuk mengiyakan dengan penekanan."
+        },
+        {
+          "role": "B",
+          "native": "Let us make that trade-off explicit in tomorrow's leadership review so expectations stay aligned across every department.",
+          "romaji": "",
+          "translation_id": "Mari kita sampaikan pertukaran prioritas ini secara gamblang pada tinjauan pimpinan besok agar ekspektasi tetap selaras di semua departemen.",
+          "notes": "'Make a trade-off explicit' artinya menjelaskan konsekuensi pilihan secara terbuka."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-C1-2",
+      "level": "C1",
+      "title": "Diskusi Kebijakan Privasi Data Pengguna",
+      "situation": "Dua manajer meninjau rancangan aturan penyimpanan data telemetri agar patuh regulasi dan transparan.",
+      "register": "polite",
+      "roles": {
+        "A": "Manajer Kepatuhan",
+        "B": "Manajer Platform"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Before we ship the new diagnostics module, we need to scrutinize how long raw session logs are retained.",
+          "romaji": "",
+          "translation_id": "Sebelum kita merilis modul diagnostik baru, kita perlu menelaah secara cermat berapa lama catatan sesi mentah disimpan.",
+          "notes": "'Scrutinize' berarti memeriksa dengan sangat teliti dan kritis."
+        },
+        {
+          "role": "B",
+          "native": "Currently, our default pipeline stores anonymized traces for ninety days so engineers can reproduce rare edge-case crashes.",
+          "romaji": "",
+          "translation_id": "Saat ini, alur bawaan kami menyimpan jejak yang dianonimkan selama sembilan puluh hari agar insinyur bisa mereproduksi gangguan langka.",
+          "notes": "'Edge-case' merujuk pada skenario ekstrem yang jarang terjadi."
+        },
+        {
+          "role": "A",
+          "native": "Ninety days is defensible only if device identifiers are stripped prior to ingestion rather than masked afterward.",
+          "romaji": "",
+          "translation_id": "Sembilan puluh hari baru dapat dipertanggungjawabkan jika pengenal perangkat dilepas sebelum data masuk, bukan disamarkan belakangan.",
+          "notes": "'Defensible' artinya dapat dipertahankan secara hukum atau audit."
+        },
+        {
+          "role": "B",
+          "native": "That makes sense. Hashing identifiers at the client edge is trivial to implement and eliminates any risk of accidental exposure.",
+          "romaji": "",
+          "translation_id": "Masuk akal. Melakukan hashing pengenal di sisi klien mudah diterapkan dan meniadakan risiko kebocoran tidak sengaja.",
+          "notes": "'Trivial to implement' adalah istilah teknik untuk hal yang ringan dikerjakan."
+        },
+        {
+          "role": "A",
+          "native": "Agreed. Let us also ensure the consent prompt explains the diagnostic benefit in plain language rather than dense legalese.",
+          "romaji": "",
+          "translation_id": "Sepakat. Mari kita pastikan juga jendela persetujuannya menjelaskan manfaat diagnostik dengan bahasa lugas, bukan bahasa hukum yang rumit.",
+          "notes": "'Legalese' merujuk pada istilah hukum berbelit yang sulit dipahami orang awam."
+        },
+        {
+          "role": "B",
+          "native": "I will draft concise copy with legal today and circulate the updated architecture diagram by Friday.",
+          "romaji": "",
+          "translation_id": "Saya akan menyusun teks ringkas bersama tim hukum hari ini dan mengedarkan diagram arsitektur terbarunya sebelum Jumat.",
+          "notes": "'Circulate' berarti membagikan dokumen untuk ditinjau banyak pihak."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-C1-3",
+      "level": "C1",
+      "title": "Menjelaskan Dampak Ekonomi Kenaikan Suku Bunga",
+      "situation": "Dua teman yang bekerja di sektor keuangan berdiskusi santai mengenai dampak lambat kebijakan moneter.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Have you noticed how retail spending still looks resilient despite three consecutive rate hikes?",
+          "romaji": "",
+          "translation_id": "Kamu sadar tidak betapa belanja ritel masih tampak bertahan meski suku bunga sudah naik tiga kali berturut-turut?",
+          "notes": "'Resilient' menggambarkan daya tahan terhadap tekanan."
+        },
+        {
+          "role": "B",
+          "native": "On the surface, yes, though monetary policy notoriously operates with a lag of twelve to eighteen months.",
+          "romaji": "",
+          "translation_id": "Di permukaan memang iya, padahal kebijakan moneter terkenal bekerja dengan jeda waktu dua belas hingga delapan belas bulan.",
+          "notes": "'Operate with a lag' artinya efeknya baru terasa setelah selang waktu tertentu."
+        },
+        {
+          "role": "A",
+          "native": "Right, households locked into fixed mortgages have been insulated so far, whereas small businesses feel the pinch immediately.",
+          "romaji": "",
+          "translation_id": "Benar, rumah tangga dengan cicilan bunga tetap masih terlindungi sejauh ini, sementara usaha kecil langsung merasakan tekanannya.",
+          "notes": "'Feel the pinch' adalah idiom untuk mulai merasakan kesulitan finansial."
+        },
+        {
+          "role": "B",
+          "native": "Exactly, refinancing costs are eating into their margins before consumer demand even cools down.",
+          "romaji": "",
+          "translation_id": "Tepat sekali, biaya pembiayaan ulang menggerus margin mereka bahkan sebelum permintaan konsumen sempat mendingin.",
+          "notes": "'Eat into margins' berarti mengurangi keuntungan bersih secara bertahap."
+        },
+        {
+          "role": "A",
+          "native": "Which makes the central bank's next move tricky: tighten further and risk a sharp downturn, or pause prematurely.",
+          "romaji": "",
+          "translation_id": "Itu membuat langkah bank sentral berikutnya serba sulit: memperketat lagi dan mengambil risiko perlambatan tajam, atau berhenti terlalu dini.",
+          "notes": "Titik dua membantu memaparkan dilema dua pilihan secara ringkas."
+        },
+        {
+          "role": "B",
+          "native": "My bet is they hold steady for two quarters and let existing tightening finish working its way through the economy.",
+          "romaji": "",
+          "translation_id": "Dugaanku mereka akan menahan suku bunga selama dua kuartal dan membiarkan pengetatan yang ada bekerja meresap ke seluruh ekonomi.",
+          "notes": "'Work its way through' menggambarkan proses bertahap menyebar ke sistem."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-C1-4",
+      "level": "C1",
+      "title": "Mediasi Perbedaan Visi antara Tim Produk dan Desain",
+      "situation": "Seorang mediator internal membantu menyelaraskan dua tim yang berbeda pandangan soal standar antarmuka.",
+      "register": "polite",
+      "roles": {
+        "A": "Mediator Internal",
+        "B": "Ketua Tim Desain"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Thanks for stepping back to talk this through. From your perspective, where does the friction with the product squad really stem from?",
+          "romaji": "",
+          "translation_id": "Terima kasih sudah meluangkan waktu membahas ini dengan tenang. Dari sudut pandang Anda, dari mana sebenarnya gesekan dengan tim produk berasal?",
+          "notes": "'Stem from' adalah kata kerja formal untuk menyatakan akar penyebab."
+        },
+        {
+          "role": "B",
+          "native": "I think we share the same goal of shipping faster, yet we keep bypassing design reviews whenever a deadline tightens.",
+          "romaji": "",
+          "translation_id": "Saya rasa kami punya tujuan sama untuk merilis lebih cepat, namun tinjauan desain terus dilewati setiap kali tenggat mengetat.",
+          "notes": "'Bypass' berarti melewati prosedur yang seharusnya dilalui."
+        },
+        {
+          "role": "A",
+          "native": "So the frustration is less about speed itself and more about inconsistent quality thresholds across releases?",
+          "romaji": "",
+          "translation_id": "Jadi kekesalannya bukan soal kecepatannya itu sendiri, melainkan standar kualitas yang tidak konsisten antar rilis?",
+          "notes": "Memparafrasekan keluhan adalah teknik mediasi yang kuat."
+        },
+        {
+          "role": "B",
+          "native": "Precisely. Once rough components reach production, refactoring them later ends up costing twice as much effort.",
+          "romaji": "",
+          "translation_id": "Tepat sekali. Begitu komponen mentah telanjur masuk produksi, merapikannya belakangan justru memakan tenaga dua kali lipat.",
+          "notes": "'Ends up costing...' menyoroti konsekuensi jangka panjang yang lebih mahal."
+        },
+        {
+          "role": "A",
+          "native": "What if we establish a lightweight twenty-four-hour review SLA for minor tweaks, reserving deep critiques for new user flows?",
+          "romaji": "",
+          "translation_id": "Bagaimana kalau kita buat standar tinjauan ringan dua puluh empat jam untuk ubahan kecil, sementara kritik mendalam khusus untuk alur pengguna baru?",
+          "notes": "'Reserve X for Y' artinya mengkhususkan proses berat hanya untuk kasus penting."
+        },
+        {
+          "role": "B",
+          "native": "That distinction would alleviate almost all of the bottleneck without compromising visual coherence.",
+          "romaji": "",
+          "translation_id": "Pemisahan itu akan mengurai hampir semua sumbatan tanpa mengorbankan kesatuan visual.",
+          "notes": "'Alleviate the bottleneck' berarti meredakan hambatan alur kerja."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-C1-5",
+      "level": "C1",
+      "title": "Refleksi Kebiasaan Membaca di Era Digital",
+      "situation": "Dua teman mengobrol di toko buku tentang bagaimana kebiasaan membaca mereka berubah karena gawai.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Do you ever catch yourself skimming novels the exact same way you skim a news feed?",
+          "romaji": "",
+          "translation_id": "Kamu pernah merasa membaca cepat novel dengan cara yang persis sama seperti saat memindai linimasa berita?",
+          "notes": "'Catch yourself + -ing' menggambarkan momen saat kita sadar melakukan kebiasaan tanpa sengaja."
+        },
+        {
+          "role": "B",
+          "native": "All the time. My attention span feels fragmented whenever I pick up a dense book after a day of scrolling.",
+          "romaji": "",
+          "translation_id": "Sering banget. Rentang fokusku terasa terpecah-pecah setiap kali memegang buku berat setelah seharian menggulir layar.",
+          "notes": "'Fragmented' menggambarkan fokus yang terputus-putus."
+        },
+        {
+          "role": "A",
+          "native": "What finally broke that habit for me was leaving my phone in another room for just thirty minutes before bed.",
+          "romaji": "",
+          "translation_id": "Yang akhirnya memutus kebiasaanku adalah meninggalkan ponsel di ruangan lain selama tiga puluh menit saja sebelum tidur.",
+          "notes": "Pola 'What broke that habit was...' memberi penekanan kuat pada solusi."
+        },
+        {
+          "role": "B",
+          "native": "I should probably try that instead of forcing myself to read three chapters at once and burning out.",
+          "romaji": "",
+          "translation_id": "Aku kayaknya perlu coba cara itu daripada memaksakan diri baca tiga bab sekaligus lalu jenuh.",
+          "notes": "'Burn out' di sini berarti kehilangan minat atau lelah mental."
+        },
+        {
+          "role": "A",
+          "native": "Exactly, treating reading as a quiet ritual rather than a productivity metric brings the enjoyment right back.",
+          "romaji": "",
+          "translation_id": "Benar, memperlakukan membaca sebagai ritual tenang dan bukan target produktivitas langsung mengembalikan kenikmatannya.",
+          "notes": "'Rather than' mempertentangkan pendekatan yang sehat dengan yang terlalu kaku."
+        },
+        {
+          "role": "B",
+          "native": "Fair point. Let me grab that collection of essays we talked about and start small tonight.",
+          "romaji": "",
+          "translation_id": "Masuk akal. Biar aku ambil kumpulan esai yang kita bahas tadi dan mulai pelan-pelan malam ini.",
+          "notes": "'Start small' adalah ungkapan populer untuk memulai kebiasaan baru tanpa beban berat."
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "id": "rp-en-C2-1",
+      "level": "C2",
+      "title": "Dilema Etika AI dalam Jurnalisme",
+      "situation": "Dua editor senior membahas batas etis penggunaan kecerdasan buatan di ruang redaksi.",
+      "register": "polite",
+      "roles": {
+        "A": "Pemimpin Redaksi",
+        "B": "Editor Investigasi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "The crux of our policy debate is not whether automated tools save hours, but where editorial accountability begins to blur.",
+          "romaji": "",
+          "translation_id": "Inti perdebatan kebijakan kita bukan apakah alat otomatis menghemat waktu, melainkan di titik mana akuntabilitas redaksi mulai mengabur.",
+          "notes": "'The crux of' merujuk pada inti persoalan yang paling menentukan."
+        },
+        {
+          "role": "B",
+          "native": "Precisely. Using models to transcribe interviews is benign enough, yet delegating synthesis risks smoothing over telling contradictions.",
+          "romaji": "",
+          "translation_id": "Tepat. Memakai model untuk menyalin rekaman wawancara memang relatif aman, tetapi menyerahkan perangkuman berisiko menghaluskan kontradiksi yang justru penting.",
+          "notes": "'Telling' sebagai kata sifat berarti sangat bermakna atau menyingkap petunjuk."
+        },
+        {
+          "role": "A",
+          "native": "And readers rarely forgive synthetic prose when the subject demands moral weight or firsthand witness.",
+          "romaji": "",
+          "translation_id": "Dan pembaca jarang memaafkan prosa buatan mesin ketika topiknya menuntut bobot moral atau kesaksian langsung.",
+          "notes": "'Firsthand witness' menegaskan nilai peliputan langsung di lapangan."
+        },
+        {
+          "role": "B",
+          "native": "Which begs the question: should we mandate explicit disclosure even for background research, or draw a bright line at publication-facing text?",
+          "romaji": "",
+          "translation_id": "Hal itu memunculkan pertanyaan: perlukah kita mewajibkan pengungkapan eksplisit bahkan untuk riset latar, atau menarik batas tegas pada naskah yang terbit?",
+          "notes": "'Draw a bright line' adalah idiom hukum/etika untuk menetapkan batas aturan yang sangat jelas."
+        },
+        {
+          "role": "A",
+          "native": "A bright line at publication-facing copy, coupled with mandatory source verification, strikes me as both principled and enforceable.",
+          "romaji": "",
+          "translation_id": "Batas tegas pada naskah terbit, dipadukan dengan verifikasi sumber wajib, menurut saya berprinsip sekaligus dapat ditegakkan.",
+          "notes": "'Enforceable' menekankan bahwa aturan harus realistis untuk diawasi."
+        },
+        {
+          "role": "B",
+          "native": "I concur. Anything vaguer would invite quiet corner-cutting under deadline pressure.",
+          "romaji": "",
+          "translation_id": "Saya sepakat. Aturan yang lebih samar hanya akan mengundang jalan pintas diam-diam di bawah tekanan tenggat.",
+          "notes": "'Corner-cutting' berarti mengambil jalan pintas yang mengorbankan standar."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-C2-2",
+      "level": "C2",
+      "title": "Negosiasi Kemitraan Strategis Lintas Negara",
+      "situation": "Dua eksekutif merumuskan poin krusial perjanjian distribusi internasional sebelum tinjauan final pengacara.",
+      "register": "polite",
+      "roles": {
+        "A": "Direktur Kemitraan",
+        "B": "Wakil Presiden Hukum"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "We have reached broad alignment on revenue sharing, yet the indemnity clause remains a sticking point for our regional partner.",
+          "romaji": "",
+          "translation_id": "Kita sudah mencapai keselarasan umum soal bagi hasil, namun klausul ganti rugi masih menjadi ganjalan bagi mitra regional kita.",
+          "notes": "'Sticking point' adalah isu spesifik yang menghambat kesepakatan final."
+        },
+        {
+          "role": "B",
+          "native": "Unsurprising, given they are wary of assuming uncapped liability for regulatory shifts outside their direct control.",
+          "romaji": "",
+          "translation_id": "Tidak mengejutkan, mengingat mereka enggan menanggung liabilitas tanpa batas atas perubahan regulasi di luar kendali langsung mereka.",
+          "notes": "'Uncapped liability' berarti tanggung jawab ganti rugi tanpa batas maksimal."
+        },
+        {
+          "role": "A",
+          "native": "Could we tie the liability cap to twelve months of trailing fees while carving out gross negligence?",
+          "romaji": "",
+          "translation_id": "Bisakah kita mengikat batas liabilitas pada biaya dua belas bulan berjalan sambil mengecualikan kelalaian berat?",
+          "notes": "'Carve out' dalam kontrak berarti membuat pengecualian klausul tertentu."
+        },
+        {
+          "role": "B",
+          "native": "That is commercially sound, provided the carve-out is reciprocal rather than binding only on their side.",
+          "romaji": "",
+          "translation_id": "Itu sehat secara komersial, asalkan pengecualiannya bersifat timbal balik, bukan mengikat pihak mereka saja.",
+          "notes": "'Reciprocal' artinya berlaku adil dan setara untuk kedua belah pihak."
+        },
+        {
+          "role": "A",
+          "native": "Agreed. Reciprocity also signals good faith as we enter a multi-year rollout across Southeast Asia.",
+          "romaji": "",
+          "translation_id": "Sepakat. Asas timbal balik juga menunjukkan iktikad baik saat kita memasuki peluncuran multitahun di Asia Tenggara.",
+          "notes": "'Good faith' adalah istilah negosiasi untuk niat tulus dan jujur."
+        },
+        {
+          "role": "B",
+          "native": "I will redline that section this afternoon so both boards can ratify the term sheet without further rounds.",
+          "romaji": "",
+          "translation_id": "Saya akan merevisi draf bagian itu siang ini agar kedua dewan direksi dapat mengesahkan lembar ketentuan tanpa putaran negosiasi tambahan.",
+          "notes": "'Redline' berarti menandai dan menyunting perubahan pada draf kontrak."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-C2-3",
+      "level": "C2",
+      "title": "Kritik Sastra atas Novel Kontemporer",
+      "situation": "Dua pembaca dalam klub buku mengulas gaya penceritaan sebuah novel pemenang penghargaan.",
+      "register": "casual",
+      "roles": {
+        "A": "Anggota Klub A",
+        "B": "Anggota Klub B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "What struck me most was the author's restraint; half the emotional weight resides in what the narrator conspicuously omits.",
+          "romaji": "",
+          "translation_id": "Yang paling memikat bagiku adalah pengendalian diri penulisnya; separuh bobot emosionalnya justru berada pada hal yang sengaja tidak diucapkan narator.",
+          "notes": "'Conspicuously omit' menggambarkan penghilangan detail yang terasa sangat disengaja."
+        },
+        {
+          "role": "B",
+          "native": "Yes, that clinical detachment in the opening chapters lures you into trusting him before his blind spots quietly unravel.",
+          "romaji": "",
+          "translation_id": "Ya, jarak emosional yang dingin di bab-bab awal memancing kita memercayainya sebelum titik butanya perlahan terbongkar.",
+          "notes": "'Unravel' secara kiasan berarti perlahan terbuka atau runtuh."
+        },
+        {
+          "role": "A",
+          "native": "Did you find the abrupt shift to epistolary fragments in part three earned, or slightly gimmicky?",
+          "romaji": "",
+          "translation_id": "Menurutmu peralihan mendadak ke fragmen surat-menyurat di bagian ketiga terasa pantas secara naratif, atau agak dibuat-buat?",
+          "notes": "'Earned' dalam kritik seni berarti perubahan teknik yang didukung oleh bangunan cerita sebelumnya."
+        },
+        {
+          "role": "B",
+          "native": "At first I winced, yet by the final letter it crystallized how differently his sister remembered the same decade.",
+          "romaji": "",
+          "translation_id": "Awalnya aku sempat mengernyit, namun pada surat terakhir teknik itu memperjelas betapa berbedanya ingatan adiknya tentang dekade yang sama.",
+          "notes": "'Crystallize' berarti membuat gagasan atau makna menjadi jernih dan tajam."
+        },
+        {
+          "role": "A",
+          "native": "True, it turns a private confession into a contested archive rather than a tidy monologue.",
+          "romaji": "",
+          "translation_id": "Benar, teknik itu mengubah pengakuan pribadi menjadi arsip yang diperdebatkan alih-alih monolog yang rapi.",
+          "notes": "'Contested archive' menunjukkan ingatan yang saling bertabrakan kebenarannya."
+        },
+        {
+          "role": "B",
+          "native": "Rarely does a contemporary novel trust its reader to sit with that much ambiguity at the close.",
+          "romaji": "",
+          "translation_id": "Jarang ada novel kontemporer yang memercayai pembacanya untuk berdiam dalam ambiguitas sebesar itu di akhir cerita.",
+          "notes": "Inversi 'Rarely does...' memberi nuansa elegan khas ulasan sastra."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-C2-4",
+      "level": "C2",
+      "title": "Menanggapi Pertanyaan Tajam Investor Saat Q&A",
+      "situation": "Seorang pendiri perusahaan rintisan menjawab pertanyaan kritis investor mengenai efisiensi biaya akuisisi.",
+      "register": "polite",
+      "roles": {
+        "A": "Investor",
+        "B": "Pendiri Perusahaan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Your top-line growth is undeniably brisk, yet critics might argue you are essentially subsidizing customer acquisition with cheap capital.",
+          "romaji": "",
+          "translation_id": "Pertumbuhan pendapatan kotor Anda memang pesat, namun pengkritik bisa berargumen bahwa Anda pada dasarnya menyubsidi akuisisi pelanggan dengan modal murah.",
+          "notes": "'Top-line growth' merujuk pada pertumbuhan pendapatan sebelum dikurangi biaya."
+        },
+        {
+          "role": "B",
+          "native": "That skepticism is warranted for the sector broadly, though our payback period tells a rather different story.",
+          "romaji": "",
+          "translation_id": "Keraguan itu wajar untuk sektor ini secara umum, meski periode balik modal kami menunjukkan cerita yang cukup berbeda.",
+          "notes": "'Warranted' berarti beralasan atau dapat dipahami dasarnya."
+        },
+        {
+          "role": "A",
+          "native": "Walk me through the underlying cohorts. Does net dollar retention still hold once promotional discounts expire?",
+          "romaji": "",
+          "translation_id": "Jelaskan kepada saya data kohort di baliknya. Apakah retensi nilai dolar bersih tetap bertahan setelah diskon promosi berakhir?",
+          "notes": "'Walk me through...' meminta penjelasan runtut langkah demi langkah."
+        },
+        {
+          "role": "B",
+          "native": "It actually expands to one hundred eighteen percent at month twelve, largely because teams add seats organically once workflows embed.",
+          "romaji": "",
+          "translation_id": "Angkanya justru naik menjadi seratus delapan belas persen pada bulan kedua belas, terutama karena tim menambah lisensi secara organik begitu alur kerja tertanam.",
+          "notes": "'Embed' menggambarkan produk yang sudah menjadi bagian tak terpisahkan dari rutinitas kerja."
+        },
+        {
+          "role": "A",
+          "native": "Encouraging, provided that expansion holds up if enterprise IT budgets tighten over the coming year.",
+          "romaji": "",
+          "translation_id": "Cukup menjanjikan, asalkan ekspansi itu bertahan jika anggaran TI korporasi mengetat sepanjang tahun mendatang.",
+          "notes": "'Hold up' berarti tetap kuat atau bertahan di bawah tekanan."
+        },
+        {
+          "role": "B",
+          "native": "Fair test. That is why we have shifted toward multi-year consolidation pitches that retire two legacy tools for the price of one.",
+          "romaji": "",
+          "translation_id": "Ujian yang adil. Itulah sebabnya kami bergeser ke penawaran konsolidasi multitahun yang menggantikan dua perangkat lama dengan harga satu.",
+          "notes": "'Retire legacy tools' berarti menghentikan penggunaan perangkat lunak lama."
+        }
+      ]
+    },
+    {
+      "id": "rp-en-C2-5",
+      "level": "C2",
+      "title": "Arsitektur Kota dan Ruang Publik",
+      "situation": "Dua sahabat berbincang sambil berjalan di taman kota mengenai desain ruang publik yang ramah warga.",
+      "register": "casual",
+      "roles": {
+        "A": "Sahabat A",
+        "B": "Sahabat B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Notice how this plaza feels genuinely alive simply because people can sit wherever they please without buying a coffee first.",
+          "romaji": "",
+          "translation_id": "Perhatikan bagaimana alun-alun ini terasa benar-benar hidup hanya karena orang bisa duduk di mana saja mereka mau tanpa harus membeli kopi dulu.",
+          "notes": "'Wherever they please' adalah ungkapan halus untuk 'di mana saja sesuka hati'."
+        },
+        {
+          "role": "B",
+          "native": "Contrast that with downtown, where defensive benches and sterile glass lobbies subtly signal who is meant to linger and who is meant to move along.",
+          "romaji": "",
+          "translation_id": "Bandingkan dengan pusat kota, tempat bangku anti-tunawisma dan lobi kaca yang dingin diam-diam memberi isyarat siapa yang boleh berlama-lama dan siapa yang harus terus berjalan.",
+          "notes": "'Defensive benches' merujuk pada desain bangku kota yang sengaja dibuat tidak nyaman untuk berbaring."
+        },
+        {
+          "role": "A",
+          "native": "Exactly. When cities optimize exclusively for throughput and commerce, they strip away the unscripted encounters that make neighborhoods cohesive.",
+          "romaji": "",
+          "translation_id": "Tepat. Ketika kota hanya mengoptimalkan kelancaran lalu lintas dan perdagangan, mereka melucuti perjumpaan tak terencana yang merekatkan warga.",
+          "notes": "'Strip away' berarti menghilangkan unsur penting secara bertahap."
+        },
+        {
+          "role": "B",
+          "native": "Though good intentions can backfire too, like manicured parks so over-programmed with rules that nobody dares step on the grass.",
+          "romaji": "",
+          "translation_id": "Meski niat baik juga bisa berbalik arah, seperti taman tertata rapi yang terlalu penuh aturan hingga tak ada yang berani menginjak rumputnya.",
+          "notes": "'Backfire' artinya rencana yang justru menghasilkan akibat sebaliknya."
+        },
+        {
+          "role": "A",
+          "native": "Which proves the hardest part of urban design is knowing what to leave unprescribed.",
+          "romaji": "",
+          "translation_id": "Yang membuktikan bagian tersulit dari desain perkotaan adalah tahu mana yang perlu dibiarkan tanpa aturan kaku.",
+          "notes": "'Leave unprescribed' berarti membiarkan ruang terbuka untuk kreativitas pengguna."
+        },
+        {
+          "role": "B",
+          "native": "Well put. Shade, a few movable chairs, and room for everyday serendipity usually beat a grand master plan.",
+          "romaji": "",
+          "translation_id": "Kalimat yang tepat. Keteduhan, beberapa kursi yang bisa digeser, dan ruang bagi kebetulan sehari-hari biasanya mengalahkan rencana induk yang megah.",
+          "notes": "'Serendipity' adalah kebetulan menyenangkan yang terjadi tanpa direncanakan."
+        }
+      ]
+    }
+  ]
+}

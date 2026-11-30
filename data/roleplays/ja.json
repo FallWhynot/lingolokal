@@ -1,0 +1,1664 @@
+{
+  "A0": [
+    {
+      "id": "rp-ja-A0-1",
+      "level": "A0",
+      "title": "Perkenalan Pertama di Kelas Bahasa",
+      "situation": "Dua peserta kursus baru saling berkenalan sebelum pelajaran dimulai.",
+      "register": "polite",
+      "roles": {
+        "A": "Siswa Baru A",
+        "B": "Siswa Baru B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "はじめまして。わたしはアリです。",
+          "romaji": "Hajimemashite. Watashi wa Ari desu.",
+          "translation_id": "Salam kenal. Saya Ari.",
+          "notes": "'Hajimemashite' khusus diucapkan pada pertemuan pertama."
+        },
+        {
+          "role": "B",
+          "native": "はじめまして、アリさん。ユキです。",
+          "romaji": "Hajimemashite, Ari-san. Yuki desu.",
+          "translation_id": "Salam kenal, Ari. Saya Yuki.",
+          "notes": "Tambahkan '-san' di belakang nama orang lain sebagai tanda hormat."
+        },
+        {
+          "role": "A",
+          "native": "ユキさん、よろしくお願いします。",
+          "romaji": "Yuki-san, yoroshiku onegaishimasu.",
+          "translation_id": "Yuki, mohon kerja samanya ya.",
+          "notes": "'Yoroshiku onegaishimasu' adalah penutup wajib perkenalan di Jepang."
+        },
+        {
+          "role": "B",
+          "native": "こちらこそ。アリさんはインドネシアからですか。",
+          "romaji": "Kochira koso. Ari-san wa Indoneshia kara desu ka.",
+          "translation_id": "Sama-sama. Apakah Ari berasal dari Indonesia?",
+          "notes": "'Kochira koso' berarti 'saya juga / sebaliknya' saat membalas salam."
+        },
+        {
+          "role": "A",
+          "native": "はい、ジャカルタからきました。",
+          "romaji": "Hai, Jakaruta kara kimashita.",
+          "translation_id": "Ya, saya datang dari Jakarta.",
+          "notes": "'...kara kimashita' artinya 'datang/berasal dari...'."
+        },
+        {
+          "role": "B",
+          "native": "そうですか。いっしょにがんばりましょう。",
+          "romaji": "Sou desu ka. Issho ni ganbarimashou.",
+          "translation_id": "Begitu ya. Ayo semangat belajar bersama!",
+          "notes": "'Issho ni ganbarimashou' adalah kalimat penyemangat yang akrab."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-A0-2",
+      "level": "A0",
+      "title": "Membeli Teh Hijau di Konbini",
+      "situation": "Pembeli mengambil sebotol teh hijau dan membayarnya di kasir minimarket.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Kasir Konbini"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "すみません、このおちゃをください。",
+          "romaji": "Sumimasen, kono ocha o kudasai.",
+          "translation_id": "Permisi, saya beli teh hijau ini.",
+          "notes": "Pola '...o kudasai' sangat praktis untuk memesan atau membeli barang."
+        },
+        {
+          "role": "B",
+          "native": "はい、おちゃがひとつですね。ふくろはいりますか。",
+          "romaji": "Hai, ocha ga hitotsu desu ne. Fukuro wa irimasu ka.",
+          "translation_id": "Baik, satu teh hijau ya. Apakah perlu kantong plastik?",
+          "notes": "Kasir konbini hampir selalu menanyakan 'fukuro wa irimasu ka'."
+        },
+        {
+          "role": "A",
+          "native": "いいえ、だいじょうぶです。いくらですか。",
+          "romaji": "Iie, daijoubu desu. Ikura desu ka.",
+          "translation_id": "Tidak, tidak usah. Berapa harganya?",
+          "notes": "'Iie, daijoubu desu' cara sopan menolak kantong atau tambahan."
+        },
+        {
+          "role": "B",
+          "native": "ひゃくごじゅうえんです。",
+          "romaji": "Hyaku gojuu en desu.",
+          "translation_id": "Seratus lima puluh yen.",
+          "notes": "Satuan mata uang Jepang adalah 'en' (yen)."
+        },
+        {
+          "role": "A",
+          "native": "はい、おねがいします。ありがとうございます。",
+          "romaji": "Hai, onegaishimasu. Arigatou gozaimasu.",
+          "translation_id": "Ini uangnya, ya. Terima kasih.",
+          "notes": "'Onegaishimasu' diucapkan sambil menyerahkan uang atau kartu."
+        },
+        {
+          "role": "B",
+          "native": "ありがとうございました。またどうぞ。",
+          "romaji": "Arigatou gozaimashita. Mata douzo.",
+          "translation_id": "Terima kasih banyak. Silakan datang lagi.",
+          "notes": "Kasir memakai bentuk lampau 'arigatou gozaimashita' setelah transaksi selesai."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-A0-3",
+      "level": "A0",
+      "title": "Menanyakan Arah Toilet di Stasiun",
+      "situation": "Pengunjung bertanya kepada petugas stasiun mengenai letak toilet.",
+      "register": "polite",
+      "roles": {
+        "A": "Penumpang",
+        "B": "Petugas Stasiun"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "すみません。トイレはどこですか。",
+          "romaji": "Sumimasen. Toire wa doko desu ka.",
+          "translation_id": "Permisi. Toilet ada di mana ya?",
+          "notes": "'...wa doko desu ka' adalah pola dasar menanyakan lokasi."
+        },
+        {
+          "role": "B",
+          "native": "トイレですね。あそこです。みぎのほうです。",
+          "romaji": "Toire desu ne. Asoko desu. Migi no hou desu.",
+          "translation_id": "Toilet ya. Di sebelah sana. Ke arah kanan.",
+          "notes": "'Asoko' dipakai untuk menunjuk tempat yang agak jauh dari keduanya."
+        },
+        {
+          "role": "A",
+          "native": "みぎですね。ちかいですか。",
+          "romaji": "Migi desu ne. Chikai desu ka.",
+          "translation_id": "Ke kanan ya. Apakah dekat?",
+          "notes": "'Chikai' artinya dekat; lawannya adalah 'tooi' (jauh)."
+        },
+        {
+          "role": "B",
+          "native": "はい、すぐそこです。みずのみばのとなりです。",
+          "romaji": "Hai, sugu soko desu. Mizunomiba no tonari desu.",
+          "translation_id": "Ya, tepat di sana. Di sebelah tempat air minum.",
+          "notes": "'No tonari' berarti tepat di sebelah."
+        },
+        {
+          "role": "A",
+          "native": "わかりました。ありがとうございます。",
+          "romaji": "Wakarimashita. Arigatou gozaimasu.",
+          "translation_id": "Saya mengerti. Terima kasih banyak.",
+          "notes": "Gunakan 'wakarimashita' untuk menyatakan sudah paham."
+        },
+        {
+          "role": "B",
+          "native": "いいえ、どういたしまして。",
+          "romaji": "Iie, douitashimashite.",
+          "translation_id": "Sama-sama.",
+          "notes": "Balasan sopan standar untuk ucapan terima kasih."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-A0-4",
+      "level": "A0",
+      "title": "Menyapa Teman di Pagi Hari",
+      "situation": "Dua teman sekelas berpapasan di gerbang sekolah pada pagi hari.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "おはよう、ケンジ！",
+          "romaji": "Ohayou, Kenji!",
+          "translation_id": "Selamat pagi, Kenji!",
+          "notes": "Ke teman akrab cukup 'ohayou' tanpa 'gozaimasu'."
+        },
+        {
+          "role": "B",
+          "native": "あ、おはよう！きょうはいい天気だね。",
+          "romaji": "A, ohayou! Kyou wa ii tenki da ne.",
+          "translation_id": "Eh, pagi! Hari ini cuacanya bagus ya.",
+          "notes": "Partikel 'da ne' di akhir kalimat memberi kesan santai dan akrab."
+        },
+        {
+          "role": "A",
+          "native": "うん、さむくないね。げんき？",
+          "romaji": "Un, samukunai ne. Genki?",
+          "translation_id": "Iya, tidak dingin ya. Apa kabar?",
+          "notes": "'Un' adalah bentuk santai dari 'hai' (ya)."
+        },
+        {
+          "role": "B",
+          "native": "うん、げんきだよ。でも、ちょっとねむい。",
+          "romaji": "Un, genki da yo. Demo, chotto nemui.",
+          "translation_id": "Iya, baik kok. Tapi agak ngantuk.",
+          "notes": "'Chotto' membuat pernyataan seperti 'ngantuk' terdengar ringan."
+        },
+        {
+          "role": "A",
+          "native": "わたしも！コーヒーをのもうか。",
+          "romaji": "Watashi mo! Koohii o nomou ka.",
+          "translation_id": "Aku juga! Mau minum kopi?",
+          "notes": "'...mo' artinya 'juga'."
+        },
+        {
+          "role": "B",
+          "native": "いいね！あとでいこう。",
+          "romaji": "Ii ne! Ato de ikou.",
+          "translation_id": "Ide bagus! Nanti kita pergi ya.",
+          "notes": "'Ii ne!' dipakai untuk merespons ajakan teman dengan antusias."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-A0-5",
+      "level": "A0",
+      "title": "Menunjuk Menu Foto di Kedai",
+      "situation": "Pelanggan menunjuk gambar makanan di papan menu kedai karena belum bisa membaca semua nama hidangan.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Pelayan Kedai"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "すみません。これはなんですか。",
+          "romaji": "Sumimasen. Kore wa nan desu ka.",
+          "translation_id": "Permisi. Ini apa ya?",
+          "notes": "'Kore wa nan desu ka' kalimat penyelamat saat menunjuk foto menu."
+        },
+        {
+          "role": "B",
+          "native": "それはカレーライスです。おいしいですよ。",
+          "romaji": "Sore wa kareeraisu desu. Oishii desu yo.",
+          "translation_id": "Itu nasi kari. Enak lho.",
+          "notes": "Pelayan menjawab dengan 'sore' (itu, dekat dengan penanya)."
+        },
+        {
+          "role": "A",
+          "native": "からいですか。",
+          "romaji": "Karai desu ka.",
+          "translation_id": "Apakah pedas?",
+          "notes": "'Karai' berarti pedas; 'amai' berarti manis."
+        },
+        {
+          "role": "B",
+          "native": "いいえ、あまりからくないです。",
+          "romaji": "Iie, amari karakunai desu.",
+          "translation_id": "Tidak, tidak terlalu pedas.",
+          "notes": "'Amari + bentuk negatif' artinya 'tidak terlalu...'."
+        },
+        {
+          "role": "A",
+          "native": "じゃあ、これをひとつおねがいします。",
+          "romaji": "Jaa, kore o hitotsu onegaishimasu.",
+          "translation_id": "Kalau begitu, saya pesan ini satu.",
+          "notes": "'Hitotsu' adalah kata bilangan umum untuk memesan satu porsi."
+        },
+        {
+          "role": "B",
+          "native": "かしこまりました。しょうしょうおまちください。",
+          "romaji": "Kashikomarimashita. Shoushou omachi kudasai.",
+          "translation_id": "Baik, pesanan diterima. Mohon tunggu sebentar.",
+          "notes": "'Kashikomarimashita' adalah bentuk sangat sopan dari 'baik, dimengerti' milik staf."
+        }
+      ]
+    }
+  ],
+  "N5": [
+    {
+      "id": "rp-ja-N5-1",
+      "level": "N5",
+      "title": "Memesan Ramen dan Air di Restoran",
+      "situation": "Pelanggan duduk di kedai ramen dan memesan semangkuk ramen beserta segelas air.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Pelayan Restoran"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "すみません、注文をお願いします。",
+          "romaji": "Sumimasen, chuumon o onegaishimasu.",
+          "translation_id": "Permisi, saya mau pesan.",
+          "notes": "'Chuumon' berarti pesanan; 'chuumon o onegaishimasu' untuk memanggil pelayan."
+        },
+        {
+          "role": "B",
+          "native": "はい、何にしますか。",
+          "romaji": "Hai, nani ni shimasu ka.",
+          "translation_id": "Ya, mau pesan apa?",
+          "notes": "'...ni shimasu' dipakai untuk memilih menu atau keputusan."
+        },
+        {
+          "role": "A",
+          "native": "しょうゆラーメンをひとつと、お水をください。",
+          "romaji": "Shouyu raamen o hitotsu to, omizu o kudasai.",
+          "translation_id": "Tolong satu ramen shoyu dan air putih.",
+          "notes": "Partikel 'to' menghubungkan dua kata benda yang dipesan bersamaan."
+        },
+        {
+          "role": "B",
+          "native": "しょうゆラーメンですね。めんのかたさはどうしますか。",
+          "romaji": "Shouyu raamen desu ne. Men no katasa wa dou shimasu ka.",
+          "translation_id": "Ramen shoyu ya. Tingkat kekenyalan minya mau bagaimana?",
+          "notes": "Kedai ramen sering menanyakan 'men no katasa' (kekerasan mi)."
+        },
+        {
+          "role": "A",
+          "native": "ふつうでお願いします。あと、たまごはありますか。",
+          "romaji": "Futsuu de onegaishimasu. Ato, tamago wa arimasu ka.",
+          "translation_id": "Biasa saja. Lalu, apakah ada telur rebus?",
+          "notes": "'Futsuu' artinya standar/normal."
+        },
+        {
+          "role": "B",
+          "native": "はい、ありますよ。では、たまごもつけますね。",
+          "romaji": "Hai, arimasu yo. Dewa, tamago mo tsukemasu ne.",
+          "translation_id": "Ya, ada. Kalau begitu saya tambahkan telur juga ya.",
+          "notes": "Kata kerja 'tsukemasu' di restoran berarti menambahkan pelengkap/topping."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N5-2",
+      "level": "N5",
+      "title": "Bertanya Jadwal Kereta ke Shinjuku",
+      "situation": "Penumpang menanyakan jam keberangkatan dan jalur peron kereta tujuan Shinjuku.",
+      "register": "polite",
+      "roles": {
+        "A": "Penumpang",
+        "B": "Petugas Peron"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "すみません、この電車は新宿へ行きますか。",
+          "romaji": "Sumimasen, kono densha wa Shinjuku e ikimasu ka.",
+          "translation_id": "Permisi, apakah kereta ini pergi ke Shinjuku?",
+          "notes": "Partikel arah 'へ' dibaca 'e'."
+        },
+        {
+          "role": "B",
+          "native": "いいえ、これは行きません。つぎの電車ですよ。",
+          "romaji": "Iie, kore wa ikimasen. Tsugi no densha desu yo.",
+          "translation_id": "Bukan, kereta ini tidak ke sana. Kereta berikutnya ya.",
+          "notes": "'Tsugi no...' artinya yang berikutnya."
+        },
+        {
+          "role": "A",
+          "native": "つぎの電車は何時ですか。",
+          "romaji": "Tsugi no densha wa nanji desu ka.",
+          "translation_id": "Kereta berikutnya jam berapa?",
+          "notes": "'Nanji' artinya jam berapa."
+        },
+        {
+          "role": "B",
+          "native": "十時十五分です。あと五分ですね。",
+          "romaji": "Juuji juugofun desu. Ato gofun desu ne.",
+          "translation_id": "Jam sepuluh lima belas menit. Lima menit lagi ya.",
+          "notes": "'Ato + durasi' berarti 'tinggal ... lagi'."
+        },
+        {
+          "role": "A",
+          "native": "何番線ですか。ここですか。",
+          "romaji": "Nanbansen desu ka. Koko desu ka.",
+          "translation_id": "Jalur peron nomor berapa? Apakah di sini?",
+          "notes": "'...bansen' adalah satuan nomor peron kereta di Jepang."
+        },
+        {
+          "role": "B",
+          "native": "はい、三番線ですから、このままここで待ってください。",
+          "romaji": "Hai, sanbansen desu kara, kono mama koko de matte kudasai.",
+          "translation_id": "Ya, karena di jalur tiga, silakan tetap tunggu di sini saja.",
+          "notes": "'...te kudasai' adalah bentuk perintah sopan 'silakan...'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N5-3",
+      "level": "N5",
+      "title": "Mengajak Teman ke Kafe Akhir Pekan",
+      "situation": "Dua teman mengobrol tentang rencana pergi ke kafe baru pada hari Minggu.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ミカ、今週の日曜日はひま？",
+          "romaji": "Mika, konshuu no nichiyoubi wa hima?",
+          "translation_id": "Mika, hari Minggu minggu ini luang?",
+          "notes": "'Hima' artinya waktu senggang."
+        },
+        {
+          "role": "B",
+          "native": "うん、午後はひまだよ。どうして？",
+          "romaji": "Un, gogo wa hima da yo. Doushite?",
+          "translation_id": "Iya, siangnya luang kok. Kenapa?",
+          "notes": "'Doushite?' bentuk santai menanyakan 'kenapa?'."
+        },
+        {
+          "role": "A",
+          "native": "駅の前に新しいカフェができたよ。いっしょに行かない？",
+          "romaji": "Eki no mae ni atarashii kafe ga dekita yo. Issho ni ikanai?",
+          "translation_id": "Di depan stasiun ada kafe baru buka lho. Mau pergi bareng?",
+          "notes": "Bentuk negatif tanya '...nai?' dalam kasual dipakai untuk mengajak."
+        },
+        {
+          "role": "B",
+          "native": "いいね！そのカフェはケーキもある？",
+          "romaji": "Ii ne! Sono kafe wa keeki mo aru?",
+          "translation_id": "Boleh banget! Di kafe itu ada kuenya juga?",
+          "notes": "Partikel 'mo' menggantikan 'ga' untuk menyatakan 'juga ada'."
+        },
+        {
+          "role": "A",
+          "native": "うん、チーズケーキがおいしいらしいよ。一時ごろはどう？",
+          "romaji": "Un, chiizukeeki ga oishii rashii yo. Ichiji goro wa dou?",
+          "translation_id": "Katanya cheesecake-nya enak lho. Sekitar jam satu gimana?",
+          "notes": "'...goro' artinya sekitar (untuk waktu jam)."
+        },
+        {
+          "role": "B",
+          "native": "さんせい！じゃあ、日曜日の午後一時に駅で会おう。",
+          "romaji": "Sansei! Jaa, nichiyoubi no gogo ichiji ni eki de aou.",
+          "translation_id": "Setuju! Kalau begitu kita ketemu di stasiun hari Minggu jam satu siang.",
+          "notes": "'Aou' adalah bentuk ajakan kasual dari 'au' (bertemu)."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N5-4",
+      "level": "N5",
+      "title": "Belanja Payung saat Mulai Hujan",
+      "situation": "Pembeli masuk ke toko serba ada untuk membeli payung karena di luar mulai turun hujan.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Penjaga Toko"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "すみません、雨がふってきましたね。かさはどこにありますか。",
+          "romaji": "Sumimasen, ame ga futte kimashita ne. Kasa wa doko ni arimasu ka.",
+          "translation_id": "Permisi, hujan mulai turun ya. Payung ada di mana?",
+          "notes": "'...te kimashita' menunjukkan perubahan yang baru mulai terjadi."
+        },
+        {
+          "role": "B",
+          "native": "入り口のすぐ右にありますよ。大きいのがいいですか。",
+          "romaji": "Iriguchi no sugu migi ni arimasu yo. Ookii no ga ii desu ka.",
+          "translation_id": "Ada tepat di sebelah kanan pintu masuk. Apakah mau yang besar?",
+          "notes": "'No' di sini menggantikan kata benda 'kasa' agar tidak diulang."
+        },
+        {
+          "role": "A",
+          "native": "いいえ、小さくてかるいかさがほしいです。",
+          "romaji": "Iie, chiisakute karui kasa ga hoshii desu.",
+          "translation_id": "Tidak, saya ingin payung yang kecil dan ringan.",
+          "notes": "Menghubungkan dua kata sifat-i: ubah '-i' pertama menjadi '-kute'."
+        },
+        {
+          "role": "B",
+          "native": "では、この黒いかさはどうですか。かばんに入りますよ。",
+          "romaji": "Dewa, kono kuroi kasa wa dou desu ka. Kaban ni hairimasu yo.",
+          "translation_id": "Kalau begitu bagaimana dengan payung hitam ini? Muat masuk tas lho.",
+          "notes": "'...wa dou desu ka' dipakai untuk menawarkan pilihan."
+        },
+        {
+          "role": "A",
+          "native": "とてもべんりですね。これにします。カードは使えますか。",
+          "romaji": "Totemo benri desu ne. Kore ni shimasu. Kaado wa tsukaemasu ka.",
+          "translation_id": "Sangat praktis ya. Saya ambil yang ini. Apakah bisa pakai kartu?",
+          "notes": "'Tsukaemasu ka' berarti 'apakah bisa digunakan?'."
+        },
+        {
+          "role": "B",
+          "native": "はい、クレジットカードも使えます。こちらへどうぞ。",
+          "romaji": "Hai, kurejitto kaado mo tsukaemasu. Kochira e douzo.",
+          "translation_id": "Ya, kartu kredit juga bisa dipakai. Silakan ke sebelah sini.",
+          "notes": "'Kochira e douzo' adalah ungkapan sopan mengarahkan tamu."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N5-5",
+      "level": "N5",
+      "title": "Menanyakan Tempat Asal dan Hobi",
+      "situation": "Dua mahasiswa saling mengobrol saat jam istirahat untuk lebih saling mengenal.",
+      "register": "polite",
+      "roles": {
+        "A": "Mahasiswa A",
+        "B": "Mahasiswa B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "田中さんは東京の出身ですか。",
+          "romaji": "Tanaka-san wa Toukyou no shusshin desu ka.",
+          "translation_id": "Tanaka berasal dari Tokyo?",
+          "notes": "'Shusshin' artinya daerah asal."
+        },
+        {
+          "role": "B",
+          "native": "いいえ、大阪です。先月東京に来ました。",
+          "romaji": "Iie, Oosaka desu. Sengetsu Toukyou ni kimashita.",
+          "translation_id": "Bukan, dari Osaka. Bulan lalu baru datang ke Tokyo.",
+          "notes": "'Sengetsu' artinya bulan lalu; 'kongetsu' bulan ini."
+        },
+        {
+          "role": "A",
+          "native": "そうですか。東京の生活はどうですか。",
+          "romaji": "Sou desu ka. Toukyou no seikatsu wa dou desu ka.",
+          "translation_id": "Begitu ya. Bagaimana kehidupan di Tokyo?",
+          "notes": "'Seikatsu' berarti kehidupan sehari-hari."
+        },
+        {
+          "role": "B",
+          "native": "人がおおいですが、とても楽しいです。わたしのしゅみは写真ですよ。",
+          "romaji": "Hito ga ooi desu ga, totemo tanoshii desu. Watashi no shumi wa shashin desu yo.",
+          "translation_id": "Orangnya banyak, tapi sangat menyenangkan. Hobi saya fotografi lho.",
+          "notes": "Partikel 'ga' di tengah kalimat berfungsi seperti 'tetapi'."
+        },
+        {
+          "role": "A",
+          "native": "いいですね！よく公園で写真をとりますか。",
+          "romaji": "Ii desu ne! Yoku kouen de shashin o torimasu ka.",
+          "translation_id": "Bagus ya! Apakah sering memotret di taman?",
+          "notes": "Partikel 'de' menandai tempat terjadinya aktivitas."
+        },
+        {
+          "role": "B",
+          "native": "はい、毎週土曜日に行きます。今度いっしょに行きませんか。",
+          "romaji": "Hai, maishuu doyoubi ni ikimasu. Kondo issho ni ikimasen ka.",
+          "translation_id": "Ya, setiap Sabtu saya pergi. Lain kali mau pergi bersama?",
+          "notes": "'...masen ka' adalah bentuk sopan untuk mengajak."
+        }
+      ]
+    }
+  ],
+  "N4": [
+    {
+      "id": "rp-ja-N4-1",
+      "level": "N4",
+      "title": "Meminta Izin Mengambil Foto di Museum",
+      "situation": "Pengunjung museum bertanya kepada petugas apakah boleh memotret area pameran.",
+      "register": "polite",
+      "roles": {
+        "A": "Pengunjung",
+        "B": "Petugas Museum"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "すみません、ここで写真を撮ってもいいですか。",
+          "romaji": "Sumimasen, koko de shashin o totte mo ii desu ka.",
+          "translation_id": "Permisi, apakah boleh mengambil foto di sini?",
+          "notes": "Pola '...te mo ii desu ka' digunakan untuk meminta izin."
+        },
+        {
+          "role": "B",
+          "native": "はい、大丈夫ですよ。でも、フラッシュは使わないでください。",
+          "romaji": "Hai, daijoubu desu yo. Demo, furasshu wa tsukawanaide kudasai.",
+          "translation_id": "Ya, tidak apa-apa. Tapi tolong jangan gunakan lampu kilat.",
+          "notes": "'...naide kudasai' adalah larangan sopan ('tolong jangan...')."
+        },
+        {
+          "role": "A",
+          "native": "わかりました。フラッシュをけしますね。三脚もだめですか。",
+          "romaji": "Wakarimashita. Furasshu o keshimasu ne. Sankyaku mo dame desu ka.",
+          "translation_id": "Mengerti. Lampu kilatnya saya matikan. Tripod juga tidak boleh?",
+          "notes": "'Dame desu ka' bertanya apakah sesuatu dilarang."
+        },
+        {
+          "role": "B",
+          "native": "すみませんが、他の人のじゃまになるので、三脚はお使いいただけません。",
+          "romaji": "Sumimasen ga, hoka no hito no jama ni naru node, sankyaku wa otsukai itadakemasen.",
+          "translation_id": "Maaf, karena akan mengganggu pengunjung lain, tripod tidak dapat digunakan.",
+          "notes": "Partikel 'node' menyampaikan alasan secara halus dan sopan."
+        },
+        {
+          "role": "A",
+          "native": "そうですか、気をつけます。ちなみに、二階の展示室も写真オッケーですか。",
+          "romaji": "Sou desu ka, ki o tsukemasu. Chinamini, nikai no tenjishitsu mo shashin okkee desu ka.",
+          "translation_id": "Begitu ya, saya akan berhati-hati. Ngomong-ngomong, ruang pamer lantai dua juga boleh foto?",
+          "notes": "'Chinamini' berguna untuk menyambung pertanyaan tambahan terkait topik."
+        },
+        {
+          "role": "B",
+          "native": "いいえ、二階は撮影禁止になっていますので、ご注意ください。",
+          "romaji": "Iie, nikai wa satsuei kinshi ni natte imasu node, gochuui kudasai.",
+          "translation_id": "Tidak, lantai dua ditetapkan sebagai area dilarang memotret, jadi mohon diperhatikan.",
+          "notes": "'...ni natte imasu' menjelaskan aturan atau ketetapan yang berlaku."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N4-2",
+      "level": "N4",
+      "title": "Menukar Ukuran Sepatu di Toko",
+      "situation": "Pembeli mencoba sepatu di toko lalu meminta ukuran yang lebih pas.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Pelayan Toko"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "すみません、このくつをはいてみてもいいですか。",
+          "romaji": "Sumimasen, kono kutsu o haite mite mo ii desu ka.",
+          "translation_id": "Permisi, bolehkah saya mencoba memakai sepatu ini?",
+          "notes": "'...te miru' berarti mencoba melakukan sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "もちろんです。サイズは二十五センチでよろしいですか。",
+          "romaji": "Mochiron desu. Saizu wa nijuugo senchi de yoroshii desu ka.",
+          "translation_id": "Tentu saja. Apakah ukuran dua puluh lima sentimeter cocok?",
+          "notes": "Di Jepang, ukuran sepatu menggunakan satuan sentimeter."
+        },
+        {
+          "role": "A",
+          "native": "はい、お願いします。あ、ちょっときついですね。もう一つ大きいサイズはありますか。",
+          "romaji": "Hai, onegaishimasu. A, chotto kitsui desu ne. Mou hitotsu ookii saizu wa arimasu ka.",
+          "translation_id": "Ya, tolong. Wah, agak sempit ya. Apakah ada satu ukuran lebih besar lagi?",
+          "notes": "'Kitsui' untuk pakaian atau sepatu berarti sempit/sesak."
+        },
+        {
+          "role": "B",
+          "native": "少々お待ちください。二十五・五センチを持ってきますね。",
+          "romaji": "Shoushou omachi kudasai. Nijuugo ten go senchi o motte kimasu ne.",
+          "translation_id": "Mohon tunggu sebentar. Saya ambilkan yang dua puluh lima koma lima sentimeter.",
+          "notes": "'Motte kimasu' artinya pergi mengambil lalu membawanya kembali."
+        },
+        {
+          "role": "A",
+          "native": "ありがとうございます。あ、これはちょうどいいです！すごく歩きやすいですね。",
+          "romaji": "Arigatou gozaimasu. A, kore wa choudo ii desu! Sugoku arukiyasui desu ne.",
+          "translation_id": "Terima kasih. Wah, yang ini pas sekali! Sangat nyaman dipakai berjalan ya.",
+          "notes": "Bentuk-masu + '-yasui' berarti 'mudah/nyaman untuk dilakukan'."
+        },
+        {
+          "role": "B",
+          "native": "よかったです。同じデザインで茶色もございますが、黒になさいますか。",
+          "romaji": "Yokatta desu. Onaji dezain de chairo mo gozaimasu ga, kuro ni nasaimasu ka.",
+          "translation_id": "Syukurlah. Dengan desain yang sama ada warna cokelat juga, atau Anda pilih yang hitam?",
+          "notes": "'...ni nasaimasu ka' bentuk sangat sopan dari '...ni shimasu ka'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N4-3",
+      "level": "N4",
+      "title": "Berdiskusi Rencana Liburan ke Kyoto",
+      "situation": "Dua teman merencanakan perjalanan akhir pekan panjang ke Kyoto untuk melihat daun musim gugur.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "来月の連休、京都に行こうと思っているんだけど、どう思う？",
+          "romaji": "Raigetsu no renkyuu, Kyouto ni ikou to omotte iru n da kedo, dou omou?",
+          "translation_id": "Libur panjang bulan depan, aku kepikiran mau ke Kyoto, menurutmu gimana?",
+          "notes": "'...ou to omotte iru' menyatakan rencana yang sedang dipertimbangkan."
+        },
+        {
+          "role": "B",
+          "native": "いいね！ちょうど紅葉がきれいな季節だから、私も行きたいと思ってた。",
+          "romaji": "Ii ne! Choudo kouyou ga kirei na kisetsu dakara, watashi mo ikitai to omotteta.",
+          "translation_id": "Bagus banget! Pas musim daun musim gugur lagi cantik, aku juga sempat kepikiran mau ke sana.",
+          "notes": "'Kouyou' artinya daun merah musim gugur di Jepang."
+        },
+        {
+          "role": "A",
+          "native": "ただ、ホテルは早めに予約したほうがいいかな。すごくこみそうだよね。",
+          "romaji": "Tada, hoteru wa hayame ni yoyaku shita hou ga ii ka na. Sugoku komisou da yo ne.",
+          "translation_id": "Cuma, sebaiknya hotel dipesan lebih awal nggak ya? Kelihatannya bakal penuh banget.",
+          "notes": "'...ta hou ga ii' memberi saran; '...sou da' berarti 'kelihatannya...'."
+        },
+        {
+          "role": "B",
+          "native": "そうだね。新幹線とホテルがセットのプランを調べてみようか。",
+          "romaji": "Sou da ne. Shinkansen to hoteru ga setto no puran o shirabete miyou ka.",
+          "translation_id": "Betul juga. Kita coba cari paket shinkansen plus hotel yuk?",
+          "notes": "'Shirabete miyou' artinya 'mari kita coba cari tahu'."
+        },
+        {
+          "role": "A",
+          "native": "うん、助かる！もし安いのが見つかったら、リンクを送ってくれる？",
+          "romaji": "Un, tasukaru! Moshi yasui no ga mitsukattara, rinku o okutte kureru?",
+          "translation_id": "Iya, sangat membantu! Kalau ketemu yang murah, bisa kirimkan tautannya?",
+          "notes": "'...te kureru?' cara akrab meminta bantuan teman."
+        },
+        {
+          "role": "B",
+          "native": "もちろん！今日の夜、家でゆっくり探して送るね。",
+          "romaji": "Mochiron! Kyou no yoru, ie de yukkuri sagashite okuru ne.",
+          "translation_id": "Tentu saja! Malam ini di rumah aku cari pelan-pelan lalu kukirim ya.",
+          "notes": "'Yukkuri' di sini berarti 'dengan tenang / tidak tergesa-gesa'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N4-4",
+      "level": "N4",
+      "title": "Meminta Izin Pulang Cepat karena Kurang Enak Badan",
+      "situation": "Karyawan meminta izin kepada atasannya untuk pulang lebih awal karena sakit perut.",
+      "register": "polite",
+      "roles": {
+        "A": "Karyawan",
+        "B": "Atasan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "課長、少しよろしいでしょうか。さっきからおなかが痛くなってしまって。",
+          "romaji": "Kachou, sukoshi yoroshii deshou ka. Sakki kara onaka ga itaku natte shimatte.",
+          "translation_id": "Pak Kepala Bagian, boleh minta waktunya sebentar? Sejak tadi perut saya jadi sakit.",
+          "notes": "'...te shimatte' menunjukkan kondisi tidak diinginkan yang telanjur terjadi."
+        },
+        {
+          "role": "B",
+          "native": "大丈夫ですか。顔色があまりよくないですよ。熱もありますか。",
+          "romaji": "Daijoubu desu ka. Kaoiro ga amari yokunai desu yo. Netsu mo arimasu ka.",
+          "translation_id": "Anda baik-baik saja? Wajah Anda terlihat agak pucat. Apakah demam juga?",
+          "notes": "'Kaoiro ga yokunai' secara harfiah 'warna wajah kurang baik' (pucat/lelah)."
+        },
+        {
+          "role": "A",
+          "native": "熱はないと思いますが、仕事に集中できそうにありません。早退してもいいでしょうか。",
+          "romaji": "Netsu wa nai to omoimasu ga, shigoto ni shuuchuu dekisou ni arimasen. Soutai shite mo ii deshou ka.",
+          "translation_id": "Sepertinya tidak demam, tapi sepertinya tidak bisa fokus bekerja. Bolehkah saya pulang lebih awal?",
+          "notes": "'Soutai suru' artinya pulang kerja/sekolah lebih cepat karena sakit atau urusan mendadak."
+        },
+        {
+          "role": "B",
+          "native": "ええ、無理しないで帰ってください。今日の午後の会議は私が引きつぎます。",
+          "romaji": "Ee, muri shinaide kaette kudasai. Kyou no gogo no kaigi wa watashi ga hikitsugimasu.",
+          "translation_id": "Iya, jangan dipaksakan dan pulanglah. Rapat siang ini akan saya ambil alih.",
+          "notes": "'Muri shinaide' berarti 'jangan memaksakan diri'."
+        },
+        {
+          "role": "A",
+          "native": "本当にすみません。資料はもうデスクの上に用意してあります。",
+          "romaji": "Hontou ni sumimasen. Shiryou wa mou desuku no ue ni youi shite arimasu.",
+          "translation_id": "Benar-benar mohon maaf. Dokumennya sudah saya siapkan di atas meja.",
+          "notes": "Kata kerja transitif + '...te arimasu' menyatakan hasil persiapan yang sudah beres."
+        },
+        {
+          "role": "B",
+          "native": "ありがとう、助かります。帰ったら病院に行って、ゆっくり休んでくださいね。",
+          "romaji": "Arigatou, tasukarimasu. Kaettara byouin ni itte, yukkuri yasunde kudasai ne.",
+          "translation_id": "Terima kasih, sangat membantu. Setelah pulang pergilah ke klinik dan istirahat yang cukup ya.",
+          "notes": "'...tara' menyatakan urutan 'setelah melakukan X, lakukan Y'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N4-5",
+      "level": "N4",
+      "title": "Bertanya Cara Memakai Mesin Tiket Stasiun",
+      "situation": "Wisatawan kesulitan membeli tiket kereta di mesin otomatis dan meminta bantuan staf.",
+      "register": "polite",
+      "roles": {
+        "A": "Wisatawan",
+        "B": "Petugas Stasiun"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "すみません、このきっぷ売り場の使い方がよくわからないんですが。",
+          "romaji": "Sumimasen, kono kippu uriba no tsukaikata ga yoku wakaranai n desu ga.",
+          "translation_id": "Permisi, saya kurang paham cara memakai mesin tiket ini.",
+          "notes": "Akhiran '...n desu ga' membuat permintaan bantuan terasa lembut."
+        },
+        {
+          "role": "B",
+          "native": "お手伝いしましょうか。どちらの駅まで行かれますか。",
+          "romaji": "Otetsudai shimashou ka. Dochira no eki made ikaremasu ka.",
+          "translation_id": "Boleh saya bantu? Anda mau pergi sampai stasiun mana?",
+          "notes": "'Dochira' lebih sopan daripada 'doko'."
+        },
+        {
+          "role": "A",
+          "native": "上野駅まで二人分買いたいです。英語のボタンはありますか。",
+          "romaji": "Ueno eki made futaribun kaitai desu. Eigo no botan wa arimasu ka.",
+          "translation_id": "Saya mau beli untuk dua orang sampai Stasiun Ueno. Apakah ada tombol bahasa Inggris?",
+          "notes": "'Futaribun' artinya porsi atau jumlah untuk dua orang."
+        },
+        {
+          "role": "B",
+          "native": "はい、右上のボタンを押すと英語になります。まず人数をえらんでください。",
+          "romaji": "Hai, migiue no botan o osu to eigo ni narimasu. Mazu ninzuu o erande kudasai.",
+          "translation_id": "Ya, kalau menekan tombol kanan atas tampilannya jadi bahasa Inggris. Pertama pilih jumlah orang dulu.",
+          "notes": "Pola 'kata kerja + to' menjelaskan hasil otomatis dari menekan tombol."
+        },
+        {
+          "role": "A",
+          "native": "あ、わかりました。それから金額を押せばいいんですね。",
+          "romaji": "A, wakarimashita. Sore kara kingaku o oseba ii n desu ne.",
+          "translation_id": "Oh, mengerti. Setelah itu tinggal menekan nominal harganya ya.",
+          "notes": "Pola '...ba ii' berarti 'cukup melakukan ini saja'."
+        },
+        {
+          "role": "B",
+          "native": "そのとおりです。おつりときっぷの取り忘れにお気をつけください。",
+          "romaji": "Sono toori desu. Otsuri to kippu no toriwasure ni oki o tsuke kudasai.",
+          "translation_id": "Betul sekali. Hati-hati jangan sampai lupa mengambil uang kembalian dan tiketnya.",
+          "notes": "'Sono toori desu' artinya 'tepat sekali seperti yang Anda katakan'."
+        }
+      ]
+    }
+  ],
+  "N3": [
+    {
+      "id": "rp-ja-N3-1",
+      "level": "N3",
+      "title": "Menggeser Jadwal Rapat dengan Rekan Kerja",
+      "situation": "Dua rekan kerja menyesuaikan jadwal rapat mingguan karena ada panggilan mendadak dari klien.",
+      "register": "polite",
+      "roles": {
+        "A": "Rekan A",
+        "B": "Rekan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "佐藤さん、明日の午前の打ち合わせなんですが、少し時間をずらしてもらうことはできますか。",
+          "romaji": "Satou-san, ashita no gozen no uchiawase nan desu ga, sukoshi jikan o zurashite morau koto wa dekimasu ka.",
+          "translation_id": "Sato, soal rapat besok pagi, bisakah kita menggeser waktunya sedikit?",
+          "notes": "'Jikan o zurasu' artinya menggeser jadwal jam ke waktu lain."
+        },
+        {
+          "role": "B",
+          "native": "ええ、かまいませんよ。何か急な予定でも入ったんですか。",
+          "romaji": "Ee, kamaimasen yo. Nanka kyuu na yotei demo haitta n desu ka.",
+          "translation_id": "Ya, tidak masalah. Apakah ada jadwal mendadak yang masuk?",
+          "notes": "'Kamaimasen' berarti 'tidak apa-apa / silakan'."
+        },
+        {
+          "role": "A",
+          "native": "そうなんです。クライアントから急ぎの連絡が来て、十時から対応しなければならなくなりました。",
+          "romaji": "Sou nan desu. Kuraianto kara isogi no renraku ga kite, juuji kara taiou shinakereba naranaku narimashita.",
+          "translation_id": "Benar. Ada kontak mendesak dari klien, jadi saya harus menanganinya mulai jam sepuluh.",
+          "notes": "'...nakereba naranaku narimashita' berarti 'jadi harus melakukan...'."
+        },
+        {
+          "role": "B",
+          "native": "なるほど、それは大変ですね。明日の午後三時ごろでしたら私のほうは空いていますが、いかがですか。",
+          "romaji": "Naruhodo, sore wa taihen desu ne. Ashita no gogo sanji goro deshitara watashi no hou wa aite imasu ga, ikaga desu ka.",
+          "translation_id": "Begitu ya, pasti repot sekali. Kalau besok sekitar jam tiga sore saya kosong, bagaimana?",
+          "notes": "'...deshitara' adalah bentuk pengandaian sopan ('kalau waktu itu...')."
+        },
+        {
+          "role": "A",
+          "native": "午後三時なら助かります！それまでに新しい資料もまとめておきますね。",
+          "romaji": "Gogo sanji nara tasukarimasu! Sore made ni atarashii shiryou mo matomete okimasu ne.",
+          "translation_id": "Jam tiga sore sangat membantu! Sebelum itu saya rapikan juga materi barunya.",
+          "notes": "'...te okimasu' menyatakan tindakan persiapan sebelum batas waktu."
+        },
+        {
+          "role": "B",
+          "native": "ありがとうございます。では、カレンダーの予定を更新しておきますので、よろしくお願いします。",
+          "romaji": "Arigatou gozaimasu. Dewa, karendaa no yotei o koushin shite okimasu node, yoroshiku onegaishimasu.",
+          "translation_id": "Terima kasih. Kalau begitu jadwal kalendernya saya perbarui dulu, mohon kerja samanya.",
+          "notes": "'Yotei o koushin suru' berarti memperbarui jadwal di kalender."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N3-2",
+      "level": "N3",
+      "title": "Mengeluhkan Paket Terlambat ke Layanan Pelanggan",
+      "situation": "Pelanggan menelepon perusahaan ekspedisi karena paket yang seharusnya tiba kemarin belum sampai.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Layanan Pelanggan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "お忙しいところすみません。昨日届くはずの荷物がまだ届いていないのですが、状況を確認していただけますか。",
+          "romaji": "Oisogashii tokoro sumimasen. Kinou todoku hazu no nimotsu ga mada todoite inai no desu ga, joukyou o kakunin shite itadakemasu ka.",
+          "translation_id": "Maaf mengganggu kesibukannya. Paket yang seharusnya tiba kemarin masih belum sampai, bisakah dicek statusnya?",
+          "notes": "'...hazu' menyatakan sesuatu yang seharusnya terjadi sesuai jadwal."
+        },
+        {
+          "role": "B",
+          "native": "ご不便をおかけして申し訳ございません。お調べいたしますので、伝票番号を教えていただけますか。",
+          "romaji": "Gofuben o okake shite moushiwake gozaimasen. Oshirabe itashimasu node, denpyou bangou o oshiete itadakemasu ka.",
+          "translation_id": "Mohon maaf atas ketidaknyamanannya. Akan kami periksa, bolehkah saya tahu nomor resinya?",
+          "notes": "'Denpyou bangou' adalah nomor resi pengiriman paket."
+        },
+        {
+          "role": "A",
+          "native": "はい、四八二九の一〇三七です。ずっと在宅していたのに、不在票も入っていなかったんです。",
+          "romaji": "Hai, yon hachi ni kyuu no ichi zero san nana desu. Zutto zaitaku shite ita noni, fuzaihyou mo haitte inakatta n desu.",
+          "translation_id": "Ya, 4829-1037. Padahal saya di rumah terus, tapi surat pemberitahuan tidak ada juga.",
+          "notes": "'Fuzaihyou' adalah kertas pemberitahuan saat kurir datang tetapi penerima tidak ada."
+        },
+        {
+          "role": "B",
+          "native": "確認いたしました。天候の影響で配送が遅れており、現在お近くの営業所に保管されているようです。",
+          "romaji": "Kakunin itashimashita. Tenkou no eikyou de haisou ga okurete ori, genzai ochikaku no eigyousho ni hokan sarete iru you desu.",
+          "translation_id": "Sudah saya periksa. Pengiriman terlambat karena pengaruh cuaca, dan saat ini tampaknya disimpan di kantor cabang terdekat.",
+          "notes": "'...you desu' menyampaikan dugaan berdasarkan data sistem."
+        },
+        {
+          "role": "A",
+          "native": "そうだったんですね。もし可能であれば、今日の夕方六時以降に届けてもらえますか。",
+          "romaji": "Sou datta n desu ne. Moshi kanou de areba, kyou no yuugata rokuji ikou ni todokete moraemasu ka.",
+          "translation_id": "Oh begitu ya. Jika memungkinkan, bisakah dikirim hari ini setelah jam enam sore?",
+          "notes": "'Moshi kanou de areba' frasa sopan untuk 'jika memungkinkan'."
+        },
+        {
+          "role": "B",
+          "native": "承知いたしました。本日の十八時から二十時の間でお届けできるよう手配いたします。",
+          "romaji": "Shouchi itashimashita. Honjitsu no juuhachiji kara nijuji no aida de otodoke dekiru you tehai itashimasu.",
+          "translation_id": "Baik, dimengerti. Akan saya atur agar dapat dikirimkan hari ini antara pukul 18.00 hingga 20.00.",
+          "notes": "'Tehai itashimasu' berarti segera mengatur proses atau pengiriman."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N3-3",
+      "level": "N3",
+      "title": "Curhat Soal Kebiasaan Tidur Larut",
+      "situation": "Dua teman mengobrol saat makan siang tentang susahnya berhenti menatap ponsel sebelum tidur.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "最近、ちゃんと寝ているはずなのに、朝起きるとすごく体がだるいんだよね。",
+          "romaji": "Saikin, chanto nete iru hazu nanoni, asa okiru to sugoku karada ga darui n da yo ne.",
+          "translation_id": "Belakangan ini padahal aku merasa sudah tidur cukup, tapi pas bangun pagi badan rasanya lesu banget.",
+          "notes": "'Darui' menggambarkan rasa lemas atau berat pada tubuh."
+        },
+        {
+          "role": "B",
+          "native": "もしかして、寝る直前までスマホを見ちゃってるんじゃない？",
+          "romaji": "Moshikashite, neru chokuzen made sumaho o michatteru n ja nai?",
+          "translation_id": "Jangan-jangan kamu lihat ponsel sampai tepat sebelum tidur ya?",
+          "notes": "'...chatteru' adalah bentuk lisan dari '...te shimatte iru'."
+        },
+        {
+          "role": "A",
+          "native": "うわ、ばれた。動画を一本だけ見るつもりが、気づいたら一時を過ぎてることばかりで。",
+          "romaji": "Uwa, bareta. Douga o ippon dake miru tsumori ga, kizuitara ichiji o sugiteru koto bakari de.",
+          "translation_id": "Waduh, ketahuan. Niatnya cuma nonton satu video, tapi tahu-tahu sering sudah lewat jam satu.",
+          "notes": "'...tsumori ga' menunjukkan niat awal yang melenceng."
+        },
+        {
+          "role": "B",
+          "native": "わかる、私もそうだったよ。思いきって充電器をリビングに置くようにしたら、すぐ改善した。",
+          "romaji": "Wakaru, watashi mo sou datta yo. Omoikitte juudenki o ribingu ni oku you ni shitara, sugu kaizen shita.",
+          "translation_id": "Paham banget, aku dulu juga gitu. Begitu nekat membiasakan taruh charger di ruang tamu, langsung membaik.",
+          "notes": "'...you ni suru' menyatakan usaha membiasakan diri melakukan sesuatu."
+        },
+        {
+          "role": "A",
+          "native": "それ、目覚まし時計はどうしてるの？スマホがないと起きられなくない？",
+          "romaji": "Sore, mezamashidokei wa dou shiteru no? Sumaho ga nai to okirarenakunai?",
+          "translation_id": "Terus jam alarmnya gimana? Kalau nggak ada ponsel bukannya susah bangun?",
+          "notes": "Pertanyaan kasual '...nai?' mengharapkan persetujuan atau penjelasan."
+        },
+        {
+          "role": "B",
+          "native": "千円くらいの安い目覚ましを買ったよ。意外とそれで十分だし、寝つきもずっとよくなった。",
+          "romaji": "Sen'en kurai no yasui mezamashi o katta yo. Igaito sore de juubun da shi, netsuki mo zutto yoku natta.",
+          "translation_id": "Aku beli jam weker murah sekitar seribu yen. Ternyata itu sudah cukup, dan aku jadi jauh lebih cepat terlelap.",
+          "notes": "'Netsuki ga yoku naru' artinya mudah tertidur nyenyak."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N3-4",
+      "level": "N3",
+      "title": "Memilih Kado Perpisahan untuk Rekan Kantor",
+      "situation": "Dua rekan tim berdiskusi memilih hadiah yang berkesan untuk kolega yang akan pindah kantor.",
+      "register": "polite",
+      "roles": {
+        "A": "Rekan A",
+        "B": "Rekan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "来週の高橋さんの送別会ですが、プレゼントは何にするか決まりましたか。",
+          "romaji": "Raishuu no Takahashi-san no soubetsukai desu ga, purezento wa nani ni suru ka kimarimashita ka.",
+          "translation_id": "Soal acara perpisahan Takahashi minggu depan, apakah sudah diputuskan hadiahnya apa?",
+          "notes": "'Soubetsukai' adalah pesta perpisahan di kantor atau sekolah."
+        },
+        {
+          "role": "B",
+          "native": "まだ迷っているんです。予算は五千円くらいなんですが、何かいいアイデアはありませんか。",
+          "romaji": "Mada mayotte iru n desu. Yosan wa gosen'en kurai nan desu ga, nanka ii aidea wa arimasen ka.",
+          "translation_id": "Masih bingung nih. Anggarannya sekitar lima ribu yen, ada ide bagus?",
+          "notes": "'Mayotte iru' artinya masih ragu menentukan pilihan."
+        },
+        {
+          "role": "A",
+          "native": "高橋さんはコーヒーが好きなので、ちょっと高級なタンブラーかドリップセットはどうでしょうか。",
+          "romaji": "Takahashi-san wa koohii ga suki na node, chotto koukyuu na tanburaa ka dorippu setto wa dou deshou ka.",
+          "translation_id": "Karena Takahashi suka kopi, bagaimana kalau tumbler atau set seduh kopi yang agak mewah?",
+          "notes": "Menyesuaikan kado dengan hobi penerima adalah etika yang baik."
+        },
+        {
+          "role": "B",
+          "native": "いいですね！タンブラーなら新しい職場でも毎日使ってもらえそうです。",
+          "romaji": "Ii desu ne! Tanburaa nara atarashii shokuba de mo mainichi tsukatte moraesou desu.",
+          "translation_id": "Bagus sekali! Kalau tumbler sepertinya bisa terus dipakai setiap hari di tempat kerja barunya.",
+          "notes": "'Tsukatte moraeru' mengungkapkan harapan hadiah tersebut bermanfaat baginya."
+        },
+        {
+          "role": "A",
+          "native": "じゃあ、シンプルなデザインを選んで、メッセージカードもいっしょにそえましょう。",
+          "romaji": "Jaa, shinpuru na dezain o erande, messeeji kaado mo issho ni soemashou.",
+          "translation_id": "Kalau begitu mari pilih desain yang simpel, lalu sertakan kartu ucapan juga bersama-sama.",
+          "notes": "'Soeru' berarti menyertakan pelengkap seperti kartu ucapan."
+        },
+        {
+          "role": "B",
+          "native": "賛成です。今日のうちにみんなからメッセージを集めておきますね。",
+          "romaji": "Sansei desu. Kyou no uchi ni minna kara messeeji o atsumete okimasu ne.",
+          "translation_id": "Setuju. Hari ini juga saya kumpulkan pesan-pesan dari semua anggota tim.",
+          "notes": "'Kyou no uchi ni' artinya sebelum hari ini berakhir."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N3-5",
+      "level": "N3",
+      "title": "Konsultasi Gejala Masuk Angin di Apotek",
+      "situation": "Pelanggan menjelaskan gejala batuk ringan dan meminta obat yang aman dikonsumsi saat bekerja.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Apoteker"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "すみません、昨日の夜からのどが痛くて、少しせきも出るんですが、おすすめの薬はありますか。",
+          "romaji": "Sumimasen, kinou no yoru kara nodo ga itakute, sukoshi seki mo deru n desu ga, osusume no kusuri wa arimasu ka.",
+          "translation_id": "Permisi, sejak tadi malam tenggorokan saya sakit dan agak batuk juga, apakah ada obat yang disarankan?",
+          "notes": "'Seki ga deru' adalah ungkapan alami untuk 'batuk'."
+        },
+        {
+          "role": "B",
+          "native": "熱やだるさはありますか。また、今ほかに飲んでいるお薬はございますか。",
+          "romaji": "Netsu ya darusa wa arimasu ka. Mata, ima hoka ni nonde iru okusuri wa gozaimasu ka.",
+          "translation_id": "Apakah ada demam atau badan lemas? Lalu apakah saat ini sedang minum obat lain?",
+          "notes": "Apoteker selalu menanyakan interaksi obat lain sebelum menyarankan obat."
+        },
+        {
+          "role": "A",
+          "native": "熱はありませんし、ほかの薬も飲んでいません。ただ、これから仕事なので、眠くならないものがいいです。",
+          "romaji": "Netsu wa arimasen shi, hoka no kusuri mo nonde imasen. Tada, kore kara shigoto na node, nemuku naranai mono ga ii desu.",
+          "translation_id": "Tidak demam, dan tidak sedang minum obat lain. Hanya saja sebentar lagi saya kerja, jadi ingin yang tidak bikin ngantuk.",
+          "notes": "'...shi, ...shi' menyambungkan dua alasan atau kondisi sejajar."
+        },
+        {
+          "role": "B",
+          "native": "それでしたら、眠くなる成分が入っていないこちらののど薬がよろしいかと思います。",
+          "romaji": "Sore deshitara, nemuku naru seibun ga haitte inai kochira no nodogusuri ga yoroshii ka to omoimasu.",
+          "translation_id": "Kalau begitu, saya rasa obat tenggorokan ini yang tidak mengandung bahan penyebab kantuk cocok untuk Anda.",
+          "notes": "'Seibun' berarti kandungan atau komposisi bahan."
+        },
+        {
+          "role": "A",
+          "native": "助かります。これは一日に何回飲めばいいですか。",
+          "romaji": "Tasukarimasu. Kore wa ichinichi ni nankai nomeba ii desu ka.",
+          "translation_id": "Sangat membantu. Obat ini diminum berapa kali sehari?",
+          "notes": "'Ichinichi ni nankai' menanyakan frekuensi pemakaian harian."
+        },
+        {
+          "role": "B",
+          "native": "一日三回、食後に二錠ずつお飲みください。お大事になさってください。",
+          "romaji": "Ichinichi sankai, shokugo ni nijou zutsu onomi kudasai. Odaiji ni nasatte kudasai.",
+          "translation_id": "Minum tiga kali sehari, masing-masing dua tablet setelah makan. Semoga lekas sembuh.",
+          "notes": "'Odaiji ni' adalah ucapan khas Jepang untuk mendoakan orang sakit agar cepat pulih."
+        }
+      ]
+    }
+  ],
+  "N2": [
+    {
+      "id": "rp-ja-N2-1",
+      "level": "N2",
+      "title": "Negosiasi Perubahan Spesifikasi dengan Klien",
+      "situation": "Manajer proyek menjelaskan dampak teknis kepada klien yang meminta fitur tambahan mendadak.",
+      "register": "polite",
+      "roles": {
+        "A": "Klien",
+        "B": "Manajer Proyek"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "来月の公開に向けて、新しく分析レポート機能も追加したいと考えているのですが、対応可能でしょうか。",
+          "romaji": "Raigetsu no koukai ni mukete, atarashiku bunseki repooto kinou mo tsuika shitai to kangaete iru no desu ga, taiou kanou deshou ka.",
+          "translation_id": "Menjelang peluncuran bulan depan, kami berpikir ingin menambahkan fitur laporan analitik baru, apakah memungkinkan?",
+          "notes": "'...ni mukete' berarti 'menuju/mempersiapkan suatu agenda'."
+        },
+        {
+          "role": "B",
+          "native": "ご要望の趣旨は理解いたしましたが、今から組み込むとなると品質検証の期間が圧迫されかねません。",
+          "romaji": "Goyoubou no shushi wa rikai itashimashita ga, ima kara kumikomu to naru to hinshitsu kenshou no kikan ga appaku sarekanemasen.",
+          "translation_id": "Maksud permintaan Anda kami pahami, namun jika dimasukkan mulai sekarang, periode uji kualitas berisiko terdesak.",
+          "notes": "Pola '...kanemasen' menyatakan kekhawatiran akan risiko negatif yang bisa terjadi."
+        },
+        {
+          "role": "A",
+          "native": "おっしゃる通りですが、経営陣としては公開初日から基本的な数値だけは把握したい意向なんです。",
+          "romaji": "Ossharu toori desu ga, keieijin to shite wa koukai shonichi kara kihonteki na suuchi dake wa haaku shitai ikou nan desu.",
+          "translation_id": "Benar seperti kata Anda, namun pihak manajemen berkeinginan agar minimal angka dasar sudah bisa dipantau sejak hari pertama rilis.",
+          "notes": "'Ossharu toori' adalah bentuk hormat dari 'seperti yang Anda katakan'."
+        },
+        {
+          "role": "B",
+          "native": "それでしたら、初回は主要三指標に絞って予定通り公開し、詳細フィルターは二週間後に追加する形はいかがでしょうか。",
+          "romaji": "Sore deshitara, shokai wa shuyou sanshihyou ni shibotte yotei doori koukai shi, shousai firutaa wa nishuukango ni tsuika suru katachi wa ikaga deshou ka.",
+          "translation_id": "Kalau begitu, bagaimana jika tahap awal dibatasi ke tiga indikator utama agar tetap rilis sesuai jadwal, lalu filter detail ditambahkan dua minggu kemudian?",
+          "notes": "'...ni shibotte' artinya memfokuskan atau membatasi pada poin inti saja."
+        },
+        {
+          "role": "A",
+          "native": "段階的なリリースなら安全面も担保できますね。その三指標は来週までに確定させましょう。",
+          "romaji": "Dankaiteki na ririisu nara anzenmen mo tanpo dekimasu ne. Sono sanshihyou wa raishuu made ni kakutei sasemashou.",
+          "translation_id": "Jika rilis bertahap, aspek keamanannya juga bisa terjamin ya. Mari kita tetapkan ketiga indikator itu paling lambat minggu depan.",
+          "notes": "'Tanpo suru' dalam bisnis berarti menjamin terpenuhinya suatu standar."
+        },
+        {
+          "role": "B",
+          "native": "ありがとうございます。本日のうちに修正後のスケジュール案をお送りいたしますので、ご確認のほどよろしくお願いいたします。",
+          "romaji": "Arigatou gozaimasu. Honjitsu no uchi ni shuuseigo no sukejuuru an o ookuri itashimasu node, gokakunin no hodo yoroshiku onegaishimasu.",
+          "translation_id": "Terima kasih. Hari ini juga akan kami kirimkan draf jadwal revisinya, mohon kesediaannya untuk memeriksa.",
+          "notes": "'Gokakunin no hodo yoroshiku onegaishimasu' adalah penutup email/rapat bisnis yang sangat standar."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N2-2",
+      "level": "N2",
+      "title": "Evaluasi Data Kunjungan Situs Web",
+      "situation": "Dua anggota tim produk menganalisis penyebab turunnya rasio pendaftaran pengguna baru.",
+      "register": "polite",
+      "roles": {
+        "A": "Manajer Pemasaran",
+        "B": "Analis Data"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "先週のキャンペーンは流入数こそ伸びたものの、肝心の登録完了率が以前より落ち込んでいますね。",
+          "romaji": "Senshuu no kyanpeen wa ryuunyuu suu koso nobita mono no, kanjin no touroku kanryouritsu ga izen yori ochikonde imasu ne.",
+          "translation_id": "Kampanye minggu lalu memang naik dari sisi trafik masuk, tetapi tingkat penyelesaian pendaftaran yang justru krusial malah menurun dari sebelumnya.",
+          "notes": "Pola '...koso ... mono no' mengakui satu keberhasilan sebelum menyoroti masalah utama."
+        },
+        {
+          "role": "B",
+          "native": "ええ、離脱ポイントを辿ってみたところ、スマートフォンで入力フォームを開いた直後に戻るユーザーが集中していました。",
+          "romaji": "Ee, ridatsu pointo o tadotte mita tokoro, sumaatofon de nyuuryoku foomu o hiraita chokugo ni modoru yuuzaa ga shuuchuu shite imashita.",
+          "translation_id": "Ya, setelah saya telusuri titik keluarnya, pengguna menumpuk keluar tepat setelah membuka formulir isian di ponsel.",
+          "notes": "'...ta tokoro' menunjukkan temuan konkret setelah melakukan pengecekan."
+        },
+        {
+          "role": "A",
+          "native": "広告の訴求内容とページの見出しにずれがあるか、入力の手間が重すぎるかのどちらかですね。",
+          "romaji": "Koukoku no sokyuu naiyou to peeji no midashi ni zure ga aru ka, nyuuryoku no tema ga omosugiru ka no dochiraka desu ne.",
+          "translation_id": "Kemungkinannya salah satu dari dua hal: ada selisih antara pesan iklan dan judul halaman, atau beban pengisiannya terlalu berat.",
+          "notes": "'Zure ga aru' berarti ada ketidaksesuaian atau pergeseran makna."
+        },
+        {
+          "role": "B",
+          "native": "特に後者が大きいです。初画面で六項目も入力させているため、途中で面倒になってしまうようです。",
+          "romaji": "Tokuni kousha ga ookii desu. Shogamen de rokkoumoku mo nyuuryoku sasete iru tame, tochuu de mendou ni natte shimau you desu.",
+          "translation_id": "Terutama faktor kedua sangat besar. Karena langsung meminta enam kolom di layar awal, pengguna tampaknya jadi malas di tengah jalan.",
+          "notes": "'Kousha' berarti 'yang disebut belakangan'; lawannya 'zensha' (yang disebut pertama)."
+        },
+        {
+          "role": "A",
+          "native": "まずはメールアドレスとパスワードだけに簡略化して、数値がどう変化するか検証しましょう。",
+          "romaji": "Mazu wa meeru adoresu to pasuwaado dake ni kanryakuka shite, suuchi ga dou henka suru ka kenshou shimashou.",
+          "translation_id": "Pertama mari sederhanakan menjadi email dan kata sandi saja, lalu kita uji bagaimana angkanya berubah.",
+          "notes": "'Kanryakuka suru' berarti menyederhanakan proses agar lebih ringkas."
+        },
+        {
+          "role": "B",
+          "native": "承知しました。本日中にテスト版を準備して、木曜日の定例会議で経過を報告します。",
+          "romaji": "Shouchi shimashita. Honjitsuchuu ni tesutoban o junbi shite, mokuyoubi no teirei kaigi de keika o houkoku shimasu.",
+          "translation_id": "Baik. Hari ini akan saya siapkan versi ujinya dan melaporkan perkembangannya di rapat rutin hari Kamis.",
+          "notes": "'Teirei kaigi' adalah rapat berkala mingguan atau bulanan."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N2-3",
+      "level": "N2",
+      "title": "Berdiskusi Tentang Gaya Kerja Jarak Jauh",
+      "situation": "Dua rekan sebaya berdiskusi mengenai keseimbangan antara kerja dari rumah dan tatap muka di kantor.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan A",
+        "B": "Rekan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "在宅勤務の日は集中して作業できる反面、ちょっとした相談をするのにいちいちチャットを打つのがもどかしく感じない？",
+          "romaji": "Zaitaku kinmu no hi wa shuuchuu shite sagyou dekiru hanmen, chotto shita soudan o suru noni ichiichi chatto o utsu no ga modokashiku kanjinai?",
+          "translation_id": "Di hari kerja dari rumah memang bisa fokus kerja, tapi di sisi lain bukannya terasa geregetan harus selalu mengetik chat cuma buat tanya hal kecil?",
+          "notes": "'...hanmen' dipakai untuk menunjukkan sisi berlawanan dari hal yang sama."
+        },
+        {
+          "role": "B",
+          "native": "すごくわかる。特に新人のころは、隣の席の会話から学べることも多かったしね。",
+          "romaji": "Sugoku wakaru. Tokuni shinjin no koro wa, tonari no seki no kaiwa kara manaberu koto mo ookatta shi ne.",
+          "translation_id": "Paham banget. Apalagi waktu masih karyawan baru, banyak hal yang bisa dipelajari dari obrolan meja sebelah.",
+          "notes": "'Shinjin' artinya karyawan baru atau pendatang baru."
+        },
+        {
+          "role": "A",
+          "native": "そうそう。だからといって毎日出社に戻すのは現実的じゃないし、結局バランスなんだろうね。",
+          "romaji": "Sou sou. Dakara to itte mainichi shussha ni modosu no wa genjitsuteki ja nai shi, kekkyoku baransu nan darou ne.",
+          "translation_id": "Betul. Tapi bukan berarti kembali masuk kantor tiap hari itu realistis juga, ujung-ujungnya soal keseimbangan sih.",
+          "notes": "'Dakara to itte' artinya 'meskipun demikian, tidak berarti...'."
+        },
+        {
+          "role": "B",
+          "native": "週に二日だけ全員が出社する日を決めて、打ち合わせはなるべくその日にまとめるのが一番効率よさそう。",
+          "romaji": "Shuu ni futsuka dake zen'in ga shussha suru hi o kimete, uchiawase wa narubeku sono hi ni matomeru no ga ichiban kouritsu yosasou.",
+          "translation_id": "Menetapkan dua hari saja dalam seminggu di mana semua wajib masuk, lalu sebisa mungkin memadatkan rapat di hari itu kayaknya paling efisien.",
+          "notes": "'Narubeku' artinya 'sebisa mungkin'."
+        },
+        {
+          "role": "A",
+          "native": "それなら残りの三日はまとまった作業時間が確保できるし、気持ちの切り替えもしやすいよね。",
+          "romaji": "Sore nara nokori no mikka wa matomatta sagyou jikan ga kakuho dekiru shi, kimochi no kirikae mo shiyasui yo ne.",
+          "translation_id": "Kalau begitu tiga hari sisanya bisa mengamankan waktu kerja yang utuh, dan gampang juga mengatur peralihan suasana hati.",
+          "notes": "'Kimochi no kirikae' berarti memisahkan mode kerja dan istirahat secara mental."
+        },
+        {
+          "role": "B",
+          "native": "うん、来月のチーム振り返りのときに、その運用案をみんなで提案してみようよ。",
+          "romaji": "Un, raigetsu no chiimu furikaeri no toki ni, sono un'youan o minna de teian shite miyou yo.",
+          "translation_id": "Iya, pas sesi evaluasi tim bulan depan, yuk kita usulkan skema itu bareng-bareng.",
+          "notes": "'Furikaeri' adalah istilah populer di kantor untuk sesi retrospektif/evaluasi."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N2-4",
+      "level": "N2",
+      "title": "Menjelaskan Kendala Pengiriman Impor di Bea Cukai",
+      "situation": "Staf logistik menjelaskan kepada pelanggan bisnis mengapa pengiriman barang impor tertahan.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan Bisnis",
+        "B": "Staf Logistik"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "先週出荷されたはずの部品がまだ通関を通っていないようですが、何かトラブルでも発生していますか。",
+          "romaji": "Senshuu shukka sareta hazu no buhin ga mada tsuukan o tootte inai you desu ga, nanka toraburu demo hassei shite imasu ka.",
+          "translation_id": "Komponen yang seharusnya dikirim minggu lalu tampaknya belum lolos bea cukai, apakah ada kendala yang terjadi?",
+          "notes": "'Tsuukan' adalah proses pemeriksaan dan kepabeanan barang."
+        },
+        {
+          "role": "B",
+          "native": "ご心配をおかけし誠に申し訳ございません。現在、原産地証明書の記載内容について税関から追加確認を求められております。",
+          "romaji": "Goshinpai o okake shi makoto ni moushiwake gozaimasen. Genzai, gensanchi shoumeisho no kisai naiyou ni tsuite zeikan kara tsuika kakunin o motomerarete orimasu.",
+          "translation_id": "Kami mohon maaf sebesar-besarnya atas kekhawatiran Anda. Saat ini pihak bea cukai meminta konfirmasi tambahan mengenai isi surat keterangan asal barang.",
+          "notes": "Bentuk pasif sopan '...rarete orimasu' umum dipakai saat melaporkan tindakan otoritas."
+        },
+        {
+          "role": "A",
+          "native": "書類の不備ということでしょうか。こちらから提出し直すべき資料があればすぐにお送りします。",
+          "romaji": "Shorui no fubi to iu koto deshou ka. Kochira kara teishutsu shinaosu beki shiryou ga areba sugu ni ookuri shimasu.",
+          "translation_id": "Apakah artinya ada kekurangan dokumen? Jika ada berkas yang harus kami kirim ulang, akan segera kami kirimkan.",
+          "notes": "'Fubi' artinya ketidaklengkapan atau kesalahan administratif pada dokumen."
+        },
+        {
+          "role": "B",
+          "native": "いいえ、発送元のメーカー側で訂正書類を発行中ですので、お客様のお手を煩わせる必要はございません。",
+          "romaji": "Iie, hassoumoto no meekaa gawa de teisei shorui o hakkouchuu desu node, okyakusama no ote o wazurawaseru hitsuyou wa gozaimasen.",
+          "translation_id": "Tidak, pihak produsen pengirim sedang menerbitkan dokumen revisinya, jadi Anda tidak perlu repot melakukan apa pun.",
+          "notes": "'Te o wazurawaseru' adalah ungkapan sopan untuk 'merepotkan Anda'."
+        },
+        {
+          "role": "A",
+          "native": "わかりました。工場の生産ラインにも関わるため、見通しが立ち次第すぐ連絡をいただけますか。",
+          "romaji": "Wakarimashita. Koujou no seisan rain ni mo kakawaru tame, mitooshi ga tachishidai sugu renraku o itadakemasu ka.",
+          "translation_id": "Mengerti. Karena ini menyangkut lini produksi pabrik, bisakah segera mengabari begitu perkiraan waktunya jelas?",
+          "notes": "'...shidai' berarti 'segera setelah X terjadi'."
+        },
+        {
+          "role": "B",
+          "native": "もちろんです。許可が下り次第、最優先でトラックを手配し、配送予定時刻をお知らせいたします。",
+          "romaji": "Mochiron desu. Kyoka ga orishidai, saiyusen de torakku o tehai shi, haisou yotei jikoku o oshirase itashimasu.",
+          "translation_id": "Tentu saja. Begitu izin turun, kami akan memprioritaskan pengaturan truk dan mengabarkan perkiraan jam tibanya.",
+          "notes": "'Kyoka ga oriru' adalah kolokasi tepat untuk izin resmi yang disetujui."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N2-5",
+      "level": "N2",
+      "title": "Wawancara Kerja Mengenai Kerja Sama Tim",
+      "situation": "Pewawancara menanyakan cara kandidat menghadapi perbedaan pendapat dalam proyek tim.",
+      "register": "polite",
+      "roles": {
+        "A": "Pewawancara",
+        "B": "Kandidat"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "これまでのご経験の中で、チーム内で意見が対立した際、どのように合意形成を図りましたか。",
+          "romaji": "Kore made no gokeiken no naka de, chiimu nai de iken ga tairitsu shita sai, dono you ni goui keisei o hakarimashita ka.",
+          "translation_id": "Dalam pengalaman Anda sejauh ini, ketika terjadi perbedaan pendapat di dalam tim, bagaimana Anda mengupayakan kesepakatan?",
+          "notes": "'Goui keisei' berarti membangun konsensus atau kesepakatan bersama."
+        },
+        {
+          "role": "B",
+          "native": "はい。前職で新機能の優先順位をめぐり、営業部門と開発部門で主張が食い違ったことがありました。",
+          "romaji": "Hai. Zenshoku de shinkinOU no yuusen jun'i o meguri, eigyou bumon to kaihatsu bumon de shuchou ga kuichigatta koto ga arimashita.",
+          "translation_id": "Baik. Di tempat kerja sebelumnya, sempat terjadi perbedaan pandangan antara divisi penjualan dan pengembangan terkait prioritas fitur baru.",
+          "notes": "'...o meguri' artinya 'seputar atau mengenai persoalan...'."
+        },
+        {
+          "role": "A",
+          "native": "双方とも譲れない事情がある場面ですね。具体的にはどんなアプローチを取られたのですか。",
+          "romaji": "Souhou tomo yuzurenai jijou ga aru bamen desu ne. Gutaiteki ni wa donna apuroochi o torareta no desu ka.",
+          "translation_id": "Situasi di mana kedua pihak punya alasan yang sulit dikompromikan ya. Secara spesifik pendekatan apa yang Anda ambil?",
+          "notes": "'Yuzurenai' artinya tidak bisa mengalah atau melepaskan poin penting."
+        },
+        {
+          "role": "B",
+          "native": "感情論になるのを避けるため、顧客からの問い合わせ件数と開発工数を一覧表にして同じ土台で比較しました。",
+          "romaji": "Kanjouron ni naru no o sakeru tame, kokyaku kara no toiawase kensuu to kaihatsu kousuu o ichiranhyou ni shite onaji dodai de hikaku shimashita.",
+          "translation_id": "Untuk menghindari perdebatan emosional, saya merangkum jumlah pertanyaan pelanggan dan beban kerja pengembangan dalam satu tabel agar dibandingkan di dasar yang sama.",
+          "notes": "'Kanjouron' merujuk pada argumen yang didorong emosi, bukan fakta."
+        },
+        {
+          "role": "A",
+          "native": "客観的なデータで可視化したわけですね。その結果、チームはどう動きましたか。",
+          "romaji": "Kyakkanteki na deeta de kashika shita wake desu ne. Sono kekka, chiimu wa dou ugokimashita ka.",
+          "translation_id": "Jadi Anda memvisualisasikannya dengan data objektif ya. Setelah itu bagaimana tim bergerak?",
+          "notes": "'Kashika suru' berarti membuat data atau situasi terlihat jelas."
+        },
+        {
+          "role": "B",
+          "native": "工数が小さく要望の多い項目から先行リリースすることで納得が得られ、予定より一週間早く公開できました。",
+          "romaji": "Kousuu ga chiisaku youbou no ooi koumoku kara senkou ririisu suru koto de nattoku ga erare, yotei yori isshuukan hayaku koukai dekimashita.",
+          "translation_id": "Dengan merilis lebih dulu poin yang bebannya ringan namun permintaannya tinggi, semua sepakat dan kami berhasil meluncur seminggu lebih cepat dari jadwal.",
+          "notes": "'Nattoku ga erareru' berarti memperoleh persetujuan dan kepuasan semua pihak."
+        }
+      ]
+    }
+  ],
+  "N1": [
+    {
+      "id": "rp-ja-N1-1",
+      "level": "N1",
+      "title": "Menyampaikan Keberatan Halus dalam Rapat Direksi",
+      "situation": "Seorang direktur operasional menyampaikan kehati-hatiannya secara diplomatis atas rencana ekspansi cepat.",
+      "register": "polite",
+      "roles": {
+        "A": "Direktur Operasional",
+        "B": "Direktur Utama"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "新規市場への早期参入という方針自体は理にかなっておりますが、現段階での全面展開は少々拙速ではないかと懸念しております。",
+          "romaji": "Shinki shijou e no souki sannyuu to iu houshin jitai wa ri ni kanatte orimasu ga, gendankai de no zenmen tenkai wa shoushou sessoku de wa nai ka to kenen shite orimasu.",
+          "translation_id": "Arah kebijakan masuk lebih awal ke pasar baru memang masuk akal, namun saya khawatir ekspansi menyeluruh pada tahap ini agak tergesa-gesa.",
+          "notes": "'Sessoku' berarti terlalu terburu-buru tanpa persiapan matang."
+        },
+        {
+          "role": "B",
+          "native": "ご指摘の意図は十分に汲み取れます。具体的にどのあたりに持続可能性の危うさをお感じでしょうか。",
+          "romaji": "Goshiteki no ito wa juubun ni kumitoremasu. Gutaiteki ni dono atari ni jizoku kanousei no ayausa o okanji deshou ka.",
+          "translation_id": "Maksud masukan Anda dapat saya tangkap sepenuhnya. Secara spesifik di bagian mana Anda melihat kerentanan keberlanjutannya?",
+          "notes": "'Ito o kumitoru' berarti memahami maksud tersirat di balik pernyataan seseorang."
+        },
+        {
+          "role": "A",
+          "native": "現地の物流網が未整備のまま販売を拡大すれば、初期の顧客満足度を著しく損ないかねず、信頼回復に多大なコストを強いられる恐れがあります。",
+          "romaji": "Genchi no butsuryuumou ga miseibi no mama hanbai o kakudai sureba, shoki no kokyaku manzokudo o ichijirushiku sokonaikanezu, shinrai kaifuku ni tadai na kosuto o shiirareru osore ga arimasu.",
+          "translation_id": "Jika penjualan diperluas saat jaringan logistik lokal belum siap, kepuasan pelanggan awal berisiko rusak berat dan kita terpaksa menanggung biaya besar untuk memulihkan kepercayaan.",
+          "notes": "'...kanezu' adalah variasi formal negatif dari '...kanenai' (berisiko menimbulkan)."
+        },
+        {
+          "role": "B",
+          "native": "なるほど、競合への先行を急ぐあまり、足元の基盤が揺らいでは本末転倒ですね。",
+          "romaji": "Naruhodo, kyougou e no senkou o isogu amari, ashimoto no kiban ga yuraide wa honmatsutentou desu ne.",
+          "translation_id": "Begitu ya, kalau terlalu terburu-buru mendahului pesaing hingga fondasi dasar goyah, itu justru terbalik antara tujuan dan akibat.",
+          "notes": "'Honmatsutentou' adalah peribahasa empat huruf untuk 'mengutamakan hal sampingan hingga mengorbankan tujuan pokok'."
+        },
+        {
+          "role": "A",
+          "native": "おっしゃる通りです。まずは二都市に限定した試験運用を経て、体制を盤石にしてから本格展開に踏み切ることをご再考いただけますでしょうか。",
+          "romaji": "Ossharu toori desu. Mazu wa nitoshi ni gentei shita shiken un'you o hete, taisei o banjaku ni shite kara honkaku tenkai ni fumikiru koto o gosaikou itadakemasu deshou ka.",
+          "translation_id": "Tepat sekali. Sudikah Anda mempertimbangkan ulang agar kita memulai uji coba terbatas di dua kota dulu, lalu melangkah ke ekspansi penuh setelah sistem kokoh?",
+          "notes": "'Banjaku' menggambarkan fondasi yang sangat kokoh dan tidak tergoyahkan."
+        },
+        {
+          "role": "B",
+          "native": "賢明なご提案ですね。リスクを最小限に抑える観点からも、その折衷案で取締役会に諮りましょう。",
+          "romaji": "Kenmei na goteian desu ne. Risuku o saishougen ni osaeru kanten kara mo, sono setchuuan de torishimariyakkai ni hakarimashou.",
+          "translation_id": "Usulan yang bijaksana. Dari sudut pandang menekan risiko seminimal mungkin pun, mari kita ajukan jalan tengah tersebut ke rapat dewan direksi.",
+          "notes": "'Setchuuan' adalah solusi kompromi; 'hakaru' di sini berarti mengajukan untuk dibahas resmi."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N1-2",
+      "level": "N1",
+      "title": "Membahas Kebijakan Privasi Data dan Etika AI",
+      "situation": "Dua kepala divisi menyusun pedoman tata kelola data pengguna untuk pelatihan model otomatis.",
+      "register": "polite",
+      "roles": {
+        "A": "Kepala Kepatuhan",
+        "B": "Kepala Riset AI"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "自動学習モデルの精度向上は急務である一方、利用者の行動履歴をどこまで学習データに供するかについては厳格な線引きが不可欠です。",
+          "romaji": "Jidou gakushuu moderu no seido koujou wa kyuumu de aru ippou, riyousha no koudou rireki o doko made gakushuu deeta ni kyou suru ka ni tsuite wa genkaku na senbiki ga fukaketsu desu.",
+          "translation_id": "Di satu sisi peningkatan akurasi model pembelajaran otomatis mendesak, namun di sisi lain batas tegas mengenai sejauh mana riwayat aktivitas pengguna dipakai sebagai data latih mutlak diperlukan.",
+          "notes": "'...de aru ippou' mempertentangkan dua tuntutan yang sama-sama kuat."
+        },
+        {
+          "role": "B",
+          "native": "はい、技術部門としても個人特定につながる属性は前処理の段階で遮断し、匿名加工を施した上でのみ取り込む設計を徹底しています。",
+          "romaji": "Hai, gijutsu bumon to shite mo kojin tokutei ni tsunagaru zokusei wa maeshori no dankai de shadan shi, tokumei kakou o hodokoshita ue de nomi torikomu sekkei o tettei shite imasu.",
+          "translation_id": "Ya, dari sisi teknis pun kami memblokir atribut yang mengarah pada identifikasi individu pada tahap prapemrosesan, dan menerapkan desain yang hanya menyerap data setelah dianonimkan.",
+          "notes": "'...ta ue de nomi' menegaskan syarat mutlak sebelum langkah berikutnya dilakukan."
+        },
+        {
+          "role": "A",
+          "native": "技術的措置に加えて、利用者自身が情報提供の有無を簡便に選択できる仕組みがなければ、社会的信頼は得難いのではないでしょうか。",
+          "romaji": "Gijutsuteki sochi ni kuwaete, riyousha jishin ga jouhou teikyou no umu o kanben ni sentaku dekiru shikumi ga nakereba, shakaiteki shinrai wa egatai no de wa nai deshou ka.",
+          "translation_id": "Selain langkah teknis, tanpa mekanisme yang memudahkan pengguna memilih sendiri kesediaan berbagi data, bukankah kepercayaan publik sulit diraih?",
+          "notes": "Akhiran '-gatai' setelah bentuk-masu berarti 'sulit secara psikologis atau sosial untuk dicapai'."
+        },
+        {
+          "role": "B",
+          "native": "おっしゃる通り、難解な規約文の奥に同意項目を埋没させるようなやり方は避けるべきですね。設定画面の視認性を抜本的に見直します。",
+          "romaji": "Ossharu toori, nankai na kiyakubun no oku ni doui koumoku o maibotsu saseru you na yarikata wa sakeru beki desu ne. Settei gamen no shininsei o bapponteki ni minaoshimasu.",
+          "translation_id": "Benar kata Anda, cara menyembunyikan opsi persetujuan di balik teks syarat yang rumit memang harus dihindari. Kami akan merombak total keterlihatan layar pengaturannya.",
+          "notes": "'Bapponteki ni' berarti secara mendasar dan menyeluruh."
+        },
+        {
+          "role": "A",
+          "native": "ありがとうございます。外部有識者による監査にも耐えうる透明性を確保できれば、かえって当社の競争優位にもつながるはずです。",
+          "romaji": "Arigatou gozaimasu. Gaibu yuushikisha ni yoru kansa ni mo taeuru toumeisei o kakuho dekireba, kaette tousha no kyousou yuui ni mo tsunagaru hazu desu.",
+          "translation_id": "Terima kasih. Jika kita mampu menjaga transparansi yang tahan terhadap audit pakar eksternal, hal itu justru akan menjadi keunggulan kompetitif perusahaan kita.",
+          "notes": "'Kaette' berarti 'justru sebaliknya (membawa hasil positif tak terduga)'."
+        },
+        {
+          "role": "B",
+          "native": "同感です。倫理基準と開発速度を両立させる指針として、来週までに改訂案を取りまとめます。",
+          "romaji": "Doukan desu. Rinri kijun to kaihatsu sokudo o ryouritsu saseru shishin to shite, raishuu made ni kaiteian o torimatome masu.",
+          "translation_id": "Sependapat. Sebagai pedoman yang menyeimbangkan standar etika dan kecepatan pengembangan, draf revisinya akan saya susun paling lambat minggu depan.",
+          "notes": "'Ryouritsu saseru' artinya menjalankan dua hal yang sering bertolak belakang secara bersamaan."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N1-3",
+      "level": "N1",
+      "title": "Mengulas Perubahan Budaya Membaca di Era Digital",
+      "situation": "Dua sahabat berbincang mendalam di kafe mengenai dampak membaca cepat di media sosial terhadap daya serap bacaan panjang.",
+      "register": "casual",
+      "roles": {
+        "A": "Sahabat A",
+        "B": "Sahabat B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "最近ふと気づいたんだけど、長い小説を読んでいても、無意識のうちにSNSのタイムラインを眺めるみたいに要旨だけ拾い読みしちゃってるんだよね。",
+          "romaji": "Saikin futo kizuita n da kedo, nagai shousetsu o yonde ite mo, muishiki no uchi ni esuenuesu no taimurain o nagameru mitai ni youshi dake hiroiyomi shichatteru n da yo ne.",
+          "translation_id": "Belakangan ini aku baru sadar, bahkan saat baca novel panjang pun, tanpa sadar aku malah cuma memungut intinya saja seperti sedang melihat linimasa media sosial.",
+          "notes": "'Hiroiyomi' artinya membaca loncat-loncat hanya mengambil bagian tertentu."
+        },
+        {
+          "role": "B",
+          "native": "ああ、すごくわかる。結論を性急に求めすぎるあまり、行間ににじむ余韻や揺らぎを味わう忍耐力が削がれている気がする。",
+          "romaji": "Aa, sugoku wakaru. Ketsuron o seikyuu ni motomesugiru amari, gyoukan ni nijimu yoin ya yuragi o ajiwau nintairyoku ga sogarete iru ki ga suru.",
+          "translation_id": "Wah, aku paham sekali. Karena terlalu menuntut kesimpulan secara instan, rasanya daya tahan kita untuk menikmati gema makna dan nuansa di sela kalimat ikut terkikis.",
+          "notes": "'Nintairyoku ga sogeru/sogareru' menggambarkan berkurangnya kesabaran secara perlahan."
+        },
+        {
+          "role": "A",
+          "native": "効率よく情報を摂取すること自体が悪ではないにせよ、立ち止まって思索をめぐらせる余白まで失ってしまうのは惜しいよね。",
+          "romaji": "Kouritsu yoku jouhou o sesshu suru koto jitai ga aku de wa nai ni seyo, tachidomatte shisaku o meguraseru yohaku made ushinatte shimau no wa oshii yo ne.",
+          "translation_id": "Meski menyerap informasi secara efisien bukan hal buruk, rasanya sayang kalau ruang kosong untuk berhenti sejenak dan merenung ikut hilang.",
+          "notes": "'...ni seyo' berarti 'meskipun diakui bahwa...'."
+        },
+        {
+          "role": "B",
+          "native": "だからこそ、あえて紙の本を手元に置いて、一日に十数ページだけでも速度を落として読む習慣を取り戻したいところだよね。",
+          "romaji": "Dakara koso, aete kami no hon o temoto ni oite, ichinichi ni juusuu peeji dake de mo sokudo o otoshite yomu shuukan o torimodoshitai tokoro da yo ne.",
+          "translation_id": "Justru karena itu, ingin rasanya sengaja menaruh buku cetak di dekat tangan dan memulihkan kebiasaan membaca pelan meski hanya belasan halaman sehari.",
+          "notes": "'Aete' menunjukkan pilihan sadar melawan arus kebiasaan umum."
+        },
+        {
+          "role": "A",
+          "native": "そうだね。読書を単なる知識の蓄積ではなく、他者の視点に一時的に身を委ねる体験として捉え直すと、ぐっと豊かになる。",
+          "romaji": "Sou da ne. Dokusho o tannaru chishiki no chikuseki de wa naku, tasha no shiten ni ichijiteki ni mi o yudaneru taiken to shite toraenaosu to, gutto yutaka ni naru.",
+          "translation_id": "Benar juga. Kalau memaknai ulang membaca bukan sekadar menumpuk pengetahuan, melainkan pengalaman menyerahkan diri sementara pada sudut pandang orang lain, rasanya jadi jauh lebih kaya.",
+          "notes": "'Mi o yudaneru' adalah ungkapan sastra untuk memercayakan atau membenamkan diri sepenuhnya."
+        },
+        {
+          "role": "B",
+          "native": "名言だね。今夜はスマホを別室に置いて、積みっぱなしだった随筆集を開いてみることにするよ。",
+          "romaji": "Meigen da ne. Kon'ya wa sumaho o besshitsu ni oite, tsumippanashi datta zuihitsushuu o hiraite miru koto ni suru yo.",
+          "translation_id": "Kalimat yang tajam tuh. Malam ini aku taruh ponsel di kamar lain dan mulai membuka kumpulan esai yang telanjur menumpuk belum kubaca.",
+          "notes": "'Tsumippanashi' (dari tsundoku) menggambarkan buku yang dibeli tapi hanya ditumpuk."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N1-4",
+      "level": "N1",
+      "title": "Menanggapi Pertanyaan Kritis Pemegang Saham",
+      "situation": "Direktur keuangan menjawab pertanyaan tajam analis investasi mengenai profitabilitas jangka panjang.",
+      "register": "polite",
+      "roles": {
+        "A": "Analis Investasi",
+        "B": "Direktur Keuangan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "売上高の伸び自体は堅調であるものの、新規顧客獲得に多額の販促費を投じ続ける構造には、収益性の観点から疑問の声も上がっております。",
+          "romaji": "Uriage daka no nobi jitai wa kenchou de aru mono no, shinki kokyaku kakutoku ni tagaku no hansokuhi o touji tsuzukeru kouzou ni wa, shuuekisei no kanten kara gimon no koe mo agatte orimasu.",
+          "translation_id": "Meskipun pertumbuhan pendapatan sendiri cukup kuat, muncul suara keraguan dari sisi profitabilitas terhadap struktur yang terus mengucurkan biaya promosi besar demi akuisisi pelanggan baru.",
+          "notes": "'Kenchou' menggambarkan kinerja yang stabil dan solid."
+        },
+        {
+          "role": "B",
+          "native": "厳しいご指摘を真摯に受け止めております。ただ、四半期ごとの数値だけを切り取るのではなく、顧客生涯価値の推移にもご注目いただきたいと存じます。",
+          "romaji": "Kibishii goshiteki o shinshi ni uketomete orimasu. Tada, shihanki goto no suuchi dake o kiritoru no de wa naku, kokyaku shougai kachi no suii ni mo gochuumoku itadakitai to zonjimasu.",
+          "translation_id": "Kami menerima kritik tajam tersebut dengan sungguh-sungguh. Namun, kami harap Anda tidak hanya memotong angka per kuartal, melainkan turut mencermati tren nilai seumur hidup pelanggan.",
+          "notes": "'...to zonjimasu' adalah bentuk sangat rendah hati (kenjougo) dari 'to omoimasu'."
+        },
+        {
+          "role": "A",
+          "native": "具体的には、初回割引が終了した二年目以降も、解約率が上昇せずに継続利用が維持されているということでしょうか。",
+          "romaji": "Gutaiteki ni wa, shokai waribiki ga shuuryou shita ninenme ikou mo, kaiyakuritsu ga joushou sezu ni keizoku riyou ga iji sarete iru to iu koto deshou ka.",
+          "translation_id": "Secara konkret, apakah artinya setelah tahun kedua saat diskon awal berakhir pun tingkat pembatalan tidak naik dan penggunaan tetap terjaga?",
+          "notes": "'Kaiyakuritsu' adalah istilah bisnis untuk tingkat berhenti berlangganan (churn rate)."
+        },
+        {
+          "role": "B",
+          "native": "まさにその通りです。導入一年後の純継続率は百十五パーセントに達しており、追加機能への移行が投資回収を加速させております。",
+          "romaji": "Masa ni sono toori desu. Dounyuu ichinengo no junkeizokuritsu wa hyaku juugo paasento ni tasshite ori, tsuika kinou e no ikou ga toushi kaishuu o kasoku sasete orimasu.",
+          "translation_id": "Persis sekali. Tingkat retensi bersih satu tahun setelah adopsi mencapai seratus lima belas persen, dan peralihan ke fitur tambahan mempercepat pengembalian investasi.",
+          "notes": "'Masa ni sono toori' menekankan kesesuaian mutlak dengan pertanyaan penanya."
+        },
+        {
+          "role": "A",
+          "native": "とはいえ、景気減速に伴って企業のIT予算が引き締められた場合、その拡大傾向が鈍化するリスクも否定できませんよね。",
+          "romaji": "To wa ie, keiki gensoku ni tomonatte kigyou no ai tii yosan ga hikishimerareta baai, sono kakudai keikou ga donka suru risuku mo hitei dekimasen yo ne.",
+          "translation_id": "Meskipun begitu, apabila anggaran TI perusahaan diperketat seiring perlambatan ekonomi, risiko melambatnya tren ekspansi tersebut tetap tidak bisa dimungkiri.",
+          "notes": "'Donka suru' berarti melambat atau menumpul lajunya."
+        },
+        {
+          "role": "B",
+          "native": "おっしゃる通りですので、現在は複数の既存システムを統合してコスト削減に直結する提案へ軸足を移し、不況耐性を高めております。",
+          "romaji": "Ossharu toori desu node, genzai wa fukusuu no kizon shisutemu o tougou shite kosuto sakugen ni chokketsu suru teian e jikuashi o utsushi, fukyou taisei o takamete orimasu.",
+          "translation_id": "Benar sekali, oleh karena itu saat ini kami menggeser fokus ke penawaran yang mengintegrasikan beberapa sistem lama agar langsung memangkas biaya, sehingga ketahanan terhadap resesi meningkat.",
+          "notes": "'Jikuashi o utsusu' berarti memindahkan tumpuan strategi utama."
+        }
+      ]
+    },
+    {
+      "id": "rp-ja-N1-5",
+      "level": "N1",
+      "title": "Refleksi tentang Desain Ruang Kota dan Komunitas",
+      "situation": "Dua teman mengobrol di taman kota mengenai bagaimana tata ruang memengaruhi interaksi warga.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "この広場って、何か特別なイベントがなくても不思議と活気があるよね。誰でも気兼ねなく腰を下ろせるからかな。",
+          "romaji": "Kono hiroba tte, nani ka tokubetsu na ibento ga nakute mo fushigi to kakki ga aru yo ne. Dare de mo kigane naku koshi o oroseru kara ka na.",
+          "translation_id": "Alun-alun ini meskipun tidak ada acara khusus, anehnya selalu terasa hidup ya. Mungkin karena siapa pun bisa duduk santai tanpa sungkan.",
+          "notes": "'Kigane naku' berarti tanpa merasa sungkan atau terbebani aturan tak tertulis."
+        },
+        {
+          "role": "B",
+          "native": "わかる。都心の駅ビルみたいに、消費を前提としない滞在を暗に遠ざける設計だと、どうしても街がよそよそしくなるよね。",
+          "romaji": "Wakaru. Toshin no ekibiru mitai ni, shouhi o zentei to shinai taizai o an ni toozakeru sekkei da to, doushitemo machi ga yosoyososhiku naru yo ne.",
+          "translation_id": "Iya. Kalau desainnya seperti gedung stasiun pusat kota yang secara tersirat menjauhkan orang yang berdiam tanpa berbelanja, mau tak mau kota jadi terasa dingin dan asing.",
+          "notes": "'An ni' berarti secara implisit atau diam-diam."
+        },
+        {
+          "role": "A",
+          "native": "動線の効率や治安維持を最優先にするあまり、予定調和から外れた偶発的な出会いの場が削ぎ落とされがちなんだよね。",
+          "romaji": "Dousen no kouritsu ya chian iji o saiyusen ni suru amari, yotei chouwa kara hazureta guuhatsuteki na deai no ba ga sogiotosaregachi nan da yo ne.",
+          "translation_id": "Karena terlalu memprioritaskan efisiensi arus lalu lintas dan ketertiban, ruang perjumpaan tak terduga di luar skenario rapi cenderung ikut terpangkas.",
+          "notes": "Akhiran '-gachi' menyatakan kecenderungan yang sering terjadi ke arah negatif."
+        },
+        {
+          "role": "B",
+          "native": "かといって、芝生への立ち入りまで細かく規制した公園も、管理は行き届いていても息苦しさが勝ってしまうし。",
+          "romaji": "Ka to itte, shibafu e no tachiiri made komakaku kisei shita kouen mo, kanri wa ikitodoite ite mo ikigurushisa ga katte shimau shi.",
+          "translation_id": "Sebaliknya pun, taman yang sampai melarang menginjak rumput dengan aturan rinci, meski terawat rapi, rasa sesaknya tetap lebih dominan.",
+          "notes": "'Ka to itte' menghubungkan perbandingan ekstrem yang lain."
+        },
+        {
+          "role": "A",
+          "native": "結局、都市設計の腕の見せどころは、用途を決めきらずに住民の創意に委ねる余白を残せるかどうかなんだろうね。",
+          "romaji": "Kekkyoku, toshi sekkei no ude no misedokoro wa, youto o kimekirazu ni juumin no soui ni yudaneru yohaku o nokoseru ka dou ka nan darou ne.",
+          "translation_id": "Pada akhirnya, titik pembuktian kepiawaian tata kota adalah apakah sang perancang mampu menyisakan ruang bebas tanpa mematok fungsi kaku, lalu menyerahkannya pada kreativitas warga.",
+          "notes": "'Ude no misedokoro' adalah ungkapan untuk momen unjuk keahlian sejati."
+        },
+        {
+          "role": "B",
+          "native": "本当にそう。木陰と動かせる椅子がいくつかあるだけで、街の表情ってこんなにも豊かになるんだから面白いよね。",
+          "romaji": "Hontou ni sou. Kokage to ugokaseru isu ga ikutsuka aru dake de, machi no hyoujou tte konna ni mo yutaka ni naru n dakara omoshiroi yo ne.",
+          "translation_id": "Benar-benar begitu. Hanya dengan keteduhan pohon dan beberapa kursi yang bisa dipindah, ekspresi sebuah kota bisa jadi sekaya ini, menarik sekali ya.",
+          "notes": "'Machi no hyoujou' adalah metafora indah untuk suasana dan karakter hidup kota."
+        }
+      ]
+    }
+  ]
+}

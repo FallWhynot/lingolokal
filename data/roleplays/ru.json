@@ -1,0 +1,1941 @@
+{
+  "A0": [
+    {
+      "id": "rp-ru-a0-1",
+      "level": "A0",
+      "title": "Sapaan dan Berkenalan",
+      "situation": "Dua mahasiswa baru saling menyapa dan menanyakan nama di depan ruang kelas.",
+      "register": "casual",
+      "roles": {
+        "A": "Mahasiswa A",
+        "B": "Mahasiswa B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Привет! Меня зовут Антон. А как тебя зовут?",
+          "romaji": "Privet! Menya zovut Anton. A kak tebya zovut?",
+          "translation_id": "Hai! Namaku Anton. Kalau namamu siapa?",
+          "notes": "'Меня зовут...' secara harfiah berarti 'Saya dipanggil...' dan digunakan untuk menyebut nama."
+        },
+        {
+          "role": "B",
+          "native": "Привет, Антон! Я Аня. Как дела?",
+          "romaji": "Privet, Anton! Ya Anya. Kak dela?",
+          "translation_id": "Hai, Anton! Aku Anya. Apa kabar?",
+          "notes": "'Привет' adalah sapaan santai untuk teman atau sebaya."
+        },
+        {
+          "role": "A",
+          "native": "Хорошо, спасибо! А у тебя?",
+          "romaji": "Khorosho, spasibo! A u tebya?",
+          "translation_id": "Baik, terima kasih! Kalau kamu?",
+          "notes": "'А у тебя?' adalah cara singkat menanyakan balik kabar seseorang."
+        },
+        {
+          "role": "B",
+          "native": "Тоже хорошо. Ты из Москвы?",
+          "romaji": "Tozhe khorosho. Ty iz Moskvy?",
+          "translation_id": "Baik juga. Kamu berasal dari Moskow?",
+          "notes": "Setelah kata depan 'из' (dari), kata 'Москва' berubah menjadi bentuk genitif 'Москвы'."
+        },
+        {
+          "role": "A",
+          "native": "Нет, я из Казани. А ты?",
+          "romaji": "Net, ya iz Kazani. A ty?",
+          "translation_id": "Bukan, aku dari Kazan. Kalau kamu?",
+          "notes": "Dalam bahasa Rusia, kata 'adalah' pada masa kini tidak diucapkan."
+        },
+        {
+          "role": "B",
+          "native": "Я из Джакарты. Очень приятно!",
+          "romaji": "Ya iz Dzhakarty. Ochen' priyatno!",
+          "translation_id": "Aku dari Jakarta. Senang berkenalan!",
+          "notes": "'Очень приятно' adalah ungkapan standar saat baru berkenalan."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-a0-2",
+      "level": "A0",
+      "title": "Pesan Teh dan Kopi di Kafe",
+      "situation": "Seorang tamu memesan minuman sederhana kepada pelayan di kafe.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu",
+        "B": "Pelayan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Здравствуйте! Один кофе, пожалуйста.",
+          "romaji": "Zdravstvuyte! Odin kofe, pozhaluysta.",
+          "translation_id": "Halo! Satu kopi, tolong.",
+          "notes": "'Кофе' termasuk kata benda maskulin dalam bahasa Rusia, sehingga memakai 'один'."
+        },
+        {
+          "role": "B",
+          "native": "Здравствуйте! С молоком или без молока?",
+          "romaji": "Zdravstvuyte! S molokom ili bez moloka?",
+          "translation_id": "Halo! Pakai susu atau tanpa susu?",
+          "notes": "'С' berarti 'dengan' (kasus instrumental), sedangkan 'без' berarti 'tanpa' (kasus genitif)."
+        },
+        {
+          "role": "A",
+          "native": "С молоком, без сахара, пожалуйста.",
+          "romaji": "S molokom, bez sakhara, pozhaluysta.",
+          "translation_id": "Pakai susu, tanpa gula, tolong.",
+          "notes": "'Пожалуйста' digunakan saat memesan maupun saat mempersilakan."
+        },
+        {
+          "role": "B",
+          "native": "Хорошо. Что-нибудь ещё?",
+          "romaji": "Khorosho. Chto-nibud' yeshchyo?",
+          "translation_id": "Baik. Ada tambahan lain?",
+          "notes": "'Что-нибудь ещё?' sangat sering diucapkan kasir untuk menanyakan pesanan tambahan."
+        },
+        {
+          "role": "A",
+          "native": "Нет, спасибо. Сколько это стоит?",
+          "romaji": "Net, spasibo. Skol'ko eto stoit?",
+          "translation_id": "Tidak, terima kasih. Berapa harganya?",
+          "notes": "'Сколько это стоит?' adalah kalimat dasar untuk menanyakan harga."
+        },
+        {
+          "role": "B",
+          "native": "Двести рублей. Вот ваш кофе!",
+          "romaji": "Dvesti rubley. Vot vash kofe!",
+          "translation_id": "Dua ratus rubel. Ini kopi Anda!",
+          "notes": "'Вот...' digunakan ketika menyerahkan barang kepada lawan bicara."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-a0-3",
+      "level": "A0",
+      "title": "Membeli Roti di Toko",
+      "situation": "Pembeli membeli roti dan air mineral di toko kecil dekat rumah.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Penjual"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Добрый день! У вас есть свежий хлеб?",
+          "romaji": "Dobryy den'! U vas yest' svezhiy khleb?",
+          "translation_id": "Selamat siang! Apakah Anda punya roti segar?",
+          "notes": "'У вас есть...' adalah struktur khas Rusia untuk menyatakan kepemilikan atau ketersediaan."
+        },
+        {
+          "role": "B",
+          "native": "Добрый день! Да, есть. Белый или чёрный?",
+          "romaji": "Dobryy den'! Da, yest'. Belyy ili chyornyy?",
+          "translation_id": "Selamat siang! Ya, ada. Roti putih atau roti hitam?",
+          "notes": "Di Rusia, roti gandum hitam ('чёрный хлеб') sangat populer."
+        },
+        {
+          "role": "A",
+          "native": "Белый, пожалуйста. И одну воду.",
+          "romaji": "Belyy, pozhaluysta. I odnu vodu.",
+          "translation_id": "Yang putih, tolong. Dan satu air minum.",
+          "notes": "Kata 'воду' (dari 'вода') memakai bentuk akusatif karena menjadi objek yang diminta."
+        },
+        {
+          "role": "B",
+          "native": "С газом или без газа?",
+          "romaji": "S gazom ili bez gaza?",
+          "translation_id": "Yang bersoda atau tanpa soda?",
+          "notes": "Di toko Rusia, air mineral sering ditanyakan apakah berkarbonasi ('с газом') atau tidak."
+        },
+        {
+          "role": "A",
+          "native": "Без газа. Спасибо!",
+          "romaji": "Bez gaza. Spasibo!",
+          "translation_id": "Tanpa soda. Terima kasih!",
+          "notes": "'Без газа' berarti air mineral biasa tanpa karbonasi."
+        },
+        {
+          "role": "B",
+          "native": "Пожалуйста! Хорошего дня!",
+          "romaji": "Pozhaluysta! Khoroshego dnya!",
+          "translation_id": "Sama-sama! Semoga harinya menyenangkan!",
+          "notes": "'Хорошего дня!' adalah ucapan perpisahan sopan dari penjual kepada pembeli."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-a0-4",
+      "level": "A0",
+      "title": "Bertanya Waktu di Jalan",
+      "situation": "Seseorang bertanya jam kepada pejalan kaki di dekat halte.",
+      "register": "polite",
+      "roles": {
+        "A": "Penanya",
+        "B": "Pejalan Kaki"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Извините, скажите, пожалуйста, который час?",
+          "romaji": "Izvinite, skazhite, pozhaluysta, kotoryy chas?",
+          "translation_id": "Permisi, tolong beri tahu sekarang jam berapa?",
+          "notes": "'Который час?' adalah ungkapan klasik dan sopan untuk menanyakan waktu."
+        },
+        {
+          "role": "B",
+          "native": "Сейчас ровно десять часов.",
+          "romaji": "Seychas rovno desyat' chasov.",
+          "translation_id": "Sekarang tepat jam sepuluh.",
+          "notes": "'Ровно' artinya 'tepat', digunakan untuk jam bulat."
+        },
+        {
+          "role": "A",
+          "native": "Ой, уже десять! А где здесь метро?",
+          "romaji": "Oy, uzhe desyat'! A gde zdes' metro?",
+          "translation_id": "Wah, sudah jam sepuluh! Ngomong-ngomong, di mana metro di sekitar sini?",
+          "notes": "'Где здесь...?' berarti 'di mana di sekitar sini...?'"
+        },
+        {
+          "role": "B",
+          "native": "Метро там, прямо и налево.",
+          "romaji": "Metro tam, pryamo i nalevo.",
+          "translation_id": "Metronya di sana, lurus lalu belok kiri.",
+          "notes": "'Прямо' (lurus) dan 'налево' (ke kiri) adalah kata arah dasar."
+        },
+        {
+          "role": "A",
+          "native": "Это далеко отсюда?",
+          "romaji": "Eto daleko otsyuda?",
+          "translation_id": "Apakah itu jauh dari sini?",
+          "notes": "'Отсюда' berarti 'dari sini'."
+        },
+        {
+          "role": "B",
+          "native": "Нет, очень близко, две минуты.",
+          "romaji": "Net, ochen' blizko, dve minuty.",
+          "translation_id": "Tidak, sangat dekat, dua menit saja.",
+          "notes": "'Близко' adalah lawan kata dari 'далеко' (jauh)."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-a0-5",
+      "level": "A0",
+      "title": "Mengenal Keluarga Teman",
+      "situation": "Dua teman melihat foto keluarga di ponsel dan saling bertanya singkat.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Смотри, это моя семья. Это мама и папа.",
+          "romaji": "Smotri, eto moya sem'ya. Eto mama i papa.",
+          "translation_id": "Lihat, ini keluargaku. Ini ibu dan ayah.",
+          "notes": "'Моя' digunakan karena 'семья' adalah kata benda feminin."
+        },
+        {
+          "role": "B",
+          "native": "Очень красиво! А кто этот мальчик?",
+          "romaji": "Ochen' krasivo! A kto etot mal'chik?",
+          "translation_id": "Bagus sekali! Lalu siapa anak laki-laki ini?",
+          "notes": "'Кто это?' atau 'кто этот...' digunakan untuk menanyakan orang."
+        },
+        {
+          "role": "A",
+          "native": "Это мой младший брат Дима. Ему семь лет.",
+          "romaji": "Eto moy mladshiy brat Dima. Yemu sem' let.",
+          "translation_id": "Ini adik laki-lakiku Dima. Umurnya tujuh tahun.",
+          "notes": "Untuk menyatakan usia, bahasa Rusia memakai kata ganti datif seperti 'ему' (dia laki-laki)."
+        },
+        {
+          "role": "B",
+          "native": "У тебя есть сестра?",
+          "romaji": "U tebya yest' sestra?",
+          "translation_id": "Apakah kamu punya saudara perempuan?",
+          "notes": "'У тебя есть...' dipakai untuk menanyakan kepemilikan dalam ragam santai."
+        },
+        {
+          "role": "A",
+          "native": "Нет, у меня нет сестры. Только брат.",
+          "romaji": "Net, u menya net sestry. Tol'ko brat.",
+          "translation_id": "Tidak, aku tidak punya saudara perempuan. Hanya saudara laki-laki.",
+          "notes": "Setelah kata sangkal 'нет', kata benda berubah ke bentuk genitif ('сестры')."
+        },
+        {
+          "role": "B",
+          "native": "Понятно! У меня тоже есть брат.",
+          "romaji": "Ponyatno! U menya tozhe yest' brat.",
+          "translation_id": "Mengerti! Aku juga punya saudara laki-laki.",
+          "notes": "'Понятно' berarti 'saya mengerti' atau 'oh begitu'."
+        }
+      ]
+    }
+  ],
+  "A1": [
+    {
+      "id": "rp-ru-a1-1",
+      "level": "A1",
+      "title": "Membeli Tiket Kereta",
+      "situation": "Penumpang membeli tiket kereta menuju Saint Petersburg di loket stasiun.",
+      "register": "polite",
+      "roles": {
+        "A": "Penumpang",
+        "B": "Petugas Loket"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Здравствуйте! Мне нужен один билет в Санкт-Петербург на завтра.",
+          "romaji": "Zdravstvuyte! Mne nuzhen odin bilet v Sankt-Peterburg na zavtra.",
+          "translation_id": "Halo! Saya butuh satu tiket ke Saint Petersburg untuk besok.",
+          "notes": "'Мне нужен...' berarti 'saya membutuhkan...' dan disesuaikan dengan gender kata bendanya."
+        },
+        {
+          "role": "B",
+          "native": "Здравствуйте! На утренний или вечерний поезд?",
+          "romaji": "Zdravstvuyte! Na utrenniy ili vecherniy poyezd?",
+          "translation_id": "Halo! Untuk kereta pagi atau kereta malam?",
+          "notes": "'На + поезд' digunakan untuk merujuk pada jadwal keberangkatan kereta."
+        },
+        {
+          "role": "A",
+          "native": "На утренний, пожалуйста. Во сколько он отправляется?",
+          "romaji": "Na utrenniy, pozhaluysta. Vo skol'ko on otpravlyayetsya?",
+          "translation_id": "Kereta pagi, tolong. Jam berapa kereta itu berangkat?",
+          "notes": "'Во сколько...?' dipakai untuk menanyakan jam dimulainya suatu kegiatan."
+        },
+        {
+          "role": "B",
+          "native": "Поезд отправляется в семь тридцать с третьего пути.",
+          "romaji": "Poyezd otpravlyayetsya v sem' tridtsat' s tret'yego puti.",
+          "translation_id": "Kereta berangkat jam tujuh tiga puluh dari jalur tiga.",
+          "notes": "Kata 'путь' (jalur rel) memakai akhiran genitif khusus '-и' setelah 'с'."
+        },
+        {
+          "role": "A",
+          "native": "Отлично. Можно оплатить картой?",
+          "romaji": "Otlichno. Mozhno oplatit' kartoy?",
+          "translation_id": "Bagus sekali. Bisakah bayar dengan kartu?",
+          "notes": "'Картой' adalah bentuk instrumental dari 'карта' yang berarti 'menggunakan kartu'."
+        },
+        {
+          "role": "B",
+          "native": "Да, конечно. Приложите карту к терминалу, пожалуйста.",
+          "romaji": "Da, konechno. Prilozhite kartu k terminalu, pozhaluysta.",
+          "translation_id": "Ya, tentu. Silakan tempelkan kartu Anda ke mesin pembayaran.",
+          "notes": "'Приложите карту' adalah frasa umum saat membayar nirsentuh di Rusia."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-a1-2",
+      "level": "A1",
+      "title": "Check-in di Hotel",
+      "situation": "Tamu hotel melakukan konfirmasi pemesanan kamar di resepsionis.",
+      "register": "polite",
+      "roles": {
+        "A": "Resepsionis",
+        "B": "Tamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Добрый вечер! Добро пожаловать в наш отель. У вас есть бронь?",
+          "romaji": "Dobryy vecher! Dobro pozhalovat' v nash otel'. U vas yest' bron'?",
+          "translation_id": "Selamat malam! Selamat datang di hotel kami. Apakah Anda sudah punya reservasi?",
+          "notes": "'Бронь' adalah kata benda singkat yang umum untuk reservasi hotel atau restoran."
+        },
+        {
+          "role": "B",
+          "native": "Добрый вечер! Да, на фамилию Сухарто, на три ночи.",
+          "romaji": "Dobryy vecher! Da, na familiyu Sukharto, na tri nochi.",
+          "translation_id": "Selamat malam! Ya, atas nama keluarga Suharto, untuk tiga malam.",
+          "notes": "'Фамилия' berarti nama belakang atau marga."
+        },
+        {
+          "role": "A",
+          "native": "Да, я вижу вашу бронь. Покажите, пожалуйста, ваш паспорт.",
+          "romaji": "Da, ya vizhu vashu bron'. Pokazhite, pozhaluysta, vash pasport.",
+          "translation_id": "Ya, saya lihat reservasi Anda. Tolong tunjukkan paspor Anda.",
+          "notes": "'Покажите' adalah bentuk perintah sopan dari 'показать' (menunjukkan)."
+        },
+        {
+          "role": "B",
+          "native": "Вот мой паспорт. Скажите, а завтрак входит в стоимость?",
+          "romaji": "Vot moy pasport. Skazhite, a zavtrak vkhodit v stoimost'?",
+          "translation_id": "Ini paspor saya. Ngomong-ngomong, apakah sarapan sudah termasuk dalam harga?",
+          "notes": "'Входит в стоимость' berarti 'termasuk dalam biaya'."
+        },
+        {
+          "role": "A",
+          "native": "Да, завтрак с семи до десяти утра на первом этаже.",
+          "romaji": "Da, zavtrak s semi do desyati utra na pervom etazhe.",
+          "translation_id": "Ya, sarapan tersedia dari jam tujuh sampai sepuluh pagi di lantai satu.",
+          "notes": "Di Rusia, lantai dasar gedung disebut 'первый этаж' (lantai satu)."
+        },
+        {
+          "role": "B",
+          "native": "Большое спасибо! Где находится лифт?",
+          "romaji": "Bol'shoye spasibo! Gde nakhoditsya lift?",
+          "translation_id": "Terima kasih banyak! Di mana letak liftnya?",
+          "notes": "'Находиться' berarti 'berada' atau 'terletak'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-a1-3",
+      "level": "A1",
+      "title": "Memilih Ukuran Baju di Toko",
+      "situation": "Pembeli mencari jaket yang pas di toko pakaian.",
+      "register": "polite",
+      "roles": {
+        "A": "Penjaga Toko",
+        "B": "Pembeli"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Здравствуйте! Вам помочь что-нибудь выбрать?",
+          "romaji": "Zdravstvuyte! Vam pomoch' chto-nibud' vybrat'?",
+          "translation_id": "Halo! Ada yang bisa saya bantu pilih?",
+          "notes": "'Вам помочь?' menggunakan datif 'вам' yang berarti 'membantu Anda'."
+        },
+        {
+          "role": "B",
+          "native": "Да, пожалуйста. Я ищу тёплую куртку на осень.",
+          "romaji": "Da, pozhaluysta. Ya ishchu tyopluyu kurtku na osen'.",
+          "translation_id": "Ya, tolong. Saya sedang mencari jaket hangat untuk musim gugur.",
+          "notes": "Kata 'тёплую куртку' berada dalam bentuk akusatif karena menjadi objek kata kerja 'ищу'."
+        },
+        {
+          "role": "A",
+          "native": "Посмотрите на эту зелёную куртку. Какой у вас размер?",
+          "romaji": "Posmotrite na etu zelyonuyu kurtku. Kakoy u vas razmer?",
+          "translation_id": "Lihat jaket hijau ini. Ukuran Anda berapa?",
+          "notes": "'Размер' berarti ukuran pakaian atau sepatu."
+        },
+        {
+          "role": "B",
+          "native": "Обычно я ношу средний размер. Можно её примерить?",
+          "romaji": "Obychno ya noshu sredniy razmer. Mozhno yeyo primerit'?",
+          "translation_id": "Biasanya saya memakai ukuran sedang. Bolehkah saya mencobanya?",
+          "notes": "'Примерить' khusus dipakai untuk mencoba pakaian atau sepatu."
+        },
+        {
+          "role": "A",
+          "native": "Конечно! Примерочная находится прямо за углом.",
+          "romaji": "Konechno! Primerochnaya nakhoditsya pryamo za uglom.",
+          "translation_id": "Tentu! Ruang pas ada tepat di balik sudut sana.",
+          "notes": "'Примерочная' berarti kamar pas di toko baju."
+        },
+        {
+          "role": "B",
+          "native": "Спасибо, я сейчас вернусь.",
+          "romaji": "Spasibo, ya seychas vernus'.",
+          "translation_id": "Terima kasih, saya segera kembali.",
+          "notes": "'Сейчас' dalam konteks ini bermakna 'sebentar lagi'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-a1-4",
+      "level": "A1",
+      "title": "Membeli Obat di Apotek",
+      "situation": "Pelanggan membeli obat sakit tenggorokan di apotek.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Apoteker"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Здравствуйте! У меня сильно болит горло.",
+          "romaji": "Zdravstvuyte! U menya sil'no bolit gorlo.",
+          "translation_id": "Halo! Tenggorokan saya sakit sekali.",
+          "notes": "Pola 'У меня болит...' dipakai untuk menyatakan bagian tubuh yang sakit."
+        },
+        {
+          "role": "B",
+          "native": "Здравствуйте. У вас есть температура или кашель?",
+          "romaji": "Zdravstvuyte. U vas yest' temperatura ili kashel'?",
+          "translation_id": "Halo. Apakah Anda demam atau batuk?",
+          "notes": "'Есть температура' dipakai dalam bahasa sehari-hari untuk menanyakan demam."
+        },
+        {
+          "role": "A",
+          "native": "Температуры нет, только горло болит с утра.",
+          "romaji": "Temperatury net, tol'ko gorlo bolit s utra.",
+          "translation_id": "Tidak ada demam, hanya tenggorokan sakit sejak pagi.",
+          "notes": "'С утра' berarti 'sejak pagi'."
+        },
+        {
+          "role": "B",
+          "native": "Тогда возьмите эти таблетки для горла. Они без рецепта.",
+          "romaji": "Togda voz'mite eti tabletki dlya gorla. Oni bez retsepta.",
+          "translation_id": "Kalau begitu ambil tablet untuk tenggorokan ini. Obat ini tanpa resep.",
+          "notes": "'Без рецепта' berarti dapat dibeli bebas tanpa resep dokter."
+        },
+        {
+          "role": "A",
+          "native": "Хорошо. Как часто их нужно принимать?",
+          "romaji": "Khorosho. Kak chasto ikh nuzhno prinimat'?",
+          "translation_id": "Baik. Seberapa sering obat ini harus diminum?",
+          "notes": "Untuk minum obat, bahasa Rusia memakai kata kerja 'принимать', bukan 'пить'."
+        },
+        {
+          "role": "B",
+          "native": "По одной таблетке три раза в день после еды.",
+          "romaji": "Po odnoy tabletke tri raza v den' posle yedy.",
+          "translation_id": "Satu tablet tiga kali sehari setelah makan.",
+          "notes": "'Три раза в день' berarti tiga kali dalam sehari."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-a1-5",
+      "level": "A1",
+      "title": "Cerita Hobi dan Musik",
+      "situation": "Dua teman mengobrol santai tentang kegiatan yang mereka sukai saat waktu luang.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Что ты любишь делать в свободное время, Максим?",
+          "romaji": "Chto ty lyubish' delat' v svobodnoye vremya, Maksim?",
+          "translation_id": "Kamu suka melakukan apa di waktu luang, Maksim?",
+          "notes": "'Любишь делать' diikuti kata kerja bentuk dasar (infinitif)."
+        },
+        {
+          "role": "B",
+          "native": "Я очень люблю слушать музыку и играть на гитаре.",
+          "romaji": "Ya ochen' lyublyu slushat' muzyku i igrat' na gitare.",
+          "translation_id": "Aku sangat suka mendengarkan musik dan bermain gitar.",
+          "notes": "Untuk memainkan alat musik, dipakai pola 'играть на + kasus preposisional'."
+        },
+        {
+          "role": "A",
+          "native": "Правда? Какую музыку ты обычно слушаешь?",
+          "romaji": "Pravda? Kakuyu muzyku ty obychno slushayesh'?",
+          "translation_id": "Benarkah? Musik seperti apa yang biasanya kamu dengarkan?",
+          "notes": "'Обычно' berarti 'biasanya'."
+        },
+        {
+          "role": "B",
+          "native": "В основном джаз и инди-рок. А какое у тебя хобби?",
+          "romaji": "V osnovnom dzhaz i indi-rok. A kakoye u tebya khobbi?",
+          "translation_id": "Sebagian besar jazz dan indie rock. Kalau hobimu apa?",
+          "notes": "'В основном' berarti 'pada umumnya' atau 'sebagian besar'."
+        },
+        {
+          "role": "A",
+          "native": "Я часто хожу в парк и фотографирую природу.",
+          "romaji": "Ya chasto khozhu v park i fotografiruyu prirodu.",
+          "translation_id": "Aku sering pergi ke taman dan memotret alam.",
+          "notes": "'Хожу' (dari 'ходить') dipakai untuk perjalanan pergi-pulang yang rutin."
+        },
+        {
+          "role": "B",
+          "native": "Классно! Покажешь мне свои фотографии потом?",
+          "romaji": "Klassno! Pokazhesh' mne svoi fotografii potom?",
+          "translation_id": "Keren! Mau tunjukkan foto-fotomu padaku nanti?",
+          "notes": "'Классно!' adalah ungkapan kasual populer yang berarti 'keren!'."
+        }
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "id": "rp-ru-a2-1",
+      "level": "A2",
+      "title": "Komplain Pesanan di Restoran",
+      "situation": "Pelanggan dengan sopan memberitahu pelayan bahwa hidangan yang datang tidak sesuai pesanan.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Pelayan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Извините, пожалуйста, кажется, произошла небольшая ошибка.",
+          "romaji": "Izvinite, pozhaluysta, kazhetsya, proizoshla nebol'shaya oshibka.",
+          "translation_id": "Permisi, sepertinya terjadi sedikit kekeliruan.",
+          "notes": "'Кажется' (sepertinya) melunakkan penyampaian komplain."
+        },
+        {
+          "role": "B",
+          "native": "Простите, а что именно случилось?",
+          "romaji": "Prostite, a chto imenno sluchilos'?",
+          "translation_id": "Maaf, apa persisnya yang terjadi?",
+          "notes": "'Что именно...?' berarti 'apa tepatnya...?'."
+        },
+        {
+          "role": "A",
+          "native": "Я заказывал рыбу с овощами, но мне принесли курицу с рисом.",
+          "romaji": "Ya zakazyval rybu s ovoshchami, no mne prinesli kuritsu s risom.",
+          "translation_id": "Saya tadi memesan ikan dengan sayuran, tetapi saya dibawakan ayam dengan nasi.",
+          "notes": "Bentuk lampau 'заказывал' (imperfektif) berpasangan dengan 'принесли' (perfektif)."
+        },
+        {
+          "role": "B",
+          "native": "Ой, прошу прощения! Я сейчас же передам на кухню и заменю блюдо.",
+          "romaji": "Oy, proshu proshcheniya! Ya seychas zhe peredam na kukhnyu i zamenyu blyudo.",
+          "translation_id": "Oh, saya mohon maaf! Saya sekarang juga sampaikan ke dapur dan mengganti hidangannya.",
+          "notes": "'Сейчас же' memberi kesan penanganan segera saat itu juga."
+        },
+        {
+          "role": "A",
+          "native": "Спасибо. Это займёт много времени?",
+          "romaji": "Spasibo. Eto zaymyot mnogo vremeni?",
+          "translation_id": "Terima kasih. Apakah itu akan memakan waktu lama?",
+          "notes": "'Займёт' berasal dari kata kerja 'занять' (memakan waktu)."
+        },
+        {
+          "role": "B",
+          "native": "Нет, всего семь минут. Десерт сегодня будет за счёт заведения.",
+          "romaji": "Net, vsego sem' minut. Desert segodnya budet za schyot zavedeniya.",
+          "translation_id": "Tidak, hanya tujuh menit. Hidangan penutup hari ini gratis dari restoran.",
+          "notes": "'За счёт заведения' adalah ungkapan resmi untuk 'ditanggung pihak restoran'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-a2-2",
+      "level": "A2",
+      "title": "Menyewa Apartemen Baru",
+      "situation": "Calon penyewa menanyakan syarat kontrak dan biaya tambahan kepada pemilik apartemen.",
+      "register": "polite",
+      "roles": {
+        "A": "Calon Penyewa",
+        "B": "Pemilik Apartemen"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Квартира мне очень понравилась, она светлая и уютная.",
+          "romaji": "Kvartira mne ochen' ponravilas', ona svetlaya i uyutnaya.",
+          "translation_id": "Saya sangat menyukai apartemennya, terang dan nyaman.",
+          "notes": "Kata kerja 'понравиться' membuat hal yang disukai menjadi subjek kalimat."
+        },
+        {
+          "role": "B",
+          "native": "Рада это слышать! Какие у вас есть вопросы по условиям аренды?",
+          "romaji": "Rada eto slyshat'! Kakiye u vas yest' voprosy po usloviyam arendy?",
+          "translation_id": "Senang mendengarnya! Pertanyaan apa saja yang Anda miliki mengenai syarat sewa?",
+          "notes": "'Рада' dipakai oleh pembicara perempuan; laki-laki memakai 'рад'."
+        },
+        {
+          "role": "A",
+          "native": "Коммунальные услуги входят в цену или их нужно оплачивать отдельно?",
+          "romaji": "Kommunal'nyye uslugi vkhodyat v tsenu ili ikh nuzhno oplachivat' otdel'no?",
+          "translation_id": "Apakah biaya utilitas sudah termasuk dalam harga atau harus dibayar terpisah?",
+          "notes": "'Коммунальные услуги' mencakup listrik, air, dan pemanas."
+        },
+        {
+          "role": "B",
+          "native": "Вода и электричество оплачиваются по счётчикам отдельно, а интернет уже включён.",
+          "romaji": "Voda i elektrichestvo oplachivayutsya po schyotchikam otdel'no, a internet uzhe vklyuchyon.",
+          "translation_id": "Air dan listrik dibayar terpisah sesuai meteran, sedangkan internet sudah termasuk.",
+          "notes": "'По счётчикам' berarti berdasarkan angka meteran pemakaian."
+        },
+        {
+          "role": "A",
+          "native": "Понял. А нужно ли вносить залог при подписании договора?",
+          "romaji": "Ponyal. A nuzhno li vnosit' zalog pri podpisanii dogovora?",
+          "translation_id": "Mengerti. Apakah perlu membayar uang jaminan saat penandatanganan kontrak?",
+          "notes": "Partikel tanya 'ли' digunakan untuk pertanyaan ya/tidak yang lebih halus."
+        },
+        {
+          "role": "B",
+          "native": "Да, залог равен стоимости одного месяца, и мы вернём его при выезде.",
+          "romaji": "Da, zalog raven stoimosti odnogo mesyatsa, i my vernyom yego pri vyezde.",
+          "translation_id": "Ya, uang jaminannya setara harga satu bulan sewa, dan kami akan mengembalikannya saat keluar.",
+          "notes": "'При выезде' berarti saat masa sewa berakhir dan penyewa pindah keluar."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-a2-3",
+      "level": "A2",
+      "title": "Merencanakan Liburan Bersama",
+      "situation": "Dua teman berdiskusi memilih rencana perjalanan akhir pekan karena ramalan cuaca berubah.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Давай поедем на озеро в эту субботу? Погода вроде была отличная.",
+          "romaji": "Davay poyedem na ozero v etu subbotu? Pogoda vrode byla otlichnaya.",
+          "translation_id": "Gimana kalau kita pergi ke danau Sabtu ini? Cuacanya kelihatannya bagus.",
+          "notes": "'Давай + kata kerja bentuk kami' adalah ajakan kasual yang sangat umum."
+        },
+        {
+          "role": "B",
+          "native": "Я только что смотрел прогноз: в субботу обещают сильный дождь и ветер.",
+          "romaji": "Ya tol'ko chto smotrel prognoz: v subbotu obeshchayut sil'nyy dozhd' i veter.",
+          "translation_id": "Aku baru saja lihat prakiraan cuaca: hari Sabtu diperkirakan hujan deras dan berangin.",
+          "notes": "'Обещают дождь' secara harfiah berarti 'menjanjikan hujan', idiom umum untuk ramalan cuaca."
+        },
+        {
+          "role": "A",
+          "native": "Жаль! Что тогда сделаем вместо поездки на природу?",
+          "romaji": "Zhal'! Chto togda sdelayem vmesto poyezdki na prirodu?",
+          "translation_id": "Sayang sekali! Terus kita ngapain sebagai pengganti jalan-jalan ke alam?",
+          "notes": "'Вместо + genitif' berarti 'sebagai pengganti'."
+        },
+        {
+          "role": "B",
+          "native": "Можем сходить в новый музей современного искусства, а потом поужинать в центре.",
+          "romaji": "Mozhem skhodit' v novyy muzey sovremennogo iskusstva, a potom pouzhinat' v tsentre.",
+          "translation_id": "Kita bisa pergi ke museum seni modern yang baru, lalu makan malam di pusat kota.",
+          "notes": "'Сходить' berarti pergi ke suatu tempat lalu kembali lagi."
+        },
+        {
+          "role": "A",
+          "native": "Отличная идея! Я могу купить билеты онлайн прямо сейчас.",
+          "romaji": "Otlichnaya ideya! Ya mogu kupit' bilety onlayn pryamo seychas.",
+          "translation_id": "Ide bagus! Aku bisa beli tiketnya secara online sekarang juga.",
+          "notes": "'Прямо сейчас' menegaskan aksi langsung saat ini."
+        },
+        {
+          "role": "B",
+          "native": "Договорились! Тогда я забронирую столик на семь вечера.",
+          "romaji": "Dogovorilis'! Togda ya zabroniruyu stolik na sem' vechera.",
+          "translation_id": "Sepakat! Kalau begitu aku pesan meja untuk jam tujuh malam.",
+          "notes": "'Договорились!' artinya 'deal!' atau 'sudah sepakat!'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-a2-4",
+      "level": "A2",
+      "title": "Mengembalikan Barang Rusak",
+      "situation": "Pembeli datang ke toko elektronik untuk menukar pengisi daya yang tidak berfungsi.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Staf CS"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Здравствуйте, я купил у вас это зарядное устройство вчера, но оно не работает.",
+          "romaji": "Zdravstvuyte, ya kupil u vas eto zaryadnoye ustroystvo vchera, no ono ne rabotayet.",
+          "translation_id": "Halo, kemarin saya beli pengisi daya ini di tempat Anda, tapi tidak berfungsi.",
+          "notes": "'Зарядное устройство' adalah istilah resmi untuk charger."
+        },
+        {
+          "role": "B",
+          "native": "Очень жаль. Вы сохранили чек и коробку?",
+          "romaji": "Ochen' zhal'. Vy sokhranili chek i korobku?",
+          "translation_id": "Sayang sekali. Apakah Anda masih menyimpan struk dan kotaknya?",
+          "notes": "'Чек' berarti struk pembelian dari kasir."
+        },
+        {
+          "role": "A",
+          "native": "Да, всё здесь. Могу я обменять его на новое или вернуть деньги?",
+          "romaji": "Da, vsyo zdes'. Mogu ya obmenyat' yego na novoye ili vernut' den'gi?",
+          "translation_id": "Ya, semuanya ada di sini. Bisakah saya menukarnya dengan yang baru atau meminta pengembalian dana?",
+          "notes": "'Вернуть деньги' berarti refund atau mengembalikan uang."
+        },
+        {
+          "role": "B",
+          "native": "Давайте я сначала проверю его на нашем стенде. Одну минуту.",
+          "romaji": "Davayte ya snachala proveryu yego na nashem stende. Odnu minutu.",
+          "translation_id": "Mari saya periksa dulu di meja uji kami. Mohon tunggu sebentar.",
+          "notes": "'Давайте я...' dipakai untuk menawarkan tindakan secara sopan."
+        },
+        {
+          "role": "A",
+          "native": "Хорошо, конечно, я подожду.",
+          "romaji": "Khorosho, konechno, ya podozhdu.",
+          "translation_id": "Baik, tentu, saya tunggu.",
+          "notes": "'Подожду' adalah bentuk masa depan perfektif dari 'ждать' (menunggu sebentar)."
+        },
+        {
+          "role": "B",
+          "native": "Вы правы, зарядка не идёт. Вот новая модель, я уже оформил замену.",
+          "romaji": "Vy pravy, zaryadka ne idyot. Vot novaya model', ya uzhe oformil zamenu.",
+          "translation_id": "Anda benar, dayanya tidak masuk. Ini unit yang baru, saya sudah memproses penukarannya.",
+          "notes": "'Оформить замену' berarti menyelesaikan administrasi penukaran barang."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-a2-5",
+      "level": "A2",
+      "title": "Membuka Rekening Bank",
+      "situation": "Nasabah baru berkonsultasi dengan petugas bank untuk membuka kartu debit.",
+      "register": "polite",
+      "roles": {
+        "A": "Nasabah",
+        "B": "Petugas Bank"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Добрый день! Я хотел бы открыть банковский счёт и получить дебетовую карту.",
+          "romaji": "Dobryy den'! Ya khotel by otkryt' bankovskiy schyot i poluchit' debetovuyu kartu.",
+          "translation_id": "Selamat siang! Saya ingin membuka rekening bank dan mendapatkan kartu debit.",
+          "notes": "'Я хотел бы' (saya ingin) terdengar jauh lebih halus daripada 'я хочу'."
+        },
+        {
+          "role": "B",
+          "native": "Добрый день! С удовольствием помогу. У вас есть с собой документы?",
+          "romaji": "Dobryy den'! S udovol'stviyem pomogu. U vas yest' s soboy dokumenty?",
+          "translation_id": "Selamat siang! Dengan senang hati saya bantu. Apakah Anda membawa dokumen identitas?",
+          "notes": "'С собой' berarti 'dibawa bersama diri sendiri'."
+        },
+        {
+          "role": "A",
+          "native": "Да, вот мой паспорт и регистрация по месту жительства.",
+          "romaji": "Da, vot moy pasport i registratsiya po mestu zhitel'stva.",
+          "translation_id": "Ya, ini paspor saya dan bukti registrasi tempat tinggal.",
+          "notes": "Di Rusia, surat registrasi tempat tinggal diperlukan untuk layanan perbankan."
+        },
+        {
+          "role": "B",
+          "native": "Отлично. Вам нужна мгновенная карта сегодня или именная через три дня?",
+          "romaji": "Otlichno. Vam nuzhna mgnovennaya karta segodnya ili imennaya cherez tri dnya?",
+          "translation_id": "Bagus. Anda butuh kartu instan hari ini atau kartu bernama dalam tiga hari?",
+          "notes": "'Через три дня' artinya 'dalam tiga hari ke depan'."
+        },
+        {
+          "role": "A",
+          "native": "Лучше именную, я могу забрать её в пятницу.",
+          "romaji": "Luchshe imennuyu, ya mogu zabrat' yeyo v pyatnitsu.",
+          "translation_id": "Lebih baik yang bernama, saya bisa mengambilnya hari Jumat.",
+          "notes": "Kata 'лучше' sering dipakai untuk memilih opsi yang lebih disukai."
+        },
+        {
+          "role": "B",
+          "native": "Хорошо, я заполню анкету, а вы потом поставите подпись и скачаете приложение.",
+          "romaji": "Khorosho, ya zapolnyu anketu, a vy potom postavite podpis' i skachayete prilozheniye.",
+          "translation_id": "Baik, saya isi formulirnya, lalu Anda tanda tangan dan mengunduh aplikasinya.",
+          "notes": "'Поставить подпись' adalah kolokasi baku untuk membubuhkan tanda tangan."
+        }
+      ]
+    }
+  ],
+  "B1": [
+    {
+      "id": "rp-ru-b1-1",
+      "level": "B1",
+      "title": "Negosiasi Tenggat Proyek",
+      "situation": "Karyawan meminta penyesuaian tenggat laporan kepada manajernya karena data dari divisi lain terlambat.",
+      "register": "polite",
+      "roles": {
+        "A": "Karyawan",
+        "B": "Manajer"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Елена Сергеевна, у вас найдётся пять минут, чтобы обсудить сроки квартального отчёта?",
+          "romaji": "Yelena Sergeyevna, u vas naydyotsya pyat' minut, chtoby obsudit' sroki kvartal'nogo otchyota?",
+          "translation_id": "Ibu Yelena Sergeyevna, apakah Anda punya waktu lima menit untuk membahas tenggat laporan kuartalan?",
+          "notes": "Menyebut nama depan plus nama ayah (patronymic) seperti 'Елена Сергеевна' adalah sapaan formal baku di kantor Rusia."
+        },
+        {
+          "role": "B",
+          "native": "Да, конечно, присаживайтесь. Мы успеваем сдать его к среде?",
+          "romaji": "Da, konechno, prisazhivaytes'. My uspevayem sdat' yego k srede?",
+          "translation_id": "Ya, tentu, silakan duduk. Apakah kita sempat menyerahkannya paling lambat Rabu?",
+          "notes": "'Успевать' berarti sempat menyelesaikan sesuatu tepat waktu."
+        },
+        {
+          "role": "A",
+          "native": "К сожалению, отдел продаж ещё не прислал итоговые таблицы, поэтому я не могу свести цифры.",
+          "romaji": "K sozhaleniyu, otdel prodazh yeshchyo ne prislal itogovyye tablitsy, poetomu ya ne mogu svesti tsifry.",
+          "translation_id": "Sayangnya, bagian penjualan belum mengirimkan tabel final, sehingga saya belum bisa menggabungkan angkanya.",
+          "notes": "'Свести цифры' adalah istilah kerja untuk merekonsiliasi atau menyatukan data angka."
+        },
+        {
+          "role": "B",
+          "native": "Понятно. Сколько дополнительного времени вам понадобится, когда данные наконец поступят?",
+          "romaji": "Ponyatno. Skol'ko dopolnitel'nogo vremeni vam ponadobitsya, kogda dannyye nakonets postupyat?",
+          "translation_id": "Mengerti. Berapa banyak waktu tambahan yang Anda perlukan setelah datanya akhirnya masuk?",
+          "notes": "'Понадобиться' berarti 'akan dibutuhkan'."
+        },
+        {
+          "role": "A",
+          "native": "Если мы перенесём дедлайн на утро пятницы, я успею всё перепроверить без спешки.",
+          "romaji": "Yesli my perenesyom dedlayn na utro pyatnitsy, ya uspeyu vsyo pereproverit' bez speshki.",
+          "translation_id": "Jika kita memindahkan tenggat ke Jumat pagi, saya sempat memeriksa ulang semuanya tanpa terburu-buru.",
+          "notes": "'Перепроверить' memakai awalan 'пере-' yang bermakna mengulang demi ketelitian."
+        },
+        {
+          "role": "B",
+          "native": "Хорошо, договорились. Я предупрежу руководство, а вы напишите в отдел продаж ещё раз.",
+          "romaji": "Khorosho, dogovorilis'. Ya preduprezhu rukovodstvo, a vy napishite v otdel prodazh yeshchyo raz.",
+          "translation_id": "Baik, sepakat. Saya akan kabari pihak manajemen, dan Anda kirim pesan ke bagian penjualan sekali lagi.",
+          "notes": "'Предупредить' berarti memberi tahu terlebih dahulu agar pihak lain bersiap."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-b1-2",
+      "level": "B1",
+      "title": "Konsultasi dengan Dokter",
+      "situation": "Pasien berkonsultasi dengan dokter karena kelelahan berkepanjangan dan gangguan tidur.",
+      "register": "polite",
+      "roles": {
+        "A": "Dokter",
+        "B": "Pasien"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Здравствуйте, проходите. Расскажите, что вас беспокоит в последнее время?",
+          "romaji": "Zdravstvuyte, prokhodite. Rasskazhite, chto vas bespokoit v posledneye vremya?",
+          "translation_id": "Halo, silakan masuk. Ceritakan apa yang mengganggu kesehatan Anda akhir-akhir ini?",
+          "notes": "'Что вас беспокоит?' adalah kalimat standar dokter untuk menanyakan keluhan."
+        },
+        {
+          "role": "B",
+          "native": "Уже две недели я чувствую постоянную усталость и почти не высыпаюсь, хотя ложусь рано.",
+          "romaji": "Uzhe dve nedeli ya chuvstvuyu postoyannuyu ustalost' i pochti ne vysypayus', khotya lozhus' rano.",
+          "translation_id": "Sudah dua minggu saya merasa lelah terus-menerus dan hampir tidak pernah tidur cukup, padahal saya tidur lebih awal.",
+          "notes": "'Высыпаться' berarti tidur dengan pulas dan merasa segar saat bangun."
+        },
+        {
+          "role": "A",
+          "native": "А головные боли или головокружение при этом бывают?",
+          "romaji": "A golovnyye boli ili golovokruzheniye pri etom byvayut?",
+          "translation_id": "Apakah disertai sakit kepala atau pusing saat mengalaminya?",
+          "notes": "'Бывают' menanyakan apakah suatu gejala muncul sesekali."
+        },
+        {
+          "role": "B",
+          "native": "Иногда к вечеру слегка кружится голова, особенно после работы за компьютером.",
+          "romaji": "Inogda k vecheru slegka kruzhitsya golova, osobenno posle raboty za komp'yuterom.",
+          "translation_id": "Kadang menjelang malam kepala terasa sedikit pusing, terutama setelah bekerja di depan komputer.",
+          "notes": "Pola 'работать за компьютером' memakai kata depan 'за' + instrumental."
+        },
+        {
+          "role": "A",
+          "native": "Давайте сначала измерим давление и сдадим общий анализ крови, чтобы исключить дефицит железа.",
+          "romaji": "Davayte snachala izmerim davleniye i sdadim obshchiy analiz krovi, chtoby isklyuchit' defitsit zheleza.",
+          "translation_id": "Mari kita ukur tekanan darah dulu dan lakukan tes darah umum untuk menyingkirkan kemungkinan kurang zat besi.",
+          "notes": "'Сдать анализ' adalah ungkapan baku untuk menjalani pemeriksaan laboratorium."
+        },
+        {
+          "role": "B",
+          "native": "Хорошо, доктор. Я смогу сдать кровь завтра утром натощак.",
+          "romaji": "Khorosho, doktor. Ya smogu sdat' krov' zavtra utrom natoshchak.",
+          "translation_id": "Baik, dokter. Saya bisa menjalani tes darah besok pagi dalam keadaan perut kosong.",
+          "notes": "'Натощак' berarti berpuasa makan sebelum tes medis."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-b1-3",
+      "level": "B1",
+      "title": "Debat Kerja Hibrida",
+      "situation": "Dua rekan kerja mendiskusikan kelebihan dan kekurangan bekerja dari rumah dibanding dari kantor.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan A",
+        "B": "Rekan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Ты слышал, что с нового месяца хотят вернуть всех в офис на полную неделю?",
+          "romaji": "Ty slyshal, chto s novogo mesyatsa khotyat vernut' vsekh v ofis na polnuyu nedelyu?",
+          "translation_id": "Kamu sudah dengar belum kalau mulai bulan baru mereka mau memulangkan semua ke kantor seminggu penuh?",
+          "notes": "Bentuk jamak tanpa subjek 'хотят' sering dipakai untuk merujuk ke manajemen secara umum."
+        },
+        {
+          "role": "B",
+          "native": "Да, и мне эта идея не очень нравится, потому что на дорогу уходит почти два часа в день.",
+          "romaji": "Da, i mne eta ideya ne ochen' nravitsya, potomu chto na dorogu ukhodit pochti dva chasa v den'.",
+          "translation_id": "Ya, dan aku kurang suka ide itu, soalnya perjalanan makan waktu hampir dua jam sehari.",
+          "notes": "'Уходит время на...' berarti waktu tersita untuk suatu hal."
+        },
+        {
+          "role": "A",
+          "native": "Согласен насчёт дороги, но дома иногда трудно сосредоточиться и решить рабочие вопросы быстро.",
+          "romaji": "Soglasen naschyot dorogi, no doma inogda trudno sosredotochit'sya i reshit' rabochiye voprosy bystro.",
+          "translation_id": "Setuju soal perjalanan, tapi di rumah kadang sulit berkonsentrasi dan menyelesaikan urusan kerja dengan cepat.",
+          "notes": "'Насчёт + genitif' berarti 'mengenai' atau 'soal'."
+        },
+        {
+          "role": "B",
+          "native": "Тогда гибридный график был бы идеальным вариантом: два дня в офисе для встреч, а три дня из дома.",
+          "romaji": "Togda gibridnyy grafik byl by ideal'nym variantom: dva dnya v ofise dlya vstrech, a tri dnya iz doma.",
+          "translation_id": "Kalau begitu jadwal hibrida bakal jadi pilihan ideal: dua hari di kantor untuk rapat, dan tiga hari dari rumah.",
+          "notes": "'Был бы' menyatakan pengandaian yang masuk akal."
+        },
+        {
+          "role": "A",
+          "native": "Да, так мы и команду не потеряем, и силы на переезды сэкономим.",
+          "romaji": "Da, tak my i komandu ne poteryayem, i sily na pereyezdy sekonomim.",
+          "translation_id": "Ya, dengan begitu kita tidak kehilangan kekompakan tim sekaligus menghemat tenaga di jalan.",
+          "notes": "Struktur 'и..., и...' menekankan dua keuntungan sekaligus."
+        },
+        {
+          "role": "B",
+          "native": "Отлично, давай подготовим аргументы и предложим этот формат на общем созвоне.",
+          "romaji": "Otlichno, davay podgotovim argumenty i predlozhim etot format na obshchem sozvone.",
+          "translation_id": "Bagus, ayo kita siapkan argumennya dan usulkan format ini saat rapat daring bersama.",
+          "notes": "'Созвон' adalah kata populer di dunia kerja Rusia untuk panggilan rapat daring."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-b1-4",
+      "level": "B1",
+      "title": "Melaporkan Gangguan Internet",
+      "situation": "Pelanggan menghubungi dukungan teknis karena koneksi Wi-Fi di rumahnya bermasalah.",
+      "register": "polite",
+      "roles": {
+        "A": "Teknisi Dukungan",
+        "B": "Pelanggan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Служба поддержки, оператор Игорь. Чем я могу вам помочь?",
+          "romaji": "Sluzhba podderzhki, operator Igor'. Chem ya mogu vam pomoch'?",
+          "translation_id": "Layanan dukungan, dengan operator Igor. Ada yang bisa saya bantu?",
+          "notes": "'Чем' (kasus instrumental dari 'что') dipakai setelah 'помочь' untuk menanyakan bentuk bantuan."
+        },
+        {
+          "role": "B",
+          "native": "Здравствуйте. У меня со вчерашнего вечера постоянно пропадает интернет.",
+          "romaji": "Zdravstvuyte. U menya so vcherashnego vechera postoyanno propadayet internet.",
+          "translation_id": "Halo. Sejak kemarin malam koneksi internet saya terus-menerus terputus.",
+          "notes": "'Пропадает' menggambarkan sinyal yang hilang-timbul."
+        },
+        {
+          "role": "A",
+          "native": "Понял вас. Вы уже пробовали перезагрузить роутер и проверить кабель?",
+          "romaji": "Ponyal vas. Vy uzhe probovali perezagruzit' router i proverit' kabel'?",
+          "translation_id": "Saya mengerti. Apakah Anda sudah mencoba menyalakan ulang router dan memeriksa kabelnya?",
+          "notes": "'Перезагрузить' adalah padanan resmi untuk restart perangkat."
+        },
+        {
+          "role": "B",
+          "native": "Да, я всё перезагружал, но индикатор сети всё равно мигает красным.",
+          "romaji": "Da, ya vsyo perezagruzhal, no indikator seti vsyo ravno migayet krasnym.",
+          "translation_id": "Ya, sudah saya nyalakan ulang semuanya, tetapi lampu indikator jaringan tetap berkedip merah.",
+          "notes": "'Всё равно' berarti 'tetap saja' meskipun usaha sudah dilakukan."
+        },
+        {
+          "role": "A",
+          "native": "Вижу по системе, что на линии в вашем доме зафиксирован обрыв. Завтра утром приедет мастер.",
+          "romaji": "Vizhu po sisteme, chto na linii v vashem dome zafiksirovan obryv. Zavtra utrom priyedet master.",
+          "translation_id": "Saya lihat di sistem bahwa tercatat putusnya kabel di jalur gedung Anda. Besok pagi teknisi akan datang.",
+          "notes": "'Мастер' di sini merujuk pada teknisi lapangan."
+        },
+        {
+          "role": "B",
+          "native": "Спасибо за быстрый ответ. Буду ждать звонка мастера с десяти утра.",
+          "romaji": "Spasibo za bystryy otvet. Budu zhdat' zvonka mastera s desyati utra.",
+          "translation_id": "Terima kasih atas respons cepatnya. Saya akan menunggu telepon teknisi mulai jam sepuluh pagi.",
+          "notes": "'Ждать + genitif' (звонка) digunakan ketika menunggu sesuatu yang spesifik."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-b1-5",
+      "level": "B1",
+      "title": "Wawancara Seleksi Beasiswa",
+      "situation": "Pewawancara menanyakan motivasi dan rencana riset seorang kandidat beasiswa pascasarjana.",
+      "register": "polite",
+      "roles": {
+        "A": "Pewawancara",
+        "B": "Kandidat"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Почему вы выбрали именно нашу программу для продолжения обучения в магистратуре?",
+          "romaji": "Pochemu vy vybrali imenno nashu programmu dlya prodolzheniya obucheniya v magistrature?",
+          "translation_id": "Mengapa Anda memilih program kami secara khusus untuk melanjutkan studi magister?",
+          "notes": "'Магистратура' adalah jenjang pendidikan S2 di Rusia."
+        },
+        {
+          "role": "B",
+          "native": "Меня привлекает сочетание сильной теоретической базы и практических исследований в области устойчивой энергетики.",
+          "romaji": "Menya privlekayet sochetaniye sil'noy teoreticheskoy bazy i prakticheskikh issledovaniy v oblasti ustoychivoy energetiki.",
+          "translation_id": "Saya tertarik pada perpaduan dasar teori yang kuat dan riset praktis di bidang energi berkelanjutan.",
+          "notes": "'В области + genitif' berarti 'di bidang...'."
+        },
+        {
+          "role": "A",
+          "native": "А над какой темой вы хотели бы работать во время учёбы?",
+          "romaji": "A nad kakoy temoy vy khoteli by rabotat' vo vremya uchyoby?",
+          "translation_id": "Lalu topik apa yang ingin Anda kerjakan selama masa studi?",
+          "notes": "'Работать над + instrumental' berarti mengerjakan proyek atau topik penelitian."
+        },
+        {
+          "role": "B",
+          "native": "Я планирую изучать интеграцию солнечных микросетей в отдалённых островных регионах.",
+          "romaji": "Ya planiruyu izuchat' integratsiyu solnechnykh mikrosetey v otdalyonnykh ostrovnykh regionakh.",
+          "translation_id": "Saya berencana meneliti integrasi jaringan mikro tenaga surya di wilayah kepulauan terpencil.",
+          "notes": "'Отдалённых' berarti terpencil atau jauh dari pusat."
+        },
+        {
+          "role": "A",
+          "native": "Очень актуальное направление. Как вы собираетесь применить эти знания после возвращения домой?",
+          "romaji": "Ochen' aktual'noye napravleniye. Kak vy sobirayetes' primenit' eti znaniya posle vozvrashcheniya domoy?",
+          "translation_id": "Bidang yang sangat relevan. Bagaimana Anda berencana menerapkan ilmu ini setelah kembali ke tanah air?",
+          "notes": "'Собираться + infinitif' menyatakan rencana atau niat yang sudah dipikirkan."
+        },
+        {
+          "role": "B",
+          "native": "Я хочу развивать пилотные проекты совместно с местными университетами и региональными властями.",
+          "romaji": "Ya khochu razvivat' pilotnyye proyekty sovmestno s mestnymi universitetami i regional'nymi vlastyami.",
+          "translation_id": "Saya ingin mengembangkan proyek perintis bersama universitas lokal dan pemerintah daerah.",
+          "notes": "'Совместно с' berarti bekerja sama dengan pihak lain."
+        }
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "id": "rp-ru-b2-1",
+      "level": "B2",
+      "title": "Menyelesaikan Konflik Tim",
+      "situation": "Dua anggota tim berbicara terbuka untuk mengatasi ketegangan akibat perubahan mendadak pada presentasi klien.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan A",
+        "B": "Rekan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Слушай, Игорь, у нас есть минута? Хочется спокойно обсудить вчерашнюю ситуацию с презентацией.",
+          "romaji": "Slushay, Igor', u nas yest' minuta? Khochetsya spokoyno obsudit' vcherashnyuyu situatsiyu s prezentatsiyey.",
+          "translation_id": "Dengar, Igor, ada waktu sebentar? Aku ingin bahas situasi presentasi kemarin dengan tenang.",
+          "notes": "'Хочется' (kalimat tak berpelaku) terasa lebih lembut daripada 'я хочу' dalam diskusi sensitif."
+        },
+        {
+          "role": "B",
+          "native": "Конечно, я сам чувствовал, что после созвона остался какой-то неприятный осадок.",
+          "romaji": "Konechno, ya sam chuvstvoval, chto posle sozvona ostalsya kakoy-to nepriyatnyy osadok.",
+          "translation_id": "Tentu, aku sendiri merasa ada sedikit rasa mengganjal yang tersisa setelah rapat tadi.",
+          "notes": "'Неприятный осадок' adalah idiom yang sangat alami untuk perasaan tidak enak setelah konflik."
+        },
+        {
+          "role": "A",
+          "native": "Честно говоря, меня задело то, что ты убрал мой блок с расчётами, даже не предупредив меня.",
+          "romaji": "Chestno govorya, menya zadelo to, chto ty ubral moy blok s raschyotami, dazhe ne preduprediv menya.",
+          "translation_id": "Jujur saja, aku agak tersinggung karena kamu menghapus bagian perhitunganku tanpa memberitahuku dulu.",
+          "notes": "'Меня задело' berarti 'hal itu menyinggung perasaanku'; 'не предупредив' adalah gerundium lampau."
+        },
+        {
+          "role": "B",
+          "native": "Признаю, я поступил некрасиво. Клиент попросил сократить слайды за полчаса до встречи, и я просто запаниковал.",
+          "romaji": "Priznayu, ya postupil nekrasivo. Kliyent poprosil sokratit' slaydy za polchasa do vstrechi, i ya prosto zapanikoval.",
+          "translation_id": "Aku akui, tindakanku kurang pantas. Klien minta slide diringkas setengah jam sebelum rapat, dan aku panik.",
+          "notes": "'Поступить некрасиво' berarti bersikap tidak etis atau kurang elok terhadap orang lain."
+        },
+        {
+          "role": "A",
+          "native": "Спасибо, что объяснил. Если в будущем возникнет такой аврал, просто напиши мне в мессенджер, и мы вместе всё поправим.",
+          "romaji": "Spasibo, chto ob'yasnil. Yesli v budushchem vozniknet takoy avral, prosto napishi mne v messendzher, i my vmeste vsyo popravim.",
+          "translation_id": "Terima kasih sudah menjelaskan. Kalau ke depannya muncul situasi darurat begitu, tinggal chat aku saja, dan kita perbaiki bersama.",
+          "notes": "'Аврал' adalah istilah kerja Rusia untuk kondisi mendesak penuh tekanan."
+        },
+        {
+          "role": "B",
+          "native": "Договорились, больше так не сделаю. Давай сегодня вечером сверим финальную версию для следующей встречи.",
+          "romaji": "Dogovorilis', bol'she tak ne sdelayu. Davay segodnya vecherom sverim final'nuyu versiyu dlya sleduyushchey vstrechi.",
+          "translation_id": "Sepakat, aku tidak akan ulangi lagi. Ayo nanti sore kita cocokkan versi final untuk pertemuan berikutnya.",
+          "notes": "'Сверить' berarti memeriksa kesesuaian dua dokumen atau bagian."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-b2-2",
+      "level": "B2",
+      "title": "Negosiasi Kontrak Freelance",
+      "situation": "Klien dan desainer lepas menyepakati batasan revisi serta jadwal pembayaran proyek.",
+      "register": "polite",
+      "roles": {
+        "A": "Klien",
+        "B": "Freelancer"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Нам очень нравится ваш стиль дизайна, однако предложенная смета немного превышает наш бюджет.",
+          "romaji": "Nam ochen' nravitsya vash stil' dizayna, odnako predlozhennaya smeta nemnogo prevyshayet nash byudzhet.",
+          "translation_id": "Kami sangat menyukai gaya desain Anda, namun rincian biaya yang diajukan sedikit melebihi anggaran kami.",
+          "notes": "'Смета' adalah rincian anggaran biaya proyek."
+        },
+        {
+          "role": "B",
+          "native": "Я понимаю ваши ограничения. Мы могли бы оптимизировать стоимость, если чётко зафиксируем объём задач и число правок.",
+          "romaji": "Ya ponimayu vashi ogranicheniya. My mogli by optimizirovat' stoimost', yesli chyotko zafiksiruyem ob'yom zadach i chislo pravok.",
+          "translation_id": "Saya memahami batasan Anda. Kita bisa mengoptimalkan biayanya jika kita menetapkan ruang lingkup tugas dan jumlah revisi dengan jelas.",
+          "notes": "'Правки' adalah istilah populer di industri kreatif untuk revisi."
+        },
+        {
+          "role": "A",
+          "native": "Сколько этапов согласования обычно входит в стандартный пакет услуг?",
+          "romaji": "Skol'ko etapov soglasovaniya obychno vkhodit v standartnyy paket uslug?",
+          "translation_id": "Berapa tahap persetujuan yang biasanya termasuk dalam paket layanan standar?",
+          "notes": "'Согласование' berarti proses peninjauan dan persetujuan."
+        },
+        {
+          "role": "B",
+          "native": "В базовый тариф включены два круга доработок, а всё, что выходит за эти рамки, оплачивается по почасовой ставке.",
+          "romaji": "V bazovyy tarif vklyucheny dva kruga dorabotok, a vsyo, chto vykhodit za eti ramki, oplachivayetsya po pochasovoy stavke.",
+          "translation_id": "Dalam tarif dasar sudah termasuk dua putaran penyempurnaan, dan segala hal di luar batas itu dibayar sesuai tarif per jam.",
+          "notes": "'Выходить за рамки' berarti melampaui batasan yang disepakati."
+        },
+        {
+          "role": "A",
+          "native": "Такой подход кажется справедливым, при условии что первый макет будет готов к десятому числу.",
+          "romaji": "Takoy podkhod kazhetsya spravedlivym, pri uslovii chto pervyy maket budet gotov k desyatomu chislu.",
+          "translation_id": "Pendekatan seperti itu terasa adil, dengan syarat purwarupa pertama selesai paling lambat tanggal sepuluh.",
+          "notes": "'При условии что' berarti 'dengan syarat bahwa'."
+        },
+        {
+          "role": "B",
+          "native": "Хорошо, я внесу эти пункты в договор и отправлю его вам сегодня после обеда вместе со счётом на предоплату.",
+          "romaji": "Khorosho, ya vnesu eti punkty v dogovor i otpravlyu yego vam segodnya posle obeda vmeste so schyotom na predoplatu.",
+          "translation_id": "Baik, saya akan memasukkan poin-poin tersebut ke dalam kontrak dan mengirimkannya siang ini bersama tagihan uang muka.",
+          "notes": "'Предоплата' berarti pembayaran di muka sebelum pekerjaan dimulai."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-b2-3",
+      "level": "B2",
+      "title": "Evaluasi Kampanye Pemasaran",
+      "situation": "Direktur pemasaran dan manajer kampanye membahas mengapa trafik iklan tinggi namun penjualan belum meningkat.",
+      "register": "polite",
+      "roles": {
+        "A": "Direktur",
+        "B": "Manajer Pemasaran"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Судя по ежемесячному отчёту, охват аудитории вырос на сорок процентов, но конверсия осталась на прежнем уровне.",
+          "romaji": "Sudya po yezhemesyachnomu otchyotu, okhvat auditorii vyros na sorok protsentov, no konversiya ostalas' na prezhnem urovne.",
+          "translation_id": "Menilik laporan bulanan, jangkauan audiens naik empat puluh persen, tetapi konversinya tetap di tingkat yang sama.",
+          "notes": "'Судя по + datif' berarti 'menilai dari' atau 'berdasarkan'."
+        },
+        {
+          "role": "B",
+          "native": "Верно, мы заметили, что пользователи активно кликают по рекламе, однако уходят на этапе оформления заказа.",
+          "romaji": "Verno, my zametili, chto pol'zovateli aktivno klikayut po reklame, odnako ukhodyat na etape oformleniya zakaza.",
+          "translation_id": "Betul, kami melihat pengguna aktif mengeklik iklan, namun mereka keluar pada tahap pengisian pesanan.",
+          "notes": "'На этапе + genitif' merujuk pada tahapan tertentu dalam alur pengguna."
+        },
+        {
+          "role": "A",
+          "native": "Как вы думаете, причина кроется в сложной форме регистрации или в недостаточно прозрачных условиях доставки?",
+          "romaji": "Kak vy dumayete, prichina kroyetsya v slozhnoy forme registratsii ili v nedostatochno prozrachnykh usloviyakh dostavki?",
+          "translation_id": "Menurut Anda, penyebabnya terletak pada formulir pendaftaran yang rumit atau syarat pengiriman yang kurang jelas?",
+          "notes": "'Причина кроется в...' adalah ungkapan elegan untuk 'akar masalahnya tersembunyi di...'."
+        },
+        {
+          "role": "B",
+          "native": "Скорее всего, влияют оба фактора, поэтому мы предлагаем упростить корзину и сразу показывать итоговую стоимость.",
+          "romaji": "Skoreye vsego, vliyayut oba faktora, poetomu my predlagayem uprostit' korzinu i srazu pokazyvat' itogovuyu stoimost'.",
+          "translation_id": "Kemungkinan besar kedua faktor berpengaruh, maka kami mengusulkan penyederhanaan keranjang belanja dan langsung menampilkan biaya akhir.",
+          "notes": "'Скорее всего' berarti 'kemungkinan besar'."
+        },
+        {
+          "role": "A",
+          "native": "Разумно. Имеет смысл временно снизить рекламный бюджет, пока разработчики не обновят страницу оплаты.",
+          "romaji": "Razumno. Imeyet smysl vremenno snizit' reklamnyy byudzhet, poka razrabotchiki ne obnovyat stranitsu oplaty.",
+          "translation_id": "Masuk akal. Ada baiknya kita turunkan sementara anggaran iklan sampai tim pengembang memperbarui halaman pembayaran.",
+          "notes": "Pola 'пока не + perfektif' berarti 'sampai suatu hal selesai dilakukan'."
+        },
+        {
+          "role": "B",
+          "native": "Согласен. Я сегодня поставлю задачу команде разработки и перераспределю часть средств на ретаргетинг.",
+          "romaji": "Soglasen. Ya segodnya postavlyu zadachu komande razrabotki i pereraspredelyu chast' sredstv na retargeting.",
+          "translation_id": "Setuju. Hari ini saya akan menugaskan tim pengembang dan mengalihkan sebagian dana ke retargeting.",
+          "notes": "'Поставить задачу' adalah ungkapan standar manajerial untuk memberi tugas."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-b2-4",
+      "level": "B2",
+      "title": "Mengkritisi Berita Media Sosial",
+      "situation": "Dua teman berdiskusi tentang cara memverifikasi informasi yang viral di media sosial.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Ты видел, сколько репостов набрала вчерашняя новость о закрытии всех ночных автобусов?",
+          "romaji": "Ty videl, skol'ko repostov nabrala vcherashnyaya novost' o zakrytii vsekh nochnykh avtobusov?",
+          "translation_id": "Kamu lihat berapa banyak repost yang diraih berita kemarin soal penutupan semua bus malam?",
+          "notes": "'Набрать' digunakan untuk jumlah tayangan, suka, atau repost."
+        },
+        {
+          "role": "B",
+          "native": "Видел, но я сразу зашёл на сайт департамента транспорта, и там не оказалось ни слова об этом.",
+          "romaji": "Videl, no ya srazu zashyol na sayt departamenta transporta, i tam ne okazalos' ni slova ob etom.",
+          "translation_id": "Lihat, tapi aku langsung buka situs dinas perhubungan, dan di sana tidak ada sepatah kata pun soal itu.",
+          "notes": "'Ни слова о...' menegaskan tidak adanya informasi sama sekali."
+        },
+        {
+          "role": "A",
+          "native": "Поразительно, насколько легко громкий заголовок заставляет людей верить слухам без всякой проверки.",
+          "romaji": "Porazitel'no, naskol'ko legko gromkiy zagolovok zastavlyayet lyudey verit' slukham bez vsyakoy proverki.",
+          "translation_id": "Mengejutkan sekali betapa mudahnya judul sensasional membuat orang percaya rumor tanpa verifikasi apa pun.",
+          "notes": "'Громкий заголовок' berarti judul berita yang heboh atau clickbait."
+        },
+        {
+          "role": "B",
+          "native": "Алгоритмы соцсетей как раз поощряют эмоциональную реакцию, а не вдумчивое чтение первоисточников.",
+          "romaji": "Algoritmy sotssetey kak raz pooshchryayut emotsional'nuyu reaktsiyu, a ne vdumchivoye chteniye pervoistochnikov.",
+          "translation_id": "Algoritme media sosial justru mendorong reaksi emosional, bukan pembacaan sumber primer secara cermat.",
+          "notes": "'Вдумчивый' berarti penuh pertimbangan dan teliti."
+        },
+        {
+          "role": "A",
+          "native": "Поэтому я стараюсь подписываться только на те издания, которые открыто указывают ссылки на документы.",
+          "romaji": "Poetomu ya starayus' podpisyvat'sya tol'ko na te izdaniya, kotoryye otkryto ukazyvayut ssylki na dokumenty.",
+          "translation_id": "Karena itu aku berusaha hanya mengikuti media yang terbuka mencantumkan tautan ke dokumen asli.",
+          "notes": "'Указывать ссылки' berarti mencantumkan referensi atau tautan rujukan."
+        },
+        {
+          "role": "B",
+          "native": "Здравый подход. Критическое мышление сегодня спасает от лишней тревоги лучше любых фильтров.",
+          "romaji": "Zdravyy podkhod. Kriticheskoye myshleniye segodnya spasayet ot lishney trevogi luchshe lyubykh fil'trov.",
+          "translation_id": "Pendekatan yang sehat. Berpikir kritis hari ini menyelamatkan kita dari kecemasan berlebih lebih baik daripada filter apa pun.",
+          "notes": "'Здравый подход' berarti cara berpikir yang waras dan realistis."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-b2-5",
+      "level": "B2",
+      "title": "Konsultasi Keuangan Pribadi",
+      "situation": "Seorang klien berkonsultasi dengan perencana keuangan mengenai dana darurat dan investasi jangka panjang.",
+      "register": "polite",
+      "roles": {
+        "A": "Perencana Keuangan",
+        "B": "Klien"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Прежде чем выбирать инвестиционные инструменты, давайте оценим, какую сумму вы готовы откладывать ежемесячно.",
+          "romaji": "Prezhde chem vybirat' investitsionnyye instrumenty, davayte otsenim, kakuyu summu vy gotovy otkladyvat' yezhemesyachno.",
+          "translation_id": "Sebelum memilih instrumen investasi, mari kita hitung berapa jumlah yang siap Anda sisihkan setiap bulan.",
+          "notes": "'Откладывать' berarti menyisihkan uang untuk ditabung atau diinvestasikan."
+        },
+        {
+          "role": "B",
+          "native": "После всех обязательных расходов у меня остаётся около двадцати процентов дохода, но я боюсь потерять деньги.",
+          "romaji": "Posle vsekh obyazatel'nykh raskhodov u menya ostayotsya okolo dvadtsati protsentov dokhoda, no ya boyus' poteryat' den'gi.",
+          "translation_id": "Setelah semua pengeluaran wajib, tersisa sekitar dua puluh persen pendapatan saya, namun saya takut kehilangan uang.",
+          "notes": "'Обязательные расходы' mengacu pada kebutuhan pokok dan tagihan tetap."
+        },
+        {
+          "role": "A",
+          "native": "Это естественное опасение. Поэтому первым шагом стоит сформировать финансовую подушку безопасности на шесть месяцев.",
+          "romaji": "Eto yestestvennoye opaseniye. Poetomu pervym shagom stoit sformirovat' finansovuyu podushku bezopasnosti na shest' mesyatsev.",
+          "translation_id": "Itu kekhawatiran yang wajar. Oleh karena itu, langkah pertama sebaiknya membentuk dana darurat untuk enam bulan.",
+          "notes": "'Подушка безопасности' secara harfiah berarti 'bantal pengaman', istilah populer Rusia untuk dana darurat."
+        },
+        {
+          "role": "B",
+          "native": "А где лучше хранить этот резерв, чтобы инфляция его не обесценила, но при этом деньги были доступны?",
+          "romaji": "A gde luchshe khranit' etot rezerv, chtoby inflyatsiya yego ne obestsenila, no pri etom den'gi byli dostupny?",
+          "translation_id": "Lalu di mana sebaiknya menyimpan cadangan itu agar tidak tergerus inflasi, tetapi uangnya tetap mudah diakses?",
+          "notes": "'Обесценить' berarti menurunkan nilai sesuatu."
+        },
+        {
+          "role": "A",
+          "native": "Подойдёт накопительный счёт с ежедневным начислением процентов, а уже излишки можно направить в облигации.",
+          "romaji": "Podoydyot nakopitel'nyy schyot s yezhednevnym nachisleniyem protsentov, a uzhe izlishki mozhno napravit' v obligatsii.",
+          "translation_id": "Rekening tabungan dengan perhitungan bunga harian cocok untuk itu, lalu kelebihannya bisa diarahkan ke obligasi.",
+          "notes": "'Начисление процентов' berarti pemberian atau penghitungan bunga."
+        },
+        {
+          "role": "B",
+          "native": "Такой поэтапный план внушает доверие. Давайте начнём с расчёта резерва прямо сейчас.",
+          "romaji": "Takoy poetapnyy plan vnushayet doveriye. Davayte nachnyom s raschyota rezerva pryamo seychas.",
+          "translation_id": "Rencana bertahap seperti ini menumbuhkan rasa percaya diri. Mari kita mulai menghitung dana cadangannya sekarang.",
+          "notes": "'Внушать доверие' adalah kolokasi baku yang berarti 'membangkitkan rasa percaya'."
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "id": "rp-ru-c1-1",
+      "level": "C1",
+      "title": "Manajemen Krisis Komunikasi",
+      "situation": "Juru bicara perusahaan dan konsultan krisis merumuskan pernyataan publik setelah gangguan layanan besar.",
+      "register": "polite",
+      "roles": {
+        "A": "Juru Bicara",
+        "B": "Konsultan Krisis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "СМИ уже подхватили сообщения о сбое платёжной системы; если мы промедлим с комментарием, информационный вакуум заполнят домыслы.",
+          "romaji": "SMI uzhe podkhvatili soobshcheniya o sboye platyozhnoy sistemy; yesli my promedlim s kommentariyem, informatsionnyy vakuum zapolnyat domysly.",
+          "translation_id": "Media sudah mengangkat kabar gangguan sistem pembayaran kita; jika kita menunda komentar, kekosongan informasi akan diisi oleh spekulasi.",
+          "notes": "'Домыслы' berarti dugaan atau desas-desus tanpa bukti."
+        },
+        {
+          "role": "B",
+          "native": "Совершенно верно, но в первом заявлении категорически нельзя ни преуменьшать масштаб проблемы, ни перекладывать вину на подрядчиков.",
+          "romaji": "Sovershenno verno, no v pervom zayavlenii kategoricheski nel'zya ni preumen'shat' masshtab problemy, ni perekladyvat' vinu na podryadchikov.",
+          "translation_id": "Benar sekali, namun dalam pernyataan pertama kita mutlak tidak boleh mengecilkan skala masalah maupun melempar kesalahan kepada vendor.",
+          "notes": "'Перекладывать вину' berarti mengalihkan tanggung jawab atas kesalahan."
+        },
+        {
+          "role": "A",
+          "native": "Техническая группа пока не установила первопричину сбоя. Как нам сформулировать позицию, не давая преждевременных обещаний?",
+          "romaji": "Tekhnicheskaya gruppa poka ne ustanovila pervoprichinu sboya. Kak nam sformulirovat' pozitsiyu, ne davaya prezhdevremennykh obeshchaniy?",
+          "translation_id": "Tim teknis belum memastikan akar penyebab gangguannya. Bagaimana kita merumuskan sikap tanpa memberi janji yang terlalu dini?",
+          "notes": "'Первопричина' berarti akar penyebab utama."
+        },
+        {
+          "role": "B",
+          "native": "Сфокусируйтесь на том, что уже предпринято для защиты средств клиентов, и обозначьте точное время следующего официального обновления.",
+          "romaji": "Sfokusiruytes' na tom, chto uzhe predprinyato dlya zashchity sredstv kliyentov, i oboznach'te tochnoye vremya sleduyushchego ofitsial'nogo obnovleniya.",
+          "translation_id": "Berfokuslah pada langkah yang sudah diambil untuk melindungi dana nasabah, lalu tetapkan waktu pasti pembaruan resmi berikutnya.",
+          "notes": "'Предпринято' adalah bentuk pasif singkat dari 'предпринять' (mengambil tindakan)."
+        },
+        {
+          "role": "A",
+          "native": "То есть мы прямо признаём сам факт сбоя, гарантируем сохранность данных и обещаем отчитаться через два часа?",
+          "romaji": "To yest' my pryamo priznayom sam fakt sboya, garantiruyem sokhrannost' dannykh i obeshchayem otchitat'sya cherez dva chasa?",
+          "translation_id": "Artinya kita mengakui secara langsung fakta gangguannya, menjamin keamanan data, dan berjanji melapor kembali dalam dua jam?",
+          "notes": "'Сохранность данных' mengacu pada keutuhan dan keamanan data."
+        },
+        {
+          "role": "B",
+          "native": "Именно так. Прозрачность и чёткий регламент обратной связи снимают напряжение гораздо эффективнее обтекаемых формулировок.",
+          "romaji": "Imenno tak. Prozrachnost' i chyotkiy reglament obratnoy svyazi snimayut napryazheniye gorazdo effektivneye obtekayemykh formulirovok.",
+          "translation_id": "Tepat sekali. Transparansi dan tata laksana komunikasi yang jelas meredakan ketegangan jauh lebih efektif daripada kalimat yang mengelak.",
+          "notes": "'Обтекаемые формулировки' berarti pernyataan diplomatis yang sengaja dibuat kabur."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-c1-2",
+      "level": "C1",
+      "title": "Ujian Proposal Riset Akademik",
+      "situation": "Dosen penguji menguji ketahanan metodologi seorang peneliti doktoral saat seminar proposal.",
+      "register": "polite",
+      "roles": {
+        "A": "Penguji",
+        "B": "Peneliti"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Ваша гипотеза выглядит убедительно, однако у меня возникают сомнения относительно репрезентативности выбранной выборки.",
+          "romaji": "Vasha gipoteza vyglyadit ubeditel'no, odnako u menya voznikayut somneniya otnositel'no reprezentativnosti vybrannoy vyborki.",
+          "translation_id": "Hipotesis Anda tampak meyakinkan, namun saya memiliki keraguan mengenai keterwakilan sampel yang dipilih.",
+          "notes": "'Относительно + genitif' adalah preposisi formal untuk 'berkenaan dengan'."
+        },
+        {
+          "role": "B",
+          "native": "Благодарю за замечание. Поскольку целевая группа труднодоступна, мы применили стратифицированный отбор по ключевым демографическим признакам.",
+          "romaji": "Blagodaryu za zamechaniye. Poskol'ku tselevaya gruppa trudnodostupna, my primenili stratifitsirovannyy otbor po klyuchevym demograficheskim priznakam.",
+          "translation_id": "Terima kasih atas catatan tersebut. Mengingat kelompok sasarannya sulit dijangkau, kami menerapkan seleksi terstratifikasi berdasarkan ciri demografis utama.",
+          "notes": "'Поскольку' adalah konjungsi kausal formal yang sepadan dengan 'karena/mengingat'."
+        },
+        {
+          "role": "A",
+          "native": "Это отчасти снижает риск перекоса, но каким образом вы намерены нивелировать эффект самоотбора респондентов?",
+          "romaji": "Eto otchasti snizhayet risk perekosa, no kakim obrazom vy namereny nivelirovat' effekt samootbora respondentov?",
+          "translation_id": "Hal itu sebagian mengurangi risiko ketimpangan, tetapi dengan cara apa Anda bermaksud menetralkan efek seleksi mandiri responden?",
+          "notes": "'Нивелировать' adalah istilah akademik untuk meredam atau menyeimbangkan bias."
+        },
+        {
+          "role": "B",
+          "native": "Мы вводим поправочные коэффициенты при статистической обработке и сопоставляем опросные данные с результатами глубинных интервью.",
+          "romaji": "My vvodim popravochnyye koeffitsiyenty pri statisticheskoy obrabotke i sopostavlyayem oprosnyye dannyye s rezul'tatami glubinnykh interv'yu.",
+          "translation_id": "Kami menerapkan koefisien koreksi dalam pengolahan statistik dan membandingkan data survei dengan hasil wawancara mendalam.",
+          "notes": "'Сопоставлять' berarti membandingkan dua sumber data secara sistematis."
+        },
+        {
+          "role": "A",
+          "native": "Подобная триангуляция методов действительно повышает валидность выводов, при условии что ограничения будут честно отражены в тексте.",
+          "romaji": "Podobnaya triangulyatsiya metodov deystvitel'no povyshayet validnost' vyvodov, pri uslovii chto ogranicheniya budut chestno otrazheny v tekste.",
+          "translation_id": "Triangulasi metode semacam itu memang meningkatkan validitas kesimpulan, asalkan keterbatasannya dicerminkan secara jujur dalam naskah.",
+          "notes": "'Отражены' (partisip pasif) berarti tercermin atau terdokumentasikan."
+        },
+        {
+          "role": "B",
+          "native": "Безусловно, я посвящу методологическим ограничениям и границам применимости отдельный раздел во второй главе.",
+          "romaji": "Bezuslovno, ya posvyashchu metodologicheskim ogranicheniyam i granitsam primenimosti otdel'nyy razdel vo vtoroy glave.",
+          "translation_id": "Tentu saja, saya akan mendedikasikan satu subbab tersendiri pada bab kedua untuk membahas keterbatasan metodologis dan batas keberlakuannya.",
+          "notes": "'Границы применимости' berarti batas ruang lingkup di mana temuan riset tetap berlaku."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-c1-3",
+      "level": "C1",
+      "title": "Etika Kecerdasan Buatan",
+      "situation": "Ahli etika teknologi dan kepala insinyur berdiskusi tentang akuntabilitas sistem otomatisasi keputusan publik.",
+      "register": "polite",
+      "roles": {
+        "A": "Ahli Etika",
+        "B": "Insinyur Utama"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Когда алгоритм определяет право гражданина на социальную поддержку, система не имеет права оставаться непрозрачным чёрным ящиком.",
+          "romaji": "Kogda algoritm opredelyayet pravo grazhdanina na sotsial'nuyu podderzhku, sistema ne imeyet prava ostavat'sya neprozrachnym chyornym yashchikom.",
+          "translation_id": "Ketika algoritme menentukan hak warga negara atas bantuan sosial, sistem tidak berhak tetap menjadi kotak hitam yang tidak transparan.",
+          "notes": "'Не имеет права' memberi penekanan normatif yang tegas."
+        },
+        {
+          "role": "B",
+          "native": "В принципе я разделяю вашу позицию, однако требование полной интерпретируемости иногда вступает в конфликт с точностью модели.",
+          "romaji": "V printsipe ya razdelyayu vashu pozitsiyu, odnako trebovaniye polnoy interpretiruyemosti inogda vstupayet v konflikt s tochnost'yu modeli.",
+          "translation_id": "Pada prinsipnya saya sependapat dengan sikap Anda, namun tuntutan interpretabilitas penuh kadang berbenturan dengan akurasi model.",
+          "notes": "'Вступать в конфликт с...' berarti bertentangan atau berbenturan dengan prinsip lain."
+        },
+        {
+          "role": "A",
+          "native": "Этот компромисс очевиден, но с этической точки зрения цена необъяснённого отказа для человека несопоставима с парой процентов погрешности.",
+          "romaji": "Etot kompromiss ocheviden, no s eticheskoy tochki zreniya tsena neob'yasnyonnogo otkaza dlya cheloveka nesopostavima s paroy protsentov pogreshnosti.",
+          "translation_id": "Kompromi itu jelas, tetapi dari sudut pandang etika, dampak penolakan tanpa penjelasan bagi seseorang tidak sebanding dengan selisih beberapa persen galat.",
+          "notes": "'Несопоставима с...' berarti 'tidak dapat dibandingkan atau jauh lebih berat daripada...'."
+        },
+        {
+          "role": "B",
+          "native": "Компромиссное решение есть: мы можем внедрить механизмы объяснимого ИИ, фиксирующие вклад каждого фактора в итоговое решение.",
+          "romaji": "Kompromissnoye resheniye yest': my mozhem vnedrit' mekhanizmy ob'yasnimogo II, fiksiruyushchiye vklad kazhdogo faktora v itogovoye resheniye.",
+          "translation_id": "Ada solusi kompromi: kita dapat menerapkan mekanisme AI yang dapat dijelaskan, yang merekam kontribusi tiap faktor terhadap keputusan akhir.",
+          "notes": "'Внедрить' adalah kata kerja baku untuk mengimplementasikan teknologi atau sistem baru."
+        },
+        {
+          "role": "A",
+          "native": "Лишь бы эти отчёты были понятны рядовому специалисту и позволяли оспорить ошибочный вердикт, а не служили формальной отпиской.",
+          "romaji": "Lish' by eti otchyoty byli ponyatny ryadovomu spetsialistu i pozvolyali osporit' oshibochnyy verdikt, a ne sluzhili formal'noy otpiskoy.",
+          "translation_id": "Asalkan laporan tersebut dapat dipahami petugas biasa dan memungkinkan untuk menggugat putusan yang keliru, bukan sekadar menjadi formalitas kosong.",
+          "notes": "'Отписка' adalah kata khas Rusia untuk jawaban birokratis yang sekadar menggugurkan kewajiban."
+        },
+        {
+          "role": "B",
+          "native": "Разумеется, без процедуры человеческой верификации на спорных случаях ни одна модель не должна запускаться в эксплуатацию.",
+          "romaji": "Razumeyetsya, bez protsedury chelovecheskoy verifikatsii na spornykh sluchayakh ni odna model' ne dolzhna zapuskat'sya v ekspluatatsiyu.",
+          "translation_id": "Tentu saja, tanpa prosedur verifikasi manusia pada kasus-kasus yang diperdebatkan, tidak satu pun model boleh dioperasikan secara penuh.",
+          "notes": "'Запускаться в эксплуатацию' adalah istilah teknis untuk merilis sistem ke tahap produksi."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-c1-4",
+      "level": "C1",
+      "title": "Negosiasi Kemitraan Strategis",
+      "situation": "Dua eksekutif menegosiasikan klausul eksklusivitas wilayah dalam kerja sama distribusi teknologi.",
+      "register": "polite",
+      "roles": {
+        "A": "Direktur Mitra",
+        "B": "Eksekutif Perusahaan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Поскольку мы берём на себя все затраты по выводу продукта на местный рынок, наша компания рассчитывает на эксклюзивные права в регионе.",
+          "romaji": "Poskol'ku my beryom na sebya vse zatraty po vyvodu produkta na mestnyy rynok, nasha kompaniya rasschityvayet na eksklyuzivnyye prava v regione.",
+          "translation_id": "Karena kami menanggung seluruh biaya peluncuran produk ke pasar lokal, perusahaan kami mengharapkan hak eksklusif di kawasan tersebut.",
+          "notes": "'Брать на себя затраты' berarti menanggung biaya sepenuhnya."
+        },
+        {
+          "role": "B",
+          "native": "Мы ценим вашу готовность инвестировать в продвижение, но безусловный эксклюзив создаёт риск стагнации при падении спроса.",
+          "romaji": "My tsenim vashu gotovnost' investirovat' v prodvizheniye, no bezuslovnyy eksklyuziv sozdayot risk stagnatsii pri padenii sprosa.",
+          "translation_id": "Kami menghargai kesediaan Anda berinvestasi dalam promosi, namun eksklusivitas tanpa syarat menciptakan risiko stagnasi jika permintaan menurun.",
+          "notes": "'При падении спроса' menyatakan kondisi ketika permintaan pasar melemah."
+        },
+        {
+          "role": "A",
+          "native": "Какую конструкцию соглашения вы сочли бы сбалансированной для защиты интересов обеих сторон?",
+          "romaji": "Kakuyu konstruktsiyu soglasheniya vy sochli by sbalansirovannoy dlya zashchity interesov obeikh storon?",
+          "translation_id": "Struktur perjanjian seperti apa yang Anda anggap seimbang untuk melindungi kepentingan kedua belah pihak?",
+          "notes": "'Сочли бы' berasal dari 'счесть' (menganggap/menilai) dalam ragam bisnis tinggi."
+        },
+        {
+          "role": "B",
+          "native": "Предлагаем увязать эксклюзивность с выполнением поэтапных планов продаж, пересматриваемых по итогам каждого года.",
+          "romaji": "Predlagayem uvyazat' eksklyuzivnost' s vypolneniyem poetapnykh planov prodazh, peresmatrivayemykh po itogam kazhdogo goda.",
+          "translation_id": "Kami mengusulkan untuk mengaitkan eksklusivitas dengan pencapaian target penjualan bertahap yang ditinjau kembali setiap akhir tahun.",
+          "notes": "'Увязать с...' berarti mengikat satu ketentuan dengan pencapaian ketentuan lain."
+        },
+        {
+          "role": "A",
+          "native": "Такая модель приемлема, если в первый год заложить льготный период на адаптацию и сертификацию продукции.",
+          "romaji": "Takaya model' priyemlema, yesli v pervyy god zalozhit' l'gotnyy period na adaptatsiyu i sertifikatsiyu produktsii.",
+          "translation_id": "Model seperti itu dapat diterima, jika pada tahun pertama dimasukkan masa tenggang untuk adaptasi dan sertifikasi produk.",
+          "notes": "'Льготный период' berarti masa keringanan atau grace period dalam kontrak."
+        },
+        {
+          "role": "B",
+          "native": "Договорились. Я поручу юридическому отделу подготовить проект договора с учётом этой оговорки к пятнице.",
+          "romaji": "Dogovorilis'. Ya poruchu yuridicheskomu otdelu podgotovit' proyekt dogovora s uchyotom etoy ogovorki k pyatnitse.",
+          "translation_id": "Sepakat. Saya akan menugaskan departemen hukum menyiapkan draf perjanjian dengan klausul pengecualian tersebut paling lambat Jumat.",
+          "notes": "'Оговорка' dalam hukum bisnis berarti syarat pengecualian atau klausul khusus."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-c1-5",
+      "level": "C1",
+      "title": "Psikologi Organisasi & Kelelahan Kerja",
+      "situation": "Psikolog organisasi berdiskusi dengan direktur SDM mengenai tingginya tingkat kejenuhan karyawan di tim teknik.",
+      "register": "polite",
+      "roles": {
+        "A": "Psikolog Organisasi",
+        "B": "Direktur SDM"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "По результатам анонимного опроса видно, что выгорание в инженерных командах вызвано не столько объёмом работы, сколько размытыми приоритетами.",
+          "romaji": "Po rezul'tatam anonimnogo oprosa vidno, chto vygoraniye v inzhenernykh komandakh vyzvano ne stol'ko ob'yomom raboty, skol'ko razmytymi prioritetami.",
+          "translation_id": "Dari hasil survei anonim terlihat bahwa kelelahan mental di tim teknik bukan disebabkan oleh banyaknya pekerjaan, melainkan oleh prioritas yang kabur.",
+          "notes": "Konstruksi 'не столько..., сколько...' sangat efektif untuk membandingkan penyebab secara tajam."
+        },
+        {
+          "role": "B",
+          "native": "Признаться, это неожиданно: мы как раз недавно расширили штат, чтобы снизить текущую нагрузку на ведущих разработчиков.",
+          "romaji": "Priznat'sya, eto neozhidanno: my kak raz nedavno rasshirili shtat, chtoby snizit' tekushchuyu nagruzku na vedushchikh razrabotchikov.",
+          "translation_id": "Harus diakui itu mengejutkan: kami baru saja menambah jumlah staf untuk mengurangi beban kerja para pengembang senior.",
+          "notes": "'Признаться' adalah sisipan sopan yang berarti 'terus terang'."
+        },
+        {
+          "role": "A",
+          "native": "Дело в том, что частая смена целей в середине спринта обесценивает усилия команды и формирует ощущение бессмысленности.",
+          "romaji": "Delo v tom, chto chastaya smena tseley v seredine sprinta obestsenivayet usiliya komandy i formiruyet oshchushcheniye bessmyslennosti.",
+          "translation_id": "Masalahnya, perubahan target yang terlalu sering di tengah sprint membuat upaya tim terasa sia-sia dan menumbuhkan rasa kehilangan makna.",
+          "notes": "'Дело в том, что...' digunakan untuk memperkenalkan inti penjelasan."
+        },
+        {
+          "role": "B",
+          "native": "То есть дополнительные выходные или корпоративные бонусы здесь сработают лишь как временная мера?",
+          "romaji": "To yest' dopolnitel'nyye vykhodnyye ili korporativnyye bonusy zdes' srabotayut lish' kak vremennaya mera?",
+          "translation_id": "Jadi tambahan hari libur atau bonus perusahaan di sini hanya akan bekerja sebagai langkah sementara?",
+          "notes": "'Временная мера' berarti solusi jangka pendek yang tidak menyentuh akar masalah."
+        },
+        {
+          "role": "A",
+          "native": "Именно. Устойчивое восстановление начинается с предсказуемости процессов и реального права сотрудников говорить 'нет' срочным задачам.",
+          "romaji": "Imenno. Ustoychivoye vosstanovleniye nachinayetsya s predskazuyemosti protsessov i real'nogo prava sotrudnikov govorit' 'net' srochnym zadacham.",
+          "translation_id": "Tepat. Pemulihan yang berkelanjutan dimulai dari kepastian alur kerja dan hak nyata karyawan untuk menolak tugas mendadak.",
+          "notes": "'Предсказуемость' berarti keterprediksian atau konsistensi proses."
+        },
+        {
+          "role": "B",
+          "native": "Ценный вывод. Я вынесу вопрос о заморозке внеплановых правок на ближайшее совещание руководителей отделов.",
+          "romaji": "Tsennyy vyvod. Ya vynesu vopros o zamorozke vneplanovykh pravok na blizhaysheye soveshchaniye rukovoditeley otdelov.",
+          "translation_id": "Kesimpulan yang sangat berharga. Saya akan mengangkat isu pembekuan perubahan di luar rencana pada rapat pimpinan divisi terdekat.",
+          "notes": "'Вынести вопрос на совещание' berarti membawa suatu agenda resmi ke rapat."
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "id": "rp-ru-c2-1",
+      "level": "C2",
+      "title": "Panel Kebijakan Ekonomi Global",
+      "situation": "Moderator forum dan ekonom senior menganalisis dilema bank sentral menghadapi inflasi yang membandel.",
+      "register": "polite",
+      "roles": {
+        "A": "Moderator",
+        "B": "Ekonom Senior"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Складывается впечатление, что регуляторы оказались между Сциллой и Харибдой: затяжная инфляция с одной стороны и стагнация производства с другой.",
+          "romaji": "Skladyvayetsya vpechatleniye, chto regulyatory okazalis' mezhdu Stsilloy i Kharibdoy: zatyazhnaya inflyatsiya s odnoy storony i stagnatsiya proizvodstva s drugoy.",
+          "translation_id": "Muncul kesan bahwa para regulator terjebak di antara Scylla dan Charybdis: inflasi berkepanjangan di satu sisi dan stagnasi produksi di sisi lain.",
+          "notes": "'Между Сциллой и Харибдой' adalah ungkapan sastra dan ekonomi untuk dilema antara dua bahaya besar."
+        },
+        {
+          "role": "B",
+          "native": "Метафора точна. Преждевременное смягчение денежно-кредитной политики чревато тем, что инфляционные ожидания вновь закрепятся на высоком уровне.",
+          "romaji": "Metafora tochna. Prezhdevremennoye smyagcheniye denezhno-kreditnoy politiki chrevato tem, chto inflyatsionnyye ozhidaniya vnov' zakrepyatsya na vysokom urovne.",
+          "translation_id": "Metafora itu tepat. Pelonggaran kebijakan moneter yang terlalu dini berisiko membuat ekspektasi inflasi kembali mengakar di level tinggi.",
+          "notes": "'Чревато тем, что...' adalah ungkapan baku tinggi yang berarti 'mengandung konsekuensi berbahaya berupa...'."
+        },
+        {
+          "role": "A",
+          "native": "Между тем скептики утверждают, что чрезмерно жёсткая ставка душит инвестиционную активность быстрее, чем успевает остудить потребительский спрос.",
+          "romaji": "Mezhdu tem skeptiki utverzhdayut, chto chrezmerno zhyostkaya stavka dushit investitsionnuyu aktivnost' bystreye, chem uspevayet ostudit' potrebitel'skiy spros.",
+          "translation_id": "Sementara itu, kalangan skeptis berpendapat bahwa suku bunga yang terlalu ketat mencekik aktivitas investasi lebih cepat daripada kemampuannya mendinginkan permintaan konsumen.",
+          "notes": "'Душить активность' menggunakan kata kerja ekspresif untuk menggambarkan tekanan ekonomi."
+        },
+        {
+          "role": "B",
+          "native": "В этом упрёке есть резон, но ключевая ставка по своей природе инструмент грубой настройки, не способный точечно поддерживать отдельные отрасли.",
+          "romaji": "V etom upryoke yest' rezon, no klyuchevaya stavka po svoyey prirode instrument gruboy nastroyki, ne sposobnyy tochechno podderzhivat' otdel'nyye otrasli.",
+          "translation_id": "Ada benarnya kritik tersebut, namun suku bunga acuan pada hakikatnya adalah instrumen penyesuaian kasar yang tidak mampu menopang sektor tertentu secara presisi.",
+          "notes": "'В этом есть резон' berarti 'ada dasar kebenaran dalam argumen itu'."
+        },
+        {
+          "role": "A",
+          "native": "Следует ли из этого, что центр тяжести в стабилизации экономики должен сместиться в сторону адресной фискальной политики?",
+          "romaji": "Sleduyet li iz etogo, chto tsentr tyazhesti v stabilizatsii ekonomiki dolzhen smestit'sya v storonu adresnoy fiskal'noy politiki?",
+          "translation_id": "Apakah dari situ dapat disimpulkan bahwa titik berat stabilisasi ekonomi harus bergeser ke arah kebijakan fiskal yang tepat sasaran?",
+          "notes": "'Следует ли из этого...' adalah cara analitis untuk menarik implikasi logis."
+        },
+        {
+          "role": "B",
+          "native": "Вне всякого сомнения. Без выверенных бюджетных решений центральный банк обречён балансировать на тонком льду в одиночку.",
+          "romaji": "Vne vsyakogo somneniya. Bez vyverennykh byudzhetnykh resheniy tsentral'nyy bank obrechyon balansirovat' na tonkom l'du v odinochku.",
+          "translation_id": "Tanpa keraguan sedikit pun. Tanpa keputusan anggaran yang terukur, bank sentral terpaksa menyeimbangkan diri di atas es tipis sendirian.",
+          "notes": "'Балансировать на тонком льду' menggambarkan situasi penuh risiko yang menuntut kehati-hatian ekstrem."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-c2-2",
+      "level": "C2",
+      "title": "Bedah Sastra & Narasi Modern",
+      "situation": "Kritikus sastra dan novelis membahas teknik narator yang tidak dapat diandalkan serta ketiadaan resolusi moral dalam karya terbaru.",
+      "register": "polite",
+      "roles": {
+        "A": "Kritikus",
+        "B": "Novelis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Притягательность вашего романа во многом строится на том, как ненавязчиво рассказчик сам себя опровергает между строк.",
+          "romaji": "Prityagatel'nost' vashego romana vo mnogom stroitsya na tom, kak nenavyazchivo rasskazchik sam sebya oprovergayet mezhdu strok.",
+          "translation_id": "Daya pikat novel Anda sebagian besar bertumpu pada bagaimana sang narator secara halus membantah dirinya sendiri di balik kata-kata tersirat.",
+          "notes": "'Ненавязчиво' berarti secara halus tanpa terasa memaksakan."
+        },
+        {
+          "role": "B",
+          "native": "Мне хотелось расшатать доверие читателя к мнимой объективности памяти и показать, сколь избирательно мы конструируем собственную правоту.",
+          "romaji": "Mne khotelos' rasshatat' doveriye chitatelya k mnimoy ob'yektivnosti pamyati i pokazat', skol' izbiratel'no my konstruiruyem sobstvennuyu pravotu.",
+          "translation_id": "Saya ingin menggoyahkan kepercayaan pembaca terhadap objektivitas semu dari ingatan serta menunjukkan betapa selektifnya kita membangun pembenaran diri.",
+          "notes": "'Сколь' adalah bentuk sastra yang halus untuk 'betapa' atau 'seberapa'."
+        },
+        {
+          "role": "A",
+          "native": "Однако некоторые обозреватели усмотрели в этой сдержанной иронии риск морального релятивизма, размывающего этический нерв повествования.",
+          "romaji": "Odnako nekotoryye obozrevateli usmotreli v etoy sderzhannoy ironii risk moral'nogo relyativizma, razmyvayushchego eticheskiy nerv povestvovaniya.",
+          "translation_id": "Namun beberapa pengulas melihat dalam ironi yang tertahan itu adanya risiko relativisme moral yang mengaburkan urat nadi etis penceritaan.",
+          "notes": "'Усмотреть в...' adalah kata kerja formal yang berarti 'menangkap atau menilai adanya suatu kecenderungan'."
+        },
+        {
+          "role": "B",
+          "native": "На мой взгляд, литература утрачивает подлинную остроту ровно в тот миг, когда начинает преподносить нравственный приговор на блюдечке.",
+          "romaji": "Na moy vzglyad, literatura utrachivayet podlinnuyu ostrotu rovno v tot mig, kogda nachinayet prepodnosit' nravstvennyy prigovor na blyudechke.",
+          "translation_id": "Menurut pandangan saya, sastra kehilangan ketajaman sejatinya tepat pada detik ia mulai menyodorkan vonis moral di atas piring saji.",
+          "notes": "'Преподносить на блюдечке' adalah idiom untuk menyajikan sesuatu secara mentah-mentah tanpa ruang tafsir."
+        },
+        {
+          "role": "A",
+          "native": "Стало быть, недосказанность финала задумана не как художественная уловка, а как приглашение к внутреннему суду самого читателя?",
+          "romaji": "Stalo byt', nedoskazannost' finala zadumana ne kak khudozhestvennaya ulovka, a kak priglasheniye k vnutrennemu sudu samogo chitatelya?",
+          "translation_id": "Kalau begitu, ketertahanan makna di bagian akhir dirancang bukan sebagai muslihat artistik, melainkan sebagai undangan bagi pengadilan batin pembaca sendiri?",
+          "notes": "'Недосказанность' berarti sesuatu yang sengaja dibiarkan tidak terucap tuntas."
+        },
+        {
+          "role": "B",
+          "native": "Именно. Подлинная развязка наступает лишь тогда, когда книга закрыта, а сомнение продолжает точить читателя.",
+          "romaji": "Imenno. Podlinnaya razvyazka nastupayet lish' togda, kogda kniga zakryta, a somneniye prodolzhayet tochit' chitatelya.",
+          "translation_id": "Tepat sekali. Penyelesaian sejati baru hadir ketika buku telah ditutup, sementara keraguan terus menggerogoti pikiran pembaca.",
+          "notes": "'Точить' secara kiasan menggambarkan pikiran atau keraguan yang terus bekerja perlahan."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-c2-3",
+      "level": "C2",
+      "title": "Diplomasi & Mediasi Konflik",
+      "situation": "Mediator dan kepala delegasi merumuskan kompromi bahasa hukum untuk memecah kebuntuan perundingan.",
+      "register": "polite",
+      "roles": {
+        "A": "Mediator",
+        "B": "Kepala Delegasi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Обе стороны разделяют конечную цель меморандума, однако нынешняя редакция четвёртой статьи по-прежнему вызывает отторжение у вашей делегации.",
+          "romaji": "Obe storony razdelyayut konechnuyu tsel' memoranduma, odnako nyneshnyaya redaktsiya chetvyortoy stat'i po-prezhnemu vyzyvayet ottorzheniye u vashey delegatsii.",
+          "translation_id": "Kedua belah pihak menyepakati tujuan akhir memorandum, namun redaksi pasal keempat saat ini masih menimbulkan penolakan keras dari delegasi Anda.",
+          "notes": "'Вызывать отторжение' berarti memicu penolakan prinsipil."
+        },
+        {
+          "role": "B",
+          "native": "В самом деле. Формулировка об 'обязательности исполнения' создаёт у наших законодателей ощущение, будто мы поступаемся суверенной прерогативой.",
+          "romaji": "V samom dele. Formulirovka ob 'obyazatel'nosti ispolneniya' sozdayot u nashikh zakonodateley oshchushcheniye, budto my postupayemsya suverennoy prerogativoy.",
+          "translation_id": "Memang demikian. Rumusan tentang 'kewajiban pelaksanaan' menciptakan kesan di kalangan legislator kami seolah-olah kami mengorbankan hak prerogatif berdaulat.",
+          "notes": "'Поступаться + instrumental' berarti merelakan atau mengorbankan prinsip atau hak."
+        },
+        {
+          "role": "A",
+          "native": "Вместе с тем противоположная сторона опасается, что сугубо декларативный текст превратит договорённость в мёртвую букву.",
+          "romaji": "Vmeste s tem protivopolozhnaya storona opasayetsya, chto sugubo deklarativnyy tekst prevratit dogovoryonnost' v myortvuyu bukvu.",
+          "translation_id": "Di samping itu, pihak seberang khawatir bahwa teks yang semata-mata deklaratif akan mengubah kesepakatan itu menjadi huruf mati yang tak berlaku.",
+          "notes": "'Мёртвая буква' adalah idiom hukum untuk aturan tertulis yang tidak pernah ditegakkan."
+        },
+        {
+          "role": "B",
+          "native": "Что, если заменить этот оборот на взаимное обязательство добросовестных усилий с периодическим обзором в рамках смешанной комиссии?",
+          "romaji": "Chto, yesli zamenit' etot oborot na vzaimnoye obyazatel'stvo dobrosovestnykh usiliy s periodicheskim obzorom v ramkakh smeshannoy komissii?",
+          "translation_id": "Bagaimana jika frasa tersebut diganti dengan kewajiban timbal balik atas upaya beritikad baik disertai peninjauan berkala dalam kerangka komisi gabungan?",
+          "notes": "'Добросовестные усилия' adalah padanan diplomatik dari 'good-faith efforts'."
+        },
+        {
+          "role": "A",
+          "native": "Подобная конструктивная двусмысленность способна вывести переговоры из тупика, позволив каждому участнику сохранить лицо.",
+          "romaji": "Podobnaya konstruktivnaya dvusmyslennost' sposobna vyvesti peregovory iz tupika, pozvoliv kazhdomu uchastniku sokhranit' litso.",
+          "translation_id": "Ambiguitas konstruktif semacam itu mampu membawa perundingan keluar dari jalan buntu, sembari memungkinkan setiap pihak menjaga kehormatannya.",
+          "notes": "'Сохранить лицо' berarti menjaga kehormatan agar tidak terlihat kalah di hadapan publik."
+        },
+        {
+          "role": "B",
+          "native": "Предлагаю вынести этот компромиссный вариант на пленарное заседание; при должной подаче он вполне может обрести консенсус.",
+          "romaji": "Predlagayu vynesti etot kompromissnyy variant na plenarnoye zasedaniye; pri dolzhnoy podache on vpolne mozhet obresti konsensus.",
+          "translation_id": "Saya mengusulkan untuk membawa varian kompromi ini ke sidang pleno; dengan penyajian yang tepat, opsi ini sangat berpeluang mencapai konsensus.",
+          "notes": "'При должной подаче' berarti 'apabila disampaikan dengan pendekatan yang tepat'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-c2-4",
+      "level": "C2",
+      "title": "Transisi Energi & Infrastruktur",
+      "situation": "Peneliti energi dan pejabat kementerian membahas hambatan jaringan listrik dalam dekarbonisasi industri berat.",
+      "register": "polite",
+      "roles": {
+        "A": "Peneliti Energi",
+        "B": "Pembuat Kebijakan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Стремление в сжатые сроки перевести металлургию на электротягу натыкается в реальности на острую перегрузку распределительных сетей.",
+          "romaji": "Stremleniye v szhatyye sroki perevesti metallurgiyu na elektrotyagu natykayetsya v real'nosti na ostruyu peregruzku raspredelitel'nykh setey.",
+          "translation_id": "Upaya mengalihkan industri metalurgi ke tenaga listrik dalam tenggat waktu singkat pada kenyataannya terbentur beban berlebih akut pada jaringan distribusi.",
+          "notes": "'В сжатые сроки' berarti dalam jangka waktu yang sangat padat."
+        },
+        {
+          "role": "B",
+          "native": "Мы отдаём себе отчёт в масштабе этого узкого места, но строительство новых подстанций упирается в многолетние процедуры согласования.",
+          "romaji": "My otdayom sebe otchyot v masshtabe etogo uzkogo mesta, no stroitel'stvo novykh podstantsiy upirayetsya v mnogoletniye protsedury soglasovaniya.",
+          "translation_id": "Kami sepenuhnya menyadari skala hambatan tersebut, namun pembangunan gardu induk baru terganjal oleh prosedur perizinan yang memakan waktu bertahun-tahun.",
+          "notes": "'Отдавать себе отчёт в...' berarti menyadari secara penuh dan objektif."
+        },
+        {
+          "role": "A",
+          "native": "Именно поэтому политика не должна опираться исключительно на наращивание мощностей, игнорируя ценовые стимулы для управления пиковым спросом.",
+          "romaji": "Imenno poetomu politika ne dolzhna opirat'sya isklyuchitel'no na narashchivaniye moshchnostey, ignoriruya tsenovyye stimuly dlya upravleniya pikovym sprosom.",
+          "translation_id": "Justru karena itulah kebijakan tidak boleh bertumpu semata-mata pada penambahan kapasitas sambil mengabaikan insentif harga untuk mengelola beban puncak.",
+          "notes": "'Наращивание мощностей' adalah istilah teknis untuk ekspansi kapasitas pembangkitan atau transmisi."
+        },
+        {
+          "role": "B",
+          "native": "Вы имеете в виду дифференцированные тарифы, побуждающие предприятия переносить энергоёмкие циклы на ночные часы?",
+          "romaji": "Vy imeyete v vidu differentsirovannyye tarify, pobuzhdayushchiye predpriyatiya perenosit' energoyomkiye tsikly na nochnyye chasy?",
+          "translation_id": "Maksud Anda tarif terdiferensiasi yang mendorong perusahaan memindahkan siklus produksi padat energi ke jam malam?",
+          "notes": "'Энергоёмкий' berarti membutuhkan konsumsi energi yang sangat besar."
+        },
+        {
+          "role": "A",
+          "native": "Совершенно точно. Без гибкого тарифообразования дефицитная пропускная способность сети так и останется заложницей жёстких договоров.",
+          "romaji": "Sovershenno tochno. Bez gibkogo tarifoobrazovaniya defitsitnaya propusknaya sposobnost' seti tak i ostanetsya zalozhnitsey zhyostkikh dogovorov.",
+          "translation_id": "Tepat sekali. Tanpa penetapan tarif yang fleksibel, kapasitas jaringan yang langka akan terus tersandera oleh kontrak-kontrak yang kaku.",
+          "notes": "'Так и остаться заложницей' memberi penekanan kuat terhadap kebuntuan struktural."
+        },
+        {
+          "role": "B",
+          "native": "Благодарю за системный ракурс; я включу расчёт гибких сетевых тарифов в повестку рабочей группы на следующей неделе.",
+          "romaji": "Blagodaryu za sistemnyy rakurs; ya vklyuchu raschyot gibkikh setevykh tarifov v povestku rabochey gruppy na sleduyushchey nedele.",
+          "translation_id": "Terima kasih atas sudut pandang sistemik tersebut; saya akan memasukkan perhitungan tarif jaringan fleksibel ke dalam agenda kelompok kerja minggu depan.",
+          "notes": "'Системный ракурс' berarti perspektif menyeluruh pada tingkat sistem."
+        }
+      ]
+    },
+    {
+      "id": "rp-ru-c2-5",
+      "level": "C2",
+      "title": "Debat Seni & Komersialisasi",
+      "situation": "Kurator galeri dan seniman kontemporer memperdebatkan ketegangan antara kemandirian artistik dan pendanaan korporat.",
+      "register": "casual",
+      "roles": {
+        "A": "Kurator",
+        "B": "Seniman"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Часть критиков считает, что логотип крупного спонсора у входа на выставку обезоруживает социальный пафос твоей инсталляции.",
+          "romaji": "Chast' kritikov schitayet, chto logotip krupnogo sponsora u vkhoda na vystavku obezoruzhivayet sotsial'nyy pafos tvoyey installyatsii.",
+          "translation_id": "Sebagian kritikus menilai logo sponsor besar di pintu masuk pameran melucuti daya kritik sosial dari instalasimu.",
+          "notes": "'Обезоруживать' secara kiasan berarti menghilangkan kekuatan atau ketajaman argumen."
+        },
+        {
+          "role": "B",
+          "native": "Мне такое негодование кажется несколько лукавым: без этого меценатства проект так и остался бы набором эскизов в ящике стола.",
+          "romaji": "Mne takoye negodovaniye kazhetsya neskol'ko lukavym: bez etogo metsenatstva proyekt tak i ostalsya by naborom eskizov v yashchike stola.",
+          "translation_id": "Kegeraman semacam itu menurutku agak munafik: tanpa patronase dana tersebut, proyek ini hanya akan berakhir menjadi tumpukan sketsa di laci meja.",
+          "notes": "'Лукавый' di sini bermakna berpura-pura suci atau tidak jujur secara intelektual."
+        },
+        {
+          "role": "A",
+          "native": "И всё же трудно отрицать парадокс, когда антипотребительский манифест воплощается на средства транснациональной корпорации.",
+          "romaji": "I vsyo zhe trudno otritsat' paradoks, kogda antipotrebitel'skiy manifest voploshchayetsya na sredstva transnatsional'noy korporatsii.",
+          "translation_id": "Meski begitu, sulit menyangkal paradoks ketika sebuah manifesto antikonsumerisme diwujudkan dengan dana korporasi transnasional.",
+          "notes": "'Воплощаться на средства...' berarti diwujudkan menggunakan pembiayaan dari pihak tertentu."
+        },
+        {
+          "role": "B",
+          "native": "В этом противоречии и заключён нерв работы; я не собираюсь притворяться, будто искусство существует в стерильном вакууме вне капитала.",
+          "romaji": "V etom protivorechii i zaklyuchyon nerv raboty; ya ne sobirayus' pritvoryat'sya, budto iskusstvo sushchestvuyet v steril'nom vakuume vne kapitala.",
+          "translation_id": "Justru dalam kontradiksi itulah terletak urat nadi karya ini; aku tidak berniat berpura-pura seakan seni hidup di ruang hampa steril di luar modal.",
+          "notes": "'Притворяться, будто...' berarti berpura-pura seolah-olah suatu kondisi mustahil itu nyata."
+        },
+        {
+          "role": "A",
+          "native": "Если зритель сумеет считать эту многослойность, а не спишет её на дешёвый цинизм, подобная самоирония сработает блестяще.",
+          "romaji": "Yesli zritel' sumeyet schitat' etu mnogosloynost', a ne spishet yeyo na deshyovyy tsinizm, podobnaya samoironiya srabotayet blestyashche.",
+          "translation_id": "Jika penonton mampu membaca lapisan makna tersebut dan tidak menepisnya sebagai sinisme murahan, ironi diri semacam itu akan bekerja dengan gemilang.",
+          "notes": "'Списать на...' berarti menganggap sesuatu disebabkan oleh alasan yang dangkal."
+        },
+        {
+          "role": "B",
+          "native": "Ради этого дискомфорт и вынесен в выставочный зал, вместо того чтобы благопристойно замести его под ковёр.",
+          "romaji": "Radi etogo diskomfort i vynesen v vystavochnyy zal, vmesto togo chtoby blagopristoyno zamesti yego pod kovyor.",
+          "translation_id": "Demi itulah rasa tak nyaman sengaja dibawa ke ruang pamer, alih-alih disapu rapi ke bawah karpet agar tampak sopan.",
+          "notes": "'Замести под ковёр' adalah idiom untuk menyembunyikan masalah demi menjaga citra."
+        }
+      ]
+    }
+  ]
+}

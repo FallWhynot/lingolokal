@@ -1,0 +1,1941 @@
+{
+  "A0": [
+    {
+      "id": "rp-nl-a0-1",
+      "level": "A0",
+      "title": "Sapaan Pertama di Kelas",
+      "situation": "Dua siswa baru saling menyapa dan memperkenalkan nama sebelum kelas dimulai.",
+      "register": "casual",
+      "roles": {
+        "A": "Murid A",
+        "B": "Murid B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hallo! Ik ben Daan. Hoe heet jij?",
+          "romaji": "",
+          "translation_id": "Halo! Aku Daan. Siapa namamu?",
+          "notes": "'Ik ben...' artinya 'Saya adalah...'; 'Hoe heet jij?' adalah cara santai menanyakan nama."
+        },
+        {
+          "role": "B",
+          "native": "Hoi Daan, ik heet Sari. Hoe gaat het?",
+          "romaji": "",
+          "translation_id": "Hai Daan, namaku Sari. Apa kabar?",
+          "notes": "'Hoi' adalah sapaan informal yang sangat umum di Belanda."
+        },
+        {
+          "role": "A",
+          "native": "Goed, dank je! En met jou?",
+          "romaji": "",
+          "translation_id": "Baik, terima kasih! Kalau kamu?",
+          "notes": "'Dank je' digunakan untuk situasi santai, sedangkan 'dank u' untuk situasi sopan."
+        },
+        {
+          "role": "B",
+          "native": "Ook goed. Kom je uit Nederland?",
+          "romaji": "",
+          "translation_id": "Baik juga. Apakah kamu berasal dari Belanda?",
+          "notes": "Kata kerja 'kom' diletakkan di awal kalimat untuk membuat pertanyaan ya/tidak."
+        },
+        {
+          "role": "A",
+          "native": "Ja, uit Utrecht. En jij?",
+          "romaji": "",
+          "translation_id": "Ya, dari Utrecht. Kalau kamu?",
+          "notes": "Bentuk ringkas 'En jij?' dipakai agar percakapan terdengar alami."
+        },
+        {
+          "role": "B",
+          "native": "Ik kom uit Indonesië. Leuk je te ontmoeten!",
+          "romaji": "",
+          "translation_id": "Aku dari Indonesia. Senang bertemu denganmu!",
+          "notes": "'Leuk je te ontmoeten' adalah ungkapan standar saat berkenalan."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-a0-2",
+      "level": "A0",
+      "title": "Pesan Kopi di Kafe",
+      "situation": "Seorang pelanggan memesan minuman sederhana di konter kafe.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Barista"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Goedemorgen! Een koffie, alstublieft.",
+          "romaji": "",
+          "translation_id": "Selamat pagi! Kopi satu, tolong.",
+          "notes": "'Alstublieft' adalah kata sopan untuk 'tolong' atau 'silakan'."
+        },
+        {
+          "role": "B",
+          "native": "Goedemorgen. Met melk en suiker?",
+          "romaji": "",
+          "translation_id": "Selamat pagi. Pakai susu dan gula?",
+          "notes": "'Met' berarti 'dengan', lawan katanya adalah 'zonder' (tanpa)."
+        },
+        {
+          "role": "A",
+          "native": "Alleen met melk, zonder suiker.",
+          "romaji": "",
+          "translation_id": "Pakai susu saja, tanpa gula.",
+          "notes": "'Alleen' artinya 'hanya' atau 'saja'."
+        },
+        {
+          "role": "B",
+          "native": "Prima. Wilt u er ook iets bij eten?",
+          "romaji": "",
+          "translation_id": "Baik. Apakah Anda mau makanan pendamping juga?",
+          "notes": "'Wilt u' adalah bentuk sopan dari 'apakah Anda mau'."
+        },
+        {
+          "role": "A",
+          "native": "Nee, dank u. Hoeveel kost het?",
+          "romaji": "",
+          "translation_id": "Tidak, terima kasih. Berapa harganya?",
+          "notes": "'Hoeveel kost het?' dipakai untuk menanyakan harga."
+        },
+        {
+          "role": "B",
+          "native": "Dat is drie euro. Alsjeblieft!",
+          "romaji": "",
+          "translation_id": "Tiga euro. Ini pesanannya!",
+          "notes": "'Alsjeblieft' juga diucapkan saat menyerahkan barang kepada seseorang."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-a0-3",
+      "level": "A0",
+      "title": "Beli Apel di Toko",
+      "situation": "Pembeli menanyakan harga dan membeli buah di toko kelontong.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Penjual"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hallo, heeft u verse appels?",
+          "romaji": "",
+          "translation_id": "Halo, apakah Anda punya apel segar?",
+          "notes": "'Heeft u...' adalah bentuk sopan untuk bertanya 'apakah Anda punya...'."
+        },
+        {
+          "role": "B",
+          "native": "Ja, zeker! Hoeveel wilt u er?",
+          "romaji": "",
+          "translation_id": "Ya, tentu! Anda mau berapa banyak?",
+          "notes": "Kata 'er' di akhir merujuk kembali pada 'appels' yang sudah disebut."
+        },
+        {
+          "role": "A",
+          "native": "Vier appels, graag. Wat kosten ze?",
+          "romaji": "",
+          "translation_id": "Empat apel, tolong. Berapa harganya?",
+          "notes": "'Kosten' digunakan karena 'appels' berbentuk jamak."
+        },
+        {
+          "role": "B",
+          "native": "Twee euro voor vier appels.",
+          "romaji": "",
+          "translation_id": "Dua euro untuk empat apel.",
+          "notes": "Kata 'voor' di sini berarti 'untuk'."
+        },
+        {
+          "role": "A",
+          "native": "Dat is goed. Hier is twee euro.",
+          "romaji": "",
+          "translation_id": "Bagus. Ini uang dua euro.",
+          "notes": "'Hier is...' digunakan saat menyerahkan uang atau barang."
+        },
+        {
+          "role": "B",
+          "native": "Dank u wel en fijne dag nog!",
+          "romaji": "",
+          "translation_id": "Terima kasih banyak dan semoga harinya menyenangkan!",
+          "notes": "'Fijne dag nog' adalah ucapan perpisahan yang ramah."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-a0-4",
+      "level": "A0",
+      "title": "Menanyakan Jam",
+      "situation": "Seseorang di halte bus menanyakan waktu kepada orang di sebelahnya.",
+      "register": "polite",
+      "roles": {
+        "A": "Penumpang A",
+        "B": "Penumpang B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Pardon, hoe laat is het nu?",
+          "romaji": "",
+          "translation_id": "Permisi, jam berapa sekarang?",
+          "notes": "'Pardon' digunakan untuk menyapa orang asing dengan sopan."
+        },
+        {
+          "role": "B",
+          "native": "Het is nu negen uur.",
+          "romaji": "",
+          "translation_id": "Sekarang jam sembilan.",
+          "notes": "'Uur' dipakai setelah angka jam tepat."
+        },
+        {
+          "role": "A",
+          "native": "O, komt de bus om negen uur?",
+          "romaji": "",
+          "translation_id": "Oh, apakah busnya datang jam sembilan?",
+          "notes": "Kata depan 'om' digunakan untuk menyatakan jam tertentu."
+        },
+        {
+          "role": "B",
+          "native": "Nee, de bus komt om kwart over negen.",
+          "romaji": "",
+          "translation_id": "Tidak, busnya datang jam sembilan lewat lima belas.",
+          "notes": "'Kwart over' berarti lewat seperempat jam."
+        },
+        {
+          "role": "A",
+          "native": "Aha, ik begrijp het. Dank u wel!",
+          "romaji": "",
+          "translation_id": "Aha, saya mengerti. Terima kasih banyak!",
+          "notes": "'Ik begrijp het' adalah frasa dasar untuk menyatakan paham."
+        },
+        {
+          "role": "B",
+          "native": "Graag gedaan!",
+          "romaji": "",
+          "translation_id": "Sama-sama!",
+          "notes": "'Graag gedaan' secara harfiah berarti 'dilakukan dengan senang hati'."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-a0-5",
+      "level": "A0",
+      "title": "Menyambut Tamu di Rumah",
+      "situation": "Tuan rumah mempersilakan teman dekatnya masuk dan menawarkan minuman.",
+      "register": "casual",
+      "roles": {
+        "A": "Tuan Rumah",
+        "B": "Tamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Welkom! Kom binnen en ga zitten.",
+          "romaji": "",
+          "translation_id": "Selamat datang! Masuklah dan silakan duduk.",
+          "notes": "'Kom binnen' (masuklah) dan 'ga zitten' (duduklah) adalah bentuk perintah ramah."
+        },
+        {
+          "role": "B",
+          "native": "Dank je! Wat een leuk huis heb je.",
+          "romaji": "",
+          "translation_id": "Terima kasih! Rumahmu bagus sekali.",
+          "notes": "'Wat een...' digunakan untuk memuji sesuatu."
+        },
+        {
+          "role": "A",
+          "native": "Wil je thee of water drinken?",
+          "romaji": "",
+          "translation_id": "Kamu mau minum teh atau air?",
+          "notes": "'Wil je...' memakai bentuk tanpa -t karena kata ganti 'je' berada di belakang."
+        },
+        {
+          "role": "B",
+          "native": "Een glas water, graag. Het is warm vandaag.",
+          "romaji": "",
+          "translation_id": "Segelas air, tolong. Hari ini panas.",
+          "notes": "'Een glas water' adalah pola takaran langsung tanpa kata 'van'."
+        },
+        {
+          "role": "A",
+          "native": "Ja, het is echt warm. Hier is je water.",
+          "romaji": "",
+          "translation_id": "Ya, memang panas sekali. Ini airmu.",
+          "notes": "Kata 'echt' memberi penekanan yang berarti 'sungguh' atau 'memang'."
+        },
+        {
+          "role": "B",
+          "native": "Super, bedankt!",
+          "romaji": "",
+          "translation_id": "Mantap, terima kasih!",
+          "notes": "'Bedankt' adalah ucapan terima kasih yang ringkas dan umum."
+        }
+      ]
+    }
+  ],
+  "A1": [
+    {
+      "id": "rp-nl-a1-1",
+      "level": "A1",
+      "title": "Menanyakan Arah ke Stasiun",
+      "situation": "Seorang pelancong bertanya arah menuju stasiun kereta kepada warga lokal.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelancong",
+        "B": "Warga Lokal"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Excuseer mij, weet u waar het station is?",
+          "romaji": "",
+          "translation_id": "Permisi, apakah Anda tahu di mana stasiunnya?",
+          "notes": "Dalam anak kalimat setelah 'waar', kata kerja 'is' pindah ke akhir."
+        },
+        {
+          "role": "B",
+          "native": "Ja, dat is niet zo ver hiervandaan.",
+          "romaji": "",
+          "translation_id": "Ya, tempatnya tidak terlalu jauh dari sini.",
+          "notes": "'Hiervandaan' berarti 'dari sini'."
+        },
+        {
+          "role": "A",
+          "native": "Moet ik hier rechtdoor lopen?",
+          "romaji": "",
+          "translation_id": "Apakah saya harus jalan lurus di sini?",
+          "notes": "Setelah kata kerja bantu 'moet', kata kerja utama 'lopen' ada di akhir kalimat."
+        },
+        {
+          "role": "B",
+          "native": "Ja, loop rechtdoor en ga bij het plein naar links.",
+          "romaji": "",
+          "translation_id": "Ya, jalan lurus lalu belok kiri di alun-alun.",
+          "notes": "'Naar links' berarti ke kiri, sedangkan 'naar rechts' berarti ke kanan."
+        },
+        {
+          "role": "A",
+          "native": "Hoe lang duurt het ongeveer te voet?",
+          "romaji": "",
+          "translation_id": "Kira-kira berapa lama dengan berjalan kaki?",
+          "notes": "'Te voet' adalah ungkapan baku untuk 'dengan berjalan kaki'."
+        },
+        {
+          "role": "B",
+          "native": "Ongeveer vijf minuten. U ziet het vanzelf.",
+          "romaji": "",
+          "translation_id": "Kira-kira lima menit. Anda pasti akan langsung melihatnya.",
+          "notes": "'Vanzelf' di sini bermakna 'dengan sendirinya' atau 'pasti terlihat'."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-a1-2",
+      "level": "A1",
+      "title": "Check-in di Hotel",
+      "situation": "Tamu hotel melakukan registrasi kamar di meja resepsionis.",
+      "register": "polite",
+      "roles": {
+        "A": "Resepsionis",
+        "B": "Tamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Goedemiddag, welkom bij Hotel De Zon. Heeft u gereserveerd?",
+          "romaji": "",
+          "translation_id": "Selamat siang, selamat datang di Hotel De Zon. Apakah Anda sudah memesan kamar?",
+          "notes": "'Gereserveerd' adalah bentuk lampau partisip dari 'reserveren'."
+        },
+        {
+          "role": "B",
+          "native": "Ja, op de naam Wijaya. Ik blijf twee nachten.",
+          "romaji": "",
+          "translation_id": "Ya, atas nama Wijaya. Saya menginap dua malam.",
+          "notes": "'Op de naam...' digunakan untuk menyebutkan nama pemesan."
+        },
+        {
+          "role": "A",
+          "native": "Ik zie uw reservering. Mag ik uw paspoort even zien?",
+          "romaji": "",
+          "translation_id": "Saya lihat reservasi Anda. Boleh saya lihat paspor Anda sebentar?",
+          "notes": "Partikel 'even' membuat permintaan terdengar lebih halus."
+        },
+        {
+          "role": "B",
+          "native": "Natuurlijk, hier is mijn paspoort. Is het ontbijt inbegrepen?",
+          "romaji": "",
+          "translation_id": "Tentu, ini paspor saya. Apakah sarapan sudah termasuk?",
+          "notes": "'Inbegrepen' berarti 'sudah termasuk'."
+        },
+        {
+          "role": "A",
+          "native": "Ja, het ontbijt is van zeven tot tien uur beneden.",
+          "romaji": "",
+          "translation_id": "Ya, sarapan tersedia dari jam tujuh sampai sepuluh di lantai bawah.",
+          "notes": "'Beneden' berarti di bawah; lawannya 'boven' (di atas)."
+        },
+        {
+          "role": "B",
+          "native": "Fijn, dank u. Wat is mijn kamernummer?",
+          "romaji": "",
+          "translation_id": "Bagus, terima kasih. Berapa nomor kamar saya?",
+          "notes": "Kata majemuk 'kamernummer' menggabungkan 'kamer' dan 'nummer'."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-a1-3",
+      "level": "A1",
+      "title": "Membeli Baju di Toko",
+      "situation": "Pembeli mencari ukuran sweter yang pas di toko pakaian.",
+      "register": "polite",
+      "roles": {
+        "A": "Penjaga Toko",
+        "B": "Pembeli"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Goedendag, kan ik u ergens mee helpen?",
+          "romaji": "",
+          "translation_id": "Selamat siang, ada yang bisa saya bantu?",
+          "notes": "'Ergens mee helpen' adalah frasa umum pelayan toko di Belanda."
+        },
+        {
+          "role": "B",
+          "native": "Ja, ik zoek een warme trui voor de winter.",
+          "romaji": "",
+          "translation_id": "Ya, saya sedang mencari sweter hangat untuk musim dingin.",
+          "notes": "'Zoeken' berarti mencari."
+        },
+        {
+          "role": "A",
+          "native": "Deze blauwe trui is heel populair. Welke maat heeft u?",
+          "romaji": "",
+          "translation_id": "Sweter biru ini sangat populer. Ukuran berapa yang Anda pakai?",
+          "notes": "Akhiran '-e' pada 'blauwe' wajib dipakai sebelum kata benda 'de trui'."
+        },
+        {
+          "role": "B",
+          "native": "Meestal maat M. Mag ik deze even passen?",
+          "romaji": "",
+          "translation_id": "Biasanya ukuran M. Bolehkah saya mencoba yang ini sebentar?",
+          "notes": "'Passen' berarti mencoba pakaian di ruang pas."
+        },
+        {
+          "role": "A",
+          "native": "Zeker, de paskamers zijn daar achterin.",
+          "romaji": "",
+          "translation_id": "Tentu, ruang pas ada di sebelah belakang sana.",
+          "notes": "'Daar achterin' menunjukkan lokasi di bagian belakang ruangan."
+        },
+        {
+          "role": "B",
+          "native": "Dank u wel, ik ben zo terug.",
+          "romaji": "",
+          "translation_id": "Terima kasih, saya segera kembali.",
+          "notes": "'Ik ben zo terug' berarti 'saya sebentar lagi kembali'."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-a1-4",
+      "level": "A1",
+      "title": "Cerita Hobi Akhir Pekan",
+      "situation": "Dua teman kuliah mengobrol tentang kegiatan favorit mereka di akhir pekan.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Wat doe je meestal in het weekend, Lisa?",
+          "romaji": "",
+          "translation_id": "Biasanya kamu ngapain saat akhir pekan, Lisa?",
+          "notes": "'In het weekend' memakai kata sandang 'het' karena 'weekend' adalah kata-het."
+        },
+        {
+          "role": "B",
+          "native": "Ik lees graag boeken en ik kook vaak met vrienden.",
+          "romaji": "",
+          "translation_id": "Aku suka membaca buku dan sering memasak bersama teman-teman.",
+          "notes": "Kata 'graag' setelah kata kerja menyatakan kesukaan."
+        },
+        {
+          "role": "A",
+          "native": "Wat leuk! Wat voor boeken lees je graag?",
+          "romaji": "",
+          "translation_id": "Asyik sekali! Buku seperti apa yang kamu suka baca?",
+          "notes": "'Wat voor...' artinya 'jenis apa' atau 'seperti apa'."
+        },
+        {
+          "role": "B",
+          "native": "Vooral korte verhalen en romans. Heb jij ook een hobby?",
+          "romaji": "",
+          "translation_id": "Terutama cerita pendek dan novel. Apakah kamu juga punya hobi?",
+          "notes": "'Vooral' berarti 'terutama' atau 'khususnya'."
+        },
+        {
+          "role": "A",
+          "native": "Ja, ik fiets elke zondag door het park.",
+          "romaji": "",
+          "translation_id": "Ya, aku bersepeda setiap hari Minggu melewati taman.",
+          "notes": "'Elke zondag' berarti setiap Minggu tanpa perlu kata depan."
+        },
+        {
+          "role": "B",
+          "native": "Dat klinkt gezond! Misschien kan ik een keer meegaan.",
+          "romaji": "",
+          "translation_id": "Kedengarannya sehat! Mungkin kapan-kapan aku bisa ikut.",
+          "notes": "'Meegaan' adalah kata kerja terpisah yang artinya ikut pergi."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-a1-5",
+      "level": "A1",
+      "title": "Beli Obat di Apotek",
+      "situation": "Pengunjung apotek meminta obat sederhana untuk sakit kepala.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Apoteker"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Goedemorgen, ik heb sinds vanochtend hoofdpijn.",
+          "romaji": "",
+          "translation_id": "Selamat pagi, saya sakit kepala sejak tadi pagi.",
+          "notes": "'Sinds' menyatakan titik awal waktu yang masih berlangsung sampai sekarang."
+        },
+        {
+          "role": "B",
+          "native": "Dat is vervelend. Heeft u ook koorts?",
+          "romaji": "",
+          "translation_id": "Sayang sekali. Apakah Anda juga demam?",
+          "notes": "'Dat is vervelend' adalah ungkapan empati yang sangat wajar."
+        },
+        {
+          "role": "A",
+          "native": "Nee, geen koorts, alleen een beetje moe.",
+          "romaji": "",
+          "translation_id": "Tidak, tidak demam, hanya sedikit lelah.",
+          "notes": "'Geen' digunakan untuk menyangkal kata benda seperti 'koorts'."
+        },
+        {
+          "role": "B",
+          "native": "Dan is paracetamol een goede keuze. Heeft u een recept nodig? Nee hoor, dat is zonder recept.",
+          "romaji": "",
+          "translation_id": "Kalau begitu parasetamol pilihan yang bagus. Itu bisa dibeli tanpa resep dokter.",
+          "notes": "Partikel 'hoor' melembutkan pernyataan agar terasa akrab."
+        },
+        {
+          "role": "A",
+          "native": "Fijn! Hoeveel tabletten mag ik per dag nemen?",
+          "romaji": "",
+          "translation_id": "Bagus! Berapa tablet yang boleh saya minum per hari?",
+          "notes": "'Per dag' sama maknanya dengan 'setiap hari'."
+        },
+        {
+          "role": "B",
+          "native": "Maximaal drie keer per dag een tablet, met genoeg water.",
+          "romaji": "",
+          "translation_id": "Maksimal tiga kali sehari satu tablet, dengan air yang cukup.",
+          "notes": "Urutan informasi waktu dan jumlah jelas untuk instruksi medis."
+        }
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "id": "rp-nl-a2-1",
+      "level": "A2",
+      "title": "Komplain Pesanan di Restoran",
+      "situation": "Pelanggan melaporkan kesalahan pesanan makanannya dengan sopan kepada pelayan.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Pelayan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Pardon, ik heb een vraag over mijn bestelling.",
+          "romaji": "",
+          "translation_id": "Permisi, saya mau bertanya tentang pesanan saya.",
+          "notes": "Memulai komplain dengan kalimat netral membuat suasana tetap sopan."
+        },
+        {
+          "role": "B",
+          "native": "Natuurlijk, zegt u het maar. Is er iets misgegaan?",
+          "romaji": "",
+          "translation_id": "Tentu, silakan katakan saja. Apakah ada yang keliru?",
+          "notes": "'Misgegaan' adalah bentuk lampau dari 'misgaan' (keliru/salah)."
+        },
+        {
+          "role": "A",
+          "native": "Ik had de kippensoep besteld, maar ik heb tomatensoep gekregen.",
+          "romaji": "",
+          "translation_id": "Tadi saya memesan sup ayam, tetapi saya mendapat sup tomat.",
+          "notes": "'Ik had ... besteld' (past perfect) menekankan urutan kejadian sebelum sekarang."
+        },
+        {
+          "role": "B",
+          "native": "Het spijt me heel erg! Ik breng dit meteen terug naar de keuken.",
+          "romaji": "",
+          "translation_id": "Saya minta maaf sekali! Saya langsung bawa ini kembali ke dapur.",
+          "notes": "'Meteen' berarti segera atau saat ini juga."
+        },
+        {
+          "role": "A",
+          "native": "Dank u wel. Duurt het lang voordat de juiste soep komt?",
+          "romaji": "",
+          "translation_id": "Terima kasih. Apakah butuh waktu lama sampai sup yang benar datang?",
+          "notes": "Kata sambung 'voordat' (sebelum) mendorong kata kerja ke akhir kalimat."
+        },
+        {
+          "role": "B",
+          "native": "Nee, binnen vijf minuten staat hij voor u. De soep is vandaag van het huis.",
+          "romaji": "",
+          "translation_id": "Tidak, dalam lima menit sudah di depan Anda. Supnya hari ini gratis dari restoran.",
+          "notes": "'Van het huis' berarti gratis sebagai kompensasi dari restoran."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-a2-2",
+      "level": "A2",
+      "title": "Ketinggalan Kereta di Stasiun",
+      "situation": "Penumpang yang tertinggal kereta menanyakan jadwal keberangkatan berikutnya di loket.",
+      "register": "polite",
+      "roles": {
+        "A": "Penumpang",
+        "B": "Petugas Loket"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Goedemiddag, ik heb helaas de trein naar Rotterdam gemist.",
+          "romaji": "",
+          "translation_id": "Selamat siang, sayangnya saya ketinggalan kereta ke Rotterdam.",
+          "notes": "'De trein missen' digunakan untuk menyatakan ketinggalan kereta."
+        },
+        {
+          "role": "B",
+          "native": "Dat is vervelend. Wanneer wilt u nu vertrekken?",
+          "romaji": "",
+          "translation_id": "Sayang sekali. Kapan Anda ingin berangkat sekarang?",
+          "notes": "'Vertrekken' adalah kata kerja standar untuk keberangkatan transportasi."
+        },
+        {
+          "role": "A",
+          "native": "Zo snel mogelijk. Kan ik hetzelfde kaartje nog gebruiken?",
+          "romaji": "",
+          "translation_id": "Secepat mungkin. Apakah saya masih bisa memakai tiket yang sama?",
+          "notes": "'Hetzelfde kaartje' berarti tiket yang sama."
+        },
+        {
+          "role": "B",
+          "native": "Ja hoor, uw dagkaartje blijft geldig. De volgende intercity gaat om half twee vanaf spoor vier.",
+          "romaji": "",
+          "translation_id": "Ya tentu, tiket harian Anda tetap berlaku. Kereta antarkota berikutnya berangkat jam setengah dua dari peron empat.",
+          "notes": "Dalam bahasa Belanda, 'half twee' artinya pukul 13.30 (setengah menuju jam dua)."
+        },
+        {
+          "role": "A",
+          "native": "Moet ik onderweg nog overstappen?",
+          "romaji": "",
+          "translation_id": "Apakah saya harus pindah kereta di tengah jalan?",
+          "notes": "'Overstappen' berarti berganti kereta atau bus."
+        },
+        {
+          "role": "B",
+          "native": "Nee, deze trein rijdt rechtstreeks naar Rotterdam Centraal. Goede reis!",
+          "romaji": "",
+          "translation_id": "Tidak, kereta ini langsung menuju Rotterdam Centraal. Selamat jalan!",
+          "notes": "'Rechtstreeks' berarti langsung tanpa transit."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-a2-3",
+      "level": "A2",
+      "title": "Merencanakan Liburan Akhir Pekan",
+      "situation": "Dua teman berdiskusi memilih tujuan liburan singkat untuk minggu depan.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Zullen we volgend weekend een dagje naar het strand gaan?",
+          "romaji": "",
+          "translation_id": "Bagaimana kalau akhir pekan depan kita pergi sehari ke pantai?",
+          "notes": "'Zullen we...' dipakai untuk mengajak atau mengusulkan rencana."
+        },
+        {
+          "role": "B",
+          "native": "Goed idee! Maar ik heb gezien dat het zaterdag misschien gaat regenen.",
+          "romaji": "",
+          "translation_id": "Ide bagus! Tapi aku lihat hari Sabtu mungkin akan hujan.",
+          "notes": "'Gaan + infinitif' dipakai untuk prediksi cuaca yang dekat."
+        },
+        {
+          "role": "A",
+          "native": "Echt waar? Wat kunnen we anders doen als het slecht weer is?",
+          "romaji": "",
+          "translation_id": "Benarkah? Apa lagi yang bisa kita lakukan kalau cuacanya buruk?",
+          "notes": "Kata 'anders' di sini berarti 'lainnya' atau 'sebagai alternatif'."
+        },
+        {
+          "role": "B",
+          "native": "We zouden naar een museum in Haarlem kunnen gaan en daarna lunchen.",
+          "romaji": "",
+          "translation_id": "Kita bisa pergi ke museum di Haarlem lalu makan siang setelahnya.",
+          "notes": "'We zouden ... kunnen' memberi usulan dengan nada santun dan fleksibel."
+        },
+        {
+          "role": "A",
+          "native": "Dat klinkt eigenlijk nog beter. Zal ik de kaartjes alvast reserveren?",
+          "romaji": "",
+          "translation_id": "Kedengarannya malah lebih bagus. Perlu aku pesan tiketnya dari sekarang?",
+          "notes": "'Alvast' berarti 'terlebih dahulu' atau 'dari sekarang'."
+        },
+        {
+          "role": "B",
+          "native": "Ja, graag! Dan zoek ik een gezellig cafeetje voor de lunch.",
+          "romaji": "",
+          "translation_id": "Ya, boleh! Nanti aku cari kafe yang nyaman untuk makan siang.",
+          "notes": "Inversi 'Dan zoek ik' terjadi karena keterangan waktu/urutan 'dan' ada di depan."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-a2-4",
+      "level": "A2",
+      "title": "Menyewa Kamar Apartemen",
+      "situation": "Calon penyewa menanyakan detail sewa kamar kepada pemilik rumah.",
+      "register": "polite",
+      "roles": {
+        "A": "Calon Penyewa",
+        "B": "Pemilik Rumah"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Bedankt dat ik de kamer mocht bekijken. Hij ziet er licht en netjes uit.",
+          "romaji": "",
+          "translation_id": "Terima kasih saya sudah boleh melihat kamarnya. Terlihat terang dan rapi.",
+          "notes": "'Eruitzien' adalah kata kerja terpisah yang artinya 'terlihat' atau 'tampak'."
+        },
+        {
+          "role": "B",
+          "native": "Graag gedaan! Heeft u nog vragen over de huur of de voorzieningen?",
+          "romaji": "",
+          "translation_id": "Sama-sama! Apakah Anda masih ada pertanyaan soal sewa atau fasilitas?",
+          "notes": "'Voorzieningen' merujuk pada fasilitas seperti internet, mesin cuci, dan dapur."
+        },
+        {
+          "role": "A",
+          "native": "Ja, zijn de kosten voor gas, water en elektriciteit bij de huur inbegrepen?",
+          "romaji": "",
+          "translation_id": "Ya, apakah biaya gas, air, dan listrik sudah termasuk dalam sewa?",
+          "notes": "Di Belanda sering disingkat sebagai 'inclusief g/w/l'."
+        },
+        {
+          "role": "B",
+          "native": "Alles is inbegrepen, behalve internet. Dat delen de huisgenoten samen.",
+          "romaji": "",
+          "translation_id": "Semuanya sudah termasuk, kecuali internet. Itu dibagi bersama teman serumah.",
+          "notes": "'Behalve' berarti 'kecuali'."
+        },
+        {
+          "role": "A",
+          "native": "Dat is heel duidelijk. Vanaf wanneer is de kamer beschikbaar?",
+          "romaji": "",
+          "translation_id": "Itu sangat jelas. Mulai kapan kamar ini tersedia?",
+          "notes": "'Beschikbaar' berarti 'tersedia'."
+        },
+        {
+          "role": "B",
+          "native": "Vanaf één mei. Laat maar weten als u interesse heeft.",
+          "romaji": "",
+          "translation_id": "Mulai satu Mei. Kabari saja jika Anda berminat.",
+          "notes": "'Laat maar weten' adalah ungkapan ramah untuk 'kabari saja'."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-a2-5",
+      "level": "A2",
+      "title": "Mengembalikan Barang di Toko",
+      "situation": "Pembeli datang ke layanan pelanggan untuk menukar headphone yang tidak berfungsi.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Staf Toko"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Goedemiddag, ik heb gisteren deze koptelefoon hier gekocht, maar één kant werkt niet.",
+          "romaji": "",
+          "translation_id": "Selamat siang, kemarin saya beli headphone ini di sini, tapi satu sisinya tidak berfungsi.",
+          "notes": "'Gekocht' adalah bentuk lampau partisip tak beraturan dari 'kopen' (membeli)."
+        },
+        {
+          "role": "B",
+          "native": "Wat vervelend om te horen. Heeft u de kassabon nog meegenomen?",
+          "romaji": "",
+          "translation_id": "Maaf mendengarnya. Apakah Anda masih membawa struk belanjanya?",
+          "notes": "'Kassabon' adalah kata umum untuk struk kasir."
+        },
+        {
+          "role": "A",
+          "native": "Ja, die heb ik hier. Zou ik hem mogen ruilen voor een nieuwe?",
+          "romaji": "",
+          "translation_id": "Ya, ini ada pada saya. Bolehkah saya menukarnya dengan yang baru?",
+          "notes": "'Ruilen' berarti menukar barang."
+        },
+        {
+          "role": "B",
+          "native": "Ik kijk even of we er nog één op voorraad hebben. Momentje alstublieft.",
+          "romaji": "",
+          "translation_id": "Saya cek sebentar apakah stoknya masih ada. Mohon tunggu sebentar.",
+          "notes": "'Op voorraad' berarti tersedia di stok."
+        },
+        {
+          "role": "A",
+          "native": "Geen probleem, ik wacht wel even.",
+          "romaji": "",
+          "translation_id": "Tidak masalah, saya tunggu sebentar.",
+          "notes": "Kata 'wel' menunjukkan kesediaan tanpa keberatan."
+        },
+        {
+          "role": "B",
+          "native": "Gelukkig hebben we er nog een paar. Hier is een nieuw doosje en een nieuwe bon.",
+          "romaji": "",
+          "translation_id": "Untungnya kami masih punya beberapa. Ini kotak baru dan struk barunya.",
+          "notes": "Akhiran '-je' pada 'doosje' menunjukkan bentuk kecil (diminutif)."
+        }
+      ]
+    }
+  ],
+  "B1": [
+    {
+      "id": "rp-nl-b1-1",
+      "level": "B1",
+      "title": "Negosiasi Tenggat Proyek",
+      "situation": "Seorang anggota tim berdiskusi dengan manajer untuk meminta perpanjangan waktu proyek.",
+      "register": "polite",
+      "roles": {
+        "A": "Karyawan",
+        "B": "Manajer"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Heeft u heel even tijd? Ik wil graag de planning van het rapport bespreken.",
+          "romaji": "",
+          "translation_id": "Apakah Anda punya waktu sebentar? Saya ingin membahas jadwal laporan ini.",
+          "notes": "'Bespreken' berarti membahas sesuatu secara mendetail."
+        },
+        {
+          "role": "B",
+          "native": "Natuurlijk, kom erbij zitten. Loopt alles nog volgens schema?",
+          "romaji": "",
+          "translation_id": "Tentu, silakan duduk. Apakah semuanya masih berjalan sesuai jadwal?",
+          "notes": "'Volgens schema lopen' adalah idiom kerja untuk 'berjalan sesuai jadwal'."
+        },
+        {
+          "role": "A",
+          "native": "Eigenlijk niet helemaal, want we wachten nog op de cijfers van de financiële afdeling.",
+          "romaji": "",
+          "translation_id": "Sebenarnya tidak sepenuhnya, karena kami masih menunggu angka dari divisi keuangan.",
+          "notes": "'Eigenlijk' sering dipakai untuk melunakkan penyampaian kabar kurang baik."
+        },
+        {
+          "role": "B",
+          "native": "Ik begrijp het. Hoeveel extra tijd denkt u nodig te hebben zodra de data binnen zijn?",
+          "romaji": "",
+          "translation_id": "Saya mengerti. Berapa banyak waktu tambahan yang Anda rasa dibutuhkan begitu datanya masuk?",
+          "notes": "'Zodra' artinya 'segera setelah'."
+        },
+        {
+          "role": "A",
+          "native": "Als we de deadline naar vrijdagochtend kunnen verschuiven, kan ik alles grondig controleren.",
+          "romaji": "",
+          "translation_id": "Jika kita bisa menggeser tenggatnya ke Jumat pagi, saya bisa memeriksa semuanya dengan teliti.",
+          "notes": "'Verschuiven' berarti memindahkan jadwal atau menggeser tenggat."
+        },
+        {
+          "role": "B",
+          "native": "Dat lijkt me redelijk, zolang de kwaliteit hoog blijft. Ik pas de planning meteen aan.",
+          "romaji": "",
+          "translation_id": "Kedengarannya masuk akal, selama kualitasnya tetap tinggi. Saya langsung sesuaikan jadwalnya.",
+          "notes": "'Zolang' (selama/asalkan) menyatakan syarat keberlanjutan."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-b1-2",
+      "level": "B1",
+      "title": "Konsultasi Dokter Umum",
+      "situation": "Pasien berkonsultasi dengan dokter keluarga mengenai batuk yang tidak kunjung sembuh.",
+      "register": "polite",
+      "roles": {
+        "A": "Dokter",
+        "B": "Pasien"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Goedemorgen, gaat u zitten. Waarmee kan ik u vandaag helpen?",
+          "romaji": "",
+          "translation_id": "Selamat pagi, silakan duduk. Ada keluhan apa hari ini?",
+          "notes": "Di Belanda, dokter umum disebut 'huisarts' dan menjadi rujukan pertama."
+        },
+        {
+          "role": "B",
+          "native": "Ik hoest nu al bijna twee weken en ik slaap daardoor erg slecht.",
+          "romaji": "",
+          "translation_id": "Saya sudah batuk hampir dua minggu sekarang dan gara-gara itu tidur saya jadi sangat buruk.",
+          "notes": "'Daardoor' menunjukkan akibat dari kalimat sebelumnya."
+        },
+        {
+          "role": "A",
+          "native": "Dat is inderdaad lang. Heeft u naast het hoesten ook last van benauwdheid?",
+          "romaji": "",
+          "translation_id": "Itu memang lama. Selain batuk, apakah Anda juga merasa sesak napas?",
+          "notes": "'Last hebben van...' adalah ungkapan baku untuk menyatakan keluhan medis."
+        },
+        {
+          "role": "B",
+          "native": "Alleen als ik de trap oploop, verder valt het gelukkig mee.",
+          "romaji": "",
+          "translation_id": "Hanya saat saya naik tangga, selebihnya untunglah tidak parah.",
+          "notes": "'Het valt mee' artinya keadaannya lebih ringan daripada yang dikhawatirkan."
+        },
+        {
+          "role": "A",
+          "native": "Ik wil even naar uw longen luisteren voordat ik iets voorschrijf.",
+          "romaji": "",
+          "translation_id": "Saya ingin mendengarkan paru-paru Anda sebentar sebelum meresepkan apa pun.",
+          "notes": "'Voorschrijven' berarti menulis resep medis."
+        },
+        {
+          "role": "B",
+          "native": "Dat is goed, dokter. Ik hoop dat ik snel weer opknap.",
+          "romaji": "",
+          "translation_id": "Baik, dokter. Saya harap saya cepat pulih kembali.",
+          "notes": "'Opknappen' berarti pulih atau membaik setelah sakit."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-b1-3",
+      "level": "B1",
+      "title": "Debat Kerja dari Rumah vs Kantor",
+      "situation": "Dua rekan kerja bertukar pendapat tentang sistem kerja hibrida di perusahaan mereka.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan A",
+        "B": "Rekan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Wat vind jij eigenlijk van het plan om weer vier dagen op kantoor te werken?",
+          "romaji": "",
+          "translation_id": "Menurutmu gimana sih soal rencana kerja di kantor empat hari lagi?",
+          "notes": "'Vinden van' digunakan untuk menanyakan opini terhadap sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "Eerlijk gezegd zie ik dat niet zo zitten, omdat ik thuis veel geconcentreerder werk.",
+          "romaji": "",
+          "translation_id": "Jujur aku kurang setuju, soalnya di rumah aku kerja jauh lebih fokus.",
+          "notes": "'Iets niet zien zitten' adalah idiom untuk merasa enggan atau kurang setuju."
+        },
+        {
+          "role": "A",
+          "native": "Dat snap ik, al merk ik zelf dat kort overleg op kantoor wel sneller gaat.",
+          "romaji": "",
+          "translation_id": "Aku paham, walaupun aku sendiri merasa koordinasi singkat di kantor memang lebih cepat.",
+          "notes": "Kata hubung 'al' di awal klausa bermakna 'walaupun'."
+        },
+        {
+          "role": "B",
+          "native": "Daar heb je een punt. Misschien is twee vaste kantoordagen per week een beter compromis.",
+          "romaji": "",
+          "translation_id": "Kamu ada benarnya. Mungkin dua hari kantor tetap per minggu jadi kompromi yang lebih baik.",
+          "notes": "'Daar heb je een punt' berarti 'argumenmu masuk akal'."
+        },
+        {
+          "role": "A",
+          "native": "Ja, als het hele team op dinsdag en donderdag aanwezig is, werkt dat prima.",
+          "romaji": "",
+          "translation_id": "Ya, kalau seluruh tim hadir di hari Selasa dan Kamis, itu bakal berjalan lancar.",
+          "notes": "Struktur 'als ... dan ...' sering disingkat tanpa 'dan' di klausa kedua."
+        },
+        {
+          "role": "B",
+          "native": "Precies. Laten we dat voorstel tijdens de volgende vergadering inbrengen.",
+          "romaji": "",
+          "translation_id": "Tepat. Ayo kita ajukan usulan itu saat rapat berikutnya.",
+          "notes": "'Laten we...' dipakai untuk mengajak mengambil tindakan bersama."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-b1-4",
+      "level": "B1",
+      "title": "Melaporkan Kerusakan Internet",
+      "situation": "Pelanggan menelepon layanan teknis karena koneksi internet di rumahnya terputus.",
+      "register": "polite",
+      "roles": {
+        "A": "Teknisi CS",
+        "B": "Pelanggan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Klantenservice SnelNet, u spreekt met Bram. Waar kan ik u vandaag mee helpen?",
+          "romaji": "",
+          "translation_id": "Layanan Pelanggan SnelNet, Anda berbicara dengan Bram. Ada yang bisa saya bantu hari ini?",
+          "notes": "Sapaan telepon profesional di Belanda selalu menyebutkan perusahaan dan nama petugas."
+        },
+        {
+          "role": "B",
+          "native": "Goedemiddag, mijn internet valt sinds gisteravond steeds weg.",
+          "romaji": "",
+          "translation_id": "Selamat siang, internet saya terus-menerus putus sejak kemarin malam.",
+          "notes": "'Wegvallen' berarti koneksi terputus atau hilang mendadak."
+        },
+        {
+          "role": "A",
+          "native": "Vervelend! Heeft u het modem al een keer opnieuw opgestart?",
+          "romaji": "",
+          "translation_id": "Merepotkan ya! Apakah Anda sudah mencoba menyalakan ulang modemnya?",
+          "notes": "'Opnieuw opstarten' berarti restart."
+        },
+        {
+          "role": "B",
+          "native": "Ja, twee keer zelfs, maar het lampje blijft rood knipperen.",
+          "romaji": "",
+          "translation_id": "Ya, bahkan dua kali, tapi lampunya tetap berkedip merah.",
+          "notes": "'Zelfs' berarti 'bahkan' untuk memberi penekanan."
+        },
+        {
+          "role": "A",
+          "native": "Dan zie ik hier inderdaad een storing in de wijk. Morgenochtend komt er een monteur langs.",
+          "romaji": "",
+          "translation_id": "Kalau begitu saya memang melihat ada gangguan di kawasan tersebut. Besok pagi ada teknisi yang datang.",
+          "notes": "'Langskomen' berarti mampir atau datang berkunjung."
+        },
+        {
+          "role": "B",
+          "native": "Bedankt voor de snelle hulp. Ik zorg dat ik tussen negen en twaalf thuis ben.",
+          "romaji": "",
+          "translation_id": "Terima kasih atas bantuan cepatnya. Saya pastikan saya ada di rumah antara jam sembilan dan dua belas.",
+          "notes": "'Ervoor zorgen dat...' artinya 'memastikan bahwa...'."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-b1-5",
+      "level": "B1",
+      "title": "Membuka Rekening Bank",
+      "situation": "Nasabah baru datang ke bank untuk membuka rekening tabungan dan transaksi.",
+      "register": "polite",
+      "roles": {
+        "A": "Petugas Bank",
+        "B": "Nasabah"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Welkom bij de bank. Ik begrijp dat u een nieuwe betaalrekening wilt openen?",
+          "romaji": "",
+          "translation_id": "Selamat datang di bank. Saya dengar Anda ingin membuka rekening transaksi baru?",
+          "notes": "'Betaalrekening' adalah rekening giro harian di Belanda, berbeda dari 'spaarrekening' (tabungan)."
+        },
+        {
+          "role": "B",
+          "native": "Klopt, ik ben net in Nederland komen wonen voor mijn werk.",
+          "romaji": "",
+          "translation_id": "Betul, saya baru saja pindah tinggal ke Belanda untuk pekerjaan saya.",
+          "notes": "Gabungan 'komen wonen' umum digunakan saat menjelaskan kepindahan tempat tinggal."
+        },
+        {
+          "role": "A",
+          "native": "Gefeliciteerd met uw nieuwe baan! Heeft u uw burgerservicenummer al ontvangen?",
+          "romaji": "",
+          "translation_id": "Selamat atas pekerjaan barunya! Apakah Anda sudah menerima nomor identitas penduduk (BSN)?",
+          "notes": "BSN (burgerservicenummer) wajib dimiliki untuk urusan administrasi resmi di Belanda."
+        },
+        {
+          "role": "B",
+          "native": "Ja, ik heb gisteren de brief van de gemeente binnengekregen en meegenomen.",
+          "romaji": "",
+          "translation_id": "Ya, kemarin saya sudah menerima surat dari balai kota dan membawanya.",
+          "notes": "'Gemeente' adalah pemerintah kota setempat di Belanda."
+        },
+        {
+          "role": "A",
+          "native": "Uitstekend. Zodra ik uw gegevens heb ingevoerd, sturen we de pinpas binnen vijf werkdagen op.",
+          "romaji": "",
+          "translation_id": "Bagus sekali. Begitu saya memasukkan data Anda, kami akan mengirimkan kartu debit dalam lima hari kerja.",
+          "notes": "'Pinpas' adalah istilah khas Belanda untuk kartu debit."
+        },
+        {
+          "role": "B",
+          "native": "Heel fijn, dan kan ik volgende week eindelijk mijn salaris laten storten.",
+          "romaji": "",
+          "translation_id": "Bagus sekali, kalau begitu minggu depan akhirnya gaji saya bisa ditransfer.",
+          "notes": "'Laten storten' berarti meminta dana disetorkan ke rekening."
+        }
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "id": "rp-nl-b2-1",
+      "level": "B2",
+      "title": "Menyelesaikan Konflik Tim",
+      "situation": "Dua rekan kerja berbicara empat mata untuk meluruskan miskomunikasi soal pembagian tugas.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan A",
+        "B": "Rekan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hoi Mark, heb je even? Ik wilde het nog hebben over hoe de taakverdeling gisteren liep.",
+          "romaji": "",
+          "translation_id": "Hai Mark, ada waktu sebentar? Aku mau bahas soal pembagian tugas kemarin.",
+          "notes": "'Het ergens over hebben' berarti membicarakan suatu topik."
+        },
+        {
+          "role": "B",
+          "native": "Ja hoor, zeg het maar. Merkte je ook dat er wat spanning in de vergadering hing?",
+          "romaji": "",
+          "translation_id": "Ya tentu, silakan. Kamu juga merasa ada sedikit ketegangan di rapat tadi ya?",
+          "notes": "Ungkapan 'er hangt spanning' menggambarkan suasana yang terasa tegang."
+        },
+        {
+          "role": "A",
+          "native": "Precies. Ik had het gevoel dat mijn deel van de analyse zonder overleg werd geschrapt.",
+          "romaji": "",
+          "translation_id": "Tepat. Aku merasa bagian analisisku dicoret begitu saja tanpa diskusi.",
+          "notes": "'Zonder overleg' berarti dilakukan tanpa konsultasi terlebih dahulu."
+        },
+        {
+          "role": "B",
+          "native": "Dat was echt niet mijn bedoeling om je te passeren; ik dacht dat we tijd moesten winnen.",
+          "romaji": "",
+          "translation_id": "Itu sungguh bukan niatku untuk melangkahimu; aku kira kita harus menghemat waktu.",
+          "notes": "'Iemand passeren' dalam konteks kerja berarti mengabaikan peran seseorang."
+        },
+        {
+          "role": "A",
+          "native": "Fijn dat je dat uitlegt. Als we zulke aanpassingen voortaan vooraf afstemmen, voorkomen we misverstanden.",
+          "romaji": "",
+          "translation_id": "Senang kamu menjelaskannya. Kalau penyesuaian seperti itu ke depannya kita selaraskan dulu, kita bisa mencegah salah paham.",
+          "notes": "'Afstemmen' berarti menyelaraskan atau berkoordinasi."
+        },
+        {
+          "role": "B",
+          "native": "Helemaal mee eens. Laten we vanmiddag samen een kort overzicht voor het team opstellen.",
+          "romaji": "",
+          "translation_id": "Setuju sekali. Ayo siang ini kita susun ringkasan singkat bersama untuk tim.",
+          "notes": "'Opstellen' berarti menyusun dokumen atau rencana."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-b2-2",
+      "level": "B2",
+      "title": "Negosiasi Kontrak Freelance",
+      "situation": "Seorang desainer lepas membahas ruang lingkup kerja dan tarif revisi dengan calon klien.",
+      "register": "polite",
+      "roles": {
+        "A": "Klien",
+        "B": "Freelancer"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "We zijn erg enthousiast over uw portfolio, maar ons budget is iets krapper dan uw offerte.",
+          "romaji": "",
+          "translation_id": "Kami sangat antusias dengan portofolio Anda, tapi anggaran kami sedikit lebih ketat daripada penawaran Anda.",
+          "notes": "'Krapper' berasal dari 'krap' (ketat atau terbatas)."
+        },
+        {
+          "role": "B",
+          "native": "Dat begrijp ik. In dat geval zouden we naar het aantal revisierondes kunnen kijken.",
+          "romaji": "",
+          "translation_id": "Saya mengerti. Dalam hal itu, kita bisa meninjau jumlah putaran revisinya.",
+          "notes": "'In dat geval' berarti 'kalau begitu' atau 'dalam kondisi tersebut'."
+        },
+        {
+          "role": "A",
+          "native": "Hoeveel rondes zijn er standaard inbegrepen als we voor het basispakket kiezen?",
+          "romaji": "",
+          "translation_id": "Berapa putaran yang termasuk secara standar jika kami memilih paket dasar?",
+          "notes": "Kalimat ini menggabungkan klausa pasif dan pengandaian nyata."
+        },
+        {
+          "role": "B",
+          "native": "Standaard reken ik twee uitgebreide rondes; mochten er extra aanpassingen nodig zijn, dan geldt het uurtarief.",
+          "romaji": "",
+          "translation_id": "Standarnya saya hitung dua putaran menyeluruh; seandainya diperlukan penyesuaian tambahan, tarif per jam akan berlaku.",
+          "notes": "'Mochten er...' adalah struktur inversi halus untuk menyatakan kemungkinan."
+        },
+        {
+          "role": "A",
+          "native": "Dat biedt voldoende houvast, mits de oplevering voor eind volgende maand blijft staan.",
+          "romaji": "",
+          "translation_id": "Itu memberi kepastian yang cukup, asalkan penyerahan akhir tetap sebelum akhir bulan depan.",
+          "notes": "'Houvast bieden' berarti memberikan pegangan atau kepastian; 'mits' berarti 'asalkan'."
+        },
+        {
+          "role": "B",
+          "native": "Afgesproken. Ik pas het contract vandaag aan en stuur het ter ondertekening op.",
+          "romaji": "",
+          "translation_id": "Sepakat. Saya sesuaikan kontraknya hari ini dan kirimkan untuk ditandatangani.",
+          "notes": "'Ter ondertekening' adalah ungkapan formal untuk 'untuk ditandatangani'."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-b2-3",
+      "level": "B2",
+      "title": "Evaluasi Kampanye Pemasaran",
+      "situation": "Direktur pemasaran dan analis mengevaluasi efektivitas kampanye media sosial kuartal ini.",
+      "register": "polite",
+      "roles": {
+        "A": "Direktur",
+        "B": "Analis Pemasaran"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Als ik naar de cijfers van dit kwartaal kijk, valt op dat het bereik stijgt terwijl de conversie achterblijft.",
+          "romaji": "",
+          "translation_id": "Kalau saya lihat angka kuartal ini, terlihat jelas jangkauannya naik sementara konversinya tertinggal.",
+          "notes": "'Achterblijven' berarti tertinggal atau tidak tumbuh secepat metrik lain."
+        },
+        {
+          "role": "B",
+          "native": "Dat klopt, en de oorzaak ligt vermoedelijk bij de landingspagina waar bezoekers direct afhaken.",
+          "romaji": "",
+          "translation_id": "Betul, dan penyebabnya kemungkinan terletak pada halaman arahan tempat pengunjung langsung keluar.",
+          "notes": "'Afhaken' dalam pemasaran berarti berhenti melanjutkan proses atau keluar halaman."
+        },
+        {
+          "role": "A",
+          "native": "Wat stelt u voor om dat knelpunt op korte termijn aan te pakken?",
+          "romaji": "",
+          "translation_id": "Apa yang Anda usulkan untuk mengatasi hambatan tersebut dalam jangka pendek?",
+          "notes": "'Knelpunt' adalah istilah populer untuk bottleneck atau titik masalah."
+        },
+        {
+          "role": "B",
+          "native": "We zouden een A/B-test kunnen draaien met een korter inschrijfformulier en duidelijkere prijspakketten.",
+          "romaji": "",
+          "translation_id": "Kita bisa menjalankan uji A/B dengan formulir pendaftaran yang lebih ringkas dan paket harga yang lebih jelas.",
+          "notes": "'Een test draaien' adalah kolokasi umum dalam bisnis teknologi dan pemasaran."
+        },
+        {
+          "role": "A",
+          "native": "Goed plan, maar laten we het mediabudget tijdelijk pauzeren totdat de nieuwe pagina live staat.",
+          "romaji": "",
+          "translation_id": "Rencana bagus, tapi mari kita jeda sementara anggaran iklannya sampai halaman barunya aktif.",
+          "notes": "'Totdat' berarti 'hingga saat'."
+        },
+        {
+          "role": "B",
+          "native": "Verstandig besluit. Ik zet de test morgen klaar en rapporteer vrijdag de eerste resultaten.",
+          "romaji": "",
+          "translation_id": "Keputusan bijak. Saya siapkan pengujiannya besok dan laporkan hasil awalnya hari Jumat.",
+          "notes": "'Klaarzetten' berarti menyiapkan sesuatu agar siap dijalankan."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-b2-4",
+      "level": "B2",
+      "title": "Diskusi Kebijakan Transportasi Kota",
+      "situation": "Dua warga kota berdiskusi tentang rencana perluasan zona bebas kendaraan bermotor di pusat kota.",
+      "register": "casual",
+      "roles": {
+        "A": "Warga A",
+        "B": "Warga B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Heb je gelezen dat de gemeente volgend jaar nog meer straten autovrij wil maken?",
+          "romaji": "",
+          "translation_id": "Kamu sudah baca belum kalau pemerintah kota mau bikin lebih banyak jalan bebas mobil tahun depan?",
+          "notes": "'Autovrij' berarti bebas dari mobil pribadi."
+        },
+        {
+          "role": "B",
+          "native": "Ja, aan de ene kant lijkt me dat heerlijk rustig, maar ik vraag me af hoe winkeliers dat oplossen.",
+          "romaji": "",
+          "translation_id": "Ya, di satu sisi menurutku itu bakal tenang sekali, tapi aku bertanya-tanya bagaimana pemilik toko mengatasinya.",
+          "notes": "'Zich afvragen' berarti bertanya-tanya pada diri sendiri."
+        },
+        {
+          "role": "A",
+          "native": "Voor leveranciers blijven er vaste venstertijden in de ochtend, zodat de bevoorrading niet stilvalt.",
+          "romaji": "",
+          "translation_id": "Untuk pemasok tetap ada jam operasional khusus di pagi hari, supaya pasokan barang tidak terhenti.",
+          "notes": "'Zodat' menyatakan tujuan atau hasil yang diharapkan."
+        },
+        {
+          "role": "B",
+          "native": "Dat scheelt al een hoop, al moet het openbaar vervoer aan de rand van de stad dan wel betrouwbaar zijn.",
+          "romaji": "",
+          "translation_id": "Itu sudah sangat membantu, meskipun transportasi umum di pinggir kota juga harus bisa diandalkan.",
+          "notes": "'Dat scheelt een hoop' adalah ungkapan sehari-hari untuk 'itu sangat mengurangi beban'."
+        },
+        {
+          "role": "A",
+          "native": "Mee eens, zonder snelle busverbindingen en extra fietsenstallingen werkt zo'n maatregel maar half.",
+          "romaji": "",
+          "translation_id": "Setuju, tanpa koneksi bus yang cepat dan parkir sepeda tambahan, kebijakan begitu cuma efektif setengahnya.",
+          "notes": "'Fietsenstallingen' adalah fasilitas parkir sepeda yang sangat penting di Belanda."
+        },
+        {
+          "role": "B",
+          "native": "Precies. Ik ben benieuwd of de bewoners tijdens de inspraakavond nog wijzigingen kunnen afdwingen.",
+          "romaji": "",
+          "translation_id": "Tepat. Aku penasaran apakah warga bisa mendorong perubahan saat malam dengar pendapat nanti.",
+          "notes": "'Inspraakavond' adalah forum konsultasi publik warga di Belanda."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-b2-5",
+      "level": "B2",
+      "title": "Diskusi Karier dengan Mentor",
+      "situation": "Seorang profesional muda meminta saran mentor mengenai tawaran posisi manajerial pertama.",
+      "register": "casual",
+      "roles": {
+        "A": "Mentee",
+        "B": "Mentor"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Ik twijfel enorm of ik moet solliciteren naar de functie van teamleider, want ik mis nog wat ervaring.",
+          "romaji": "",
+          "translation_id": "Aku ragu berat apakah harus melamar posisi ketua tim, soalnya pengalamanku masih agak kurang.",
+          "notes": "'Twijfelen over/of' digunakan untuk menyatakan keraguan dalam mengambil keputusan."
+        },
+        {
+          "role": "B",
+          "native": "Wat houdt je precies tegen: het aansturen van mensen of de verwachting vanuit de directie?",
+          "romaji": "",
+          "translation_id": "Apa persisnya yang membuatmu ragu: mengarahkan orang atau ekspektasi dari jajaran direksi?",
+          "notes": "'Aansturen' berarti memimpin atau mengoordinasikan anggota tim."
+        },
+        {
+          "role": "A",
+          "native": "Vooral het geven van kritische feedback aan collega's die nu nog mijn directe gelijken zijn.",
+          "romaji": "",
+          "translation_id": "Terutama memberi umpan balik kritis kepada rekan kerja yang sekarang masih sejawat langsungku.",
+          "notes": "'Gelijken' merujuk pada rekan kerja yang berada di level jabatan yang sama."
+        },
+        {
+          "role": "B",
+          "native": "Dat is een herkenbare drempel, maar leiderschap leer je juist door transparant te blijven vanaf dag één.",
+          "romaji": "",
+          "translation_id": "Itu hambatan yang wajar, tapi kepemimpinan justru kamu pelajari dengan tetap transparan sejak hari pertama.",
+          "notes": "'Drempel' secara kiasan berarti hambatan psikologis."
+        },
+        {
+          "role": "A",
+          "native": "Als ik het zo bekijk, zou het zonde zijn om de kans uit voorzichtigheid te laten schieten.",
+          "romaji": "",
+          "translation_id": "Kalau aku lihat seperti itu, sayang sekali kalau melewatkan kesempatan ini hanya karena terlalu berhati-hati.",
+          "notes": "'Een kans laten schieten' adalah idiom yang berarti menyia-nyiakan peluang."
+        },
+        {
+          "role": "B",
+          "native": "Zeker weten. Stuur je motivatiebrief gerust door, dan nemen we hem samen nog even door.",
+          "romaji": "",
+          "translation_id": "Pasti. Kirim saja surat motivasimu, nanti kita bahas bareng sebentar.",
+          "notes": "'Iets doornemen' berarti menelaah atau memeriksa bersama."
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "id": "rp-nl-c1-1",
+      "level": "C1",
+      "title": "Manajemen Krisis Komunikasi",
+      "situation": "Konsultan komunikasi dan juru bicara perusahaan menyusun respons cepat atas kebocoran data.",
+      "register": "polite",
+      "roles": {
+        "A": "Juru Bicara",
+        "B": "Konsultan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "De pers heeft zojuist lucht gekregen van het datalek; we moeten binnen een uur een verklaring uitbrengen.",
+          "romaji": "",
+          "translation_id": "Pers baru saja mencium kabar kebocoran data itu; kita harus mengeluarkan pernyataan dalam satu jam.",
+          "notes": "'Ergens lucht van krijgen' adalah idiom yang berarti mengetahui informasi yang sebelumnya tertutup."
+        },
+        {
+          "role": "B",
+          "native": "Dan is volledige openheid cruciaal. Elke poging om het incident te bagatelliseren zal zich tegen ons keren.",
+          "romaji": "",
+          "translation_id": "Kalau begitu keterbukaan penuh sangat krusial. Setiap upaya meremehkan insiden ini akan menjadi bumerang bagi kita.",
+          "notes": "'Bagatelliseren' berarti meremehkan atau mengecilkan suatu masalah serius."
+        },
+        {
+          "role": "A",
+          "native": "Eens, maar de juridische afdeling waarschuwt dat we geen voorbarige uitspraken over de oorzaak mogen doen.",
+          "romaji": "",
+          "translation_id": "Setuju, namun divisi hukum mengingatkan agar kita tidak membuat pernyataan prematur soal penyebabnya.",
+          "notes": "'Voorbarig' berarti tergesa-gesa sebelum fakta lengkap terkumpul."
+        },
+        {
+          "role": "B",
+          "native": "Dat hoeft elkaar niet te bijten: we erkennen de omvang van het lek en benoemen tegelijk de concrete herstelstappen.",
+          "romaji": "",
+          "translation_id": "Keduanya tidak harus bertentangan: kita akui cakupan kebocorannya dan sekaligus sebutkan langkah pemulihan yang konkret.",
+          "notes": "'Elkaar bijten' digunakan secara kiasan untuk dua hal yang saling bertentangan."
+        },
+        {
+          "role": "A",
+          "native": "Dus we leggen de nadruk op bescherming van gedupeerde klanten en kondigen een onafhankelijk onderzoek aan.",
+          "romaji": "",
+          "translation_id": "Jadi kita tekankan perlindungan pelanggan terdampak dan mengumumkan investigasi independen.",
+          "notes": "'Gedupeerde' berarti pihak yang dirugikan atau terdampak."
+        },
+        {
+          "role": "B",
+          "native": "Precies. Zo tonen we daadkracht zonder speculaties in de hand te werken.",
+          "romaji": "",
+          "translation_id": "Tepat. Dengan begitu kita menunjukkan ketegasan tanpa memicu spekulasi.",
+          "notes": "'In de hand werken' berarti secara tidak langsung memicu atau mendorong terjadinya sesuatu."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-c1-2",
+      "level": "C1",
+      "title": "Sidang Proposal Riset Akademik",
+      "situation": "Penguji mempertanyakan metodologi penelitian seorang kandidat doktor dalam sidang proposal.",
+      "register": "polite",
+      "roles": {
+        "A": "Penguji",
+        "B": "Peneliti"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Uw onderzoeksvraag is scherp geformuleerd, maar ik zet vraagtekens bij de representativiteit van uw steekproef.",
+          "romaji": "",
+          "translation_id": "Pertanyaan penelitian Anda dirumuskan dengan tajam, namun saya meragukan keterwakilan sampel Anda.",
+          "notes": "'Vraagtekens zetten bij' adalah ungkapan akademik sopan untuk mempertanyakan validitas."
+        },
+        {
+          "role": "B",
+          "native": "Dank voor dat punt. Omdat de doelgroep moeilijk bereikbaar is, heb ik gekozen voor een gestratificeerde selectie.",
+          "romaji": "",
+          "translation_id": "Terima kasih atas poin itu. Karena kelompok sasaran sulit dijangkau, saya memilih seleksi terstratifikasi.",
+          "notes": "'Steekproef' adalah sampel statistik dalam penelitian."
+        },
+        {
+          "role": "A",
+          "native": "Begrijpelijk, maar hoe voorkomt u dat zelfselectie de uitkomsten alsnog vertekent?",
+          "romaji": "",
+          "translation_id": "Dapat dimengerti, tetapi bagaimana Anda mencegah seleksi mandiri tetap membiaskan hasilnya?",
+          "notes": "'Vertekenen' berarti mendistorsi atau membiaskan data."
+        },
+        {
+          "role": "B",
+          "native": "Ik compenseer dat via weging achteraf en door diepte-interviews te combineren met administratieve registerdata.",
+          "romaji": "",
+          "translation_id": "Saya mengompensasinya lewat pembobotan pasca-survei dan memadukan wawancara mendalam dengan data registrasi administratif.",
+          "notes": "'Weging achteraf' adalah istilah metodologi untuk post-stratification weighting."
+        },
+        {
+          "role": "A",
+          "native": "Die triangulatie maakt het ontwerp inderdaad robuuster, mits u de beperkingen expliciet in de discussie opneemt.",
+          "romaji": "",
+          "translation_id": "Triangulasi itu memang membuat desainnya lebih kokoh, asalkan Anda mencantumkan keterbatasannya secara eksplisit dalam pembahasan.",
+          "notes": "'Robuust' sering dipakai dalam ulasan ilmiah untuk desain yang kuat."
+        },
+        {
+          "role": "B",
+          "native": "Uiteraard. Ik werk dat voorbehoud uitgebreid uit in het hoofdstuk over methodologische reflectie.",
+          "romaji": "",
+          "translation_id": "Tentu saja. Saya akan menguraikan catatan kehati-hatian tersebut secara rinci di bab refleksi metodologis.",
+          "notes": "'Voorbehoud' berarti syarat pembatas atau catatan kehati-hatian."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-c1-3",
+      "level": "C1",
+      "title": "Etika Kecerdasan Buatan",
+      "situation": "Seorang insinyur perangkat lunak dan ahli etika berdebat soal transparansi algoritma penilaian kredit.",
+      "register": "polite",
+      "roles": {
+        "A": "Etikawan",
+        "B": "Insinyur AI"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Wanneer een model bepaalt wie een lening krijgt, mag de uitkomst toch nooit een ondoorgrondelijke zwarte doos blijven?",
+          "romaji": "",
+          "translation_id": "Ketika sebuah model menentukan siapa yang mendapat pinjaman, hasilnya tentu tidak boleh tetap menjadi kotak hitam yang tak terpahami?",
+          "notes": "'Ondoorgrondelijk' berarti sulit ditembus atau tidak dapat dipahami."
+        },
+        {
+          "role": "B",
+          "native": "In essentie deel ik die zorg, maar maximale verklaarbaarheid gaat in de praktijk soms ten koste van voorspellende nauwkeurigheid.",
+          "romaji": "",
+          "translation_id": "Pada dasarnya saya sependapat dengan kekhawatiran itu, tetapi kejelasan maksimal dalam praktiknya kadang mengorbankan akurasi prediksi.",
+          "notes": "'Ten koste gaan van' berarti merugikan atau mengorbankan hal lain."
+        },
+        {
+          "role": "A",
+          "native": "Dat spanningsveld erken ik, al weegt het recht van burgers op uitleg mijns inziens zwaarder dan enkele procenten winst.",
+          "romaji": "",
+          "translation_id": "Ketegangan itu saya akui, meski hak warga atas penjelasan menurut hemat saya lebih berat daripada selisih beberapa persen kinerja.",
+          "notes": "'Mijns inziens' adalah ungkapan formal yang berarti 'menurut pandangan saya'."
+        },
+        {
+          "role": "B",
+          "native": "Gelukkig kunnen we via post-hoc uitlegmodellen alsnog aantonen welke variabelen de doorslag hebben gegeven.",
+          "romaji": "",
+          "translation_id": "Untungnya melalui model penjelasan pasca-proses kita tetap dapat menunjukkan variabel mana yang paling menentukan.",
+          "notes": "'De doorslag geven' berarti menjadi faktor penentu."
+        },
+        {
+          "role": "A",
+          "native": "Zolang die verklaringen ook voor een leek begrijpelijk zijn en niet slechts als juridisch alibi dienen, is dat een stap vooruit.",
+          "romaji": "",
+          "translation_id": "Selama penjelasan itu juga dapat dipahami orang awam dan bukan sekadar menjadi alibi hukum, itu adalah langkah maju.",
+          "notes": "'Een leek' berarti orang awam di bidang tertentu."
+        },
+        {
+          "role": "B",
+          "native": "Daar ligt inderdaad onze gezamenlijke verantwoordelijkheid bij het ontwerpen van de gebruikersinterface.",
+          "romaji": "",
+          "translation_id": "Di situlah memang letak tanggung jawab bersama kita saat merancang antarmuka pengguna.",
+          "notes": "Kalimat ini menutup perdebatan secara konstruktif dan kolaboratif."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-c1-4",
+      "level": "C1",
+      "title": "Negosiasi Kemitraan Strategis",
+      "situation": "Dua pimpinan perusahaan membahas klausul eksklusivitas dalam perjanjian kerja sama regional.",
+      "register": "polite",
+      "roles": {
+        "A": "Direktur Mitra",
+        "B": "Eksekutif"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Als wij onze distributiekanalen openstellen, verwachten we wel een vorm van regionale exclusiviteit.",
+          "romaji": "",
+          "translation_id": "Jika kami membuka saluran distribusi kami, kami tentu mengharapkan semacam eksklusivitas regional.",
+          "notes": "'Openstellen' berarti membuka akses bagi pihak lain."
+        },
+        {
+          "role": "B",
+          "native": "We begrijpen die wens, maar onvoorwaardelijke exclusiviteit belemmert onze groei als de afname achterblijft.",
+          "romaji": "",
+          "translation_id": "Kami memahami keinginan itu, tetapi eksklusivitas tanpa syarat akan menghambat pertumbuhan kami jika serapan pasarnya tertinggal.",
+          "notes": "'Afname' dalam konteks dagang berarti volume pembelian atau serapan produk."
+        },
+        {
+          "role": "A",
+          "native": "Wat zou voor u een aanvaardbaar alternatief zijn om beide belangen te waarborgen?",
+          "romaji": "",
+          "translation_id": "Apa alternatif yang dapat diterima bagi Anda untuk melindungi kepentingan kedua belah pihak?",
+          "notes": "'Waarborgen' berarti menjamin atau melindungi secara hukum/kontraktual."
+        },
+        {
+          "role": "B",
+          "native": "We kunnen exclusiviteit koppelen aan jaarlijkse omzetdrempels die we na achttien maanden gezamenlijk evalueren.",
+          "romaji": "",
+          "translation_id": "Kita dapat mengaitkan eksklusivitas dengan ambang batas omzet tahunan yang kita evaluasi bersama setelah delapan belas bulan.",
+          "notes": "'Koppelen aan' berarti mengaitkan suatu syarat dengan tolok ukur tertentu."
+        },
+        {
+          "role": "A",
+          "native": "Als die drempels rekening houden met de aanloopfase in het eerste jaar, kunnen we daarmee instemmen.",
+          "romaji": "",
+          "translation_id": "Jika ambang batas tersebut mempertimbangkan fase rintisan di tahun pertama, kami dapat menyetujuinya.",
+          "notes": "'Instemmen met' adalah padanan formal untuk 'setuju dengan'."
+        },
+        {
+          "role": "B",
+          "native": "Mooi, dan laat ik onze juristen een voorstel met een getrapte groeistaffel uitwerken.",
+          "romaji": "",
+          "translation_id": "Bagus, kalau begitu saya minta tim hukum kami menyusun draf dengan skema target bertahap.",
+          "notes": "'Getrapte staffel' mengacu pada tingkatan target atau tarif berjenjang."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-c1-5",
+      "level": "C1",
+      "title": "Tata Kelola Data & Privasi",
+      "situation": "Petugas perlindungan data meninjau rencana integrasi sistem baru bersama arsitek perangkat lunak.",
+      "register": "polite",
+      "roles": {
+        "A": "Petugas Privasi (DPO)",
+        "B": "Arsitek Sistem"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Voordat we het nieuwe analyseplatform koppelen, moeten we vaststellen of alle datastromen voldoen aan dataminimalisatie.",
+          "romaji": "",
+          "translation_id": "Sebelum kita menghubungkan platform analitik baru, kita harus memastikan seluruh aliran data mematuhi prinsip minimalisasi data.",
+          "notes": "'Dataminimalisatie' adalah prinsip utama regulasi privasi Eropa (AVG/GDPR)."
+        },
+        {
+          "role": "B",
+          "native": "We slaan geen directe persoonsgegevens op in de analyselaag; alle gebruikers-ID's worden vooraf gepseudonimiseerd.",
+          "romaji": "",
+          "translation_id": "Kami tidak menyimpan data pribadi langsung di lapisan analitik; semua ID pengguna dipseudonimkan terlebih dahulu.",
+          "notes": "'Gepseudonimiseerd' berarti identitas diganti kode sehingga tidak langsung terbaca."
+        },
+        {
+          "role": "A",
+          "native": "Dat is een goede basis, maar hoe borgt u dat herleidbaarheid via combinaties van metagegevens uitgesloten blijft?",
+          "romaji": "",
+          "translation_id": "Itu dasar yang baik, namun bagaimana Anda menjamin agar pelacakan ulang melalui kombinasi metadata tetap tertutup?",
+          "notes": "'Herleidbaarheid' berarti kemungkinan melacak kembali data ke individu."
+        },
+        {
+          "role": "B",
+          "native": "Door ip-adressen in te korten en strikte bewaartermijnen automatisch via het systeem te laten afdwingen.",
+          "romaji": "",
+          "translation_id": "Dengan memangkas alamat IP serta memberlakukan batas masa simpan ketat secara otomatis melalui sistem.",
+          "notes": "'Bewaartermijn' adalah jangka waktu penyimpanan data yang diizinkan."
+        },
+        {
+          "role": "A",
+          "native": "Prima. Voeg die technische waarborgen toe aan de DPIA, dan kan ik mijn goedkeuring afgeven.",
+          "romaji": "",
+          "translation_id": "Bagus. Tambahkan jaminan teknis tersebut ke dokumen DPIA, lalu saya dapat memberikan persetujuan saya.",
+          "notes": "DPIA adalah penilaian dampak perlindungan data (Data Protection Impact Assessment)."
+        },
+        {
+          "role": "B",
+          "native": "Ik verwerk het vandaag nog in de documentatie en stuur u de definitieve versie ter inzage.",
+          "romaji": "",
+          "translation_id": "Saya masukkan hari ini juga ke dalam dokumentasi dan kirimkan versi finalnya untuk Anda tinjau.",
+          "notes": "'Ter inzage' berarti diserahkan untuk diperiksa atau ditinjau."
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "id": "rp-nl-c2-1",
+      "level": "C2",
+      "title": "Panel Kebijakan Ekonomi Global",
+      "situation": "Moderator dan ekonom senior membahas dilema kebijakan suku bunga di tengah perlambatan industri.",
+      "register": "polite",
+      "roles": {
+        "A": "Moderator",
+        "B": "Ekonom Senior"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Centrale banken lijken zich tussen twee vuren te bevinden: aanhoudende kerninflatie enerzijds en afkoelende investeringen anderzijds.",
+          "romaji": "",
+          "translation_id": "Bank sentral tampak berada di antara dua api: inflasi inti yang membandel di satu sisi dan investasi yang mendingin di sisi lain.",
+          "notes": "'Zich tussen twee vuren bevinden' adalah idiom untuk terjepit di antara dua risiko."
+        },
+        {
+          "role": "B",
+          "native": "Dat vat het dilemma treffend samen. Wie te vroeg versoepelt, riskeert dat de inflatieverwachtingen zich opnieuw verankeren.",
+          "romaji": "",
+          "translation_id": "Itu merangkum dilemanya dengan sangat tepat. Pihak yang melonggarkan terlalu dini berisiko membuat ekspektasi inflasi mengakar kembali.",
+          "notes": "'Zich verankeren' menggambarkan ekspektasi yang menetap kuat dalam psikologi pasar."
+        },
+        {
+          "role": "A",
+          "native": "Toch waarschuwen critici dat een te star monetair beleid juist structurele krimp in de verwerkende industrie uitlokt.",
+          "romaji": "",
+          "translation_id": "Namun para pengkritik memperingatkan bahwa kebijakan moneter yang terlalu kaku justru memicu kontraksi struktural di sektor manufaktur.",
+          "notes": "'Star' berarti kaku atau tidak fleksibel."
+        },
+        {
+          "role": "B",
+          "native": "Die kritiek snijdt hout, maar het monetaire instrument is nu eenmaal een botte bijl die geen sectoren kan ontzien.",
+          "romaji": "",
+          "translation_id": "Kritik itu memang masuk akal, tetapi instrumen moneter pada hakikatnya adalah kapak tumpul yang tidak bisa memilih-milih sektor.",
+          "notes": "'Hout snijden' berarti argumen yang kuat dan beralasan; 'een botte bijl' adalah metafora instrumen yang tidak presisi."
+        },
+        {
+          "role": "A",
+          "native": "Impliceert dat volgens u dat het begrotingsbeleid van overheden gerichter moet bijspringen?",
+          "romaji": "",
+          "translation_id": "Apakah menurut Anda hal itu menyiratkan bahwa kebijakan fiskal pemerintah harus turun tangan secara lebih terarah?",
+          "notes": "'Bijspringen' berarti membantu atau turun tangan saat dibutuhkan."
+        },
+        {
+          "role": "B",
+          "native": "Ongetwijfeld. Zonder doelgerichte fiscale keuzes zadelt men de monetaire autoriteiten op met een onmogelijke spagaat.",
+          "romaji": "",
+          "translation_id": "Tak diragukan lagi. Tanpa pilihan fiskal yang tepat sasaran, otoritas moneter dibebani posisi serba salah yang mustahil.",
+          "notes": "'Een onmogelijke spagaat' menggambarkan kondisi harus menyeimbangkan dua tuntutan berlawanan."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-c2-2",
+      "level": "C2",
+      "title": "Bedah Sastra & Kritik Narasi",
+      "situation": "Kritikus sastra dan penulis mendiskusikan peran narator yang tidak dapat dipercaya dalam novel terbaru.",
+      "register": "polite",
+      "roles": {
+        "A": "Kritikus Sastra",
+        "B": "Penulis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Wat uw roman zo intrigerend maakt, is dat de verteller zichzelf voortdurend tussen de regels door weerspreekt.",
+          "romaji": "",
+          "translation_id": "Yang membuat novel Anda begitu memikat adalah bagaimana sang narator terus-menerus membantah dirinya sendiri secara tersirat.",
+          "notes": "'Tussen de regels door' berarti makna tersirat di balik kata-kata."
+        },
+        {
+          "role": "B",
+          "native": "Ik wilde de lezer inderdaad uit zijn comfortzone halen door de schijnbare objectiviteit van het geheugen te ontmaskeren.",
+          "romaji": "",
+          "translation_id": "Saya memang ingin mengeluarkan pembaca dari zona nyamannya dengan menelanjangi objektivitas semu dari ingatan.",
+          "notes": "'Ontmaskeren' berarti membuka kedok atau mengungkap kepalsuan."
+        },
+        {
+          "role": "A",
+          "native": "Sommige recensenten vonden die onderkoelde ironie echter zo subtiel dat de morele inzet van het verhaal dreigde te vervagen.",
+          "romaji": "",
+          "translation_id": "Namun sebagian pengulas menilai ironi dingin tersebut terlalu halus hingga taruhan moral ceritanya nyaris memudar.",
+          "notes": "'Onderkoeld' adalah istilah sastra untuk nada datar, tertahan, dan tidak meledak-ledak."
+        },
+        {
+          "role": "B",
+          "native": "Dat risico neem ik bewust; zodra literatuur haar oordeel op een presenteerblaadje aanreikt, verliest ze haar weerhaak.",
+          "romaji": "",
+          "translation_id": "Risiko itu saya ambil dengan sadar; begitu sastra menyodorkan vonisnya di atas nampan perak, ia kehilangan daya gugatnya.",
+          "notes": "'Zijn weerhaak verliezen' berarti kehilangan ketajaman atau daya lekatnya pada pembaca."
+        },
+        {
+          "role": "A",
+          "native": "Dus de onbeslistheid van het slot is geen ontwijking, maar de eigenlijke kern van het boek?",
+          "romaji": "",
+          "translation_id": "Jadi ketidakpastian bagian penutupnya bukanlah penghindaran, melainkan inti sejati dari buku ini?",
+          "notes": "'Onbeslistheid' berarti keadaan menggantung tanpa kepastian akhir."
+        },
+        {
+          "role": "B",
+          "native": "Precies. Het boek eindigt pas werkelijk wanneer de lezer zich afvraagt aan wiens versie van de waarheid hij zelf geloof hecht.",
+          "romaji": "",
+          "translation_id": "Tepat. Buku itu baru benar-benar berakhir ketika pembaca mempertanyakan versi kebenaran siapa yang ia percayai sendiri.",
+          "notes": "'Geloof hechten aan' adalah ungkapan sastra dan formal untuk 'mempercayai'."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-c2-3",
+      "level": "C2",
+      "title": "Diplomasi & Mediasi Konflik",
+      "situation": "Seorang mediator dan delegasi merumuskan kalimat kompromi dalam draf kesepakatan lintas batas.",
+      "register": "polite",
+      "roles": {
+        "A": "Mediator",
+        "B": "Delegasi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Beide partijen onderschrijven het einddoel, maar de huidige formulering van artikel vier ligt voor uw delegatie nog te gevoelig.",
+          "romaji": "",
+          "translation_id": "Kedua pihak menyetujui tujuan akhirnya, namun rumusan pasal empat saat ini masih terlalu sensitif bagi delegasi Anda.",
+          "notes": "'Onderschrijven' berarti mendukung atau menyetujui suatu prinsip secara resmi."
+        },
+        {
+          "role": "B",
+          "native": "Inderdaad. Het woord 'bindend' wekt bij onze achterban de indruk dat wij onze soevereine afwegingsruimte prijsgeven.",
+          "romaji": "",
+          "translation_id": "Benar. Kata 'mengikat' menimbulkan kesan di kalangan konstituen kami bahwa kami melepaskan ruang pertimbangan berdaulat kami.",
+          "notes": "'Prijsgeven' berarti menyerahkan atau merelakan sesuatu yang berharga."
+        },
+        {
+          "role": "A",
+          "native": "Tegelijkertijd vreest de andere zijde dat een louter vrijblijvende tekst het akkoord tot een papieren tijger maakt.",
+          "romaji": "",
+          "translation_id": "Pada saat yang sama, pihak lawan khawatir bahwa teks yang semata-mata sukarela akan menjadikan kesepakatan itu sekadar macan kertas.",
+          "notes": "'Een papieren tijger' berarti aturan yang terlihat tegas tetapi tidak memiliki daya paksa."
+        },
+        {
+          "role": "B",
+          "native": "Wat als we spreken van een wederzijdse inspanningsverplichting met periodieke toetsing door een gemengde commissie?",
+          "romaji": "",
+          "translation_id": "Bagaimana jika kita menyebutnya sebagai kewajiban upaya timbal balik dengan peninjauan berkala oleh komisi gabungan?",
+          "notes": "'Inspanningsverplichting' adalah istilah hukum Belanda untuk kewajiban berusaha sungguh-sungguh (lawan dari resultaatsverplichting)."
+        },
+        {
+          "role": "A",
+          "native": "Die constructieve ambiguïteit kan de impasse doorbreken zonder dat één van beide partijen gezichtsverlies lijdt.",
+          "romaji": "",
+          "translation_id": "Ambiguitas konstruktif itu dapat memecah kebuntuan tanpa membuat salah satu pihak kehilangan muka.",
+          "notes": "'Gezichtsverlies lijden' adalah ungkapan diplomatik untuk 'kehilangan muka/kehormatan'."
+        },
+        {
+          "role": "B",
+          "native": "Laten we die tekstvariant dan voorleggen aan het plenaire overleg; ik ben voorzichtig optimistisch over het draagvlak.",
+          "romaji": "",
+          "translation_id": "Kalau begitu mari kita ajukan varian teks tersebut ke sidang pleno; saya optimistis secara hati-hati mengenai dukungannya.",
+          "notes": "'Draagvlak' adalah kata khas politik Belanda untuk dukungan publik atau konsensus."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-c2-4",
+      "level": "C2",
+      "title": "Transisi Energi & Realitas Industri",
+      "situation": "Peneliti energi dan pembuat kebijakan membahas tantangan jaringan listrik dalam transisi hijau.",
+      "register": "polite",
+      "roles": {
+        "A": "Peneliti Energi",
+        "B": "Pembuat Kebijakan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "De ambitie om de zware industrie versneld te elektrificeren loopt in de praktijk vast op acute netcongestie.",
+          "romaji": "",
+          "translation_id": "Ambisi untuk mempercepat elektrifikasi industri berat dalam praktiknya terbentur kemacetan jaringan listrik yang akut.",
+          "notes": "'Netcongestie' adalah istilah teknis yang sangat ramai dibahas di Belanda terkait kapasitas jaringan listrik."
+        },
+        {
+          "role": "B",
+          "native": "Dat knelpunt onderkennen we, maar het uitbreiden van hoogspanningsstations vergt nu eenmaal vergunningstrajecten van jaren.",
+          "romaji": "",
+          "translation_id": "Hambatan itu kami akui, namun perluasan gardu induk tegangan tinggi memang membutuhkan proses perizinan bertahun-tahun.",
+          "notes": "'Onderkennen' berarti menyadari dan mengakui secara resmi."
+        },
+        {
+          "role": "A",
+          "native": "Juist daarom moet het beleid niet louter op aanbodvergroting leunen, maar ook spitsafname en lokale opslag beprijzen.",
+          "romaji": "",
+          "translation_id": "Justru karena itulah kebijakan tidak boleh bertumpu semata pada penambahan pasokan, melainkan juga memberi harga pada konsumsi jam puncak dan penyimpanan lokal.",
+          "notes": "'Louter' adalah kata baku elegan untuk 'semata-mata'."
+        },
+        {
+          "role": "B",
+          "native": "Bedoelt u variabele nettarieven die bedrijven prikkelen om hun piekvraag naar daluren te verleggen?",
+          "romaji": "",
+          "translation_id": "Maksud Anda tarif jaringan variabel yang mendorong perusahaan menggeser beban puncak mereka ke jam sepi?",
+          "notes": "'Prikkelen' berarti memberi insentif atau rangsangan perilaku."
+        },
+        {
+          "role": "A",
+          "native": "Exact. Zonder financiële prikkels blijft schaarse netcapaciteit gegijzeld door inefficiënte aansluitcontracten.",
+          "romaji": "",
+          "translation_id": "Tepat. Tanpa insentif finansial, kapasitas jaringan yang langka akan terus tersandera oleh kontrak sambungan yang tidak efisien.",
+          "notes": "'Gegijzeld blijven door' memberi penekanan kuat terhadap hambatan struktural."
+        },
+        {
+          "role": "B",
+          "native": "Ik neem die systemische invalshoek mee naar het overleg met de netbeheerders volgende week.",
+          "romaji": "",
+          "translation_id": "Saya bawa sudut pandang sistemik tersebut ke pertemuan dengan pengelola jaringan minggu depan.",
+          "notes": "'Invalshoek' berarti sudut pandang atau pendekatan analisis."
+        }
+      ]
+    },
+    {
+      "id": "rp-nl-c2-5",
+      "level": "C2",
+      "title": "Debat Seni & Komersialisasi",
+      "situation": "Seorang kurator museum dan seniman kontemporer membahas batas antara integritas karya dan nilai pasar.",
+      "register": "casual",
+      "roles": {
+        "A": "Kurator",
+        "B": "Seniman"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Sommige critici vinden dat je nieuwe installatie door de sponsornaam op de gevel haar maatschappelijke scherpte verliest.",
+          "romaji": "",
+          "translation_id": "Sebagian kritikus menilai instalasi barumu kehilangan ketajaman sosialnya gara-gara nama sponsor di fasad gedung.",
+          "notes": "'Scherpte' berarti ketajaman kritik atau gagasan."
+        },
+        {
+          "role": "B",
+          "native": "Die verontwaardiging vind ik nogal gemakzuchtig, want zonder dat mecenaat had het werk uitsluitend op papier bestaan.",
+          "romaji": "",
+          "translation_id": "Kegeraman itu menurutku agak menggampangkan persoalan, sebab tanpa patronase tersebut karyanya hanya akan ada di atas kertas.",
+          "notes": "'Gemakzuchtig' berarti terlalu mudah menghakimi tanpa melihat kesulitan praktis; 'mecenaat' berarti dukungan dana seni."
+        },
+        {
+          "role": "A",
+          "native": "Toch schuilt er een reële paradox in een antikapitalistische aanklacht die wordt bekostigd door een multinational.",
+          "romaji": "",
+          "translation_id": "Namun tetap tersimpan paradoks nyata dalam sebuah gugatan antikapitalis yang dibiayai oleh korporasi multinasional.",
+          "notes": "'Er schuilt iets in' berarti 'terkandung atau tersembunyi sesuatu di dalamnya'."
+        },
+        {
+          "role": "B",
+          "native": "Die spanning is juist onderdeel van het werk; ik weiger te doen alsof kunst in een smetteloos luchtledig ontstaat.",
+          "romaji": "",
+          "translation_id": "Ketegangan itu justru bagian dari karyanya; aku menolak berpura-pura bahwa seni lahir di ruang hampa yang tanpa noda.",
+          "notes": "'Smetteloos' berarti bersih tanpa cacat atau murni secara moral."
+        },
+        {
+          "role": "A",
+          "native": "Mits het publiek die gelaagdheid herkent en het niet afdoet als louter cynisme, werkt die zelfreflexiviteit verhelderend.",
+          "romaji": "",
+          "translation_id": "Asalkan publik mengenali lapisan makna itu dan tidak menepisnya sebagai sinisme belaka, refleksi diri semacam itu terasa mencerahkan.",
+          "notes": "'Iets afdoen als' berarti meremehkan atau menganggap enteng sesuatu sebagai hal lain."
+        },
+        {
+          "role": "B",
+          "native": "En precies daarom hoort het ongemak thuis in de tentoonstellingszaal, in plaats van keurig weggepoetst te worden.",
+          "romaji": "",
+          "translation_id": "Dan justru karena itulah rasa tak nyaman tersebut memang layak berada di ruang pamer, alih-alih dipoles rapi hingga lenyap.",
+          "notes": "'Wegpoetsen' secara kiasan berarti menghapus atau menutupi ketidaknyamanan."
+        }
+      ]
+    }
+  ]
+}

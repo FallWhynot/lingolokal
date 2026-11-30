@@ -3948,9 +3948,12 @@
     ui.activeDialogObj = activeDialog;
     const isRtl = state.activeLang === 'ar';
 
-    const levelOpts = levels.map((lv) =>
-      `<option value="${esc(lv)}" ${lv === activeLevel ? 'selected' : ''}>Level ${esc(lv)} (20+ skenario)</option>`
-    ).join('');
+    const levelOpts = levels.map((lv) => {
+      const cnt = (CE && typeof CE.buildRoleplayScenariosForLevel === 'function')
+        ? CE.buildRoleplayScenariosForLevel(pack, lv).length
+        : 0;
+      return `<option value="${esc(lv)}" ${lv === activeLevel ? 'selected' : ''}>Level ${esc(lv)} (${cnt} dialog)</option>`;
+    }).join('');
 
     const linesHtml = (activeDialog.lines || []).map((line, idx) => {
       const roleName = (activeDialog.roles && activeDialog.roles[line.role]) || line.role;

@@ -1,0 +1,1941 @@
+{
+  "A0": [
+    {
+      "id": "rp-es-a0-1",
+      "level": "A0",
+      "title": "Sapaan & Perkenalan Baru",
+      "situation": "Dua orang baru berkenalan secara sopan pada hari pertama kursus.",
+      "register": "polite",
+      "roles": {
+        "A": "Rekan Baru",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "¡Buenos días! Me llamo Carlos.",
+          "romaji": "",
+          "translation_id": "Selamat pagi! Nama saya Carlos.",
+          "notes": "Dalam bahasa Spanyol, tanda seru pembuka terbalik (¡) selalu dipakai di awal seruan."
+        },
+        {
+          "role": "B",
+          "native": "Buenos días, Carlos. Soy Rina.",
+          "romaji": "",
+          "translation_id": "Selamat pagi, Carlos. Saya Rina.",
+          "notes": "Soy... (dari ser) adalah cara singkat memperkenalkan diri."
+        },
+        {
+          "role": "A",
+          "native": "Mucho gusto, Rina. ¿Cómo está usted?",
+          "romaji": "",
+          "translation_id": "Senang berkenalan, Rina. Apa kabar Anda?",
+          "notes": "¿Cómo está usted? adalah bentuk sopan untuk menanyakan kabar."
+        },
+        {
+          "role": "B",
+          "native": "Muy bien, gracias. ¿Y usted?",
+          "romaji": "",
+          "translation_id": "Sangat baik, terima kasih. Dan Anda?",
+          "notes": "¿Y usted? dipakai untuk membalikkan pertanyaan secara sopan."
+        },
+        {
+          "role": "A",
+          "native": "Bien también. ¡Bienvenida a la clase!",
+          "romaji": "",
+          "translation_id": "Baik juga. Selamat datang di kelas!",
+          "notes": "Bienvenida ditujukan untuk perempuan; untuk laki-laki gunakan bienvenido."
+        },
+        {
+          "role": "B",
+          "native": "¡Muchas gracias! Hasta luego.",
+          "romaji": "",
+          "translation_id": "Terima kasih banyak! Sampai nanti.",
+          "notes": "Hasta luego berarti sampai nanti."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-a0-2",
+      "level": "A0",
+      "title": "Pesan Kopi di Kafe",
+      "situation": "Pelanggan memesan kopi susu di sebuah kedai kopi pagi hari.",
+      "register": "polite",
+      "roles": {
+        "A": "Barista",
+        "B": "Pelanggan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "¡Hola! ¿Qué desea tomar?",
+          "romaji": "",
+          "translation_id": "Halo! Anda mau minum apa?",
+          "notes": "Tomar dalam konteks kafe atau restoran berarti memesan makanan atau minuman."
+        },
+        {
+          "role": "B",
+          "native": "Un café con leche, por favor.",
+          "romaji": "",
+          "translation_id": "Satu kopi susu, tolong.",
+          "notes": "Café con leche adalah kopi dengan susu panas yang sangat populer di Spanyol dan Amerika Latin."
+        },
+        {
+          "role": "A",
+          "native": "Muy bien. ¿Grande o pequeño?",
+          "romaji": "",
+          "translation_id": "Baik. Besar atau kecil?",
+          "notes": "Grande (besar) dan pequeño (kecil) adalah kata sifat ukuran dasar."
+        },
+        {
+          "role": "B",
+          "native": "Grande, por favor. Sin azúcar.",
+          "romaji": "",
+          "translation_id": "Yang besar, tolong. Tanpa gula.",
+          "notes": "Sin berarti tanpa."
+        },
+        {
+          "role": "A",
+          "native": "Perfecto. Son dos euros cincuenta.",
+          "romaji": "",
+          "translation_id": "Baik. Totalnya dua euro lima puluh sen.",
+          "notes": "Son... digunakan untuk menyebutkan total harga."
+        },
+        {
+          "role": "B",
+          "native": "Aquí tiene. ¡Muchas gracias!",
+          "romaji": "",
+          "translation_id": "Ini uangnya. Terima kasih banyak!",
+          "notes": "Aquí tiene adalah ungkapan sopan saat menyerahkan uang atau barang."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-a0-3",
+      "level": "A0",
+      "title": "Membeli Air di Minimarket",
+      "situation": "Pembeli menanyakan harga sebotol air mineral dan membayarnya di kasir.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Penjual"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Disculpe, ¿cuánto cuesta esta botella de agua?",
+          "romaji": "",
+          "translation_id": "Permisi, berapa harga sebotol air ini?",
+          "notes": "¿Cuánto cuesta...? dipakai untuk menanyakan harga satu barang."
+        },
+        {
+          "role": "B",
+          "native": "Cuesta un euro.",
+          "romaji": "",
+          "translation_id": "Harganya satu euro.",
+          "notes": "Uno berubah menjadi un sebelum kata benda maskulin tunggal seperti euro."
+        },
+        {
+          "role": "A",
+          "native": "¿Tiene agua fría?",
+          "romaji": "",
+          "translation_id": "Apakah ada air dingin?",
+          "notes": "Fría mengikuti jenis feminin kata agua (la/el agua fría)."
+        },
+        {
+          "role": "B",
+          "native": "Sí, aquí hay agua muy fría.",
+          "romaji": "",
+          "translation_id": "Ya, di sini ada air yang sangat dingin.",
+          "notes": "Hay berasal dari kata kerja haber dan berarti ada."
+        },
+        {
+          "role": "A",
+          "native": "Gracias, llevo una botella. Aquí tiene.",
+          "romaji": "",
+          "translation_id": "Terima kasih, saya ambil satu botol. Ini uangnya.",
+          "notes": "Llevar sering digunakan di toko dengan arti membawa atau membeli."
+        },
+        {
+          "role": "B",
+          "native": "Gracias a usted. ¡Buen día!",
+          "romaji": "",
+          "translation_id": "Terima kasih kembali. Semoga harinya menyenangkan!",
+          "notes": "¡Buen día! adalah ucapan perpisahan yang ramah."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-a0-4",
+      "level": "A0",
+      "title": "Menyapa Teman Sekelas",
+      "situation": "Dua teman sebaya saling menyapa di lorong sekolah pada pagi hari.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "¡Hola, Diego! ¿Qué tal?",
+          "romaji": "",
+          "translation_id": "Halo, Diego! Apa kabar?",
+          "notes": "¿Qué tal? adalah cara paling akrab dan umum untuk menanyakan kabar."
+        },
+        {
+          "role": "B",
+          "native": "¡Hola! Muy bien, gracias. ¿Y tú?",
+          "romaji": "",
+          "translation_id": "Halo! Baik banget, makasih. Kamu gimana?",
+          "notes": "¿Y tú? dipakai untuk teman sebaya atau keluarga."
+        },
+        {
+          "role": "A",
+          "native": "Un poco cansado, pero bien. ¿Tienes tu libro hoy?",
+          "romaji": "",
+          "translation_id": "Agak capek, tapi oke. Kamu bawa bukumu hari ini?",
+          "notes": "Un poco berarti sedikit atau agak."
+        },
+        {
+          "role": "B",
+          "native": "Sí, está en mi mochila.",
+          "romaji": "",
+          "translation_id": "Iya, ada di dalam tas ranselku.",
+          "notes": "Untuk lokasi benda selalu gunakan kata kerja estar (está)."
+        },
+        {
+          "role": "A",
+          "native": "¡Genial! Vamos al aula ahora.",
+          "romaji": "",
+          "translation_id": "Bagus! Ayo ke ruang kelas sekarang.",
+          "notes": "Al adalah gabungan kata depan a + kata sandang el."
+        },
+        {
+          "role": "B",
+          "native": "Sí, vamos.",
+          "romaji": "",
+          "translation_id": "Iya, ayo.",
+          "notes": "Vamos! digunakan untuk mengajak pergi bersama."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-a0-5",
+      "level": "A0",
+      "title": "Meminta Menu di Restoran",
+      "situation": "Tamu baru duduk di restoran dan meminta daftar menu kepada pelayan.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu",
+        "B": "Pelayan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Buenas tardes. ¿Una mesa para dos, por favor?",
+          "romaji": "",
+          "translation_id": "Selamat siang. Ada meja untuk dua orang?",
+          "notes": "Buenas tardes dipakai setelah makan siang hingga senja."
+        },
+        {
+          "role": "B",
+          "native": "Sí, claro. Por aquí, por favor.",
+          "romaji": "",
+          "translation_id": "Ya, tentu. Silakan lewat sini.",
+          "notes": "Por aquí berarti sebelah sini."
+        },
+        {
+          "role": "A",
+          "native": "Gracias. ¿Nos trae la carta, por favor?",
+          "romaji": "",
+          "translation_id": "Terima kasih. Bisa bawakan kami daftar menunya?",
+          "notes": "La carta atau el menú sama-sama dipakai untuk daftar menu makanan."
+        },
+        {
+          "role": "B",
+          "native": "Aquí tienen la carta. ¿Quieren agua ahora?",
+          "romaji": "",
+          "translation_id": "Ini daftar menunya. Mau air minum sekarang?",
+          "notes": "Tienen dan quieren adalah bentuk jamak untuk dua tamu (ustedes)."
+        },
+        {
+          "role": "A",
+          "native": "Sí, una botella de agua sin gas, por favor.",
+          "romaji": "",
+          "translation_id": "Ya, satu botol air mineral biasa, tolong.",
+          "notes": "Agua sin gas berarti air tanpa soda."
+        },
+        {
+          "role": "B",
+          "native": "Enseguida se la traigo.",
+          "romaji": "",
+          "translation_id": "Segera saya bawakan.",
+          "notes": "Enseguida artinya sebentar lagi atau segera."
+        }
+      ]
+    }
+  ],
+  "A1": [
+    {
+      "id": "rp-es-a1-1",
+      "level": "A1",
+      "title": "Menanyakan Arah ke Alun-Alun",
+      "situation": "Pelancong bertanya arah jalan kaki menuju alun-alun utama kota.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelancong",
+        "B": "Warga Lokal"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Perdone, ¿sabe usted dónde está la Plaza Mayor?",
+          "romaji": "",
+          "translation_id": "Permisi, apakah Anda tahu di mana Plaza Mayor?",
+          "notes": "Perdone adalah bentuk perintah sopan (usted) untuk meminta perhatian orang asing."
+        },
+        {
+          "role": "B",
+          "native": "Sí, está muy cerca. Siga todo recto por esta calle.",
+          "romaji": "",
+          "translation_id": "Ya, sangat dekat. Jalan lurus terus saja lewat jalan ini.",
+          "notes": "Todo recto berarti lurus terus."
+        },
+        {
+          "role": "A",
+          "native": "¿Y después giro a la izquierda o a la derecha?",
+          "romaji": "",
+          "translation_id": "Lalu setelah itu saya belok kiri atau kanan?",
+          "notes": "Girar a la izquierda (belok kiri) dan a la derecha (belok kanan)."
+        },
+        {
+          "role": "B",
+          "native": "En el segundo semáforo, gire a la izquierda. Allí verá la plaza.",
+          "romaji": "",
+          "translation_id": "Di lampu merah kedua, beloklah ke kiri. Di sana Anda akan melihat alun-alunnya.",
+          "notes": "El semáforo berarti lampu lalu lintas."
+        },
+        {
+          "role": "A",
+          "native": "¿Cuántos minutos son caminando más o menos?",
+          "romaji": "",
+          "translation_id": "Kira-kira berapa menit kalau jalan kaki?",
+          "notes": "Más o menos artinya kurang lebih atau kira-kira."
+        },
+        {
+          "role": "B",
+          "native": "Unos cinco minutos. ¡Que disfrute del paseo!",
+          "romaji": "",
+          "translation_id": "Sekitar lima menit. Selamat menikmati jalan-jalannya!",
+          "notes": "Unos sebelum angka berarti sekitar."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-a1-2",
+      "level": "A1",
+      "title": "Membeli Tiket Bus Bandara",
+      "situation": "Penumpang membeli tiket bus menuju bandara di loket terminal.",
+      "register": "polite",
+      "roles": {
+        "A": "Penumpang",
+        "B": "Petugas Loket"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Buenos días. Quiero un billete para el autobús al aeropuerto, por favor.",
+          "romaji": "",
+          "translation_id": "Selamat pagi. Saya mau satu tiket bus ke bandara, tolong.",
+          "notes": "Di Spanyol tiket disebut billete, sedangkan di sebagian Amerika Latin disebut boleto."
+        },
+        {
+          "role": "B",
+          "native": "¿Solo ida o ida y vuelta?",
+          "romaji": "",
+          "translation_id": "Sekali jalan atau pulang pergi?",
+          "notes": "Ida y vuelta berarti tiket pulang pergi."
+        },
+        {
+          "role": "A",
+          "native": "Solo ida. ¿A qué hora sale el próximo autobús?",
+          "romaji": "",
+          "translation_id": "Sekali jalan saja. Jam berapa bus berikutnya berangkat?",
+          "notes": "Salir digunakan untuk keberangkatan kendaraan umum."
+        },
+        {
+          "role": "B",
+          "native": "Sale a las once y cuarto desde el andén tres.",
+          "romaji": "",
+          "translation_id": "Berangkat pukul sebelas lewat lima belas dari jalur tiga.",
+          "notes": "Y cuarto berarti lewat seperempat jam (15 menit)."
+        },
+        {
+          "role": "A",
+          "native": "Vale, ¿puedo pagar con tarjeta?",
+          "romaji": "",
+          "translation_id": "Baik, apakah saya bisa bayar pakai kartu?",
+          "notes": "Pagar con tarjeta adalah frasa umum untuk pembayaran kartu."
+        },
+        {
+          "role": "B",
+          "native": "Sí, claro. Son seis euros. Aquí tiene su billete.",
+          "romaji": "",
+          "translation_id": "Ya, tentu. Totalnya enam euro. Ini tiket Anda.",
+          "notes": "Su billete memakai bentuk sopan su."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-a1-3",
+      "level": "A1",
+      "title": "Janji Makan Siang Bersama",
+      "situation": "Dua teman mengatur jadwal makan siang di akhir pekan kerja.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Oye, ¿tienes tiempo el viernes para comer juntos?",
+          "romaji": "",
+          "translation_id": "Eh, kamu ada waktu hari Jumat buat makan siang bareng?",
+          "notes": "Oye adalah panggilan santai seperti hei atau eh."
+        },
+        {
+          "role": "B",
+          "native": "Sí, el viernes estoy libre a partir de la una.",
+          "romaji": "",
+          "translation_id": "Ada, hari Jumat aku kosong mulai jam satu.",
+          "notes": "A partir de berarti mulai dari waktu tertentu."
+        },
+        {
+          "role": "A",
+          "native": "¡Estupendo! ¿Quedamos a las dos en el restaurante cerca de tu oficina?",
+          "romaji": "",
+          "translation_id": "Asyik! Kita janjian jam dua di restoran dekat kantormu?",
+          "notes": "Quedar dalam percakapan sehari-hari berarti membuat janji bertemu."
+        },
+        {
+          "role": "B",
+          "native": "Perfecto, pero ese sitio siempre está lleno. ¿Llamas tú o llamo yo?",
+          "romaji": "",
+          "translation_id": "Pas banget, tapi tempat itu selalu ramai. Kamu yang telepon atau aku?",
+          "notes": "Lleno berarti penuh."
+        },
+        {
+          "role": "A",
+          "native": "Llamo yo esta tarde para reservar una mesa para dos.",
+          "romaji": "",
+          "translation_id": "Biar aku yang telepon sore ini buat pesan meja untuk berdua.",
+          "notes": "Esta tarde berarti sore ini."
+        },
+        {
+          "role": "B",
+          "native": "¡Mil gracias! Nos vemos el viernes entonces.",
+          "romaji": "",
+          "translation_id": "Makasih banyak ya! Sampai ketemu hari Jumat kalau begitu.",
+          "notes": "Nos vemos adalah ucapan perpisahan akrab yang berarti sampai jumpa."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-a1-4",
+      "level": "A1",
+      "title": "Memilih Jaket di Toko Pakaian",
+      "situation": "Pembeli mencari jaket berwarna biru dan ingin mencobanya di ruang pas.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Penjaga Toko"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hola, buenas tardes. Busco una chaqueta ligera para el otoño.",
+          "romaji": "",
+          "translation_id": "Halo, selamat sore. Saya sedang mencari jaket tipis untuk musim gugur.",
+          "notes": "Buscar berarti mencari (sudah mencakup kata untuk dalam bahasa Inggris/Indonesia)."
+        },
+        {
+          "role": "B",
+          "native": "Tenemos este modelo nuevo en azul y en verde. ¿Qué talla usa?",
+          "romaji": "",
+          "translation_id": "Kami punya model baru ini warna biru dan hijau. Anda pakai ukuran apa?",
+          "notes": "La talla berarti ukuran pakaian."
+        },
+        {
+          "role": "A",
+          "native": "Normalmente uso la talla M. ¿Puedo ver la azul?",
+          "romaji": "",
+          "translation_id": "Biasanya saya pakai ukuran M. Boleh saya lihat yang biru?",
+          "notes": "La azul merujuk pada kata benda feminin la chaqueta."
+        },
+        {
+          "role": "B",
+          "native": "Claro, aquí la tiene. Si quiere probársela, los probadores están al fondo.",
+          "romaji": "",
+          "translation_id": "Tentu, ini dia. Kalau mau dicoba, ruang pasnya ada di bagian belakang.",
+          "notes": "El probador berarti kamar pas."
+        },
+        {
+          "role": "A",
+          "native": "Me queda muy bien y es muy cómoda. Me la llevo.",
+          "romaji": "",
+          "translation_id": "Pas sekali di badan saya dan sangat nyaman. Saya beli yang ini.",
+          "notes": "Me queda bien berarti cocok atau pas ukurannya pada saya."
+        },
+        {
+          "role": "B",
+          "native": "Estupendo, puede pasar por la caja cuando quiera.",
+          "romaji": "",
+          "translation_id": "Baik sekali, silakan langsung ke kasir kapan saja Anda siap.",
+          "notes": "La caja adalah meja kasir."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-a1-5",
+      "level": "A1",
+      "title": "Kota Asal & Pekerjaan",
+      "situation": "Dua peserta acara pertukaran bahasa saling bertanya tentang asal dan profesi.",
+      "register": "casual",
+      "roles": {
+        "A": "Kenalan",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Oye, ¿de dónde eres exactamente?",
+          "romaji": "",
+          "translation_id": "Ngomong-ngomong, kamu asalnya dari mana persisnya?",
+          "notes": "Untuk menanyakan asal seseorang selalu gunakan kata kerja ser (eres)."
+        },
+        {
+          "role": "B",
+          "native": "Soy de Bandung, una ciudad de Indonesia. ¿Y tú?",
+          "romaji": "",
+          "translation_id": "Aku dari Bandung, sebuah kota di Indonesia. Kalau kamu?",
+          "notes": "Una ciudad berarti sebuah kota."
+        },
+        {
+          "role": "A",
+          "native": "Yo soy de Valencia, pero vivo aquí en Madrid desde hace dos años.",
+          "romaji": "",
+          "translation_id": "Aku dari Valencia, tapi tinggal di sini di Madrid sudah dua tahun.",
+          "notes": "Desde hace + durasi menyatakan sudah berapa lama melakukan sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "¿A qué te dedicas aquí en Madrid?",
+          "romaji": "",
+          "translation_id": "Apa pekerjaanmu di Madrid sini?",
+          "notes": "¿A qué te dedicas? adalah cara paling alami menanyakan profesi."
+        },
+        {
+          "role": "A",
+          "native": "Trabajo como diseñador gráfico en una empresa pequeña. ¿Y tú estudias o trabajas?",
+          "romaji": "",
+          "translation_id": "Aku bekerja sebagai desainer grafis di sebuah perusahaan kecil. Kalau kamu kuliah atau kerja?",
+          "notes": "Trabajar como... berarti bekerja sebagai...."
+        },
+        {
+          "role": "B",
+          "native": "Estudio arquitectura y también doy clases de inglés por la tarde.",
+          "romaji": "",
+          "translation_id": "Aku kuliah arsitektur dan juga mengajar bahasa Inggris di sore hari.",
+          "notes": "Dar clases berarti mengajar."
+        }
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "id": "rp-es-a2-1",
+      "level": "A2",
+      "title": "Konsultasi ke Dokter Umum",
+      "situation": "Pasien datang ke klinik karena sakit perut dan mual sejak semalam.",
+      "register": "polite",
+      "roles": {
+        "A": "Dokter",
+        "B": "Pasien"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Pase, por favor. ¿Qué molestias tiene hoy?",
+          "romaji": "",
+          "translation_id": "Silakan masuk. Keluhan apa yang Anda rasakan hari ini?",
+          "notes": "Las molestias berarti rasa sakit atau keluhan fisik."
+        },
+        {
+          "role": "B",
+          "native": "Desde anoche me duele mucho el estómago y tengo algo de náuseas.",
+          "romaji": "",
+          "translation_id": "Sejak tadi malam perut saya sakit sekali dan terasa agak mual.",
+          "notes": "Kata kerja doler bekerja seperti gustar: me duele el estómago."
+        },
+        {
+          "role": "A",
+          "native": "¿Ha tenido fiebre o comió algo diferente ayer?",
+          "romaji": "",
+          "translation_id": "Apakah Anda sempat demam atau makan sesuatu yang berbeda kemarin?",
+          "notes": "Kombinasi pretérito perfecto (ha tenido) dan indefinido (comió) sangat umum."
+        },
+        {
+          "role": "B",
+          "native": "No tengo fiebre, pero ayer cené mariscos en un puesto de la calle.",
+          "romaji": "",
+          "translation_id": "Saya tidak demam, tapi kemarin malam saya makan makanan laut di warung pinggir jalan.",
+          "notes": "Cenar berarti makan malam."
+        },
+        {
+          "role": "A",
+          "native": "Parece una indigestión leve. Le voy a recetar un protector gástrico y le recomiendo dieta blanda dos días.",
+          "romaji": "",
+          "translation_id": "Sepertinya gangguan pencernaan ringan. Saya resepkan obat lambung dan saya sarankan makan makanan lunak dua hari.",
+          "notes": "Recetar artinya menulis resep obat."
+        },
+        {
+          "role": "B",
+          "native": "De acuerdo, doctora. Muchas gracias, seguiré sus indicaciones.",
+          "romaji": "",
+          "translation_id": "Baik, Dok. Terima kasih banyak, saya akan ikuti anjuran Anda.",
+          "notes": "Las indicaciones berarti petunjuk atau anjuran medis."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-a2-2",
+      "level": "A2",
+      "title": "Menukar Barang Rusak di Toko",
+      "situation": "Pembeli membawa kembali earphone yang baru dibeli kemarin karena salah satu sisinya mati.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Staf Toko"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Buenas tardes. Compré estos auriculares aquí ayer, pero el lado izquierdo no suena.",
+          "romaji": "",
+          "translation_id": "Selamat sore. Saya membeli earphone ini di sini kemarin, tapi sebelah kirinya tidak berbunyi.",
+          "notes": "Los auriculares adalah kata jamak untuk headphone atau earphone."
+        },
+        {
+          "role": "B",
+          "native": "Vaya, qué pena. ¿Los probó con otro teléfono para descartar un problema de conexión?",
+          "romaji": "",
+          "translation_id": "Wah, sayang sekali. Sudah dicoba dengan ponsel lain untuk memastikan bukan masalah koneksi?",
+          "notes": "Descartar berarti menyingkirkan suatu kemungkinan."
+        },
+        {
+          "role": "A",
+          "native": "Sí, los probé en mi ordenador también y pasa exactamente lo mismo.",
+          "romaji": "",
+          "translation_id": "Ya, sudah saya coba di komputer saya juga dan kejadiannya persis sama.",
+          "notes": "Lo mismo berarti hal yang sama."
+        },
+        {
+          "role": "B",
+          "native": "Entiendo, entonces es un fallo de fábrica. ¿Tiene el ticket de compra?",
+          "romaji": "",
+          "translation_id": "Mengerti, kalau begitu ini cacat pabrik. Apakah Anda bawa struk belanjanya?",
+          "notes": "Un fallo de fábrica berarti kerusakan bawaan pabrik."
+        },
+        {
+          "role": "A",
+          "native": "Sí, aquí lo tengo con la caja original. ¿Me los pueden cambiar por unos nuevos?",
+          "romaji": "",
+          "translation_id": "Ya, ini ada bersama kotak aslinya. Bisakah ditukar dengan unit yang baru?",
+          "notes": "Cambiar por... berarti menukar dengan barang pengganti."
+        },
+        {
+          "role": "B",
+          "native": "Por supuesto, ahora mismo le traigo otra caja del almacén y los probamos aquí mismo.",
+          "romaji": "",
+          "translation_id": "Tentu saja, sekarang juga saya ambilkan kotak lain dari gudang dan kita coba langsung di sini.",
+          "notes": "Ahora mismo berarti sekarang ini juga."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-a2-3",
+      "level": "A2",
+      "title": "Berbagi Resep Masakan Rumahan",
+      "situation": "Dua teman mengobrol di dapur setelah mencicipi masakan buatan rumah yang lezat.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "¡Qué rica te quedó esta tortilla de patatas! ¿Cuál es tu secreto?",
+          "romaji": "",
+          "translation_id": "Enak banget omelet kentang buatanmu! Apa rahasianya?",
+          "notes": "Quedar + kata sifat menggambarkan hasil akhir masakan atau pekerjaan."
+        },
+        {
+          "role": "B",
+          "native": "Gracias, es muy fácil. El truco es freír las patatas y la cebolla a fuego lento durante veinte minutos.",
+          "romaji": "",
+          "translation_id": "Makasih, gampang banget kok. Triknya adalah menggoreng kentang dan bawang dengan api kecil selama dua puluh menit.",
+          "notes": "A fuego lento berarti dengan api kecil."
+        },
+        {
+          "role": "A",
+          "native": "Ah, yo siempre subo demasiado el fuego y por eso se me queman por fuera.",
+          "romaji": "",
+          "translation_id": "Oh, aku selalu membesarkan api terlalu tinggi dan makanya luarnya suka gosong.",
+          "notes": "Quemarse berarti hangus atau gosong."
+        },
+        {
+          "role": "B",
+          "native": "Claro, si las cocinas despacio quedan súper tiernas. Luego las mezclas con los huevos batidos y un poco de sal.",
+          "romaji": "",
+          "translation_id": "Iya, kalau dimasak pelan hasilnya lembut sekali. Setelah itu tinggal campur dengan telur kocok dan sedikit garam.",
+          "notes": "Batido berasal dari kata kerja batir (mengocok)."
+        },
+        {
+          "role": "A",
+          "native": "¿Y cuánto tiempo la dejas cuajar en la sartén al final?",
+          "romaji": "",
+          "translation_id": "Terus berapa lama kamu diamkan sampai matang di wajan pas akhir?",
+          "notes": "Cuajar dalam resep tortilla berarti memadatkan telur."
+        },
+        {
+          "role": "B",
+          "native": "Solo dos minutos por cada lado, así queda jugosa por dentro. Si quieres, este sábado la hacemos juntos.",
+          "romaji": "",
+          "translation_id": "Cuma dua menit per sisi, jadi bagian dalamnya tetap lembut berair. Kalau mau, Sabtu ini kita bikin bareng.",
+          "notes": "Jugosa berarti lembut dan tidak kering."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-a2-4",
+      "level": "A2",
+      "title": "Konfirmasi Alamat Paket",
+      "situation": "Kurir menelepon penerima karena kesulitan menemukan pintu masuk gedung apartemen.",
+      "register": "polite",
+      "roles": {
+        "A": "Kurir",
+        "B": "Penerima"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Buenos días, ¿hablo con el señor Andi? Soy el repartidor y tengo un paquete para usted.",
+          "romaji": "",
+          "translation_id": "Selamat pagi, apakah saya bicara dengan Pak Andi? Saya kurir dan membawa paket untuk Anda.",
+          "notes": "El repartidor adalah kurir pengantar barang atau makanan."
+        },
+        {
+          "role": "B",
+          "native": "Sí, soy yo. Estoy en casa esperando el pedido.",
+          "romaji": "",
+          "translation_id": "Ya, saya sendiri. Saya di rumah sedang menunggu kiriman.",
+          "notes": "El pedido berarti pesanan atau paket yang dipesan."
+        },
+        {
+          "role": "A",
+          "native": "Estoy en la calle Goya, pero no encuentro el portal número doce.",
+          "romaji": "",
+          "translation_id": "Saya sudah di Jalan Goya, tapi tidak menemukan pintu gedung nomor dua belas.",
+          "notes": "El portal mengacu pada pintu masuk utama gedung apartemen di Spanyol."
+        },
+        {
+          "role": "B",
+          "native": "Ah, es que la entrada está justo detrás de la farmacia, en un pasaje pequeño.",
+          "romaji": "",
+          "translation_id": "Oh, pintu masuknya memang persis di belakang apotek, di dalam gang kecil.",
+          "notes": "Detrás de berarti di belakang."
+        },
+        {
+          "role": "A",
+          "native": "Ya lo veo, acabo de girar por el pasaje. ¿Qué piso y puerta es?",
+          "romaji": "",
+          "translation_id": "Sudah terlihat, saya baru saja belok ke gangnya. Lantai dan pintu nomor berapa?",
+          "notes": "Acabar de + infinitif menyatakan baru saja melakukan sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "Tercer piso, puerta B. Bajo ahora mismo a abrirle la puerta de abajo.",
+          "romaji": "",
+          "translation_id": "Lantai tiga, pintu B. Saya turun sekarang juga untuk membukakan pintu bawah.",
+          "notes": "Bajar berarti turun."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-a2-5",
+      "level": "A2",
+      "title": "Mendaftar di Pusat Olahraga",
+      "situation": "Calon anggota bertanya tentang jadwal dan syarat pendaftaran kelas renang di pusat olahraga.",
+      "register": "polite",
+      "roles": {
+        "A": "Calon Anggota",
+        "B": "Pelatih"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hola, me gustaría apuntarme a las clases de natación para adultos.",
+          "romaji": "",
+          "translation_id": "Halo, saya ingin mendaftar kelas renang untuk orang dewasa.",
+          "notes": "Apuntarse a berarti mendaftarkan diri ke suatu kegiatan atau kursus."
+        },
+        {
+          "role": "B",
+          "native": "¡Genial! Tenemos grupos los lunes y miércoles por la mañana o los martes y jueves por la tarde.",
+          "romaji": "",
+          "translation_id": "Bagus! Kami ada kelas hari Senin dan Rabu pagi atau Selasa dan Kamis sore.",
+          "notes": "Los lunes berarti rutin setiap hari Senin."
+        },
+        {
+          "role": "A",
+          "native": "Me viene mejor el turno de la mañana, a las ocho si es posible.",
+          "romaji": "",
+          "translation_id": "Lebih cocok jadwal pagi, pukul delapan kalau memungkinkan.",
+          "notes": "Me viene mejor artinya lebih cocok atau pas untuk jadwal saya."
+        },
+        {
+          "role": "B",
+          "native": "Sí, justo quedan dos plazas en el grupo de las ocho. ¿Necesita empezar desde nivel básico?",
+          "romaji": "",
+          "translation_id": "Ya, kebetulan tersisa dua tempat di kelompok jam delapan. Apakah perlu mulai dari tingkat dasar?",
+          "notes": "Quedar plazas berarti masih tersedia kuota peserta."
+        },
+        {
+          "role": "A",
+          "native": "Sé flotar y nadar un poco, pero quiero mejorar la técnica y la respiración.",
+          "romaji": "",
+          "translation_id": "Saya bisa mengapung dan berenang sedikit, tapi ingin memperbaiki teknik dan pernapasan.",
+          "notes": "Saber + infinitif dipakai untuk keahlian atau kemampuan yang dipelajari."
+        },
+        {
+          "role": "B",
+          "native": "Perfecto, entonces el nivel intermedio es ideal para usted. Solo traiga gorro, gafas de natación y toalla el próximo lunes.",
+          "romaji": "",
+          "translation_id": "Sempurna, kalau begitu tingkat menengah pas untuk Anda. Cukup bawa topi renang, kacamata renang, dan handuk Senin depan.",
+          "notes": "El gorro de natación wajib dipakai di hampir semua kolam renang umum di Spanyol."
+        }
+      ]
+    }
+  ],
+  "B1": [
+    {
+      "id": "rp-es-b1-1",
+      "level": "B1",
+      "title": "Wawancara Kerja Pemasaran",
+      "situation": "Pewawancara meminta pelamar menceritakan pengalaman menangani situasi tak terduga dalam proyek.",
+      "register": "polite",
+      "roles": {
+        "A": "Pewawancara",
+        "B": "Pelamar"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Hemos visto en su currículum que coordinó campañas digitales durante tres años. ¿Podría contarme cómo resolvió algún imprevisto importante?",
+          "romaji": "",
+          "translation_id": "Kami melihat di CV Anda pernah mengoordinasikan kampanye digital selama tiga tahun. Bisakah Anda ceritakan bagaimana mengatasi kendala tak terduga yang cukup besar?",
+          "notes": "Un imprevisto berarti kejadian mendadak yang tidak direncanakan sebelumnya."
+        },
+        {
+          "role": "B",
+          "native": "Claro. El año pasado, dos días antes de un lanzamiento, el proveedor de vídeo canceló la entrega por un problema técnico.",
+          "romaji": "",
+          "translation_id": "Tentu. Tahun lalu, dua hari sebelum peluncuran, vendor video membatalkan pengiriman karena masalah teknis.",
+          "notes": "El lanzamiento berarti peluncuran produk atau kampanye."
+        },
+        {
+          "role": "A",
+          "native": "¿Y qué medidas tomaron para no retrasar la fecha prevista?",
+          "romaji": "",
+          "translation_id": "Lalu langkah apa yang Anda ambil agar tidak menunda tanggal yang sudah dijadwalkan?",
+          "notes": "Tomar medidas artinya mengambil langkah penanganan."
+        },
+        {
+          "role": "B",
+          "native": "Reuní de inmediato al equipo de diseño, reutilizamos material de archivo del cliente y montamos una serie de piezas breves en veinticuatro horas.",
+          "romaji": "",
+          "translation_id": "Saya langsung mengumpulkan tim desain, memanfaatkan ulang aset arsip klien, dan menyusun rangkaian video pendek dalam dua puluh empat jam.",
+          "notes": "De inmediato berarti segera tanpa menunda."
+        },
+        {
+          "role": "A",
+          "native": "Muy buena capacidad de reacción. ¿Qué resultado obtuvo finalmente esa campaña?",
+          "romaji": "",
+          "translation_id": "Kemampuan merespons yang sangat baik. Hasil apa yang akhirnya dicapai kampanye tersebut?",
+          "notes": "Obtener un resultado berarti memperoleh hasil."
+        },
+        {
+          "role": "B",
+          "native": "Superamos el objetivo de registros en un quince por ciento, y aprendimos a preparar siempre un plan alternativo antes de cada evento.",
+          "romaji": "",
+          "translation_id": "Kami melampaui target pendaftaran sebesar lima belas persen, dan kami belajar untuk selalu menyiapkan rencana cadangan sebelum tiap acara.",
+          "notes": "Superar el objetivo artinya melampaui target."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-b1-2",
+      "level": "B1",
+      "title": "Diskusi Rutinitas Produktif",
+      "situation": "Dua rekan kerja bertukar kiat menjaga fokus saat bekerja di sore hari.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Últimamente me cuesta muchísimo concentrarme después de comer. ¿Tú cómo te organizas para rendir toda la tarde?",
+          "romaji": "",
+          "translation_id": "Akhir-akhir ini aku susah banget fokus habis makan siang. Kamu ngatur waktunya gimana biar tetap produktif sepanjang sore?",
+          "notes": "Me cuesta + infinitif berarti saya merasa kesulitan melakukan sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "La verdad es que intento dejar las tareas que exigen más análisis para primera hora de la mañana, cuando tengo la mente despejada.",
+          "romaji": "",
+          "translation_id": "Sebenarnya aku usahakan tugas yang butuh analisis berat dikerjakan pagi-pagi sekali, pas pikiran masih jernih.",
+          "notes": "Tener la mente despejada berarti pikiran terasa segar dan jernih."
+        },
+        {
+          "role": "A",
+          "native": "Tiene mucho sentido. Yo suelo abrir el correo nada más llegar y al final pierdo una hora respondiendo mensajes urgentes.",
+          "romaji": "",
+          "translation_id": "Masuk akal banget. Aku biasanya langsung buka email begitu datang dan akhirnya habis satu jam membalas pesan mendadak.",
+          "notes": "Nada más + infinitif berarti segera begitu melakukan suatu hal."
+        },
+        {
+          "role": "B",
+          "native": "Eso me pasaba antes también. Ahora solo reviso el correo tres veces al día y silencio las notificaciones mientras redacto informes.",
+          "romaji": "",
+          "translation_id": "Dulu aku juga sering begitu. Sekarang aku cuma cek email tiga kali sehari dan matikan notifikasi saat menyusun laporan.",
+          "notes": "Silenciar las notificaciones berarti membisukan pemberitahuan."
+        },
+        {
+          "role": "A",
+          "native": "¿Y no se queja la gente si tardas un par de horas en contestar?",
+          "romaji": "",
+          "translation_id": "Memangnya orang-orang nggak komplain kalau kamu butuh beberapa jam untuk membalas?",
+          "notes": "Tardar en + infinitif berarti memakan waktu untuk melakukan sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "Para nada, porque saben que si hay algo realmente urgente me pueden llamar por teléfono.",
+          "romaji": "",
+          "translation_id": "Sama sekali nggak, soalnya mereka tahu kalau ada hal yang benar-benar mendesak mereka bisa langsung meneleponku.",
+          "notes": "Para nada adalah jawaban santai yang berarti tidak sama sekali."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-b1-3",
+      "level": "B1",
+      "title": "Keluhan Kamar Hotel yang Bising",
+      "situation": "Tamu hotel meminta pindah kamar karena kamar saat ini terlalu bising oleh lalu lintas jalan raya.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu",
+        "B": "Resepsionis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Buenos días, disculpe. Anoche casi no pudimos dormir porque nuestra habitación da directamente a la avenida principal.",
+          "romaji": "",
+          "translation_id": "Selamat pagi, permisi. Tadi malam kami hampir tidak bisa tidur karena kamar kami menghadap langsung ke jalan raya utama.",
+          "notes": "Dar a berarti menghadap ke arah tertentu (untuk jendela atau ruangan)."
+        },
+        {
+          "role": "B",
+          "native": "Lo siento muchísimo, señora. ¿Había obras o mucho tráfico durante la madrugada?",
+          "romaji": "",
+          "translation_id": "Saya mohon maaf sekali, Bu. Apakah ada perbaikan jalan atau lalu lintas ramai saat dini hari?",
+          "notes": "La madrugada adalah waktu lewat tengah malam hingga menjelang subuh."
+        },
+        {
+          "role": "A",
+          "native": "Pasaron camiones toda la noche y la ventana no aísla bien el ruido. ¿Sería posible cambiar de habitación?",
+          "romaji": "",
+          "translation_id": "Truk lewat sepanjang malam dan jendelanya kurang meredam suara. Apakah memungkinkan pindah kamar?",
+          "notes": "Aislar el ruido berarti meredam atau menyekat kebisingan."
+        },
+        {
+          "role": "B",
+          "native": "Déjeme comprobar la disponibilidad. Tenemos una habitación libre en el cuarto piso que da al patio interior.",
+          "romaji": "",
+          "translation_id": "Biar saya cek ketersediaannya. Kami punya satu kamar kosong di lantai empat yang menghadap taman dalam.",
+          "notes": "El patio interior biasanya jauh lebih tenang dibanding sisi jalan."
+        },
+        {
+          "role": "A",
+          "native": "Eso sería estupendo, necesitamos descansar bien esta noche. ¿Cuándo podríamos hacer el cambio?",
+          "romaji": "",
+          "translation_id": "Itu akan sangat membantu, kami perlu istirahat nyenyak malam ini. Kapan kami bisa pindah?",
+          "notes": "Hacer el cambio berarti melakukan proses pindah kamar."
+        },
+        {
+          "role": "B",
+          "native": "A partir de las doce ya estará limpia. Si dejan las maletas listas, nosotros mismos se las subimos para mayor comodidad.",
+          "romaji": "",
+          "translation_id": "Mulai pukul dua belas kamarnya sudah bersih. Jika koper sudah siap, kami sendiri yang akan membawanya naik agar Anda lebih nyaman.",
+          "notes": "Para mayor comodidad adalah ungkapan pelayanan hotel yang sangat sopan."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-b1-4",
+      "level": "B1",
+      "title": "Menyiapkan Acara Perpisahan Rekan",
+      "situation": "Dua teman kantor berdiskusi mengatur kejutan perpisahan untuk rekan mereka yang pindah kota.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan Tim",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Como Sofía se muda a Sevilla la semana que viene, deberíamos organizarle una cena de despedida, ¿no te parece?",
+          "romaji": "",
+          "translation_id": "Karena Sofía pindah ke Sevilla minggu depan, kita harus bikin acara makan malam perpisahan buat dia, setuju nggak?",
+          "notes": "Mudarse berarti pindah tempat tinggal."
+        },
+        {
+          "role": "B",
+          "native": "Totalmente, se lo merece un montón. ¿Pensabas en algo tranquilo solo con el equipo o invitamos también a los de ventas?",
+          "romaji": "",
+          "translation_id": "Setuju banget, dia pantas mendapatkannya. Kamu kepikiran acara santai bareng tim saja atau ajak anak-anak divisi penjualan juga?",
+          "notes": "Merecérselo berarti pantas menerima apresiasi."
+        },
+        {
+          "role": "A",
+          "native": "Creo que ella se lleva genial con varios de ventas, así que mejor abrimos la invitación a toda la planta.",
+          "romaji": "",
+          "translation_id": "Kayaknya dia akrab banget sama beberapa orang di penjualan, jadi lebih baik undangannya dibuka untuk satu lantai sekalian.",
+          "notes": "Llevarse genial con alguien artinya bergaul sangat akrab dengan seseorang."
+        },
+        {
+          "role": "B",
+          "native": "Buena idea. Yo puedo encargarme de recoger dinero entre todos para comprarle un regalo de recuerdo.",
+          "romaji": "",
+          "translation_id": "Ide bagus. Aku bisa bantu kumpulkan uang patungan dari semua orang untuk belikan kado kenang-kenangan.",
+          "notes": "Encargarse de berarti mengambil tanggung jawab mengurus sesuatu."
+        },
+        {
+          "role": "A",
+          "native": "Genial, y yo reservo en la taberna de la esquina para el jueves por la noche, porque el viernes viaja temprano.",
+          "romaji": "",
+          "translation_id": "Sip, dan aku pesan tempat di kedai pojok jalan untuk Kamis malam, soalnya Jumat pagi dia sudah berangkat.",
+          "notes": "De la esquina berarti di sudut jalan."
+        },
+        {
+          "role": "B",
+          "native": "Trato hecho. Mantengamos el plan en secreto hasta el jueves por la tarde para darle una buena sorpresa.",
+          "romaji": "",
+          "translation_id": "Sepakat. Kita rahasiakan rencananya sampai Kamis sore supaya jadi kejutan yang berkesan.",
+          "notes": "Trato hecho! adalah ungkapan santai untuk sepakat."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-b1-5",
+      "level": "B1",
+      "title": "Membuka Rekening Bank",
+      "situation": "Mahasiswa internasional datang ke bank untuk membuka rekening tabungan lokal.",
+      "register": "polite",
+      "roles": {
+        "A": "Nasabah",
+        "B": "Petugas Bank"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Buenos días. Acabo de llegar para estudiar un máster y necesito abrir una cuenta corriente.",
+          "romaji": "",
+          "translation_id": "Selamat pagi. Saya baru tiba untuk kuliah pascasarjana dan perlu membuka rekening giro harian.",
+          "notes": "Cuenta corriente adalah rekening transaksi harian di bank."
+        },
+        {
+          "role": "B",
+          "native": "Bienvenido. Para estudiantes menores de treinta años tenemos una cuenta sin comisiones de mantenimiento.",
+          "romaji": "",
+          "translation_id": "Selamat datang. Untuk mahasiswa di bawah tiga puluh tahun, kami punya rekening bebas biaya administrasi bulanan.",
+          "notes": "Comisión de mantenimiento adalah biaya admin bulanan rekening."
+        },
+        {
+          "role": "A",
+          "native": "Eso me interesa mucho. ¿Qué documentos necesito presentar hoy?",
+          "romaji": "",
+          "translation_id": "Itu sangat menarik bagi saya. Dokumen apa saja yang perlu saya serahkan hari ini?",
+          "notes": "Presentar documentos berarti menyerahkan dokumen untuk verifikasi."
+        },
+        {
+          "role": "B",
+          "native": "Su pasaporte, la carta de matrícula de la universidad y un comprobante de su dirección actual.",
+          "romaji": "",
+          "translation_id": "Paspor Anda, surat bukti pendaftaran universitas, dan bukti alamat tempat tinggal Anda saat ini.",
+          "notes": "La carta de matrícula adalah surat keterangan terdaftar resmi sebagai mahasiswa."
+        },
+        {
+          "role": "A",
+          "native": "Traigo el pasaporte y la matrícula, pero el contrato de alquiler me lo entregan mañana. ¿Podemos iniciar el trámite hoy?",
+          "romaji": "",
+          "translation_id": "Saya bawa paspor dan bukti kuliah, tapi kontrak sewa apartemen baru diberikan besok. Bisakah prosesnya dimulai hari ini?",
+          "notes": "Iniciar el trámite berarti memulai proses administrasi."
+        },
+        {
+          "role": "B",
+          "native": "Sí, podemos dejar sus datos cargados ahora y en cuanto me traiga el contrato mañana activamos la tarjeta de débito.",
+          "romaji": "",
+          "translation_id": "Ya, data Anda bisa kami input sekarang dan begitu Anda bawa kontraknya besok, kartu debitnya langsung kami aktifkan.",
+          "notes": "En cuanto berarti segera setelah."
+        }
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "id": "rp-es-b2-1",
+      "level": "B2",
+      "title": "Pitching Produk ke Calon Klien",
+      "situation": "Pendiri perusahaan rintisan memaparkan nilai guna perangkat lunak akuntansi kepada calon klien korporat.",
+      "register": "polite",
+      "roles": {
+        "A": "Pendiri Startup",
+        "B": "Calon Klien"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Nuestra plataforma automatiza la conciliación de facturas mensuales para reducir errores manuales y ahorrar hasta quince horas semanales por equipo.",
+          "romaji": "",
+          "translation_id": "Platform kami mengotomatiskan rekonsiliasi faktur bulanan untuk menekan kesalahan manual dan menghemat hingga lima belas jam per minggu di tiap tim.",
+          "notes": "La conciliación de facturas adalah istilah keuangan untuk pencocokan tagihan dan pembayaran."
+        },
+        {
+          "role": "B",
+          "native": "La promesa de ahorro suena atractiva, pero ya utilizamos un sistema contable propio y migrar años de historial suele ser traumático.",
+          "romaji": "",
+          "translation_id": "Janji penghematannya terdengar menarik, tetapi kami sudah memakai sistem akuntansi internal dan memigrasikan data bertahun-tahun biasanya merepotkan.",
+          "notes": "Suele ser berarti cenderung atau biasanya menjadi."
+        },
+        {
+          "role": "A",
+          "native": "Precisamente por eso no les pedimos sustituir su sistema actual: nos integramos mediante conectores seguros sin alterar su base de datos histórica.",
+          "romaji": "",
+          "translation_id": "Justru karena itulah kami tidak meminta Anda mengganti sistem yang ada: kami terintegrasi lewat konektor aman tanpa mengubah basis data historis Anda.",
+          "notes": "Sustituir berarti menggantikan posisi sesuatu secara penuh."
+        },
+        {
+          "role": "B",
+          "native": "Eso facilita bastante las cosas. Sin embargo, ¿qué ocurre cuando una factura incluye descuentos complejos o retenciones fiscales variables?",
+          "romaji": "",
+          "translation_id": "Itu jauh memudahkan. Namun, apa yang terjadi ketika faktur memuat diskon rumit atau potongan pajak yang berubah-ubah?",
+          "notes": "Las retenciones fiscales adalah pemotongan pajak."
+        },
+        {
+          "role": "A",
+          "native": "El sistema señala automáticamente cualquier caso atípico para que su equipo financiero lo valide con un clic antes del cierre contable.",
+          "romaji": "",
+          "translation_id": "Sistem otomatis menandai setiap kasus tak lazim agar tim keuangan Anda memvalidasinya dengan sekali klik sebelum tutup buku.",
+          "notes": "El cierre contable berarti penutupan pembukuan periode akuntansi."
+        },
+        {
+          "role": "B",
+          "native": "Me parece sensato mantener esa supervisión humana. Si les parece, hagamos una prueba piloto con una sola sucursal el próximo mes.",
+          "romaji": "",
+          "translation_id": "Terlihat masuk akal tetap menjaga pengawasan manusia tersebut. Jika berkenan, mari kita jalankan uji coba terbatas di satu cabang bulan depan.",
+          "notes": "Una prueba piloto berarti proyek uji coba awal."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-b2-2",
+      "level": "B2",
+      "title": "Diskusi Karier & Batasan Kerja",
+      "situation": "Seorang mentor menasihati rekan mudanya yang kesulitan menolak beban kerja tambahan.",
+      "register": "casual",
+      "roles": {
+        "A": "Mentor",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "He notado que llevas dos semanas saliendo tarde casi todos los días. ¿Te han asignado más proyectos de los acordados?",
+          "romaji": "",
+          "translation_id": "Kuperhatikan sudah dua minggu ini kamu pulang telat hampir tiap hari. Kamu dikasih proyek lebih banyak dari yang disepakati ya?",
+          "notes": "Llevar + waktu + gerundio menyatakan aktivitas yang sudah berlangsung selama periode tertentu."
+        },
+        {
+          "role": "B",
+          "native": "Más bien voy asumiendo favores sueltos de otros departamentos porque me cuesta decir que no cuando me piden ayuda con urgencia.",
+          "romaji": "",
+          "translation_id": "Lebih tepatnya aku sering mengiyakan bantuan kecil dari divisi lain karena susah bilang tidak kalau dimintai tolong mendesak.",
+          "notes": "Más bien digunakan untuk mengoreksi atau memperjelas pernyataan sebelumnya."
+        },
+        {
+          "role": "A",
+          "native": "Entiendo que quieras mostrarte colaborativo, pero a medio plazo esa disponibilidad ilimitada acaba perjudicando tus entregas principales.",
+          "romaji": "",
+          "translation_id": "Aku paham kamu ingin terlihat kooperatif, tapi dalam jangka menengah kesediaan tanpa batas itu akhirnya merusak kualitas tugas utamamu.",
+          "notes": "Acabar + gerundio berarti pada akhirnya berujung pada sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "Tienes razón, ayer mismo casi se me pasa revisar un informe clave. ¿Cómo pones límites sin parecer poco solidario?",
+          "romaji": "",
+          "translation_id": "Kamu benar, kemarin saja aku hampir kelewatan memeriksa laporan penting. Gimana cara pasang batas tanpa terkesan nggak kompak?",
+          "notes": "Pasarse algo (se me pasa) berarti terlewat atau terlupa."
+        },
+        {
+          "role": "A",
+          "native": "En lugar de un no rotundo, ofrece claridad sobre tus plazos: di que puedes verlo el jueves o pregúntale a tu responsable qué prioridad debe esperar.",
+          "romaji": "",
+          "translation_id": "Alih-alih menolak mentah-mentah, beri kejelasan soal tenggatmu: bilang kamu baru bisa mengeceknya Kamis atau minta atasanmu menentukan prioritas mana yang harus mengalah.",
+          "notes": "Un no rotundo berarti penolakan tegas."
+        },
+        {
+          "role": "B",
+          "native": "Buen enfoque, así no parezco inflexible sino organizado. Lo pondré en práctica desde esta misma semana.",
+          "romaji": "",
+          "translation_id": "Pendekatan yang bagus, jadi aku nggak terlihat kaku melainkan terorganisir. Bakal langsung kupraktikkan mulai minggu ini.",
+          "notes": "Poner en práctica berarti mempraktikkan langsung."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-b2-3",
+      "level": "B2",
+      "title": "Evaluasi Kinerja Tahunan",
+      "situation": "Manajer menyampaikan umpan balik tahunan yang seimbang antara apresiasi teknis dan pengembangan kepemimpinan.",
+      "register": "polite",
+      "roles": {
+        "A": "Manajer",
+        "B": "Karyawan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "En líneas generales, Lucía, su desempeño técnico este año ha sido sobresaliente y ha cumplido cada entrega con gran rigor.",
+          "romaji": "",
+          "translation_id": "Secara garis besar, Lucía, kinerja teknis Anda tahun ini luar biasa dan Anda memenuhi setiap target dengan ketelitian tinggi.",
+          "notes": "En líneas generales berarti secara umum atau garis besar."
+        },
+        {
+          "role": "B",
+          "native": "Muchas gracias, Javier. La verdad es que me siento mucho más segura con la arquitectura del producto que hace un año.",
+          "romaji": "",
+          "translation_id": "Terima kasih banyak, Javier. Sejujurnya saya merasa jauh lebih percaya diri terhadap arsitektur produk dibanding setahun lalu.",
+          "notes": "Sentirse seguro/a con... berarti merasa yakin dan menguasai suatu bidang."
+        },
+        {
+          "role": "A",
+          "native": "Y precisamente por eso quiero plantearle un reto para el próximo ciclo: me gustaría verla tomar más protagonismo al explicar decisiones ante los clientes.",
+          "romaji": "",
+          "translation_id": "Dan justru karena itu saya ingin memberi tantangan untuk siklus berikutnya: saya ingin melihat Anda mengambil peran lebih menonjol saat menjelaskan keputusan di depan klien.",
+          "notes": "Tomar protagonismo berarti tampil lebih aktif memimpin."
+        },
+        {
+          "role": "B",
+          "native": "Lo reconozco, a veces prefiero ceder la palabra en esas reuniones para no alargar el debate si ya vamos justos de tiempo.",
+          "romaji": "",
+          "translation_id": "Saya akui, kadang saya memilih memberi kesempatan bicara kepada yang lain dalam rapat itu agar diskusi tidak melebar jika waktu mepet.",
+          "notes": "Ceder la palabra berarti mempersilakan orang lain berbicara."
+        },
+        {
+          "role": "A",
+          "native": "Es comprensible, pero su criterio técnico aporta mucha tranquilidad cuando surgen dudas difíciles. Podríamos empezar preparando juntos la presentación del mes próximo.",
+          "romaji": "",
+          "translation_id": "Hal itu bisa dimaklumi, tetapi pertimbangan teknis Anda sangat menenangkan saat muncul pertanyaan sulit. Kita bisa mulai dengan menyiapkan bersama presentasi bulan depan.",
+          "notes": "Aportar tranquilidad berarti memberi rasa tenang atau keyakinan."
+        },
+        {
+          "role": "B",
+          "native": "Me parece una excelente manera de dar ese paso. Agradezco mucho la confianza y el acompañamiento.",
+          "romaji": "",
+          "translation_id": "Menurut saya itu cara yang sangat baik untuk melangkah ke sana. Saya sangat menghargai kepercayaan dan bimbingannya.",
+          "notes": "Dar el paso berarti mengambil langkah maju yang penting."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-b2-4",
+      "level": "B2",
+      "title": "Negosiasi Ruang Lingkup Proyek",
+      "situation": "Klien meminta penambahan fitur di tengah jalan sementara desainer menjaga kesepakatan biaya dan waktu.",
+      "register": "polite",
+      "roles": {
+        "A": "Klien",
+        "B": "Desainer"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Estuvimos revisando el prototipo y nos encantó la estética, aunque nos gustaría añadir un panel de estadísticas personalizadas antes del lanzamiento.",
+          "romaji": "",
+          "translation_id": "Kami sudah meninjau purwarupanya dan sangat menyukai tampilannya, namun kami ingin menambahkan dasbor statistik personal sebelum peluncuran.",
+          "notes": "Aunque sering dipakai untuk memperkenalkan permintaan tambahan secara halus."
+        },
+        {
+          "role": "B",
+          "native": "Me alegra que les gustara la propuesta visual. Sin embargo, ese módulo de analítica no figuraba en el alcance inicial del contrato.",
+          "romaji": "",
+          "translation_id": "Saya senang Anda menyukai rancangan visualnya. Namun, modul analitik tersebut belum tercantum dalam ruang lingkup awal kontrak.",
+          "notes": "El alcance del contrato berarti cakupan pekerjaan yang disepakati."
+        },
+        {
+          "role": "A",
+          "native": "Entiendo, pero nuestro equipo comercial insiste en que sería un argumento clave para cerrar los primeros acuerdos.",
+          "romaji": "",
+          "translation_id": "Saya mengerti, tapi tim komersial kami bersikeras bahwa fitur itu akan menjadi daya jual utama untuk menutup kesepakatan pertama.",
+          "notes": "Insistir en que... berarti menegaskan pentingnya suatu hal."
+        },
+        {
+          "role": "B",
+          "native": "Podemos incorporarlo sin problema, siempre que ajustemos el presupuesto en consecuencia y ampliemos el plazo de entrega una semana.",
+          "romaji": "",
+          "translation_id": "Kami bisa memasukkannya tanpa masalah, asalkan anggaran disesuaikan dan tenggat penyerahan diperpanjang satu minggu.",
+          "notes": "Siempre que memicu bentuk subjuntivo (ajustemos, ampliemos) dan berarti asalkan."
+        },
+        {
+          "role": "A",
+          "native": "¿Y si lo dividimos en dos fases para no mover la fecha de estreno pública y dejamos las gráficas avanzadas para la segunda semana?",
+          "romaji": "",
+          "translation_id": "Bagaimana kalau kita bagi dua fase agar tanggal rilis publik tidak bergeser dan grafik lanjutannya masuk di minggu kedua?",
+          "notes": "La fecha de estreno berarti tanggal rilis resmi."
+        },
+        {
+          "role": "B",
+          "native": "Esa alternativa es muy viable. Les envío hoy mismo el anexo con el coste de esa segunda fase para que puedan aprobarlo.",
+          "romaji": "",
+          "translation_id": "Alternatif itu sangat memungkinkan. Hari ini juga saya kirimkan adendum kontrak beserta biaya fase kedua agar bisa Anda setujui.",
+          "notes": "El anexo adalah lampiran tambahan atau adendum kontrak."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-b2-5",
+      "level": "B2",
+      "title": "Debat Dampak Wisata Massal",
+      "situation": "Warga lokal dan jurnalis membahas sisi positif dan tekanan sosial dari lonjakan apartemen wisata di pusat kota.",
+      "register": "casual",
+      "roles": {
+        "A": "Warga Lokal",
+        "B": "Jurnalis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Nadie niega que el turismo da vida a muchos comercios, pero los pisos turísticos están expulsando poco a poco a los vecinos del casco antiguo.",
+          "romaji": "",
+          "translation_id": "Tak ada yang menyangkal wisata menghidupkan banyak toko, tapi apartemen wisata pelan-pelan mendepak warga lama dari kawasan kota tua.",
+          "notes": "El casco antiguo mengacu pada pusat kota bersejarah."
+        },
+        {
+          "role": "B",
+          "native": "Es un fenómeno que se repite en casi todas las capitales europeas. ¿Qué cambios concretos notas tú en tu barrio?",
+          "romaji": "",
+          "translation_id": "Itu fenomena yang berulang di hampir semua ibu kota Eropa. Perubahan nyata apa yang kamu rasakan di lingkunganmu?",
+          "notes": "Notar berarti merasakan atau mengamati adanya perubahan."
+        },
+        {
+          "role": "A",
+          "native": "Las ferreterías y panaderías de siempre han cerrado para dejar paso a tiendas de recuerdos y cafeterías enfocadas solo al visitante.",
+          "romaji": "",
+          "translation_id": "Toko perkakas dan toko roti langganan warga sudah tutup digantikan toko suvenir dan kafe yang cuma menyasar wisatawan.",
+          "notes": "Dejar paso a berarti memberi jalan atau tergantikan oleh."
+        },
+        {
+          "role": "B",
+          "native": "Y supongo que, al reducirse la oferta residencial, los alquileres de larga duración se habrán disparado.",
+          "romaji": "",
+          "translation_id": "Dan kuduga, karena pasokan hunian berkurang, harga sewa jangka panjang pasti ikut melonjak tajam.",
+          "notes": "Dispararse berarti melonjak drastis dengan cepat."
+        },
+        {
+          "role": "A",
+          "native": "Exactamente, hasta los jóvenes que trabajan aquí tienen que marcharse a las afueras porque no pueden pagar un piso compartido.",
+          "romaji": "",
+          "translation_id": "Tepat sekali, bahkan anak muda yang bekerja di sini terpaksa pindah ke pinggiran karena tidak sanggup bayar kamar kos bersama.",
+          "notes": "Las afueras berarti kawasan pinggiran kota."
+        },
+        {
+          "role": "B",
+          "native": "Si el ayuntamiento no regula pronto las licencias, el centro corre el riesgo de convertirse en un decorado vacío de vida vecinal.",
+          "romaji": "",
+          "translation_id": "Kalau pemerintah kota tidak segera menertibkan izinnya, pusat kota berisiko berubah jadi panggung wisata tanpa kehidupan bertetangga.",
+          "notes": "Correr el riesgo de... berarti menghadapi risiko tertentu."
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "id": "rp-es-c1-1",
+      "level": "C1",
+      "title": "Strategi Ekspansi Pasar Baru",
+      "situation": "Direktur pertumbuhan dan ahli strategi merancang adaptasi model bisnis sebelum berekspansi ke Amerika Latin.",
+      "register": "polite",
+      "roles": {
+        "A": "Direktur Pertumbuhan",
+        "B": "Ahli Strategi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Si replicamos sin matices nuestro modelo de suscripción en mercados con menor bancarización, corremos el riesgo de frenar la adopción desde el primer trimestre.",
+          "romaji": "",
+          "translation_id": "Jika kita meniru mentah-mentah model langganan kita di pasar dengan penetrasi perbankan lebih rendah, kita berisiko menghambat adopsi sejak kuartal pertama.",
+          "notes": "Sin matices berarti tanpa penyesuaian atau nuansa konteks."
+        },
+        {
+          "role": "B",
+          "native": "Coincido plenamente. Allí donde la tarjeta de crédito no es hegemónica, resulta indispensable integrar billeteras locales y pagos en efectivo en red de comercios.",
+          "romaji": "",
+          "translation_id": "Saya sepakat penuh. Di wilayah tempat kartu kredit tidak dominan, mutlak diperlukan integrasi dompet digital lokal serta pembayaran tunai lewat jaringan gerai.",
+          "notes": "Resultar indispensable berarti menjadi syarat yang tidak bisa ditawar."
+        },
+        {
+          "role": "A",
+          "native": "Pero adaptar los medios de cobro no basta si la logística de última milla falla por direcciones imprecisas o alta dispersión geográfica.",
+          "romaji": "",
+          "translation_id": "Namun menyesuaikan metode pembayaran tidak cukup bila logistik pengantaran akhir tersendat akibat alamat yang kurang akurat atau sebaran wilayah yang luas.",
+          "notes": "Logística de última milla adalah istilah rantai pasok untuk tahap pengiriman ke tangan konsumen."
+        },
+        {
+          "role": "B",
+          "native": "Por ello propongo abandonar la entrega domiciliaria rígida en favor de puntos de recogida aliados en farmacias y tiendas de barrio ya consolidadas.",
+          "romaji": "",
+          "translation_id": "Karena itu saya mengusulkan meninggalkan pengiriman ke rumah yang kaku dan beralih ke titik ambil mitra di apotek serta toko lingkungan yang sudah mapan.",
+          "notes": "En favor de berarti memilih suatu opsi untuk menggantikan opsi lain."
+        },
+        {
+          "role": "A",
+          "native": "Interesante. ¿Y qué impacto tendría esa red híbrida sobre nuestros márgenes operativos frente a un operador logístico exclusivo?",
+          "romaji": "",
+          "translation_id": "Menarik. Lalu apa dampak jaringan hibrida itu terhadap margin operasional kami dibandingkan memakai satu operator logistik eksklusif?",
+          "notes": "Frente a digunakan untuk membandingkan dua skenario."
+        },
+        {
+          "role": "B",
+          "native": "Inicialmente exige mayor coordinación comercial, pero reduce las entregas fallidas a menos de la mitad y estabiliza el coste unitario al escalar volumen.",
+          "romaji": "",
+          "translation_id": "Awalnya memang menuntut koordinasi komersial lebih intensif, tetapi menekan kegagalan pengiriman hingga kurang dari separuhnya dan menstabilkan biaya per unit saat volume tumbuh.",
+          "notes": "Al escalar berarti ketika skala operasi diperbesar."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-c1-2",
+      "level": "C1",
+      "title": "Inovasi Kesehatan Masyarakat",
+      "situation": "Epidemiolog dan direktur dinas kesehatan merancang pendekatan kampanye pencegahan di kawasan rentan.",
+      "register": "polite",
+      "roles": {
+        "A": "Epidemiolog",
+        "B": "Direktur Kesehatan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Doctora, los datos muestran que las campañas de detección temprana fracasan en ciertos distritos no por desinterés, sino por horarios incompatibles con jornadas laborales precarias.",
+          "romaji": "",
+          "translation_id": "Dok, data menunjukkan kampanye deteksi dini gagal di beberapa distrik bukan karena warga apatis, melainkan karena jam layanannya bentrok dengan jam kerja sektor informal.",
+          "notes": "Jornadas laborales precarias mengacu pada pekerjaan dengan jam tak menentu dan perlindungan minim."
+        },
+        {
+          "role": "B",
+          "native": "Ese hallazgo cambia por completo el diagnóstico. ¿De qué manera sugiere reconfigurar el despliegue territorial sin duplicar el presupuesto?",
+          "romaji": "",
+          "translation_id": "Temuan itu mengubah diagnosisnya secara menyeluruh. Bagaimana saran Anda menata ulang jangkauan layanan di lapangan tanpa menggandakan anggaran?",
+          "notes": "El despliegue territorial berarti penempatan operasional di wilayah sasaran."
+        },
+        {
+          "role": "A",
+          "native": "Sustituyendo los puntos fijos en horario de oficina por unidades móviles que operen al caer la tarde cerca de nodos de transporte y mercados vecinales.",
+          "romaji": "",
+          "translation_id": "Dengan mengganti posko tetap di jam kantor menjadi unit keliling yang beroperasi menjelang malam di dekat simpul transportasi dan pasar warga.",
+          "notes": "Al caer la tarde adalah ungkapan alami yang berarti menjelang senja atau petang."
+        },
+        {
+          "role": "B",
+          "native": "Es viable logísticamente, aunque todavía persistirá la desconfianza institucional si la comunicación sigue sonando meramente prescriptiva.",
+          "romaji": "",
+          "translation_id": "Secara logistik itu sangat layak, meski ketidakpercayaan terhadap institusi tetap bertahan jika komunikasinya masih terdengar sekadar menggurui.",
+          "notes": "Meramente prescriptiva berarti semata-mata bersifat memerintah atau menggurui."
+        },
+        {
+          "role": "A",
+          "native": "De ahí que resulte crucial capacitar a líderes comunitarios locales para que acompañen la difusión desde el lenguaje cotidiano del barrio.",
+          "romaji": "",
+          "translation_id": "Oleh karena itulah sangat krusial melatih tokoh komunitas setempat agar mendampingi sosialisasi dengan bahasa keseharian warga sekitar.",
+          "notes": "De ahí que + subjuntivo (resulte) merupakan struktur C1 untuk menyimpulkan sebab-akibat."
+        },
+        {
+          "role": "B",
+          "native": "Totalmente de acuerdo. Si validamos ese modelo en dos distritos piloto este trimestre, tendremos evidencia sólida para escalarlo a toda la ciudad.",
+          "romaji": "",
+          "translation_id": "Sepakat sekali. Jika kita memvalidasi model itu di dua distrik percontohan kuartal ini, kita akan punya bukti kuat untuk memperluasnya ke seluruh kota.",
+          "notes": "Evidencia sólida berarti bukti empiris yang kokoh."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-c1-3",
+      "level": "C1",
+      "title": "Tanya Jawab Konferensi Utama",
+      "situation": "Seorang peserta konferensi mengajukan pertanyaan kritis tentang dampak otomasi terhadap ketimpangan wilayah.",
+      "register": "polite",
+      "roles": {
+        "A": "Audiens",
+        "B": "Pembicara"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Su ponencia presenta la automatización industrial como un motor indiscutible de productividad, pero ¿cómo evitar que concentre aún más el valor añadido en unas pocas metrópolis tecnológicas?",
+          "romaji": "",
+          "translation_id": "Paparan Anda menampilkan otomasi industri sebagai penggerak produktivitas yang tak terbantahkan, tetapi bagaimana mencegahnya makin memusatkan nilai tambah di segelintir kota teknologi?",
+          "notes": "La ponencia berarti makalah atau presentasi utama di konferensi."
+        },
+        {
+          "role": "B",
+          "native": "Es una pregunta pertinente. Sin políticas activas de transferencia técnica, la brecha entre regiones punteras y periferias industriales tiende efectivamente a ensancharse.",
+          "romaji": "",
+          "translation_id": "Pertanyaan yang sangat relevan. Tanpa kebijakan aktif alih teknologi, kesenjangan antara wilayah terdepan dan kawasan pinggiran industri memang cenderung melebar.",
+          "notes": "Ensancharse berarti melebar atau meluas."
+        },
+        {
+          "role": "A",
+          "native": "En ese sentido, ¿cree usted que los incentivos fiscales bastan para atraer centros de ingeniería avanzada fuera de los grandes polos?",
+          "romaji": "",
+          "translation_id": "Dalam kaitan itu, apakah menurut Anda insentif pajak cukup untuk menarik pusat rekayasa mutakhir keluar dari kota-kota besar?",
+          "notes": "Los grandes polos mengacu pada pusat-pusat ekonomi atau teknologi utama."
+        },
+        {
+          "role": "B",
+          "native": "En absoluto. La exención fiscal sin ecosistema universitario ni redes de formación técnica solo genera enclaves aislados que desaparecen en cuanto expira el subsidio.",
+          "romaji": "",
+          "translation_id": "Sama sekali tidak. Keringanan pajak tanpa ekosistem universitas dan jaringan pelatihan teknis hanya melahirkan kantong industri terisolasi yang bubar begitu subsidi habis.",
+          "notes": "En absoluto adalah penolakan tegas dalam ragam formal (sama sekali tidak)."
+        },
+        {
+          "role": "A",
+          "native": "Entonces, ¿cuál sería a su juicio la palanca más eficaz para equilibrar esa transición?",
+          "romaji": "",
+          "translation_id": "Kalau begitu, menurut penilaian Anda apa pengungkit paling efektif untuk menyeimbangkan transisi tersebut?",
+          "notes": "A su juicio berarti menurut penilaian atau pendapat Anda."
+        },
+        {
+          "role": "B",
+          "native": "Invertir en institutos tecnológicos regionales vinculados a las cadenas productivas locales, de modo que la innovación nazca integrada al tejido empresarial de cada zona.",
+          "romaji": "",
+          "translation_id": "Berinvestasi pada institut teknologi daerah yang terhubung dengan rantai produksi lokal, sehingga inovasi lahir menyatu dengan struktur usaha tiap wilayah.",
+          "notes": "El tejido empresarial berarti jaringan atau tatanan dunia usaha setempat."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-c1-4",
+      "level": "C1",
+      "title": "Diskusi Penerjemahan Karya Sastra",
+      "situation": "Seorang penerjemah dan kritikus sastra membahas dilema mempertahankan warna lokal dalam terjemahan novel.",
+      "register": "casual",
+      "roles": {
+        "A": "Kritikus",
+        "B": "Penerjemah"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Al leer tu traducción de la novela, me llamó la atención cómo lograste conservar la cadencia oral de los diálogos sin recurrir a notas al pie interminables.",
+          "romaji": "",
+          "translation_id": "Saat membaca terjemahan novelmu, aku terkesan bagaimana kamu berhasil menjaga irama lisan dialognya tanpa mengandalkan catatan kaki yang berkepanjangan.",
+          "notes": "Llamar la atención berarti menarik perhatian atau membuat terkesan."
+        },
+        {
+          "role": "B",
+          "native": "Fue el mayor quebradero de cabeza del proyecto. Cada vez que explicas un chiste o un modismo al margen, rompes por completo el ritmo narrativo.",
+          "romaji": "",
+          "translation_id": "Itu bagian yang paling bikin pusing di proyek ini. Setiap kali kita menjelaskan lelucon atau idiom di catatan tepi, alur ceritanya langsung patah.",
+          "notes": "Un quebradero de cabeza adalah ungkapan idiomatis untuk persoalan yang sangat memusingkan."
+        },
+        {
+          "role": "A",
+          "native": "¿Y cómo resolviste los giros regionales tan marcados del protagonista sin volverlos artificiales en español neutro?",
+          "romaji": "",
+          "translation_id": "Lalu bagaimana kamu menyiasati ungkapan daerah si tokoh utama yang kental tanpa membuatnya terdengar kaku dalam bahasa Spanyol netral?",
+          "notes": "Los giros regionales berarti ungkapan khas daerah tertentu."
+        },
+        {
+          "role": "B",
+          "native": "Opté por no anclarlos en una jerga concreta de otro país, sino por recrear la misma aspereza y economía verbal mediante sintaxis cortada y coloquialismos transversales.",
+          "romaji": "",
+          "translation_id": "Aku memilih untuk tidak menambatkannya pada dialek negara tertentu, melainkan menciptakan ulang kekasaran dan ketajaman bahasanya lewat sintaksis patah-patah serta ungkapan santai lintas wilayah.",
+          "notes": "Optar por berarti memilih strategi tertentu secara sadar."
+        },
+        {
+          "role": "A",
+          "native": "Muy inteligente, porque trasladar un dialecto rural a una jerga urbana específica suele sonar inverosímil para el lector.",
+          "romaji": "",
+          "translation_id": "Cerdas sekali, karena memindahkan dialek pedesaan ke bahasa gaul kota tertentu biasanya terdengar tidak masuk akal bagi pembaca.",
+          "notes": "Inverosímil berarti sulit dipercaya atau terasa janggal."
+        },
+        {
+          "role": "B",
+          "native": "Justamente. Traducir no consiste en borrar la distancia cultural, sino en hacerla habitable sin que el texto pierda su pulso propio.",
+          "romaji": "",
+          "translation_id": "Tepat sekali. Menerjemahkan bukan berarti menghapus jarak budaya, melainkan membuatnya dapat dihayati tanpa menghilangkan denyut khas teks aslinya.",
+          "notes": "El pulso propio adalah metafora untuk energi dan irama hidup sebuah karya."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-c1-5",
+      "level": "C1",
+      "title": "Audit Kepatuhan & Keamanan Cloud",
+      "situation": "Auditor keamanan informasi meninjau lokasi penyimpanan cadangan data bersama kepala teknik.",
+      "register": "polite",
+      "roles": {
+        "A": "Auditor",
+        "B": "Kepala Teknik"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Aunque su proveedor garantice el aislamiento lógico de los servidores, la jurisdicción bajo la cual residen las copias de respaldo sigue siendo un punto crítico.",
+          "romaji": "",
+          "translation_id": "Meskipun penyedia layanan Anda menjamin isolasi logis server, yurisdiksi hukum tempat salinan cadangan tersimpan tetap menjadi titik krusial.",
+          "notes": "Las copias de respaldo adalah istilah teknis resmi untuk backup data."
+        },
+        {
+          "role": "B",
+          "native": "Cierto, pero nuestras bases principales están fijadas en centros de datos europeos y las claves de cifrado permanecen bajo custodia exclusiva de nuestra empresa.",
+          "romaji": "",
+          "translation_id": "Benar, tetapi basis data utama kami ditempatkan di pusat data Eropa dan kunci enkripsinya tetap berada di bawah kendali eksklusif perusahaan kami.",
+          "notes": "Bajo custodia exclusiva berarti disimpan dan dikuasai sepenuhnya oleh pihak sendiri."
+        },
+        {
+          "role": "A",
+          "native": "Aun así, ¿han verificado si los registros de telemetría o soporte técnico replican fragmentos identificables fuera de esa región durante incidencias?",
+          "romaji": "",
+          "translation_id": "Meskipun demikian, apakah Anda sudah memverifikasi apakah log telemetri atau dukungan teknis menyalin potongan data teridentifikasi ke luar kawasan tersebut saat terjadi gangguan?",
+          "notes": "Aun así (tanpa aksen pada aun) berarti meskipun begitu."
+        },
+        {
+          "role": "B",
+          "native": "Buen punto. Detectamos el mes pasado que los volcados de diagnóstico incluían identificadores de sesión, pero ya implementamos un filtro de anonimización previo al envío.",
+          "romaji": "",
+          "translation_id": "Poin bagus. Bulan lalu kami mendeteksi bahwa file diagnostik memang memuat pengenal sesi, namun kami sudah memasang penyaring anonimisasi sebelum pengiriman.",
+          "notes": "Los volcados de diagnóstico berarti dump diagnostik sistem."
+        },
+        {
+          "role": "A",
+          "native": "¿Cuentan con pruebas automatizadas que verifiquen ese enmascaramiento antes de cada despliegue en producción?",
+          "romaji": "",
+          "translation_id": "Apakah Anda memiliki pengujian otomatis yang memverifikasi penyamaran data tersebut sebelum setiap rilis ke lingkungan produksi?",
+          "notes": "El despliegue en producción berarti peluncuran kode ke sistem live."
+        },
+        {
+          "role": "B",
+          "native": "Sí, forma parte obligatoria de nuestra tubería de integración continua; si aparece un campo sensible sin enmascarar, la publicación se bloquea automáticamente.",
+          "romaji": "",
+          "translation_id": "Ya, itu bagian wajib dalam jalur integrasi berkelanjutan kami; jika muncul kolom sensitif tanpa penyamaran, proses rilis otomatis diblokir.",
+          "notes": "Integración continua adalah padanan bahasa Spanyol untuk continuous integration."
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "id": "rp-es-c2-1",
+      "level": "C2",
+      "title": "Debat Kebijakan Perumahan Kota",
+      "situation": "Panelis kebijakan publik dan pengamat ekonomi perkotaan memperdebatkan efektivitas pembatasan harga sewa.",
+      "register": "polite",
+      "roles": {
+        "A": "Panelis",
+        "B": "Pengamat Kebijakan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Topar por decreto los precios del alquiler sin ampliar simultáneamente el parque de vivienda pública corre el riesgo de contraer la oferta y desplazar la escasez hacia contratos opacos.",
+          "romaji": "",
+          "translation_id": "Membatasi harga sewa lewat regulasi tanpa memperluas pasokan perumahan publik secara bersamaan berisiko menyusutkan penawaran dan menggeser kelangkaan ke kontrak informal yang tertutup.",
+          "notes": "Topar berarti menetapkan batas atas (harga), sedangkan el parque de vivienda berarti total stok hunian."
+        },
+        {
+          "role": "B",
+          "native": "El argumento es atendible, pero esperar a que madure la construcción pública durante una década equivale a desatender una emergencia habitacional que ya fractura la cohesión urbana.",
+          "romaji": "",
+          "translation_id": "Argumen itu layak diperhatikan, tetapi menunggu konstruksi publik matang selama satu dekade sama saja mengabaikan darurat hunian yang sudah meretakkan kohesi kota.",
+          "notes": "Equivaler a berarti setara atau sama artinya dengan."
+        },
+        {
+          "role": "A",
+          "native": "No abogo por la inacción, sino por distinguir entre el alivio transitorio y la solución estructural: si la rentabilidad cae por debajo del mantenimiento, el pequeño propietario retira su inmueble.",
+          "romaji": "",
+          "translation_id": "Saya bukan membela sikap diam, melainkan membedakan antara peredaan sementara dan solusi struktural: jika imbal hasil turun di bawah biaya rawat, pemilik kecil menarik unitnya dari pasar.",
+          "notes": "Abogar por berarti memperjuangkan atau mendukung suatu pandangan."
+        },
+        {
+          "role": "B",
+          "native": "De ahí que el control de rentas solo funcione cuando se acompaña de incentivos fiscales a la rehabilitación y de garantías públicas frente al impago.",
+          "romaji": "",
+          "translation_id": "Karena itulah pengendalian sewa hanya berhasil apabila disertai insentif pajak untuk renovasi serta jaminan publik terhadap risiko gagal bayar.",
+          "notes": "El impago berarti tunggakan atau gagal bayar."
+        },
+        {
+          "role": "A",
+          "native": "Con ese diseño equilibrado sí podríamos evitar la fuga de oferta, siempre que la actualización de índices responda a criterios técnicos y no a vaivenes electorales.",
+          "romaji": "",
+          "translation_id": "Dengan rancangan berimbang seperti itu kita memang bisa mencegah larinya pasokan, asalkan pembaruan indeks harga mengikuti kriteria teknis dan bukan gejolak pemilu.",
+          "notes": "Los vaivenes berarti ayunan atau fluktuasi yang tidak menentu."
+        },
+        {
+          "role": "B",
+          "native": "Exacto: desvincular la regulación técnica del ciclo político es probablemente la condición más difícil, pero también la única que le otorga credibilidad duradera.",
+          "romaji": "",
+          "translation_id": "Tepat: memisahkan regulasi teknis dari siklus politik mungkin syarat tersulit, namun juga satu-satunya yang memberi kredibilitas jangka panjang.",
+          "notes": "Otorgar credibilidad berarti memberikan legitimasi dan kepercayaan."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-c2-2",
+      "level": "C2",
+      "title": "Integrasi Budaya Pasca-Akuisisi",
+      "situation": "Dua eksekutif senior merancang fase integrasi seratus hari pertama setelah penggabungan dua perusahaan.",
+      "register": "polite",
+      "roles": {
+        "A": "Direktur Mitra",
+        "B": "Eksekutif"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Las sinergias proyectadas sobre el papel suelen evaporarse durante los primeros cien días si la integración impone una jerarquía unilateral y desmantela la autonomía que hizo valiosa a la empresa adquirida.",
+          "romaji": "",
+          "translation_id": "Sinergi yang diproyeksikan di atas kertas kerap menguap pada seratus hari pertama apabila integrasi memaksakan hierarki sepihak dan membongkar otonomi yang membuat perusahaan akuisisi itu bernilai.",
+          "notes": "Sobre el papel berarti secara teoretis di atas dokumen."
+        },
+        {
+          "role": "B",
+          "native": "Estoy de acuerdo, aunque tampoco podemos caer en el extremo opuesto de mantener estructuras duplicadas indefinidamente por mero temor a herir susceptibilidades.",
+          "romaji": "",
+          "translation_id": "Saya setuju, meski kita juga tidak boleh jatuh ke ekstrem sebaliknya dengan mempertahankan struktur ganda tanpa batas waktu semata-mata karena takut menyinggung perasaan.",
+          "notes": "Herir susceptibilidades berarti melukai kepekaan atau menyinggung pihak lain secara halus."
+        },
+        {
+          "role": "A",
+          "native": "La clave radica en qué funciones unificamos primero: consolidar tesorería, cumplimiento y compras genera eficiencias inmediatas sin asfixiar los equipos de producto.",
+          "romaji": "",
+          "translation_id": "Kuncinya terletak pada fungsi mana yang kita satukan lebih dulu: mengonsolidasikan perbendaharaan, kepatuhan, dan pengadaan menghasilkan efisiensi cepat tanpa mencekik tim produk.",
+          "notes": "Asfixiar dalam konteks manajemen berarti membatasi ruang gerak hingga kreativitas mati."
+        },
+        {
+          "role": "B",
+          "native": "Y en el plano cultural, conviene identificar pronto a los referentes informales de ambas plantillas, porque sin su respaldo cualquier organigrama nuevo nace en papel mojado.",
+          "romaji": "",
+          "translation_id": "Dan di ranah budaya, sebaiknya segera mengidentifikasi tokoh panutan informal di kedua pihak, sebab tanpa dukungan mereka bagan organisasi baru apa pun lahir tanpa daya berlaku.",
+          "notes": "Papel mojado adalah idiom Spanyol yang berarti aturan atau rencana yang tak punya kekuatan nyata."
+        },
+        {
+          "role": "A",
+          "native": "Sin duda. Además, si retenemos al talento clave mediante proyectos compartidos y no solo con cláusulas de permanencia, el mensaje hacia el mercado será inmejorable.",
+          "romaji": "",
+          "translation_id": "Tak diragukan lagi. Selain itu, jika kita mempertahankan talenta kunci lewat proyek kolaboratif dan bukan sekadar klausul ikatan dinas, pesan ke pasar akan sangat kuat.",
+          "notes": "Cláusulas de permanencia adalah klausul kewajiban bertahan selama periode tertentu."
+        },
+        {
+          "role": "B",
+          "native": "Propongo entonces presentar mañana al consejo un plan de integración asimétrica: rigor financiero desde el día uno y convergencia operativa gradual a doce meses.",
+          "romaji": "",
+          "translation_id": "Kalau begitu saya usulkan besok kita ajukan rencana integrasi asimetris ke dewan direksi: disiplin finansial sejak hari pertama dan konvergensi operasional bertahap selama dua belas bulan.",
+          "notes": "Convergencia gradual berarti penyatuan sistem secara bertahap."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-c2-3",
+      "level": "C2",
+      "title": "Etika Arsip & Memori Digital",
+      "situation": "Seorang sejarawan dan kepala arsip mendiskusikan bias yang muncul akibat digitalisasi selektif dokumen bersejarah.",
+      "register": "casual",
+      "roles": {
+        "A": "Sejarawan",
+        "B": "Arsiparis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Digitalizar colecciones históricas democratiza la consulta, pero también engendra la ilusión engañosa de que aquello que no aparece en un buscador carece de existencia historiográfica.",
+          "romaji": "",
+          "translation_id": "Mendigitalisasi koleksi sejarah memang mendemokratisasi akses, tetapi juga melahirkan ilusi menipu bahwa apa pun yang tak muncul di mesin pencari dianggap tak punya arti historis.",
+          "notes": "Engendrar berarti melahirkan atau memunculkan suatu dampak."
+        },
+        {
+          "role": "B",
+          "native": "Es nuestro dilema cotidiano: como los recursos son finitos, cada decisión de priorizar un fondo frente a otro moldea silenciosamente la memoria accesible para las próximas generaciones.",
+          "romaji": "",
+          "translation_id": "Itulah dilema kami sehari-hari: karena sumber daya terbatas, setiap keputusan memprioritaskan satu koleksi dibanding lainnya diam-diam membentuk ingatan yang bisa diakses generasi mendatang.",
+          "notes": "Moldear berarti membentuk atau memahat secara perlahan."
+        },
+        {
+          "role": "A",
+          "native": "Y me inquieta ver que las partidas de financiación suelen privilegiar documentos vistosos de élites políticas antes que registros cotidianos de asociaciones obreras o correspondencia privada.",
+          "romaji": "",
+          "translation_id": "Dan aku cemas melihat pos pendanaan cenderung mengutamakan dokumen mencolok milik elite politik ketimbang catatan keseharian serikat pekerja atau surat-menyurat pribadi.",
+          "notes": "Vistoso berarti menarik secara visual atau mencolok."
+        },
+        {
+          "role": "B",
+          "native": "Tienes toda la razón. Por eso estamos documentando de manera explícita los criterios de selección en cada catálogo digital, para que el investigador sepa qué quedó fuera en las cajas físicas.",
+          "romaji": "",
+          "translation_id": "Kamu benar sekali. Karena itulah kami mendokumentasikan secara eksplisit kriteria seleksi di tiap katalog digital, supaya peneliti tahu apa saja yang masih tersisa di kotak fisik.",
+          "notes": "Quedar fuera berarti tidak tercantum atau tertinggal di luar daftar."
+        },
+        {
+          "role": "A",
+          "native": "Qué gesto tan honesto desde el punto de vista metodológico: convertir la propia laguna del archivo en un dato visible y no en un olvido encubierto.",
+          "romaji": "",
+          "translation_id": "Sikap yang sangat jujur secara metodologis: menjadikan kekosongan arsip itu sendiri sebagai data yang tampak, bukan kelupaan yang terselubung.",
+          "notes": "Una laguna dalam konteks riset atau dokumen berarti bagian yang kosong atau hilang."
+        },
+        {
+          "role": "B",
+          "native": "Al fin y al cabo, un buen archivo no es el que pretende contenerlo todo, sino el que enseña a leer sus propios silencios.",
+          "romaji": "",
+          "translation_id": "Bagaimanapun juga, arsip yang baik bukanlah yang berpura-pura memuat segalanya, melainkan yang mengajarkan cara membaca keheningannya sendiri.",
+          "notes": "Al fin y al cabo berarti pada akhirnya atau bagaimanapun juga."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-c2-4",
+      "level": "C2",
+      "title": "Panel Ekonomi Produktivitas & Upah",
+      "situation": "Moderator forum ekonomi berdialog dengan pakar tenaga kerja mengenai kesenjangan antara produktivitas dan upah riil.",
+      "register": "polite",
+      "roles": {
+        "A": "Moderator",
+        "B": "Ekonom"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Doctora Méndez, durante casi dos décadas la productividad agregada creció de forma sostenida mientras los salarios reales permanecían prácticamente estancados. ¿Qué explica esa fractura?",
+          "romaji": "",
+          "translation_id": "Ibu Dr. Méndez, selama hampir dua dekade produktivitas agregat tumbuh konsisten sementara upah riil praktis jalan di tempat. Apa yang menjelaskan retakan tersebut?",
+          "notes": "Permanecer estancado berarti stagnan atau tidak bergerak naik."
+        },
+        {
+          "role": "B",
+          "native": "Confluyen varios factores, pero el decisivo ha sido la pérdida de poder de negociación colectiva unida a una creciente concentración empresarial en sectores clave.",
+          "romaji": "",
+          "translation_id": "Beberapa faktor bertemu di sana, tetapi yang paling menentukan adalah melemahnya daya tawar kolektif disertai meningkatnya konsentrasi pasar di sektor-sektor kunci.",
+          "notes": "Confluir berarti bertemu dan menyatu menjadi satu arus penyebab."
+        },
+        {
+          "role": "A",
+          "native": "Sin embargo, desde la ortodoxia empresarial suele advertirse que indexar los salarios a la productividad minaría la competitividad exportadora.",
+          "romaji": "",
+          "translation_id": "Namun, dari pandangan arus utama dunia usaha sering diingatkan bahwa mengaitkan upah dengan produktivitas akan menggerogoti daya saing ekspor.",
+          "notes": "Minar berarti menggerogoti atau melemahkan secara perlahan."
+        },
+        {
+          "role": "B",
+          "native": "Esa objeción confunde competitividad con mera contención de costes laborales. Cuando el ingreso del trabajo se rezaga demasiado, la demanda interna se debilita y frena la propia inversión productiva.",
+          "romaji": "",
+          "translation_id": "Keberatan itu mencampuradukkan daya saing dengan sekadar penekanan biaya tenaga kerja. Ketika pendapatan pekerja tertinggal jauh, permintaan domestik melemah dan mengerem investasi produktif itu sendiri.",
+          "notes": "Rezagarse berarti tertinggal di belakang."
+        },
+        {
+          "role": "A",
+          "native": "¿Cómo recomponer entonces ese vínculo sin desencadenar espirales inflacionarias en economías pequeñas y muy abiertas?",
+          "romaji": "",
+          "translation_id": "Lalu bagaimana memulihkan keterkaitan itu tanpa memicu spiral inflasi pada ekonomi kecil yang sangat terbuka?",
+          "notes": "Desencadenar berarti memicu reaksi berantai."
+        },
+        {
+          "role": "B",
+          "native": "Apostando por acuerdos sectoriales ligados a ganancias de eficiencia verificables y formación continua, en lugar de competir eternamente a la baja.",
+          "romaji": "",
+          "translation_id": "Dengan mengandalkan kesepakatan sektoral yang terikat pada peningkatan efisiensi terukur serta pelatihan berkelanjutan, alih-alih terus bersaing menekan upah ke titik terendah.",
+          "notes": "Competir a la baja berarti bersaing dengan saling memangkas standar atau upah."
+        }
+      ]
+    },
+    {
+      "id": "rp-es-c2-5",
+      "level": "C2",
+      "title": "Kritik Teater & Estetika Panggung",
+      "situation": "Sutradara teater dan kritikus seni pertunjukan membahas pementasan minimalis yang menanggalkan dekorasi panggung.",
+      "register": "casual",
+      "roles": {
+        "A": "Kritikus",
+        "B": "Sutradara"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Despojar la puesta en escena de todo artificio escenográfico es una apuesta arriesgada: deja al intérprete completamente expuesto ante un público acostumbrado al estímulo visual constante.",
+          "romaji": "",
+          "translation_id": "Melucuti pementasan dari segala rekayasa dekorasi panggung adalah taruhan berisiko: aktor dibiarkan telanjang di hadapan penonton yang terbiasa dengan rangsangan visual terus-menerus.",
+          "notes": "La puesta en escena adalah istilah seni teater untuk penyutradaraan dan tata panggung."
+        },
+        {
+          "role": "B",
+          "native": "Justamente buscábamos esa intemperie. Cuando retiras el mobiliario, las proyecciones y los golpes de efecto, la única arquitectura posible del espectáculo reside en el cuerpo y en la palabra.",
+          "romaji": "",
+          "translation_id": "Justru keterbukaan tanpa pelindung itulah yang kami cari. Saat kamu menyingkirkan perabot, proyeksi, dan efek kejutan, satu-satunya arsitektur pertunjukan tinggal berada di tubuh dan kata.",
+          "notes": "La intemperie secara harfiah berarti ruang terbuka tanpa atap; dalam kiasan berarti keadaan rentan tanpa pelindung."
+        },
+        {
+          "role": "A",
+          "native": "Lo curioso es que, pese a esa austeridad radical, el segundo acto logra una densidad emocional que pocas producciones de gran formato alcanzan últimamente.",
+          "romaji": "",
+          "translation_id": "Menariknya, di balik kesederhanaan ekstrem itu, babak kedua berhasil mencapai kepadatan emosional yang jarang diraih produksi panggung besar belakangan ini.",
+          "notes": "La austeridad dalam estetika berarti kesederhanaan yang ketat dan bersih."
+        },
+        {
+          "role": "B",
+          "native": "Porque obligamos al espectador a completar con su imaginación lo que la escena calla. El teatro pierde fuerza cada vez que intenta competir en literalidad con el cine.",
+          "romaji": "",
+          "translation_id": "Karena kami menantang penonton melengkapi lewat imajinasinya apa yang sengaja didiamkan panggung. Teater kehilangan daya setiap kali mencoba bersaing secara harfiah dengan film.",
+          "notes": "La literalidad berarti penggambaran eksplisit tanpa ruang tafsir."
+        },
+        {
+          "role": "A",
+          "native": "Y los silencios de cinco segundos entre réplicas resultaron elocuentes, aunque hubo un instante en que temí que la tensión se disipara.",
+          "romaji": "",
+          "translation_id": "Dan jeda sunyi lima detik antar dialog terasa sangat bermakna, meski sempat ada satu detik ketika aku khawatir ketegangannya buyar.",
+          "notes": "Disiparse berarti buyar atau menghilang perlahan."
+        },
+        {
+          "role": "B",
+          "native": "Ese vértigo al borde de la ruptura es precisamente lo que mantiene vivo el rito escénico; sin riesgo real no hay acontecimiento, solo repetición.",
+          "romaji": "",
+          "translation_id": "Rasa gamang di tepi keretakan itulah yang menjaga upacara panggung tetap hidup; tanpa risiko nyata tak ada peristiwa seni, yang ada hanya pengulangan.",
+          "notes": "El vértigo menggambarkan sensasi tegang yang memacu kesadaran penuh."
+        }
+      ]
+    }
+  ]
+}

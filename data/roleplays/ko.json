@@ -1,0 +1,1941 @@
+{
+  "A0": [
+    {
+      "id": "rp-ko-A0-1",
+      "level": "A0",
+      "title": "Perkenalan Singkat di Kelas",
+      "situation": "Dua siswa baru saling menyapa sebelum kelas bahasa Korea dimulai.",
+      "register": "polite",
+      "roles": {
+        "A": "Siswa Baru A",
+        "B": "Siswa Baru B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "안녕하세요! 저는 민수예요.",
+          "romaji": "Annyeonghaseyo! Jeoneun Minsuyeyo.",
+          "translation_id": "Halo! Saya Minsu.",
+          "notes": "'Annyeonghaseyo' adalah sapaan sopan yang bisa dipakai kapan saja."
+        },
+        {
+          "role": "B",
+          "native": "안녕하세요! 저는 리나예요. 반가워요.",
+          "romaji": "Annyeonghaseyo! Jeoneun Rinayeyo. Bangawoyo.",
+          "translation_id": "Halo! Saya Rina. Senang bertemu dengan Anda.",
+          "notes": "Gunakan '-yeyo' setelah vokal dan '-iyeyo' setelah konsonan akhir."
+        },
+        {
+          "role": "A",
+          "native": "리나 씨는 어느 나라 사람이에요?",
+          "romaji": "Rina ssineun eoneu nara saramieyo?",
+          "translation_id": "Rina berasal dari negara mana?",
+          "notes": "Tambahkan 'ssi' setelah nama depan untuk panggilan sopan."
+        },
+        {
+          "role": "B",
+          "native": "저는 인도네시아 사람이에요. 민수 씨는요?",
+          "romaji": "Jeoneun Indonesia saramieyo. Minsu ssineunyo?",
+          "translation_id": "Saya orang Indonesia. Kalau Minsu?",
+          "notes": "'...ssineunyo?' dipakai untuk menanyakan pertanyaan balik secara singkat."
+        },
+        {
+          "role": "A",
+          "native": "저는 한국 사람이에요. 잘 부탁해요.",
+          "romaji": "Jeoneun Hanguk saramieyo. Jal butakaeyo.",
+          "translation_id": "Saya orang Korea. Mohon bantuannya ya.",
+          "notes": "'Jal butakaeyo' adalah ungkapan ramah saat memulai pertemanan atau kerja sama."
+        },
+        {
+          "role": "B",
+          "native": "네, 저도 잘 부탁드려요!",
+          "romaji": "Ne, jeodo jal butakdeuryeoyo!",
+          "translation_id": "Ya, saya juga mohon bantuannya!",
+          "notes": "'Jeodo' berarti 'saya juga'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-A0-2",
+      "level": "A0",
+      "title": "Membeli Kopi Dingin di Kafe",
+      "situation": "Pelanggan memesan satu gelas es americano di kasir kafe.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Kasir Kafe"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "저기요, 아이스 아메리카노 하나 주세요.",
+          "romaji": "Jeogiyo, aiseu amerikano hana juseyo.",
+          "translation_id": "Permisi, tolong satu es americano.",
+          "notes": "'Jeogiyo' dipakai untuk memanggil pelayan atau staf dengan sopan."
+        },
+        {
+          "role": "B",
+          "native": "네, 하나요. 드시고 가세요?",
+          "romaji": "Ne, hanayo. Deusigo gaseyo?",
+          "translation_id": "Baik, satu ya. Minum di sini?",
+          "notes": "'Deusigo gaseyo?' kalimat wajib kasir kafe untuk menanyakan makan/minum di tempat."
+        },
+        {
+          "role": "A",
+          "native": "아니요, 가지고 갈게요. 얼마예요?",
+          "romaji": "Aniyo, gajigo galgeyo. Eolmayeyo?",
+          "translation_id": "Tidak, saya bawa pulang. Berapa harganya?",
+          "notes": "'Eolmayeyo?' adalah cara paling umum menanyakan harga."
+        },
+        {
+          "role": "B",
+          "native": "사천 원이에요. 카드로 하시겠어요?",
+          "romaji": "Sacheon wonieyo. Kadeuro hasigesseoyo?",
+          "translation_id": "Empat ribu won. Bayar pakai kartu?",
+          "notes": "Di Korea, hampir semua kafe menerima pembayaran kartu."
+        },
+        {
+          "role": "A",
+          "native": "네, 여기 카드요. 감사합니다.",
+          "romaji": "Ne, yeogi kadeuyo. Gamsahamnida.",
+          "translation_id": "Ya, ini kartunya. Terima kasih.",
+          "notes": "'Yeogi...' artinya 'ini di sini' saat menyerahkan barang atau kartu."
+        },
+        {
+          "role": "B",
+          "native": "감사합니다. 잠깐만 기다려 주세요.",
+          "romaji": "Gamsahamnida. Jamkkanman gidaryeo juseyo.",
+          "translation_id": "Terima kasih. Mohon tunggu sebentar.",
+          "notes": "'Jamkkanman gidaryeo juseyo' artinya 'tolong tunggu sebentar'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-A0-3",
+      "level": "A0",
+      "title": "Mencari Letak Toilet di Mal",
+      "situation": "Pengunjung mal bertanya kepada petugas tentang lokasi toilet terdekat.",
+      "register": "polite",
+      "roles": {
+        "A": "Pengunjung",
+        "B": "Petugas Mal"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "실례합니다. 화장실이 어디예요?",
+          "romaji": "Sillyehamnida. Hwajangsiri eodiyeyo?",
+          "translation_id": "Permisi. Toilet ada di mana ya?",
+          "notes": "'Sillyehamnida' dipakai saat menyapa orang asing untuk bertanya."
+        },
+        {
+          "role": "B",
+          "native": "화장실은 저기 오른쪽에 있어요.",
+          "romaji": "Hwajangsireun jeogi oreunjjoge isseoyo.",
+          "translation_id": "Toilet ada di sebelah kanan sana.",
+          "notes": "'Oreunjjok' berarti kanan; 'oenjjok' berarti kiri."
+        },
+        {
+          "role": "A",
+          "native": "오른쪽이요? 여기에서 가까워요?",
+          "romaji": "Oreunjjogiyo? Yeogieseo gakkawoyo?",
+          "translation_id": "Sebelah kanan ya? Apakah dekat dari sini?",
+          "notes": "'Gakkawoyo' artinya dekat; lawannya 'meoreoyo' (jauh)."
+        },
+        {
+          "role": "B",
+          "native": "네, 아주 가까워요. 카페 옆에 있어요.",
+          "romaji": "Ne, aju gakkawoyo. Kape yeope isseoyo.",
+          "translation_id": "Ya, sangat dekat. Ada di sebelah kafe.",
+          "notes": "'...yeope isseoyo' berarti berada di samping sesuatu."
+        },
+        {
+          "role": "A",
+          "native": "알겠습니다. 정말 감사합니다!",
+          "romaji": "Algesseumnida. Jeongmal gamsahamnida!",
+          "translation_id": "Saya mengerti. Terima kasih banyak!",
+          "notes": "'Algesseumnida' adalah jawaban sopan untuk menyatakan sudah paham."
+        },
+        {
+          "role": "B",
+          "native": "천만에요. 조심히 가세요.",
+          "romaji": "Cheonmaneyo. Josimhi gaseyo.",
+          "translation_id": "Sama-sama. Hati-hati di jalan.",
+          "notes": "'Cheonmaneyo' berarti sama-sama dalam bentuk sopan."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-A0-4",
+      "level": "A0",
+      "title": "Menyapa Teman di Pagi Hari",
+      "situation": "Dua teman dekat bertemu di depan kampus pada pagi hari.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "안녕, 지훈아! 잘 잤어?",
+          "romaji": "Annyeong, Jihuna! Jal jasseo?",
+          "translation_id": "Hai, Jihun! Tidurnya nyenyak?",
+          "notes": "Dalam bahasa santai (banmal), tambahkan '-a' atau '-ya' di belakang nama teman."
+        },
+        {
+          "role": "B",
+          "native": "응, 안녕! 어제 일찍 잤어. 너는?",
+          "romaji": "Eung, annyeong! Eoje iljjik jasseo. Neoneun?",
+          "translation_id": "Iya, hai! Kemarin aku tidur cepat. Kamu?",
+          "notes": "'Eung' adalah bentuk santai dari 'ne' (ya)."
+        },
+        {
+          "role": "A",
+          "native": "나도 잘 잤어. 아침 먹었어?",
+          "romaji": "Nado jal jasseo. Achim meogeosseo?",
+          "translation_id": "Aku juga tidur nyenyak. Sudah sarapan?",
+          "notes": "Bertanya 'sudah makan?' adalah sapaan hangat yang sangat umum di Korea."
+        },
+        {
+          "role": "B",
+          "native": "아직 안 먹었어. 배고파!",
+          "romaji": "Ajik an meogeosseo. Baegopa!",
+          "translation_id": "Belum makan. Lapar banget!",
+          "notes": "'Ajik an...' berarti 'belum melakukan...'."
+        },
+        {
+          "role": "A",
+          "native": "그럼 같이 빵 먹으러 갈래?",
+          "romaji": "Geureom gachi ppang meogeureo gallae?",
+          "translation_id": "Kalau begitu mau pergi makan roti bareng?",
+          "notes": "'Gachi' dilafalkan 'gachi', artinya bersama-sama."
+        },
+        {
+          "role": "B",
+          "native": "응, 좋아! 빨리 가자.",
+          "romaji": "Eung, joa! Ppalli gaja.",
+          "translation_id": "Iya, mau! Ayo cepat pergi.",
+          "notes": "'Gaja' adalah bentuk ajakan kasual 'ayo pergi'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-A0-5",
+      "level": "A0",
+      "title": "Memesan Bibimbap di Kedai",
+      "situation": "Pelanggan menunjuk gambar menu di dinding kedai makanan Korea.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Pemilik Kedai"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "저기요, 이거 뭐예요?",
+          "romaji": "Jeogiyo, igeo mwoyeyo?",
+          "translation_id": "Permisi, ini makanan apa?",
+          "notes": "'Igeo mwoyeyo?' sangat berguna saat menunjuk gambar di menu."
+        },
+        {
+          "role": "B",
+          "native": "그거 비빔밥이에요. 아주 맛있어요.",
+          "romaji": "Geugeo bibimbabieyo. Aju masisseoyo.",
+          "translation_id": "Itu bibimbap. Sangat enak lho.",
+          "notes": "'Masisseoyo' dibaca 'ma-si-sseo-yo', artinya enak."
+        },
+        {
+          "role": "A",
+          "native": "많이 매워요?",
+          "romaji": "Mani maewoyo?",
+          "translation_id": "Apakah sangat pedas?",
+          "notes": "'Mani' (banyak/sangat) ditulis 많이 tetapi ㅎ tidak dibaca."
+        },
+        {
+          "role": "B",
+          "native": "아니요, 안 매워요. 고기가 있어요.",
+          "romaji": "Aniyo, an maewoyo. Gogiga isseoyo.",
+          "translation_id": "Tidak, tidak pedas. Ada dagingnya.",
+          "notes": "Tambahkan 'an' di depan kata sifat atau kerja untuk membuat kalimat negatif."
+        },
+        {
+          "role": "A",
+          "native": "좋아요. 비빔밥 하나하고 물 주세요.",
+          "romaji": "Joayo. Bibimbap hanahago mul juseyo.",
+          "translation_id": "Baik. Tolong satu bibimbap dan air putih.",
+          "notes": "Partikel '-hago' berarti 'dan' dalam bahasa lisan sehari-hari."
+        },
+        {
+          "role": "B",
+          "native": "네, 잠깐만요. 물 먼저 드릴게요.",
+          "romaji": "Ne, jamkkanmanyo. Mul meonjeo deurilgeyo.",
+          "translation_id": "Baik, sebentar ya. Saya bawakan airnya dulu.",
+          "notes": "'Meonjeo' berarti 'terlebih dahulu'."
+        }
+      ]
+    }
+  ],
+  "A1": [
+    {
+      "id": "rp-ko-A1-1",
+      "level": "A1",
+      "title": "Memesan Minuman Hangat dan Kue di Kafe",
+      "situation": "Pelanggan memesan minuman panas dan sepotong kue sambil meminta sedikit sirup.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Barista"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "안녕하세요. 따뜻한 카페라테 한 잔하고 치즈케이크 하나 주세요.",
+          "romaji": "Annyeonghaseyo. Ttatteutan kaperate han janhago chijeukeikeu hana juseyo.",
+          "translation_id": "Halo. Tolong satu cangkir latte hangat dan satu cheesecake.",
+          "notes": "Satuan hitung untuk minuman bergelas adalah 'jan' (han jan = satu gelas)."
+        },
+        {
+          "role": "B",
+          "native": "네, 따뜻한 라테 한 잔, 치즈케이크 하나요. 사이즈는 어떻게 해 드릴까요?",
+          "romaji": "Ne, ttatteutan rate han jan, chijeukeikeu hanayo. Saijeuneun eotteoke hae deurilkkayo?",
+          "translation_id": "Baik, satu latte hangat dan satu cheesecake. Ukurannya mau yang bagaimana?",
+          "notes": "'Eotteoke hae deurilkkayo?' adalah ungkapan sopan pelayan menanyakan preferensi."
+        },
+        {
+          "role": "A",
+          "native": "중간 사이즈로 해 주세요. 그리고 덜 달게 가능해요?",
+          "romaji": "Junggan saijeuro hae juseyo. Geurigo deol dalge ganeunghaeyo?",
+          "translation_id": "Ukuran sedang saja. Lalu apakah bisa dibuat kurang manis?",
+          "notes": "'Deol dalge' artinya tidak terlalu manis."
+        },
+        {
+          "role": "B",
+          "native": "네, 시럽을 조금만 넣을게요. 매장에서 드시나요?",
+          "romaji": "Ne, sireobeul jogeumman neoeulgeyo. Maejangeseo deusinayo?",
+          "translation_id": "Ya, sirupnya saya masukkan sedikit saja. Makan di tempat?",
+          "notes": "'Maejang' berarti di dalam area toko atau kafe."
+        },
+        {
+          "role": "A",
+          "native": "네, 여기서 먹을 거예요. 와이파이 비밀번호가 뭐예요?",
+          "romaji": "Ne, yeogiseo meogeul geoyeyo. Waipai bimilbeonhoga mwoyeyo?",
+          "translation_id": "Ya, saya akan makan di sini. Apa kata sandi Wi-Fi-nya?",
+          "notes": "'Bimilbeonho' artinya kata sandi atau PIN."
+        },
+        {
+          "role": "B",
+          "native": "영수증 아래에 적혀 있어요. 진동벨 울리면 카운터로 오세요!",
+          "romaji": "Yeongsujeung araee jeokyeo isseoyo. Jindongbel ullimyeon kaunteoro oseyo!",
+          "translation_id": "Tertulis di bagian bawah struk. Kalau bel getarnya berbunyi, silakan ke konter!",
+          "notes": "'Jindongbel' adalah pager pemanggil antrean di kafe Korea."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-A1-2",
+      "level": "A1",
+      "title": "Membeli dan Mengisi Kartu Transportasi",
+      "situation": "Wisatawan membeli kartu transportasi T-money dan mengisinya di minimarket.",
+      "register": "polite",
+      "roles": {
+        "A": "Wisatawan",
+        "B": "Kasir Minimarket"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "저기요, 여기 교통카드 팔아요?",
+          "romaji": "Jeogiyo, yeogi gyotongkadeu parayo?",
+          "translation_id": "Permisi, di sini jual kartu transportasi?",
+          "notes": "'Gyotongkadeu' merujuk pada kartu transportasi seperti T-money."
+        },
+        {
+          "role": "B",
+          "native": "네, 있어요. 이 카드가 삼천 원이에요. 충전도 하시겠어요?",
+          "romaji": "Ne, isseoyo. I kadeuga samcheon wonieyo. Chungjeondo hasigesseoyo?",
+          "translation_id": "Ya, ada. Kartu ini harganya tiga ribu won. Sekalian isi saldo juga?",
+          "notes": "'Chungjeon' artinya mengisi ulang saldo atau baterai."
+        },
+        {
+          "role": "A",
+          "native": "네, 만 원 충전해 주세요. 카드로 계산할 수 있어요?",
+          "romaji": "Ne, man won chungjeonhae juseyo. Kadeuro gyesanhal su isseoyo?",
+          "translation_id": "Ya, tolong isi saldo sepuluh ribu won. Bisa bayar pakai kartu?",
+          "notes": "'Man' adalah satuan sepuluh ribu dalam sistem bilangan Korea."
+        },
+        {
+          "role": "B",
+          "native": "죄송하지만 충전은 현금만 돼요. 카드 값은 카드로 돼요.",
+          "romaji": "Joesonghajiman chungjeoneun hyeongeumman dwaeyo. Kadeu gapseun kadeuro dwaeyo.",
+          "translation_id": "Mohon maaf, isi saldo hanya bisa pakai uang tunai. Harga kartunya baru bisa pakai kartu.",
+          "notes": "Di Korea, top-up kartu transportasi di minimarket umumnya memakai uang tunai."
+        },
+        {
+          "role": "A",
+          "native": "아, 그래요? 그럼 여기 현금 만 삼천 원 있어요.",
+          "romaji": "A, geuraeyo? Geureom yeogi hyeongeum man samcheon won isseoyo.",
+          "translation_id": "Oh, begitu? Kalau begitu ini uang tunai tiga belas ribu won.",
+          "notes": "'Geuraeyo?' adalah respons terkejut ringan yang sopan."
+        },
+        {
+          "role": "B",
+          "native": "네, 충전 다 됐습니다! 여기 카드하고 영수증 드릴게요.",
+          "romaji": "Ne, chungjeon da dwaesseumnida! Yeogi kadeuhago yeongsujeung deurilgeyo.",
+          "translation_id": "Baik, pengisian sudah selesai! Ini kartu dan struknya.",
+          "notes": "'Da dwaesseumnida' artinya semuanya sudah selesai diproses."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-A1-3",
+      "level": "A1",
+      "title": "Menanyakan Arah ke Stasiun Kereta Bawah Tanah",
+      "situation": "Pejalan kaki bertanya jalan tercepat menuju stasiun kereta bawah tanah terdekat.",
+      "register": "polite",
+      "roles": {
+        "A": "Penanya",
+        "B": "Warga Lokal"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "실례합니다. 이 근처에 지하철역이 있어요?",
+          "romaji": "Sillyehamnida. I geuncheoe jihacheoryeogi isseoyo?",
+          "translation_id": "Permisi. Apakah ada stasiun kereta bawah tanah di sekitar sini?",
+          "notes": "'Geuncheo' artinya daerah sekitar atau dekat sini."
+        },
+        {
+          "role": "B",
+          "native": "네, 있어요. 저 큰 사거리에서 왼쪽으로 가면 돼요.",
+          "romaji": "Ne, isseoyo. Jeo keun sageorieseo oenjjogeuro gamyeon dwaeyo.",
+          "translation_id": "Ya, ada. Di perempatan besar sana tinggal belok ke kiri.",
+          "notes": "'Sageori' adalah perempatan jalan."
+        },
+        {
+          "role": "A",
+          "native": "걸어서 몇 분쯤 걸려요?",
+          "romaji": "Georeoseo myeot bunjjeum geollyeoyo?",
+          "translation_id": "Kalau jalan kaki kira-kira butuh berapa menit?",
+          "notes": "'...jjeum geollyeoyo?' menanyakan perkiraan durasi waktu tempuh."
+        },
+        {
+          "role": "B",
+          "native": "오 분밖에 안 걸려요. 큰 길이라서 찾기 쉬울 거예요.",
+          "romaji": "O bunbakke an geollyeoyo. Keun giriraseo chatgi swiul geoyeyo.",
+          "translation_id": "Cuma butuh lima menit. Karena di jalan besar, pasti mudah ditemukan.",
+          "notes": "'...bakke an...' artinya 'hanya / cuma...' dan selalu diikuti bentuk negatif."
+        },
+        {
+          "role": "A",
+          "native": "그렇군요. 혹시 이호선 타는 곳도 거기 있어요?",
+          "romaji": "Geureokunyo. Hoksi ihoseon taneun gotdo geogi isseoyo?",
+          "translation_id": "Begitu ya. Apakah jalur dua juga naik dari sana?",
+          "notes": "'...hoseon' dipakai untuk menyebut nomor jalur kereta bawah tanah."
+        },
+        {
+          "role": "B",
+          "native": "네, 3번 출구로 내려가시면 바로 이호선이에요. 잘 찾아가세요!",
+          "romaji": "Ne, sambeon chulguro naeryeogasimyeon baro ihoseonieyo. Jal chajagaseyo!",
+          "translation_id": "Ya, kalau turun lewat pintu keluar nomor tiga langsung jalur dua. Semoga lancar!",
+          "notes": "'Chulgu' berarti pintu keluar/akses stasiun."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-A1-4",
+      "level": "A1",
+      "title": "Mengajak Teman Makan Siang Bersama",
+      "situation": "Dua teman kuliah merencanakan makan siang di kantin atau kedai dekat kampus.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "수진아, 오늘 점심 같이 먹을래?",
+          "romaji": "Sujina, oneul jeomsim gachi meogeullae?",
+          "translation_id": "Sujin, hari ini mau makan siang bareng?",
+          "notes": "'-(eu)llae?' adalah akhiran santai untuk menanyakan keinginan atau mengajak teman."
+        },
+        {
+          "role": "B",
+          "native": "응, 좋아! 나는 12시에 수업이 끝나.",
+          "romaji": "Eung, joa! Naneun yeoldusie sueobi kkeutna.",
+          "translation_id": "Iya, boleh! Kelasku selesai jam dua belas.",
+          "notes": "Untuk menyatakan jam, gunakan angka asli Korea (yeoldu = 12)."
+        },
+        {
+          "role": "A",
+          "native": "나도 그래. 뭐 먹고 싶어? 김밥 아니면 국수?",
+          "romaji": "Nado geurae. Mwo meokgo sipeo? Gimbap animyeon guksu?",
+          "translation_id": "Aku juga jam segitu. Mau makan apa? Gimbap atau mi?",
+          "notes": "'Animyeon' di antara dua pilihan berarti 'atau'."
+        },
+        {
+          "role": "B",
+          "native": "날씨가 쌀쌀하니까 따뜻한 국수가 먹고 싶어.",
+          "romaji": "Nalssiga ssalssalhanikka ttatteutan guksuga meokgo sipeo.",
+          "translation_id": "Karena cuacanya agak dingin, aku ingin makan mi hangat.",
+          "notes": "'Ssalssalhada' menggambarkan udara sejuk yang agak menggigit."
+        },
+        {
+          "role": "A",
+          "native": "그럼 정문 앞 국수집에서 12시 15분에 만나자.",
+          "romaji": "Geureom jeongmun ap guksujibeseo yeoldusi sibobune mannaja.",
+          "translation_id": "Kalau begitu ketemu di kedai mi depan gerbang utama jam 12.15 ya.",
+          "notes": "Jam memakai angka asli (yeoldu), sedangkan menit memakai angka Sino-Korea (sibo)."
+        },
+        {
+          "role": "B",
+          "native": "알겠어! 조금 이따 거기서 보자.",
+          "romaji": "Algesseo! Jogeum itta geogiseo boja.",
+          "translation_id": "Oke! Sampai ketemu di sana sebentar lagi.",
+          "notes": "'Jogeum itta' artinya sebentar lagi."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-A1-5",
+      "level": "A1",
+      "title": "Check-in Sederhana di Hotel",
+      "situation": "Tamu hotel melakukan registrasi kedatangan di meja resepsionis.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu Hotel",
+        "B": "Resepsionis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "안녕하세요. 오늘 체크인하려고 하는데요.",
+          "romaji": "Annyeonghaseyo. Oneul chekeuinharyeogo haneundeyo.",
+          "translation_id": "Halo. Saya ingin melakukan check-in hari ini.",
+          "notes": "'-(eu)ryeogo hada' menyatakan niat atau rencana melakukan sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "어서 오세요. 예약하신 성함이 어떻게 되세요?",
+          "romaji": "Eoseo oseyo. Yeyakasin seonghami eotteoke doeseyo?",
+          "translation_id": "Selamat datang. Atas nama siapa reservasinya?",
+          "notes": "'Seongham' adalah bentuk hormat dari kata 'ireum' (nama)."
+        },
+        {
+          "role": "A",
+          "native": "데위 라라사티예요. 여기 여권이요.",
+          "romaji": "Dewi Rarasatiyeyo. Yeogi yeogwoniyo.",
+          "translation_id": "Dewi Rarasati. Ini paspor saya.",
+          "notes": "'Yeogwon' berarti paspor."
+        },
+        {
+          "role": "B",
+          "native": "확인했습니다. 삼박 사일 맞으시죠? 방은 704호예요.",
+          "romaji": "Hwaginhaesseumnida. Sambak sail majeusijyo? Bangeun chilbaeksahoyeyo.",
+          "translation_id": "Sudah saya cek. Tiga malam empat hari betul ya? Kamarnya nomor 704.",
+          "notes": "'...bak ...il' dipakai untuk menghitung lama menginap (malam dan hari)."
+        },
+        {
+          "role": "A",
+          "native": "네, 맞아요. 혹시 아침 식사 시간은 언제예요?",
+          "romaji": "Ne, majayo. Hoksi achim siksa siganeun eonjeyeyo?",
+          "translation_id": "Ya, betul. Jam berapa waktu sarapannya?",
+          "notes": "'Achim siksa' atau 'josik' berarti sarapan pagi di hotel."
+        },
+        {
+          "role": "B",
+          "native": "오전 일곱 시부터 열 시까지 이층 식당에서 드실 수 있어요. 편히 쉬세요!",
+          "romaji": "Ojeon ilgop sibuteo yeol sikkaji icheung sikdangeseo deusil su isseoyo. Pyeonhi swiseyo!",
+          "translation_id": "Bisa dinikmati dari jam tujuh sampai sepuluh pagi di restoran lantai dua. Selamat beristirahat!",
+          "notes": "'Pyeonhi swiseyo' adalah ucapan ramah khas hotel agar tamu beristirahat nyaman."
+        }
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "id": "rp-ko-A2-1",
+      "level": "A2",
+      "title": "Menukar Ukuran Baju di Toko",
+      "situation": "Pembeli datang kembali ke toko pakaian untuk menukar sweter yang ukurannya kurang pas.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Staf Toko"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "안녕하세요. 어제 이 스웨터를 샀는데, 집에서 입어 보니까 좀 작아요.",
+          "romaji": "Annyeonghaseyo. Eoje i seuweteoreul sanneunde, jibeseo ibeo bonikka jom jagayo.",
+          "translation_id": "Halo. Kemarin saya beli sweter ini, tapi pas dicoba di rumah agak kekecilan.",
+          "notes": "'-eo bonikka' berarti 'setelah mencoba melakukan..., ternyata...'."
+        },
+        {
+          "role": "B",
+          "native": "그러셨군요. 혹시 영수증하고 태그가 그대로 있나요?",
+          "romaji": "Geureosyeotgunyo. Hoksi yeongsujeunghago taegeuga geudaero innayo?",
+          "translation_id": "Oh begitu ya. Apakah struk dan label bajunya masih ada seperti semula?",
+          "notes": "'Geudaero' artinya masih utuh apa adanya tanpa dilepas."
+        },
+        {
+          "role": "A",
+          "native": "네, 여기 다 있어요. 한 치수 큰 걸로 교환할 수 있을까요?",
+          "romaji": "Ne, yeogi da isseoyo. Han chisu keun geollo gyohwanhal su isseulkkayo?",
+          "translation_id": "Ya, semuanya ada di sini. Bisakah saya tukar dengan yang satu ukuran lebih besar?",
+          "notes": "'Han chisu keun geo' artinya satu ukuran lebih besar."
+        },
+        {
+          "role": "B",
+          "native": "잠시만요, 창고에 라지 사이즈가 남아 있는지 확인해 볼게요.",
+          "romaji": "Jamsimanyo, changgoe raji saijeuga nama inneunji hwaginhae bolgeyo.",
+          "translation_id": "Sebentar ya, saya cek dulu apakah di gudang masih ada sisa ukuran L.",
+          "notes": "'-(eu)nji hwaginada' berarti memeriksa apakah suatu hal tersedia."
+        },
+        {
+          "role": "A",
+          "native": "네, 천천히 봐 주세요. 색깔은 이대로 아이보리가 좋아요.",
+          "romaji": "Ne, cheoncheonhi bwa juseyo. Saekkkareun idaero aiboriga joayo.",
+          "translation_id": "Baik, silakan dicek pelan-pelan. Warnanya tetap gading seperti ini saja.",
+          "notes": "'Cheoncheonhi' dipakai agar staf tidak merasa terburu-buru."
+        },
+        {
+          "role": "B",
+          "native": "다행히 하나 남아 있네요! 바로 새 상품으로 바꿔 드릴게요.",
+          "romaji": "Dahaenghi hana nama inneyo! Baro sae sangpumeuro bakkwo deurilgeyo.",
+          "translation_id": "Untungnya masih sisa satu! Langsung saya tukarkan dengan barang baru ya.",
+          "notes": "'Dahaenghi' artinya 'untungnya' atau 'syukurlah'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-A2-2",
+      "level": "A2",
+      "title": "Membuat Janji Dokter Gigi via Telepon",
+      "situation": "Pasien menelepon klinik gigi untuk membuat jadwal pemeriksaan karena sakit gigi.",
+      "register": "polite",
+      "roles": {
+        "A": "Pasien",
+        "B": "Admin Klinik"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "여보세요, 이번 주에 치과 진료를 예약하고 싶은데요.",
+          "romaji": "Yeoboseyo, ibeon jue chigwa jillyoreul yeyakago sipeundeyo.",
+          "translation_id": "Halo, saya ingin membuat janji pemeriksaan gigi minggu ini.",
+          "notes": "'Yeoboseyo' khusus diucapkan saat berbicara di telepon."
+        },
+        {
+          "role": "B",
+          "native": "네, 서울미소치과입니다. 정기 검진이세요, 아니면 어디가 아프신가요?",
+          "romaji": "Ne, Seoulmisochigwaimnida. Jeonggi geomjiniseyo, animyeon eodiga apeusingayo?",
+          "translation_id": "Ya, Klinik Gigi Seoul Miso. Untuk kontrol rutin, atau ada bagian yang sakit?",
+          "notes": "'Jeonggi geomjin' artinya pemeriksaan kesehatan berkala."
+        },
+        {
+          "role": "A",
+          "native": "어제부터 어금니가 시리고 아파요. 특히 찬물을 마실 때 심해요.",
+          "romaji": "Eojebuteo eogeumniga sirigo apayo. Teuki chanmureul masil ttae simhaeyo.",
+          "translation_id": "Sejak kemarin gigi geraham saya ngilu dan sakit. Terutama parah saat minum air dingin.",
+          "notes": "'Sirida' khusus menggambarkan rasa ngilu pada gigi atau tulang karena dingin."
+        },
+        {
+          "role": "B",
+          "native": "그러시군요. 목요일 오후 세 시에 빈 시간이 있는데 괜찮으세요?",
+          "romaji": "Geureosigunyo. Mogyoil ohu se sie bin sigani inneunde gwaenchaneuseyo?",
+          "translation_id": "Begitu ya. Ada jadwal kosong hari Kamis jam tiga sore, apakah cocok?",
+          "notes": "'Bin sigan' artinya slot waktu yang masih kosong."
+        },
+        {
+          "role": "A",
+          "native": "네, 목요일 세 시 괜찮아요. 조금 일찍 가야 하나요?",
+          "romaji": "Ne, mogyoil se si gwaenchanayo. Jogeum iljjik gaya hanayo?",
+          "translation_id": "Ya, Kamis jam tiga bisa. Apakah saya harus datang sedikit lebih awal?",
+          "notes": "'-aya hanayo?' bertanya apakah ada kewajiban yang perlu dilakukan."
+        },
+        {
+          "role": "B",
+          "native": "초진이시니까 십 분 전에 오셔서 신분증을 보여 주시면 됩니다.",
+          "romaji": "Chojinisinikka sip bun jeone osyeoseo sinbunjeungeul boyeo jusimyeon doemnida.",
+          "translation_id": "Karena pasien baru, silakan datang sepuluh menit sebelumnya dan tunjukkan kartu identitas.",
+          "notes": "'Chojin' adalah kunjungan pertama pasien ke sebuah klinik."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-A2-3",
+      "level": "A2",
+      "title": "Bercerita Tentang Akhir Pekan di Sungai Han",
+      "situation": "Dua teman mengobrol santai tentang kegiatan piknik mereka di akhir pekan kemarin.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "야, 지난 주말에 뭐 했어? 재미있게 보냈어?",
+          "romaji": "Ya, jinan jumare mwo haesseo? Jaemiitge bonaesseo?",
+          "translation_id": "Hei, akhir pekan kemarin kamu ngapain? Seru nggak?",
+          "notes": "'Siganeul bonaeda' artinya menghabiskan waktu."
+        },
+        {
+          "role": "B",
+          "native": "응! 토요일에 친구들이랑 한강 공원에 가서 자전거를 탔어.",
+          "romaji": "Eung! Toyoire chingudeurirang Hangang gongwone gaseo jajeongeoreul tasseo.",
+          "translation_id": "Seru! Hari Sabtu aku ke Taman Sungai Han bareng teman-teman dan naik sepeda.",
+          "notes": "Akhiran '-(i)rang' adalah bentuk lisan santai untuk 'bersama dengan'."
+        },
+        {
+          "role": "A",
+          "native": "우와, 좋았겠다! 비가 온다는 예보가 있어서 걱정했는데 안 왔어?",
+          "romaji": "Uwa, joaketda! Biga ondaneun yeboga isseoseo geokjeonghaenneunde an wasseo?",
+          "translation_id": "Wah, pasti seru! Katanya ada prakiraan hujan, nggak jadi turun?",
+          "notes": "'-ketda' di sini mengungkapkan rasa ikut senang atau kagum atas cerita teman."
+        },
+        {
+          "role": "B",
+          "native": "다행히 오후 내내 맑아서 바람 쐬면서 치킨도 시켜 먹었어.",
+          "romaji": "Dahaenghi ohu naenae malgaseo baram ssoemyeonseo chikindo sikyeo meogeosseo.",
+          "translation_id": "Untungnya cerah terus sepanjang sore, jadi sambil kena angin kami pesan ayam goreng juga.",
+          "notes": "'Baram ssoeda' artinya menghirup udara segar di luar ruangan."
+        },
+        {
+          "role": "A",
+          "native": "한강에서 먹는 치킨이 최고지! 다음에는 나도 꼭 불러 줘.",
+          "romaji": "Hangangeseo meongneun chikini choegoji! Daeumeneun nado kkok bulleo jwo.",
+          "translation_id": "Ayam goreng di Sungai Han memang paling juara! Lain kali ajak aku juga dong.",
+          "notes": "'Bulleo jwo' secara harfiah 'panggil aku', dipakai santai untuk 'ajak aku'."
+        },
+        {
+          "role": "B",
+          "native": "당연하지! 다음 달에 날씨 더 따뜻해지면 같이 돗자리 펴고 놀자.",
+          "romaji": "Dangyeonhaji! Daeum dare nalssi deo ttatteutaejimyeon gachi dotjari pyeogo nolja.",
+          "translation_id": "Pastilah! Bulan depan kalau cuaca makin hangat, ayo gelar tikar dan santai bareng.",
+          "notes": "'Dotjari' adalah tikar piknik yang sangat identik dengan taman Sungai Han."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-A2-4",
+      "level": "A2",
+      "title": "Melaporkan Wi-Fi Bermasalah di Resepsionis",
+      "situation": "Tamu hotel mengabari resepsionis karena sambungan internet di kamarnya sering terputus.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu Hotel",
+        "B": "Staf Resepsionis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "죄송한데, 512호 방 와이파이가 아까부터 계속 끊겨서요.",
+          "romaji": "Joesonghande, obaeksibiho bang waipaiga akkabuteo gyesok kkeunkyeoseoyo.",
+          "translation_id": "Maaf mengganggu, Wi-Fi kamar 512 sejak tadi terus-terusan putus.",
+          "notes": "'Kkeunkida' artinya terputus (sinyal, telepon, atau koneksi)."
+        },
+        {
+          "role": "B",
+          "native": "불편을 드려 죄송합니다. 아예 연결이 안 되시나요, 아니면 속도가 느린 건가요?",
+          "romaji": "Bulpyeoneul deuryeo joesonghamnida. Aye yeongyeori an doesinayo, animyeon sokdoga neurin geongayo?",
+          "translation_id": "Mohon maaf atas ketidaknyamanannya. Sama sekali tidak bisa tersambung, atau kecepatannya lambat?",
+          "notes": "'Aye' menekankan kondisi 'sama sekali tidak'."
+        },
+        {
+          "role": "A",
+          "native": "연결은 되는데 5분마다 끊어져요. 곧 화상 회의가 있어서 꼭 필요해요.",
+          "romaji": "Yeongyeoreun doeneunde obunmada kkeuneojyeoyo. Got hwasang hoeuiga isseoseo kkok piryohaeyo.",
+          "translation_id": "Tersambung sih, tapi setiap lima menit putus. Sebentar lagi ada rapat video jadi sangat butuh.",
+          "notes": "'-mada' di belakang waktu berarti 'setiap...'."
+        },
+        {
+          "role": "B",
+          "native": "지금 바로 5층 공유기를 재부팅해 드릴게요. 그동안 손님용 예비 망에 연결해 보시겠어요?",
+          "romaji": "Jigeum baro ocheung gongyugireul jaebuinghae deurilgeyo. Geudongan sonnimyong yebi mange yeongyeolhae bosigesseoyo?",
+          "translation_id": "Sekarang juga saya mulai ulang router lantai lima. Sementara itu, mau coba sambungkan ke jaringan cadangan tamu?",
+          "notes": "'Gongyugi' adalah istilah Korea untuk router Wi-Fi."
+        },
+        {
+          "role": "A",
+          "native": "네, 그럴게요. 예비 망 비밀번호는 똑같나요?",
+          "romaji": "Ne, geureolgeyo. Yebi mang bimilbeonhoneun ttokgatnayo?",
+          "translation_id": "Baik, akan saya coba. Apakah kata sandi jaringan cadangannya sama?",
+          "notes": "'Ttokgatda' berarti sama persis."
+        },
+        {
+          "role": "B",
+          "native": "아니요, 카드 키 지갑 안쪽에 적혀 있고 모두 소문자예요. 또 문제 생기면 바로 전화 주세요.",
+          "romaji": "Aniyo, kadeu ki jigap anjjoge jeokyeo itgo modu somunjayeyo. Tto munje saenggimyeon baro jeonhwa juseyo.",
+          "translation_id": "Tidak, tertulis di bagian dalam sampul kartu kunci dan huruf kecil semua. Kalau ada masalah lagi langsung telepon ya.",
+          "notes": "'Somunja' artinya huruf kecil; 'daemunja' artinya huruf kapital."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-A2-5",
+      "level": "A2",
+      "title": "Membeli Buah Segar di Pasar Tradisional",
+      "situation": "Pembeli memilih stroberi dan jeruk segar di lapak buah pasar tradisional.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Penjual Buah"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "사장님, 이 딸기가 정말 싱싱해 보이네요! 달아요?",
+          "romaji": "Sajangnim, i ttalgiga jeongmal singsinghae boineyo! Darayo?",
+          "translation_id": "Pak/Bu penjual, stroberi ini kelihatan segar sekali! Apakah manis?",
+          "notes": "Di pasar atau toko kecil Korea, penjual biasa dipanggil 'sajangnim' (bos/pemilik)."
+        },
+        {
+          "role": "B",
+          "native": "그럼요, 오늘 아침에 농장에서 바로 온 거예요. 하나 맛보세요.",
+          "romaji": "Geureomyo, oneul achime nongjangeseo baro on geoyeyo. Hana matboseyo.",
+          "translation_id": "Tentu dong, baru datang langsung dari kebun pagi ini. Cicipi satu saja.",
+          "notes": "'Matboda' artinya mencicipi rasa makanan."
+        },
+        {
+          "role": "A",
+          "native": "음, 진짜 달고 맛있어요! 한 팩에 얼마예요?",
+          "romaji": "Eum, jinjja dalgo masisseoyo! Han paege eolmayeyo?",
+          "translation_id": "Hmm, manis dan enak banget! Satu kotak berapa?",
+          "notes": "Stroberi di Korea biasanya dijual dalam kotak plastik ('paek')."
+        },
+        {
+          "role": "B",
+          "native": "한 팩에 칠천 원인데, 두 팩 사시면 만 삼천 원에 드릴게요.",
+          "romaji": "Han paege chilcheon woninde, du paek sasimyeon man samcheon wone deurilgeyo.",
+          "translation_id": "Satu kotak tujuh ribu won, kalau beli dua kotak saya kasih tiga belas ribu won.",
+          "notes": "Penjual pasar sering menawarkan diskon bundel secara langsung."
+        },
+        {
+          "role": "A",
+          "native": "그럼 두 팩 주세요. 저쪽 귤도 조금 주실 수 있어요?",
+          "romaji": "Geureom du paek juseyo. Jeojjok gyuldo jogeum jusil su isseoyo?",
+          "translation_id": "Kalau begitu saya ambil dua kotak. Jeruk di sebelah sana juga boleh sekalian sedikit?",
+          "notes": "'Gyul' adalah jeruk khas Jeju yang kecil dan manis."
+        },
+        {
+          "role": "B",
+          "native": "네, 알겠습니다. 귤은 덤으로 두 개 더 넣어 드렸어요. 맛있게 드세요!",
+          "romaji": "Ne, algesseumnida. Gyureun deomeuro du gae deo neoeo deuryeosseoyo. Masitge deuseyo!",
+          "translation_id": "Baik, siap. Jeruknya saya tambahkan dua buah sebagai bonus. Selamat menikmati!",
+          "notes": "'Deom' adalah bonus ekstra gratis yang menjadi budaya ramah pasar Korea."
+        }
+      ]
+    }
+  ],
+  "B1": [
+    {
+      "id": "rp-ko-B1-1",
+      "level": "B1",
+      "title": "Menggeser Jadwal Rapat Tim",
+      "situation": "Dua rekan kerja mencari waktu pengganti untuk rapat desain karena ada panggilan klien mendadak.",
+      "register": "polite",
+      "roles": {
+        "A": "Manajer Proyek",
+        "B": "Desainer Produk"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "지영 씨, 잠시 시간 괜찮아요? 내일 오전 디자인 회의 시간을 좀 옮겨야 할 것 같아요.",
+          "romaji": "Jiyeong ssi, jamsi sigan gwaenchanayo? Naeil ojeon dijain hoeui siganeul jom omgyeoya hal geot gatayo.",
+          "translation_id": "Jiyeong, ada waktu sebentar? Sepertinya kita perlu menggeser jadwal rapat desain besok pagi.",
+          "notes": "'...ya hal geot gatayo' membuat pemberitahuan perubahan terasa lembut."
+        },
+        {
+          "role": "B",
+          "native": "네, 괜찮아요. 혹시 클라이언트 쪽에서 급한 연락이 왔나요?",
+          "romaji": "Ne, gwaenchanayo. Hoksi keullaieonteu jjokeseo geupan yeollagi wannayo?",
+          "translation_id": "Ya, tidak apa-apa. Apakah ada kabar mendesak dari pihak klien?",
+          "notes": "'Geupan yeollak' artinya panggilan atau pesan mendesak."
+        },
+        {
+          "role": "A",
+          "native": "네, 내일 오전 열 시에 긴급 통화를 요청해서 우리 회의와 겹치게 됐어요.",
+          "romaji": "Ne, naeil ojeon yeol sie gingeup tonghwareul yocheonghaeseo uri hoeuiwa gyeopchige dwaesseoyo.",
+          "translation_id": "Ya, mereka meminta panggilan darurat jam sepuluh pagi besok sehingga bentrok dengan rapat kita.",
+          "notes": "'Gyeopchida' artinya bertumpuk atau bentrok jadwal."
+        },
+        {
+          "role": "B",
+          "native": "그렇군요. 수요일 오후는 어떠세요? 그때가 제 일정은 가장 여유가 있어요.",
+          "romaji": "Geureokunyo. Suyoil ohuneun eotteoseyo? Geuttaega je iljeongeun gajang yeoyuga isseoyo.",
+          "translation_id": "Begitu ya. Bagaimana kalau Rabu sore? Waktu itu jadwal saya paling luang.",
+          "notes": "'Yeoyuga itda' berarti punya kelonggaran waktu."
+        },
+        {
+          "role": "A",
+          "native": "수요일 오후 두 시 아주 좋아요. 오히려 발표 자료를 다듬을 시간이 더 생겨서 다행이네요.",
+          "romaji": "Suyoil ohu du si aju joayo. Ohiryeo balpyo jaryoreul dadeumeul sigani deo saenggyeoseo dahaengineyo.",
+          "translation_id": "Rabu jam dua siang bagus sekali. Justru untung karena jadi punya waktu tambahan untuk merapikan materi presentasi.",
+          "notes": "'Ohiryeo' artinya 'justru sebaliknya (lebih baik)'."
+        },
+        {
+          "role": "B",
+          "native": "좋습니다. 그럼 제가 공유 캘린더를 수정하고 다른 팀원들께도 안내해 둘게요.",
+          "romaji": "Joseumnida. Geureom jega gongyu kaellindeoreul sujeonghago dareun timwondeulkkedo annaehae dulgeyo.",
+          "translation_id": "Baik. Kalau begitu saya perbaiki kalender bersama dan kabari anggota tim lainnya.",
+          "notes": "'-eo dulgeyo' menandakan tugas disiapkan tuntas untuk kemudahan bersama."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-B1-2",
+      "level": "B1",
+      "title": "Mengajukan Penukaran Barang Rusak ke Layanan Pelanggan",
+      "situation": "Pembeli menghubungi layanan pelanggan karena mug keramik yang dipesan tiba dalam kondisi retak.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Layanan Pelanggan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "안녕하세요. 오늘 주문한 머그컵을 받았는데, 상자를 열어 보니까 한 개에 금이 가 있어요.",
+          "romaji": "Annyeonghaseyo. Oneul jumunhan meogeukeobeul badanneunde, sangjareul yeoreo bonikka han gaee geumi ga isseoyo.",
+          "translation_id": "Halo. Hari ini saya menerima mug yang dipesan, tapi pas dibuka kotaknya ada satu yang retak.",
+          "notes": "'Geumi gada' adalah ungkapan tepat untuk benda keramik atau kaca yang retak."
+        },
+        {
+          "role": "B",
+          "native": "이용에 불편을 드려 정말 죄송합니다. 확인을 위해 주문 번호를 알려 주실 수 있을까요?",
+          "romaji": "Iyonge bulpyeoneul deuryeo jeongmal joesonghamnida. Hwagineul wihae jumun beonhoreul allyeo jusil su isseulkkayo?",
+          "translation_id": "Mohon maaf sekali atas ketidaknyamanannya. Untuk pengecekan, bisakah beri tahu nomor pesanannya?",
+          "notes": "'...reul wihae' artinya 'demi / untuk keperluan...'."
+        },
+        {
+          "role": "A",
+          "native": "주문 번호는 LK-8492예요. 받자마자 파손된 부분 사진도 바로 찍어 뒀어요.",
+          "romaji": "Jumun beonhoneun elkei palsaguiyeyo. Batjamaja pasondoen bubun sajindo baro jjigeo dwosseoyo.",
+          "translation_id": "Nomor pesanannya LK-8492. Begitu diterima saya juga langsung memfoto bagian yang rusak.",
+          "notes": "'-jamaja' artinya 'segera begitu melakukan...'."
+        },
+        {
+          "role": "B",
+          "native": "감사합니다. 채팅창에 사진을 올려 주시면 환불이나 새 상품 교환 중 원하시는 대로 처리해 드리겠습니다.",
+          "romaji": "Gamsahamnida. Chaetingchange sajineul ollyeo jusimyeon hwanburina sae sangpum gyohwan jung wonhasineun daero cheorihae deurigesseumnida.",
+          "translation_id": "Terima kasih. Jika fotonya diunggah di jendela chat, kami proses sesuai pilihan Anda antara pengembalian dana atau penukaran barang baru.",
+          "notes": "'Hwanbul' artinya refund; 'gyohwan' artinya tukar barang baru."
+        },
+        {
+          "role": "A",
+          "native": "친구 생일 선물로 산 거라서 환불보다는 새 상품으로 다시 받고 싶어요.",
+          "romaji": "Chingu saengil seonmullo san georaseo hwanbulboda neun sae sangpumeuro dasi batgo sipeoyo.",
+          "translation_id": "Karena ini dibeli untuk kado ulang tahun teman, daripada refund saya lebih ingin menerima barang baru lagi.",
+          "notes": "'...bodaneun' dipakai untuk memilih satu opsi dibanding opsi lain."
+        },
+        {
+          "role": "B",
+          "native": "네, 바로 빠른 배송으로 교환 출고 접수해 드렸고, 깨진 컵은 따로 반품하지 않으셔도 됩니다.",
+          "romaji": "Ne, baro ppareun baesongeuro gyohwan chulgo jeopsuhae deuryeotgo, kkaejin keobeun ttaro banpumhaji aneusyeodo doemnida.",
+          "translation_id": "Baik, sudah kami daftarkan pengiriman tukar kilat, dan cangkir yang retak tidak perlu Anda kirim balik.",
+          "notes": "'...ji aneusyeodo doemnida' berarti 'Anda tidak perlu melakukan...'."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-B1-3",
+      "level": "B1",
+      "title": "Memilih Tempat Makan Malam Tim",
+      "situation": "Dua rekan sebaya berdiskusi menentukan restoran untuk acara makan malam delapan anggota tim.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan A",
+        "B": "Rekan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "이번 주 금요일 팀 회식 장소 어디로 예약할까? 좋은 생각 있어?",
+          "romaji": "Ibeon ju geumyoil tim hoesik jangso eodiro yeyakalkka? Joeun saenggak isseo?",
+          "translation_id": "Kita pesan tempat acara makan tim hari Jumat minggu ini di mana ya? Ada ide bagus?",
+          "notes": "'Hoesik' adalah acara makan bersama rekan kantor."
+        },
+        {
+          "role": "B",
+          "native": "회사 근처에 새로 생긴 고깃집이 괜찮아 보이던데, 다들 고기 먹는지는 확인해 봤어?",
+          "romaji": "Hoesa geuncheoe saero saenggin gogitjibi gwaenchana boideonde, dadeul gogi meongneunjineun hwaginhae bwasseo?",
+          "translation_id": "Restoran daging panggang baru dekat kantor kelihatannya oke, tapi sudah cek belum apakah semua makan daging?",
+          "notes": "'-deonde' menyampaikan observasi lalu diikuti pertanyaan balik."
+        },
+        {
+          "role": "A",
+          "native": "아, 맞다! 미나 씨가 채식주의자라서 고깃집에 가면 먹을 게 거의 없을 거야.",
+          "romaji": "A, matda! Mina ssiga chaesikjuuijaraseo gogitjibe gamyeon meogeul ge geoui eopseul geoya.",
+          "translation_id": "Oh, benar juga! Karena Mina vegetarian, kalau ke restoran daging nanti hampir nggak ada yang bisa dia makan.",
+          "notes": "'Chaesikjuuija' berarti orang yang menerapkan pola makan vegetarian."
+        },
+        {
+          "role": "B",
+          "native": "그렇지. 그럼 역 앞에 있는 지중해 음식점은 어때? 채식 메뉴도 다양하게 있대.",
+          "romaji": "Geureochi. Geureom yeok ape inneun jijunghae eumsikjeomeun eottae? Chaesik menyudo dayanghage itdae.",
+          "translation_id": "Betul kan. Kalau begitu bagaimana restoran Mediterania di depan stasiun? Katanya menu vegetariannya juga beragam.",
+          "notes": "Akhiran '-dae' menyampaikan informasi yang didengar dari orang lain/ulasan."
+        },
+        {
+          "role": "A",
+          "native": "오, 나 거기 한 번 가 봤는데 분위기도 좋고 여덟 명이 앉기에도 넓었어.",
+          "romaji": "O, na geogi han beon ga bwanneunde bunwigido joko yeodeol myeongi ankiedo neolbeosseo.",
+          "translation_id": "Oh, aku pernah ke sana sekali, suasananya enak dan cukup luas untuk duduk delapan orang.",
+          "notes": "'-eo bwasseo' mengungkapkan pengalaman pernah mengunjungi tempat."
+        },
+        {
+          "role": "B",
+          "native": "잘됐다! 금요일 저녁엔 자리 금방 차니까 내가 지금 바로 일곱 시로 예약해 둘게.",
+          "romaji": "Jaldwaetda! Geumyoil jeonyeogen jari geumbang chanikka naega jigeum baro ilgop siro yeyakae dulge.",
+          "translation_id": "Bagus deh! Jumat malam kursinya cepat penuh, jadi aku langsung pesan untuk jam tujuh sekarang ya.",
+          "notes": "'Jari chada' berarti tempat duduk atau meja penuh terisi."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-B1-4",
+      "level": "B1",
+      "title": "Konsultasi Obat Flu Tanpa Kantuk di Apotek",
+      "situation": "Pelanggan meminta apoteker memilihkan obat radang tenggorokan yang tidak membuat mengantuk.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Apoteker"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "안녕하세요. 목이 따갑고 가벼운 기침이 나서 약을 좀 사고 싶은데요.",
+          "romaji": "Annyeonghaseyo. Mogi ttagapgo gabyeoun gichimi naseo yageul jom sago sipeundeyo.",
+          "translation_id": "Halo. Tenggorokan saya perih dan ada batuk ringan, jadi saya ingin membeli obat.",
+          "notes": "'Mogi ttagapda' berarti tenggorokan terasa perih atau gatal."
+        },
+        {
+          "role": "B",
+          "native": "증상이 언제부터 시작됐나요? 열이 나거나 몸살 기운도 있으세요?",
+          "romaji": "Jeungsangi eonjebuteo sijakdwaennayo? Yeori nageona momsal giundo isseuseyo?",
+          "translation_id": "Gejalanya mulai sejak kapan? Apakah ada demam atau rasa pegal-pegal?",
+          "notes": "'Momsal' adalah istilah khas Korea untuk badan lemas/pegal saat flu."
+        },
+        {
+          "role": "A",
+          "native": "어제 아침부터 그랬는데 열은 없어요. 그런데 오후에 운전을 해야 해서 졸린 약은 못 먹어요.",
+          "romaji": "Eoje achimbuteo geuraenneunde yeoreun eopseoyo. Geureonde ohue unjeoneul haeya haeseo jollin yageun mot meogeoyo.",
+          "translation_id": "Sejak kemarin pagi begini tapi tidak demam. Hanya saja sore ini saya harus menyetir jadi tidak bisa minum obat yang bikin ngantuk.",
+          "notes": "'Jollida' artinya mengantuk."
+        },
+        {
+          "role": "B",
+          "native": "그럼 졸음 유발 성분이 없는 이 목 스프레이와 생강 사탕을 같이 드시는 게 안전해요.",
+          "romaji": "Geureom joreum yubal seongbuni eomneun i mok seupureiwa saenggang satangeul gachi deusineun ge anjeonhaeyo.",
+          "translation_id": "Kalau begitu lebih aman memakai semprot tenggorokan bebas kantuk ini bersama permen jahe.",
+          "notes": "'Joreum yubal seongbun' berarti bahan aktif pemicu rasa kantuk."
+        },
+        {
+          "role": "A",
+          "native": "감사합니다. 스프레이는 하루에 몇 번이나 뿌리면 될까요?",
+          "romaji": "Gamsahamnida. Seupureineun harue myeot beonina ppurimyeon doelkkayo?",
+          "translation_id": "Terima kasih. Semprotannya perlu disemprot berapa kali sehari?",
+          "notes": "Kata kerja untuk memakai semprotan adalah 'ppurida'."
+        },
+        {
+          "role": "B",
+          "native": "네 시간마다 두 번씩 뿌리시고, 따뜻한 물을 자주 드세요. 사흘 지나도 안 나으면 병원에 가 보셔야 해요.",
+          "romaji": "Ne siganmada du beonssik ppurisigo, ttatteutan mureul jaju deuseyo. Saheul jinado an naeumyeon byeongwone ga bosyeoya haeyo.",
+          "translation_id": "Semprotkan dua kali setiap empat jam, dan sering minum air hangat. Kalau lewat tiga hari belum membaik harus periksa ke dokter.",
+          "notes": "'Saheul' adalah kata asli Korea untuk durasi tiga hari."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-B1-5",
+      "level": "B1",
+      "title": "Meminta Masukan Slide Presentasi ke Rekan",
+      "situation": "Seorang staf meminta rekannya meninjau draf presentasi sebelum dikirim ke manajer.",
+      "register": "polite",
+      "roles": {
+        "A": "Staf A",
+        "B": "Rekan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "선배님, 제가 만든 발표 자료 보내기 전에 잠깐만 봐 주실 수 있을까요?",
+          "romaji": "Seonbaenim, jega mandeun balpyo jaryo bonaegi jeone jamkkanman bwa jusil su isseulkkayo?",
+          "translation_id": "Senior, sebelum saya kirim, bisakah tolong lihat sebentar materi presentasi yang saya buat?",
+          "notes": "Di kantor Korea, rekan lebih senior sering disapa 'seonbaenim'."
+        },
+        {
+          "role": "B",
+          "native": "그럼요! 전체적인 흐름은 아주 깔끔한데, 네 번째 슬라이드는 글자가 조금 많은 것 같아요.",
+          "romaji": "Geureomyo! Jeonchejeogin heureumeun aju kkalkkeumhande, ne beonjjae seullaideuneun geuljaga jogeum maneun geot gatayo.",
+          "translation_id": "Tentu! Alur keseluruhannya sudah rapi sekali, cuma slide keempat tulisannya agak terlalu banyak.",
+          "notes": "'Kkalkkeumhada' berarti rapi, bersih, dan enak dilihat."
+        },
+        {
+          "role": "A",
+          "native": "저도 사실 그 부분이 조금 걸렸어요. 두 장으로 나누는 게 나을까요?",
+          "romaji": "Jeodo sasil geu bubuni jogeum geollyeosseoyo. Du jangeuro nanuneun ge naeulkkayo?",
+          "translation_id": "Sebenarnya saya juga agak mengganjal di bagian itu. Lebih baik dibagi jadi dua lembar ya?",
+          "notes": "'Maeume geollida' atau 'geollida' berarti terasa mengganjal/kurang sreg."
+        },
+        {
+          "role": "B",
+          "native": "네, 아니면 아래 항목들을 간단한 막대그래프로 바꾸면 핵심 수치가 한눈에 들어올 거예요.",
+          "romaji": "Ne, animyeon arae hangmokdeureul gandanhan makdaegeuraepeuro bakkumyeon haeksim suchiga hannune deureool geoyeyo.",
+          "translation_id": "Ya, atau kalau poin-poin di bawah diubah jadi grafik batang sederhana, angka intinya akan langsung terlihat sekilas.",
+          "notes": "'Hannune deureooda' berarti langsung tertangkap mata dalam sekejap."
+        },
+        {
+          "role": "A",
+          "native": "그래프로 바꾸는 게 훨씬 좋겠네요! 문장도 짧게 줄이고 글씨 크기도 키울게요.",
+          "romaji": "Geuraepeuro bakkuneun ge hwolssin jokenneyo! Munjangdo jjalge jurigo geulssi keugido kiulgeyo.",
+          "translation_id": "Mengubah ke grafik jauh lebih bagus tuh! Kalimatnya juga saya ringkas dan ukuran hurufnya saya besarkan.",
+          "notes": "'Hwolssin' memberi penekanan 'jauh lebih...'."
+        },
+        {
+          "role": "B",
+          "native": "좋아요. 수정 끝나면 다시 보내 주세요. 제가 마지막으로 숫자 오타만 한 번 더 확인해 드릴게요.",
+          "romaji": "Joayo. Sujeong kkeutnamyeon dasi bonae juseyo. Jega majimageuro sutja otaman han beon deo hwaginhae deurilgeyo.",
+          "translation_id": "Bagus. Kalau revisinya selesai kirim lagi ya. Terakhir nanti saya bantu cek ulang salah ketik angkanya.",
+          "notes": "'Ota' adalah kata umum untuk salah ketik (typo)."
+        }
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "id": "rp-ko-B2-1",
+      "level": "B2",
+      "title": "Negosiasi Penambahan Fitur dengan Klien",
+      "situation": "Konsultan berdiskusi dengan klien yang ingin menambah fitur baru tanpa memundurkan jadwal rilis.",
+      "register": "polite",
+      "roles": {
+        "A": "Klien",
+        "B": "Konsultan Proyek"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "다음 달 초 정식 출시는 그대로 유지하면서, 이번 단계에 맞춤형 분석 대시보드도 포함하고 싶습니다.",
+          "romaji": "Daeum dal cho jeongsik chulsineun geudaero yujihamyeonseo, ibeon dangyee matchumhyeong bunseok daesibodeudo pohamhago sipseumnida.",
+          "translation_id": "Sambil tetap mempertahankan peluncuran resmi awal bulan depan, kami ingin memasukkan dasbor analitik khusus pada tahap ini.",
+          "notes": "'Matchumhyeong' artinya dibuat khusus sesuai kebutuhan (custom)."
+        },
+        {
+          "role": "B",
+          "native": "충분히 구현 가능한 기능이지만, 지금 바로 추가하게 되면 기존 출시일 전에 품질 검증 기간이 부족해질 수밖에 없습니다.",
+          "romaji": "Chungbunhi guhyeon ganeunghan gineungijiman, jigeum baro chugahage doemyeon gijon chulsiil jeone pumjil geomjeung gigani bujokaejil subakke eopseumnida.",
+          "translation_id": "Fitur itu sangat mungkin dibangun, namun jika langsung ditambahkan sekarang, masa uji kualitas sebelum tanggal rilis awal mau tidak mau akan kurang.",
+          "notes": "'-(eu)l subakke eopda' menyatakan konsekuensi yang tak terhindarkan."
+        },
+        {
+          "role": "A",
+          "native": "그 점은 이해하지만, 경영진 입장에서는 출시 첫날부터 기본 지표만큼은 바로 확인해야 하는 상황입니다.",
+          "romaji": "Geu jeomeun ihaehajiman, gyeongyeongjin ipjangeseoneun chulsi cheotnalbuteo gibon jipyomankeumeun baro hwaginhaeya haneun sanghwangimnida.",
+          "translation_id": "Kami memahami hal itu, namun dari sisi manajemen, minimal indikator dasar harus sudah bisa dipantau sejak hari pertama peluncuran.",
+          "notes": "'...mankeumeun' menekankan batas minimum yang tidak bisa ditawar."
+        },
+        {
+          "role": "B",
+          "native": "그렇다면 정식 출시일에는 핵심 지표 세 가지만 먼저 반영하고, 세부 필터 기능은 이주 뒤에 추가 배포하는 방안은 어떠신가요?",
+          "romaji": "Geureotamyeon jeongsik chulsiireneun haeksim jipyo se gajiman meonjeo banyeonghago, sebu pilteo gineungeun iju dwie chuga baepohaneun banganeun eotteosingayo?",
+          "translation_id": "Kalau begitu, bagaimana dengan opsi menerapkan tiga indikator inti dulu saat peluncuran resmi, lalu merilis fitur filter detail dua minggu kemudian?",
+          "notes": "'Bangan' berarti usulan solusi atau skema kerja."
+        },
+        {
+          "role": "A",
+          "native": "합리적인 절충안이네요. 테스트 일정을 지연시키지 않고 준비할 수 있는 세 가지 지표는 무엇인가요?",
+          "romaji": "Hamnijeogin jeolchunganieyo. Teseuteu iljeongeul jiyeonsikiji anko junbihal su inneun se gaji jipyoneun mueosingayo?",
+          "translation_id": "Itu jalan tengah yang masuk akal. Tiga indikator apa saja yang bisa disiapkan tanpa menunda jadwal pengujian?",
+          "notes": "'Jeolchungan' artinya usulan kompromi."
+        },
+        {
+          "role": "B",
+          "native": "일간 활성 사용자 수, 전환율, 그리고 가입 이탈률입니다. 오늘 오후 다섯 시까지 수정된 일정표를 보내 드리겠습니다.",
+          "romaji": "Ilgan hwalseong sayongja su, jeonhwanyul, geurigo gaip itallyurimnida. Oneul ohu daseot sikkaji sujeongdoen iljeongpyoreul bonae deurigesseumnida.",
+          "translation_id": "Jumlah pengguna aktif harian, rasio konversi, dan tingkat batal daftar. Jadwal revisinya akan saya kirimkan sebelum pukul lima sore hari ini.",
+          "notes": "'Itallyul' adalah istilah analitik untuk tingkat pengguna yang keluar di tengah proses."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-B2-2",
+      "level": "B2",
+      "title": "Analisis Penurunan Konversi Kampanye Digital",
+      "situation": "Dua anggota tim pemasaran menelusuri mengapa klik iklan tinggi tetapi angka pendaftaran turun.",
+      "register": "polite",
+      "roles": {
+        "A": "Kepala Pemasaran",
+        "B": "Spesialis Akuisisi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "지난주 광고 캠페인을 보면 클릭률은 크게 올랐는데, 정작 회원 가입률은 십이 퍼센트나 떨어졌네요.",
+          "romaji": "Jinanju gwanggo kaempeineul bomyeon keulliknyureun keuge ollanneunde, jeongjak hoewon gaipnyureun sibi peosenteuna tteoreojyeonneyo.",
+          "translation_id": "Kalau melihat kampanye iklan minggu lalu, rasio kliknya naik tinggi, tetapi angka pendaftaran anggotanya justru turun dua belas persen.",
+          "notes": "'Jeongjak' dipakai untuk menyoroti kenyataan inti yang bertolak belakang dengan ekspektasi."
+        },
+        {
+          "role": "B",
+          "native": "맞습니다, 그 격차가 바로 눈에 띄었어요. 단계별 데이터를 살펴보니 모바일 가입 화면에서 이탈이 집중됐더군요.",
+          "romaji": "Matseumnida, geu gyeokchaga baro nune ttieosseoyo. Dangyebyeol deiteoreul salpyeoboni mobail gaip hwamyeoneseo itari jipjungdwaetdeogunyo.",
+          "translation_id": "Betul, selisih itu langsung mencolok. Saat saya telusuri data per tahap, pengunduran diri terpusat di layar pendaftaran versi ponsel.",
+          "notes": "'-deogunyo' mengungkapkan temuan baru yang diamati langsung dari data."
+        },
+        {
+          "role": "A",
+          "native": "광고 문구에서 약속한 혜택과 랜딩 페이지 제목 사이에 괴리가 있는 건 아닐까요?",
+          "romaji": "Gwanggo munggueseo yaksokan hyetaekgwa raending peiji jemok saie goeriga inneun geon anilkkayo?",
+          "translation_id": "Mungkinkah ada ketidakselarasan antara manfaat yang dijanjikan di iklan dengan judul halaman arahan?",
+          "notes": "'Goeri' berarti jarak atau ketidaksesuaian antara dua hal."
+        },
+        {
+          "role": "B",
+          "native": "그 영향도 일부 있지만, 처음부터 여섯 개 항목을 모두 입력하게 해서 작은 화면에서는 부담이 큰 게 주원인 같습니다.",
+          "romaji": "Geu yeonghyangdo ilbu itjiman, cheoeumbuteo yeoseot gae hangmogeul modu imnyeokage haeseo jageun hwamyeoneseoneun budami keun ge juwonin gatseumnida.",
+          "translation_id": "Pengaruh itu ada sebagian, tapi penyebab utamanya sepertinya karena langsung mewajibkan enam kolom sejak awal sehingga terasa berat di layar kecil.",
+          "notes": "'Juwonin' artinya penyebab utama."
+        },
+        {
+          "role": "A",
+          "native": "그럼 일단 이메일과 비밀번호만 받도록 입력 절차를 간소화하고, 페이지 제목도 광고와 맞춰서 A/B 테스트를 돌려 봅시다.",
+          "romaji": "Geureom ildan imeirgwa bimilbeonhoman batdorok imnyeok jeolchareul gansohwahago, peiji jemokdo gwanggowa matchwoseo eibi teseuteureul dollyeo bopsida.",
+          "translation_id": "Kalau begitu mari sederhanakan alur input menjadi email dan kata sandi saja dulu, lalu selaraskan judul halaman dengan iklannya untuk uji A/B.",
+          "notes": "'Gansohwahada' berarti menyederhanakan prosedur."
+        },
+        {
+          "role": "B",
+          "native": "좋은 방향입니다. 오늘 오후에 개발팀과 테스트 버전을 적용하고 목요일 회의 때 초기 결과를 공유하겠습니다.",
+          "romaji": "Joeun banghyangimnida. Oneul ohue gaebaltimgwa teseuteu beojeoneul jeokyonghago mogyoil hoeui ttae chogi gyeolgwareul gongyuhagesseumnida.",
+          "translation_id": "Arah yang tepat. Siang ini saya terapkan versi ujinya bersama tim pengembang dan bagikan hasil awalnya di rapat hari Kamis.",
+          "notes": "'Jeokyonghada' artinya menerapkan atau mengimplementasikan."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-B2-3",
+      "level": "B2",
+      "title": "Diskusi Santai Soal Kerja Hibrida",
+      "situation": "Dua rekan sebaya berdiskusi mengenai kelebihan dan kekurangan bekerja dari rumah dibanding di kantor.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan A",
+        "B": "Rekan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "솔직히 집에서 일할 때는 중간에 말 거는 사람이 없어서 몰입이 훨씬 잘되긴 하더라.",
+          "romaji": "Soljiki jibeseo ilhal ttaeneun junggane mal geoneun sarami eopseoseo moribi hwolssin jaldoegin hadeora.",
+          "translation_id": "Jujur waktu kerja di rumah memang jauh lebih bisa fokus mendalam karena nggak ada yang mengajak ngobrol di tengah-tengah.",
+          "notes": "'Morip' berarti konsentrasi mendalam pada satu pekerjaan."
+        },
+        {
+          "role": "B",
+          "native": "집중력 면에서는 공감해. 그래도 예전처럼 옆자리에 잠깐 걸어가서 복잡한 문제를 바로 풀던 게 아쉽긴 해.",
+          "romaji": "Jipjungnyeok myeoneseoneun gonggamhae. Geuraedo yeojeoncheoreom yeopjarie jamkkan georeogaseo bokjapan munjereul baro puldeon ge aswipgin hae.",
+          "translation_id": "Dari sisi fokus aku setuju. Cuma tetap sayang aja nggak bisa seperti dulu langsung jalan ke meja sebelah buat membereskan masalah rumit.",
+          "notes": "'...myeoneseoneun' artinya 'dari aspek / sisi tertentu'."
+        },
+        {
+          "role": "A",
+          "native": "맞아, 화상 회의로는 즉흥적인 아이디어 교환이 어렵지. 특히 신입 사원들은 분위기 파악하기가 힘들 거고.",
+          "romaji": "Maja, hwasang hoeuironeun jeukheungjeogin aidieo gyohwani eoryeopji. Teuki sinip sawondeureun bunwigi paakagiga himdeul geogo.",
+          "translation_id": "Benar juga, tukar ide spontan lewat rapat video memang sulit. Apalagi karyawan baru pasti susah menangkap suasana kerja.",
+          "notes": "'Sinip sawon' artinya karyawan baru yang baru masuk dunia kerja."
+        },
+        {
+          "role": "B",
+          "native": "그래서 각자 아무 날이나 출근하는 것보다, 주 이회만 고정 요일을 정해서 다 같이 나오는 게 훨씬 효율적인 것 같아.",
+          "romaji": "Geuraeseo gakja amu narina chulgeunhaneun geotboda, ju ihoeman gojeong yoireul jeonghaeseo da gachi naoneun ge hwolssin hyoyuljeogin geot gata.",
+          "translation_id": "Makanya daripada masing-masing masuk di hari acak, menetapkan dua hari tetap per minggu supaya semua masuk bareng kayaknya jauh lebih efisien.",
+          "notes": "'Gojeong yoil' adalah hari tetap yang ditentukan setiap minggu."
+        },
+        {
+          "role": "A",
+          "native": "그 이틀을 워크숍이나 팀 회의 위주로 쓰기로 한다면 나도 전적으로 찬성이야.",
+          "romaji": "Geu iteureul wokeusyobina tim hoeui wijuro sseugiro handamyeon nado jeonjeogeuro chanseongiya.",
+          "translation_id": "Kalau dua hari itu memang dipakai khusus untuk lokakarya dan rapat tim, aku setuju seratus persen.",
+          "notes": "'Jeonjeogeuro chanseong' menyatakan dukungan penuh."
+        },
+        {
+          "role": "B",
+          "native": "나도 그래. 월요일이랑 금요일은 조용히 개인 업무 보고, 수목에 협업 몰아서 하면 딱 좋겠네.",
+          "romaji": "Nado geurae. Woryoirirang geumyoireun joyonghi gaein eommu bogo, sumoge hyeobeop moraseo hamyeon ttak jokenne.",
+          "translation_id": "Aku juga. Senin dan Jumat tenang mengurus kerja individu, lalu Rabu-Kamis memadatkan kolaborasi bakal pas banget.",
+          "notes": "'Moraseo hada' berarti menggabungkan dan mengerjakan sekaligus dalam satu waktu."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-B2-4",
+      "level": "B2",
+      "title": "Menyelesaikan Masalah Tagihan Ganda di Bank",
+      "situation": "Nasabah menelepon bank setelah menemukan transaksi tiket pesawat yang terpotong dua kali.",
+      "register": "polite",
+      "roles": {
+        "A": "Nasabah",
+        "B": "Petugas Bank"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "안녕하세요. 어제 카드 명세서를 확인하다가 항공사 결제가 두 번 중복 청구된 걸 발견했습니다.",
+          "romaji": "Annyeonghaseyo. Eoje kadeu myeongseseoreul hwaginhadaga hanggongsa gyeoljega du beon jungbok cheonggudoen geol balgyeonhaesseumnida.",
+          "translation_id": "Halo. Kemarin saat mengecek lembar tagihan kartu, saya menemukan transaksi maskapai tertagih ganda dua kali.",
+          "notes": "'Jungbok cheonggu' adalah istilah perbankan untuk penagihan ganda."
+        },
+        {
+          "role": "B",
+          "native": "놀라셨겠습니다, 바로 확인해 드리겠습니다. 두 건 모두 매입 확정 상태인가요, 아니면 한 건은 승인 대기 중인가요?",
+          "romaji": "Nollasyeotgesseumnida, baro hwaginhae deurigesseumnida. Du geon modu maeip hwakjeong sangtaeingayo, animyeon han geoneun seungin daegi jungingayo?",
+          "translation_id": "Pasti kaget ya, segera saya periksa. Apakah kedua transaksi sudah berstatus terbukukan, atau satu di antaranya masih menunggu konfirmasi?",
+          "notes": "'Maeip hwakjeong' berarti transaksi sudah resmi masuk tagihan (posted)."
+        },
+        {
+          "role": "A",
+          "native": "안타깝게도 두 건 다 삼십사만 원으로 동일하게 확정 처리되어 있습니다.",
+          "romaji": "Antakkapgedo du geon da samsipsaman woneuro dongilhage hwakjeong cheoridoeeo isseumnida.",
+          "translation_id": "Sayangnya kedua transaksi tercatat sama persis berstatus selesai sebesar tiga ratus empat puluh ribu won.",
+          "notes": "'Antakkapgedo' artinya 'sayangnya' dengan nada sopan."
+        },
+        {
+          "role": "B",
+          "native": "모두 정산이 완료된 상태이므로 지금 즉시 이의 신청을 접수해 드리고, 영업일 이틀 내로 임시 환불 처리해 드리겠습니다.",
+          "romaji": "Modu jeongsani wallyodoen sangtaeimeuro jigeum jeuksi iui sincheongeul jeopsuhae deurigo, yeongeobil iteul naero imsi hwanbul cheorihae deurigesseumnida.",
+          "translation_id": "Karena keduanya sudah selesai diproses, saat ini juga saya daftarkan pengajuan sanggahannya dan dalam dua hari kerja akan kami terbitkan pengembalian sementara.",
+          "notes": "'Iui sincheong' berarti pengajuan sanggahan resmi atas transaksi kartu."
+        },
+        {
+          "role": "A",
+          "native": "다행이네요, 한결 마음이 놓입니다. 제가 항공사 쪽에도 따로 연락을 해야 하나요?",
+          "romaji": "Dahaengineyo, hangyeol maeumi noimnida. Jega hanggongsa jjokedo ttaro yeollageul haeya hanayo?",
+          "translation_id": "Syukurlah, hati saya jadi jauh lebih tenang. Apakah saya perlu menghubungi pihak maskapai secara terpisah?",
+          "notes": "'Maeumi noida' adalah ungkapan lega dari rasa cemas."
+        },
+        {
+          "role": "B",
+          "native": "아닙니다, 가맹점 확인 절차는 저희 전담 팀에서 직접 진행하니 예약 확인서만 잘 보관해 두시면 됩니다.",
+          "romaji": "Animnida, gamaengjeom hwagin jeolchaneun jeohui jeondam timeseo jikjeop jinhaenghani yeyak hwaginseoman jal bogwanhae dusimyeon doemnida.",
+          "translation_id": "Tidak perlu, prosedur konfirmasi ke mitra pedagang ditangani langsung oleh tim khusus kami, Anda cukup menyimpan bukti konfirmasi pemesanannya dengan baik.",
+          "notes": "'Jeondam tim' artinya tim khusus yang menangani satu bidang."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-B2-5",
+      "level": "B2",
+      "title": "Wawancara Kerja Mengenai Penyelesaian Konflik",
+      "situation": "Pewawancara menanyakan pengalaman kandidat menghadapi perbedaan pendapat antar divisi.",
+      "register": "polite",
+      "roles": {
+        "A": "Pewawancara",
+        "B": "Kandidat"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "이전 직장에서 제품 방향성에 대해 동료나 타 부서와 의견이 달랐을 때 어떻게 해결하셨는지 말씀해 주시겠어요?",
+          "romaji": "Ijeon jikjangeseo jepum banghyangseonge daehae dongnyona ta buseowa uigyeoni dallasseul ttae eotteoke haegyeolhasyeonneunji malsseumhae jusigesseoyo?",
+          "translation_id": "Bisa ceritakan bagaimana Anda menyelesaikan situasi ketika pendapat Anda tentang arah produk berbeda dengan rekan atau divisi lain di kantor sebelumnya?",
+          "notes": "'Banghyangseong' merujuk pada arah strategis suatu produk atau proyek."
+        },
+        {
+          "role": "B",
+          "native": "네, 작년에 성장팀은 핵심 기능을 즉시 유료화하자고 주장한 반면, 저는 유지율 하락을 우려해 반대했던 적이 있습니다.",
+          "romaji": "Ne, jangnyeone seongjangtimeun haeksim gineungeul jeuksi yuryohwahajago jujanghan banmyeon, jeoneun yujiyul harageul uryeohae bandaehaetdeon jeogi isseumnida.",
+          "translation_id": "Ya, tahun lalu tim pertumbuhan mendesak agar fitur inti langsung dibuat berbayar, sedangkan saya menentangnya karena khawatir tingkat retensi turun.",
+          "notes": "'...han banmyeon' sangat jelas mempertentangkan dua posisi dalam wawancara."
+        },
+        {
+          "role": "A",
+          "native": "민감한 주제였을 텐데, 감정 상하지 않게 데이터를 어떻게 설득에 활용하셨나요?",
+          "romaji": "Mingamhan jujeyeosseul tende, gamjeong sanghaji anke deiteoreul eotteoke seoldeuge hwaryonghasyeotnayo?",
+          "translation_id": "Topik yang cukup sensitif ya, bagaimana Anda memanfaatkan data untuk meyakinkan tanpa menyinggung perasaan?",
+          "notes": "'Gamjeong sanghada' artinya terluka perasaannya."
+        },
+        {
+          "role": "B",
+          "native": "의견을 내세우기보다, 해당 기능을 두 번 이상 사용한 고객이 유료 전환할 확률이 세 배 높다는 코호트 분석 자료를 공유했습니다.",
+          "romaji": "Uigyeoneul naeseugiboda, haedang gineungeul du beon isang sayonghan gogaegi yuryo jeonhwanhan hwangnyuri se bae nopdaneun kohoteu bunseok jaryoreul gongyuhaesseumnida.",
+          "translation_id": "Daripada menonjolkan opini pribadi, saya membagikan data analisis kohort bahwa pelanggan yang memakai fitur itu dua kali atau lebih berpeluang tiga kali lebih besar beralih ke paket berbayar.",
+          "notes": "'Naeseuda' berarti mengedepankan atau memaksakan pendapat."
+        },
+        {
+          "role": "A",
+          "native": "설득력 있는 근거네요. 그 결과 실제로 출시 계획이 조정되었나요?",
+          "romaji": "Seoldeungnyeok inneun geungeoneyo. Geu gyeolgwa siljero chulsi gyehoegi jojeongdoeeotnayo?",
+          "translation_id": "Itu dasar argumen yang sangat meyakinkan. Hasilnya, apakah rencana peluncurannya benar-benar disesuaikan?",
+          "notes": "'Seoldeungnyeok' berarti daya persuasif."
+        },
+        {
+          "role": "B",
+          "native": "네, 월 이회 무료 체험 후 업그레이드를 안내하는 절충안을 채택했고, 그 결과 유료 전환율이 십팔 퍼센트 상승했습니다.",
+          "romaji": "Ne, wol ihoe muryo cheheom hu eopgeureideureul annaehaneun jeolchunganeul chaetaekaetgo, geu gyeolgwa yuryo jeonhwanyuri sippal peosenteu sangseunghaesseumnida.",
+          "translation_id": "Ya, kami mengadopsi kompromi berupa dua kali coba gratis per bulan sebelum menawarkan peningkatan paket, dan hasilnya rasio konversi berbayar naik delapan belas persen.",
+          "notes": "'Chaetaekada' artinya memilih dan mengadopsi suatu usulan."
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "id": "rp-ko-C1-1",
+      "level": "C1",
+      "title": "Menyampaikan Kritik Konstruktif atas Target Kuartalan",
+      "situation": "Pemimpin tim teknik menyampaikan keberatan diplomatis atas beban target kuartal ketiga yang terlalu padat.",
+      "register": "polite",
+      "roles": {
+        "A": "Pemimpin Teknik",
+        "B": "Direktur Produk"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "이번 삼분기 로드맵의 방향성과 의욕은 충분히 공감합니다만, 현재 개발 인력 여력을 감안하면 범위가 다소 과도하지 않나 우려됩니다.",
+          "romaji": "Ibeon sambungi rodeumaebui banghyangseonggwa uiyogeun chungbunhi gonggamhamnidaman, hyeonjae gaebal illyeok yeoryeogeul gamanhamyeon beomwiga daso gwadohaji anna uryeodoemnida.",
+          "translation_id": "Saya sangat memahami arah dan ambisi peta jalan kuartal ketiga ini, namun menimbang kapasitas tim pengembang saat ini, saya khawatir cakupannya agak berlebihan.",
+          "notes": "'...hamnidaman' adalah bentuk sangat sopan untuk melunakkan sanggahan."
+        },
+        {
+          "role": "B",
+          "native": "타당한 지적입니다. 네 가지 과제를 모두 유지할 경우, 구체적으로 어느 항목이 가장 큰 리스크에 노출될까요?",
+          "romaji": "Tadanghan jijeogimnida. Ne gaji gwajereul modu yujihal gyeongu, guchejeogeuro eoneu hangmogi gajang keun riseukeue nochuldoelkkayo?",
+          "translation_id": "Masukan yang beralasan. Jika keempat target tetap dipertahankan, secara spesifik poin mana yang paling terekspos risiko tinggi?",
+          "notes": "'Tadanghada' artinya logis, tepat, dan beralasan."
+        },
+        {
+          "role": "A",
+          "native": "무엇보다 결제 시스템 이관 작업입니다. 통합 테스트 단계에 들어가기 전까지는 드러나지 않는 숨은 의존성이 많기 때문입니다.",
+          "romaji": "Mueotboda gyeolje siseutem igwan jageobimnida. Tonghap teseuteu dangyee deureogagi jeonkkajineun deureonaji anneun sumeun uijonseongi manki ttaemunimnida.",
+          "translation_id": "Terutama pekerjaan migrasi sistem pembayaran. Sebab banyak ketergantungan tersembunyi yang tidak tampak sebelum memasuki tahap uji integrasi.",
+          "notes": "'Igwan' adalah istilah teknis untuk migrasi sistem atau data."
+        },
+        {
+          "role": "B",
+          "native": "만약 추천 기능 개편을 사분기로 순연한다면, 시스템 안정성을 지킬 만한 충분한 여유가 확보될까요?",
+          "romaji": "Manyak chucheon gineung gaepyeoneul sabungiro sunyeonhandamyeon, siseutem anjeongseongeul jikil manhan chungbunhan yeoyuga hwakbodoelkkayo?",
+          "translation_id": "Jika perombakan fitur rujukan digeser ke kuartal keempat, apakah kelonggaran yang didapat cukup untuk menjaga stabilitas sistem?",
+          "notes": "'Sunyeonhada' artinya menunda jadwal secara teratur ke periode berikutnya."
+        },
+        {
+          "role": "A",
+          "native": "훨씬 수월해집니다. 단순히 일정만 버는 게 아니라 기존 기술 부채까지 함께 정리할 수 있는 계기가 됩니다.",
+          "romaji": "Hwolssin suwolhaejimnida. Dansunhi iljeongman beoneun ge anira gijon gisul buchaekkaji hamkke jeongnihal su inneun gyegiga doemnida.",
+          "translation_id": "Menjadi jauh lebih terkendali. Bukan sekadar menghemat waktu, melainkan juga menjadi momentum untuk membereskan utang teknis lama sekaligus.",
+          "notes": "'Gisul buchae' adalah padanan baku Korea untuk 'technical debt'."
+        },
+        {
+          "role": "B",
+          "native": "좋습니다. 내일 임원 보고에서 그 우선순위 조정의 배경과 트레이드오프를 명확히 짚어 전사 기대치를 맞추겠습니다.",
+          "romaji": "Joseumnida. Naeil imwon bogoeseo geu useonsunwi jojeongui baegyeonggwa teureideuopeureul myeonghwaki jipeo jeonsa gidaechireul matchugesseumnida.",
+          "translation_id": "Baik. Pada laporan eksekutif besok, saya akan menegaskan latar belakang penyesuaian prioritas dan pertukaran risikonya agar ekspektasi seluruh perusahaan selaras.",
+          "notes": "'Jipda' secara kiasan berarti menyoroti atau menunjuk poin krusial dengan tepat."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-C1-2",
+      "level": "C1",
+      "title": "Merumuskan Kebijakan Privasi Data Pengguna",
+      "situation": "Dua manajer menyelaraskan standar penyimpanan log diagnostik agar mematuhi aturan privasi.",
+      "register": "polite",
+      "roles": {
+        "A": "Manajer Kepatuhan",
+        "B": "Manajer Platform"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "새 진단 모듈을 배포하기 전에, 원시 세션 로그를 얼마나 오래 보관할지에 대한 기준부터 면밀히 따져 봐야 합니다.",
+          "romaji": "Sae jindan modyureul baepohagi jeone, wonsi sesyeon rogeureul eolmana orae bogwanhaljie daehan gijunbuteo myeonmilhi ttajyeo bwaya hamnida.",
+          "translation_id": "Sebelum merilis modul diagnostik baru, kita harus menelaah secara cermat standar berapa lama catatan sesi mentah akan disimpan.",
+          "notes": "'Myeonmilhi ttajyeo boda' artinya memeriksa detail hingga ke hal terkecil."
+        },
+        {
+          "role": "B",
+          "native": "현재 기본 파이프라인은 예외적 오류를 재현하기 위해 비식별 처리된 추적 기록을 구십 일간 보관하도록 설계되어 있습니다.",
+          "romaji": "Hyeonjae gibon paipeuraineun yeoejeok oryureul jaehyeonhagi wihae bisikbyeol cheoridoen chujeok girogeul gusip ilgan bogwanhadorok seolgyedoeeo isseumnida.",
+          "translation_id": "Saat ini alur bawaan dirancang menyimpan jejak yang telah dianonimkan selama sembilan puluh hari guna mereproduksi galat langka.",
+          "notes": "'Bisikbyeol cheori' adalah istilah hukum/TI untuk anonimisasi identitas."
+        },
+        {
+          "role": "A",
+          "native": "구십 일 보관 자체가 정당성을 얻으려면, 데이터가 수집 서버로 유입되기 직전에 기기 식별자가 완전히 제거되어야 합니다.",
+          "romaji": "Gusip il bogwan jachega jeongdangseongeul eodeuryeomyeon, deiteoga sujip seobeoro yuipdoegi jikjeone gigi sikbyeoljaga wanjeonhi jegeodoeeoya hamnida.",
+          "translation_id": "Agar penyimpanan sembilan puluh hari itu sendiri dapat dibenarkan, pengenal perangkat harus dihapus tuntas tepat sebelum data masuk ke server pengumpul.",
+          "notes": "'Jeongdangseongeul eotda' berarti memperoleh dasar pembenaran yang sah."
+        },
+        {
+          "role": "B",
+          "native": "일리가 있습니다. 클라이언트 단에서 식별자를 해시 처리하는 건 구현 부담도 적고 우발적 유출 위험을 원천 차단할 수 있죠.",
+          "romaji": "Illiga itseumnida. Keullaieonteu daneseo sikbyeoljareul haesi cheorihaneun geon guhyeon budamdo jeokgo ubaljeok yuchul wiheomeul woncheon chadanhal su itjyo.",
+          "translation_id": "Sangat masuk akal. Melakukan hashing pengenal di sisi klien ringan dikerjakan dan mampu menutup risiko kebocoran tak sengaja dari akarnya.",
+          "notes": "'Woncheon chadan' berarti memblokir masalah langsung dari sumbernya."
+        },
+        {
+          "role": "A",
+          "native": "동의합니다. 아울러 동의 안내문도 난해한 법률 용어 대신 사용자가 직관적으로 이해할 수 있는 평이한 문구로 다듬도록 합시다.",
+          "romaji": "Donguihamnida. Aulleo dongui annaemundo nanhaehan beomnyul yongeo daesin sayongjaga jikgwanjeogeuro ihaehal su inneun pyeongihan munggu ro dadeumdorok hapsida.",
+          "translation_id": "Sepakat. Selain itu, mari rapikan teks persetujuannya memakai kalimat sederhana yang dipahami intuitif oleh pengguna, alih-alih istilah hukum yang rumit.",
+          "notes": "'Aulleo' adalah kata penghubung formal yang berarti 'di samping itu / sekaligus'."
+        },
+        {
+          "role": "B",
+          "native": "오늘 중으로 법무팀과 간결한 문안 초안을 마련하고, 수정된 구조도는 금요일까지 회람하겠습니다.",
+          "romaji": "Oneul jungeuro beommutimgwa gangyeolhan munan choaneul maryeonhago, sujeongdoen gujodoneun geumyoilkkaji hoeramhagesseumnida.",
+          "translation_id": "Hari ini juga kami siapkan draf kalimat ringkas bersama tim hukum, dan diagram struktur terbarunya akan saya edarkan sebelum Jumat.",
+          "notes": "'Hoeramhada' berarti mengedarkan dokumen resmi untuk ditinjau bersama."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-C1-3",
+      "level": "C1",
+      "title": "Mengulas Efek Lanjutan Kenaikan Suku Bunga",
+      "situation": "Dua teman berdiskusi santai mengenai mengapa dampak pengetatan moneter baru terasa setelah jeda waktu.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "기준금리를 세 번 연속 올렸는데도 아직 소매 소비가 생각보다 견조한 거 이상하지 않아?",
+          "romaji": "Gijungeumnireul se beon yeonsok ollyeonneundedo ajik somae sobiga saenggakboda gyeonjohan geo isanghaji ana?",
+          "translation_id": "Aneh nggak sih, suku bunga acuan sudah naik tiga kali berturut-turut tapi belanja ritel masih tampak lebih tahan banting dari perkiraan?",
+          "notes": "'Gyeonjohada' sering dipakai di berita ekonomi untuk menggambarkan ketahanan yang solid."
+        },
+        {
+          "role": "B",
+          "native": "겉으로 보기엔 그렇지. 하지만 통화 정책이라는 게 원래 실물 경제에 반영되기까지 1년 남짓 시차가 발생하잖아.",
+          "romaji": "Geoteuro bogien geureochi. Hajiman tonghwa jeongchaegiraneun ge wollae silmul gyeongjee banyeongdoegikkaji illyeon namjit sichaga balsaenghajana.",
+          "translation_id": "Di permukaan memang begitu. Tapi kebijakan moneter itu memang lazimnya butuh jeda sekitar setahun sebelum terasa di ekonomi riil kan.",
+          "notes": "'Sicha' di konteks ekonomi berarti jeda waktu dampak kebijakan (time lag)."
+        },
+        {
+          "role": "A",
+          "native": "맞아, 고정 금리 대출을 묶어 둔 가계는 당장 타격을 덜 받는 데 반해 자영업자들은 금방 체감할 텐데 말이야.",
+          "romaji": "Maja, gojeong geumni daechureul mukkeo dun gagyeoneun dangjang tagyeogeul deol banneun de banhae jayeongeopjadeureun geumbang chegamhal tende mariya.",
+          "translation_id": "Betul, rumah tangga yang mengunci kredit bunga tetap belum langsung terpukul, sementara pelaku usaha kecil pasti langsung merasakannya.",
+          "notes": "'...neun de banhae' membandingkan dua kelompok dengan dampak berlawanan."
+        },
+        {
+          "role": "B",
+          "native": "그러니까. 소비 수요가 본격적으로 식기도 전에 차환 비용이 올라서 영세 업체들 마진부터 깎아 먹고 있잖아.",
+          "romaji": "Geureonikka. Sobi suyoga bongyeokjeogeuro sikgido jeone chahwan biyongi ollaseo yeongse eopchedeul majinbuteo kkakka meokgo itjana.",
+          "translation_id": "Nah itu dia. Sebelum permintaan konsumen benar-benar mendingin pun, biaya pembiayaan ulang sudah menggerus margin usaha kecil duluan.",
+          "notes": "'Kkakka meokda' adalah ungkapan hidup untuk 'menggerogoti sedikit demi sedikit'."
+        },
+        {
+          "role": "A",
+          "native": "결국 중앙은행 입장에서도 진퇴양난이네. 더 올리자니 경기 침체가 두렵고, 멈추자니 물가가 또 고개를 들 수 있으니.",
+          "romaji": "Gyeolguk jungangeunhaeng ipjangeseodo jintoeyangnanine. Deo ollijani gyeonggi chimchega duryeopgo, meomchujani mulgaga tto gogaereul deul su isseuni.",
+          "translation_id": "Akhirnya bagi bank sentral juga serba dilema ya. Mau menaikkan lagi takut resesi, mau berhenti khawatir inflasi kembali naik.",
+          "notes": "'Jintoeyangnan' berarti posisi serba salah, maju kena mundur kena."
+        },
+        {
+          "role": "B",
+          "native": "내 예상엔 두 분기 정도는 동결 기조를 유지하면서 기존 금리 인상분이 시장에 스며들기를 지켜볼 것 같아.",
+          "romaji": "Nae yesangen du bungi jeongdoneun donggyeol gijoreul yujihamyeonseo gijon geumni insangbuni sijange seumyeodeulgireul jikyeobol geot gata.",
+          "translation_id": "Perkiraanku sih mereka bakal menahan suku bunga sekitar dua kuartal sambil mengamati efek kenaikan sebelumnya meresap ke pasar.",
+          "notes": "'Donggyeol' berarti pembekuan atau penahanan suku bunga."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-C1-4",
+      "level": "C1",
+      "title": "Mediasi Ketegangan antara Tim Produk dan Desain",
+      "situation": "Seorang mediator internal membantu mencairkan ketegangan soal standar desain yang kerap dilewati demi kecepatan rilis.",
+      "register": "polite",
+      "roles": {
+        "A": "Mediator Internal",
+        "B": "Ketua Tim Desain"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "바쁘신 와중에 한 걸음 물러나 차분히 이야기 나눌 자리를 만들어 주셔서 감사합니다. 제품팀과의 마찰은 근본적으로 어디에서 비롯된다고 보시나요?",
+          "romaji": "Bappeusin wajunge han georeum mulleona chabunhi iyagi nanul jarireul mandeureo jusyeoseo gamsahamnida. Jepumtimgwaui machareun geunbonjeogeuro eodieseo birotdoendago bosinayo?",
+          "translation_id": "Terima kasih sudah menyempatkan diri mundur selangkah dan berdiskusi tenang di tengah kesibukan. Menurut Anda, dari mana akar gesekan dengan tim produk berasal?",
+          "notes": "'...eseo birotdoeda' adalah kata formal untuk 'bermula atau berakar dari'."
+        },
+        {
+          "role": "B",
+          "native": "빠른 출시라는 목표 자체에는 이견이 없습니다만, 마감이 촉박해질 때마다 디자인 검수 절차가 번번이 생략되는 점이 가장 아쉽습니다.",
+          "romaji": "Ppareun chulsiraneun mokpyo jacheeneun igyeoni eopseumnidaman, magami chokbakaejil ttaemada dijain geomsu jeolchaga beonbeoni saengnyakdoeneun jeomi gajang aswipseumnida.",
+          "translation_id": "Untuk target rilis cepat sendiri kami tidak berbeda pendapat, namun sangat disayangkan setiap kali tenggat mepet, tahap peninjauan desain selalu dilewati.",
+          "notes": "'Beonbeoni' berarti berkali-kali atau setiap saat."
+        },
+        {
+          "role": "A",
+          "native": "그렇다면 속도 자체에 대한 불만이라기보다, 배포 버전마다 품질 기준이 일관되지 못하다는 데서 피로감이 쌓이신 거군요.",
+          "romaji": "Geureotamyeon sokdo jachee daehan bulmaniragiboda, baepo beojeonmada pumjil gijuni ilgwandoeji motadaneun deseon pirogami ssaisin geogunyo.",
+          "translation_id": "Kalau begitu bukan keberatan soal kecepatannya sendiri, melainkan kelelahan muncul karena standar kualitas tidak konsisten di setiap rilis ya.",
+          "notes": "'...ragiboda' sangat efektif merangkum dan mengklarifikasi inti keluhan."
+        },
+        {
+          "role": "B",
+          "native": "정확합니다. 어설프게 완성된 요소가 일단 서비스에 올라가고 나면, 나중에 이를 뜯어고치는 데 두 배의 공수가 들기 마련이거든요.",
+          "romaji": "Jeonghwakamnida. Eoseolpeuge wanseongdoen yosoga ildan seobiseue ollagago namyeon, najunge ireul tteudeogochineun de du baeui gongsuga deulgi maryeoniegeodeunyo.",
+          "translation_id": "Tepat sekali. Begitu elemen yang belum matang telanjur naik ke layanan, nantinya memperbaiki ulang pasti memakan tenaga dua kali lipat.",
+          "notes": "'...gi maryeonida' berarti 'sudah semestinya / hampir pasti berakhir demikian'."
+        },
+        {
+          "role": "A",
+          "native": "그렇다면 사소한 문구나 간격 수정은 24시간 내 간이 검수로 통과시키고, 핵심 사용자 흐름이 바뀔 때만 심층 리뷰를 거치는 규칙을 세우면 어떨까요?",
+          "romaji": "Geureotamyeon sasohan mungguga gangyeok sujeongeun isipsasigan nae gani geomsuro tonggwasikigo, haeksim sayongja heureumi bakkwil ttaeman simcheung ribyureul geochineun gyuchigeul seumyeon eotteolkkayo?",
+          "translation_id": "Bagaimana jika kita tetapkan aturan: revisi teks atau jarak ringan lolos lewat tinjauan ringkas 24 jam, dan tinjauan mendalam hanya untuk perubahan alur utama pengguna?",
+          "notes": "'Gani geomsu' artinya pemeriksaan cepat/ringkas, berlawanan dengan 'simcheung ribyu' (ulasan mendalam)."
+        },
+        {
+          "role": "B",
+          "native": "그렇게 기준을 이원화해 주신다면, 시각적 통일성을 해치지 않으면서도 병목 현상을 대폭 줄일 수 있을 겁니다.",
+          "romaji": "Geureoke gijuneul iwonhwahae jusindamyeon, sigakjeok tongilseongeul haechiji aneumyeonseodo byeongmok hyeonsangeul daepok juril su isseul geomnida.",
+          "translation_id": "Jika standarnya dipilah dua jalur seperti itu, kami bisa memangkas sumbatan alur kerja secara drastis tanpa merusak kesatuan visual.",
+          "notes": "'Iwonhwahada' artinya membagi sistem menjadi dua jalur atau tingkatan."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-C1-5",
+      "level": "C1",
+      "title": "Refleksi Kebiasaan Membaca di Era Konten Singkat",
+      "situation": "Dua sahabat di kafe buku berbincang tentang bagaimana kebiasaan membaca cepat memengaruhi kenikmatan membaca novel.",
+      "register": "casual",
+      "roles": {
+        "A": "Sahabat A",
+        "B": "Sahabat B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "너도 가끔 소설을 읽는데도 마치 뉴스 피드 훑어보듯이 줄거리만 대충 건너뛰며 읽고 있는 자신을 발견할 때 없어?",
+          "romaji": "Neodo gakkeum soseoreul ingneundedo machi nyuseu pideu hulteobodeusi julgeoriman daechung geonneottwimyeo ilgo inneun jasineul balgyeonhal ttae eopseo?",
+          "translation_id": "Kamu kadang sadar nggak sih, lagi baca novel tapi malah mendapati diri sendiri cuma melompat-lompat mencari inti cerita persis kayak lagi memindai linimasa berita?",
+          "notes": "'Hulteoboda' artinya memindai cepat tanpa membaca mendalam."
+        },
+        {
+          "role": "B",
+          "native": "완전 자주 그래. 하루 종일 짧은 영상이랑 피드를 내리다가 묵직한 책을 펼치면 집중력이 조각난 느낌이 들더라.",
+          "romaji": "Wanjeon jaju geurae. Haru jongil jjalbeun yeongsangirang pideureul naeridaga mukjikan chaegeul pyeolchimyeon jipjungnyeogi jogangnan neukkimi deuldeora.",
+          "translation_id": "Sering banget. Seharian menggulir video pendek dan linimasa, begitu buka buku yang agak berat rasanya fokusku terpecah-pecah.",
+          "notes": "'Mukjikada' menggambarkan buku atau tema yang berbobot dan mendalam."
+        },
+        {
+          "role": "A",
+          "native": "내가 그 습관을 겨우 끊었던 방법이 뭔지 알아? 자기 전 딱 삼십 분만 휴대폰을 거실에 두고 방에 들어가는 거였어.",
+          "romaji": "Naega geu seupgwaneul gyeou kkeuneotdeon bangbeobi mwonji ara? Jagi jeon ttak samsip bunman hyudaeproneul geosire dugo bange deureoganeun geoyeosseo.",
+          "translation_id": "Tahu nggak cara yang akhirnya berhasil memutus kebiasaanku itu? Cukup menaruh ponsel di ruang tamu tepat tiga puluh menit sebelum tidur lalu masuk kamar.",
+          "notes": "'Gyeou' memberi nuansa bahwa upaya itu dilakukan dengan susah payah."
+        },
+        {
+          "role": "B",
+          "native": "오, 나도 무리해서 한 번에 세 장씩 읽으려다 금세 지쳐 버릴 게 아니라 그렇게 접근해야겠다.",
+          "romaji": "O, nado murihaeseo han beone se jangssik ilgeuryeoda geumse jichyeo beoril ge anira geureoke jeopgeunhaeyagetda.",
+          "translation_id": "Wah, aku juga harus pakai pendekatan itu daripada memaksakan diri baca tiga bab sekaligus lalu cepat jenuh.",
+          "notes": "'Geumse' berarti dalam waktu singkat atau segera."
+        },
+        {
+          "role": "A",
+          "native": "맞아, 독서를 마치 달성해야 할 생산성 과제처럼 대하지 않고 고요한 의식으로 대하면 즐거움이 금방 돌아오더라고.",
+          "romaji": "Maja, dokseoreul machi dalseonghaeya hal saengsanseong gwajecheoreom daehaji anko goyohan uisigeuro daehamyeon jeulgeoumi geumbang doraodeorago.",
+          "translation_id": "Benar, saat memperlakukan membaca sebagai ritual tenang dan bukan tugas produktivitas yang harus dicapai, kenikmatannya langsung kembali.",
+          "notes": "'Uisik' di sini berarti ritual pribadi yang khusyuk."
+        },
+        {
+          "role": "B",
+          "native": "공감 백 배야. 아까 이야기했던 그 산문집 사서 오늘 밤엔 부담 없이 몇 쪽만 천천히 읽어 봐야지.",
+          "romaji": "Gonggam baek baeya. Akka iyagihaetdeon geu sanmunjip saseo oneul bamen budam eopsi myeot jjokman cheoncheonhi ilgeo bwayaji.",
+          "translation_id": "Setuju seratus kali lipat. Biar kubeli kumpulan esai yang kita bahas tadi dan malam ini kubaca pelan beberapa halaman saja tanpa beban.",
+          "notes": "'Sanmunjip' adalah buku kumpulan esai sastra."
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "id": "rp-ko-C2-1",
+      "level": "C2",
+      "title": "Etika Penggunaan AI dalam Ruang Redaksi",
+      "situation": "Pemimpin redaksi dan editor investigasi membahas batas tegas tanggung jawab editorial atas alat otomatis.",
+      "register": "polite",
+      "roles": {
+        "A": "Pemimpin Redaksi",
+        "B": "Editor Investigasi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "우리 내부 지침 논의의 본질은 자동화 도구가 취재 시간을 얼마나 단축하느냐가 아니라, 어느 지점부터 편집국의 책임 소재가 흐려지느냐에 있습니다.",
+          "romaji": "Uri naebu jichim nonuiui bonjireun jadonghwa doguga chwijae siganeul eolmana danchukhaneunyaga anira, eoneu jijeombuteo pyeonjipgugui chaegim sojaega heuryeojineunyae itseumnida.",
+          "translation_id": "Inti perdebatan pedoman internal kita bukan seberapa banyak alat otomatis memangkas waktu liputan, melainkan di titik mana letak tanggung jawab redaksi mulai mengabur.",
+          "notes": "'Chaegim sojae' adalah istilah formal untuk pihak yang memegang akuntabilitas."
+        },
+        {
+          "role": "B",
+          "native": "정확한 진단입니다. 인터뷰 녹취를 푸는 보조 수단으로 쓰는 것은 무방하지만, 맥락의 요약을 맡기다 보면 오히려 핵심을 찌르는 모순마저 매끈하게 덮어 버릴 위험이 큽니다.",
+          "romaji": "Jeonghwakan jindanimnida. Inteobyu nokchwireul puneun bojo sudaneuro sseuneun geoseun mubanghajiman, maengnagui yoyageul matgida bomyeon ohiryeo haeksimeul jjireuneun mosunmajeo maekkeunhage deopeo beoril wiheomi keumnida.",
+          "translation_id": "Diagnosis yang tepat. Memakainya sebagai alat bantu transkripsi wawancara tentu aman, namun jika perangkuman konteks ikut diserahkan, ada risiko besar kontradiksi yang justru menyingkap inti malah ikut dipoles halus.",
+          "notes": "'Mubanghada' artinya boleh atau tidak bermasalah secara etis/aturan."
+        },
+        {
+          "role": "A",
+          "native": "더구나 도덕적 무게감이나 현장의 생생한 목격이 요구되는 기사에서 독자들은 기계가 빚어낸 듯한 건조한 문체를 결코 용납하지 않습니다.",
+          "romaji": "Deoguna dodeokjeok mugegamina hyeonjangui saengsaenghan mokgyeogi yogudoeneun gisaeseo dokjadeureun gigyega bijeonaen deutan geonjohan muncheoreul gyeolko yongnaphaji anseumnida.",
+          "translation_id": "Terlebih lagi pada artikel yang menuntut bobot moral atau kesaksian hidup di lapangan, pembaca tidak akan pernah menoleransi gaya tulisan hambar buatan mesin.",
+          "notes": "'Yongnaphada' berarti menerima atau memaklumi sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "결국 관건은 배경 조사 단계의 활용까지 전면 공개하도록 의무화할 것인지, 아니면 발행 원고의 집필 영역에 명확한 경계선을 그을 것인지로 좁혀지는군요.",
+          "romaji": "Gyeolguk gwanggeoneun baegyeong josa dangyeui hwaryongkkaji jeonmyeon gonggaehadorok uimuhwahal geosinji, animyeon balhaeng wongoui jippil yeongyeoge myeonghwakan gyeonggyeseoneul geeul geosinjiro jopyeojineungunyo.",
+          "translation_id": "Pada akhirnya persoalan mengerucut pada apakah pemakaian tahap riset latar juga wajib diungkapkan sepenuhnya, ataukah kita menarik garis batas tegas pada ranah penulisan naskah terbit.",
+          "notes": "'Gwanggeon' berarti faktor penentu utama."
+        },
+        {
+          "role": "A",
+          "native": "출고 원고에 대한 엄격한 작성 원칙과 출처 교차 검증의 의무화를 결합하는 편이, 언론의 품격과 현실적 집행 가능성을 모두 살리는 길이라 봅니다.",
+          "romaji": "Chulgo wongoee daehan eomgyeokhan jakseong wonchikgwa chulcheo gyocha geomjeungui uimuhwareul gyeolhapaneun pyeoni, eollonui pumgyeokgwa hyeonsiljeok jiphaeng ganeungseongeul modu sallineun girira bomnida.",
+          "translation_id": "Memadukan prinsip tegas penulisan naskah terbit dengan kewajiban verifikasi silang sumber menurut saya menjadi jalan yang menjaga marwah pers sekaligus realistis ditegakkan.",
+          "notes": "'Pumgyeok' merujuk pada martabat dan standar tinggi sebuah profesi."
+        },
+        {
+          "role": "B",
+          "native": "전적으로 동의합니다. 그보다 모호한 기준을 세우면 마감 압박 속에서 암묵적인 편법이 싹틀 여지만 남길 뿐입니다.",
+          "romaji": "Jeonjeogeuro donguihamnida. Geuboda mohohan gijuneul seumyeon magam appak sogeseo ammukjeogin pyeonbeobi ssakteul yeojiman namgil ppunimnida.",
+          "translation_id": "Sepakat sepenuhnya. Standar yang lebih kabur hanya akan menyisakan celah bagi munculnya jalan pintas diam-diam di bawah tekanan tenggat.",
+          "notes": "'Pyeonbeop' artinya cara menyimpang atau akal-akalan agar cepat lolos aturan."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-C2-2",
+      "level": "C2",
+      "title": "Negosiasi Klausul Ganti Rugi Kemitraan Global",
+      "situation": "Dua eksekutif membahas poin akhir perjanjian distribusi internasional sebelum pengesahan dewan.",
+      "register": "polite",
+      "roles": {
+        "A": "Direktur Kemitraan",
+        "B": "Wakil Presiden Hukum"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "수익 배분 비율에 대해서는 큰 틀의 합의를 도출했으나, 면책 및 손해 배상 조항이 여전히 해외 파트너사의 발목을 잡고 있습니다.",
+          "romaji": "Suik baebun biyure daehaeseoneun keun teurui habuireul dochulhaesseuna, myeonchaek mit sonhae baesang johangi yeojeonhi haeoe pateuneosaui balmogeul japgo itseumnida.",
+          "translation_id": "Untuk rasio bagi hasil kita sudah mencapai kesepakatan garis besar, namun klausul ganti rugi masih menjadi batu sandungan bagi mitra luar negeri kita.",
+          "notes": "'Balmogeul japda' adalah idiom yang berarti menghambat langkah maju."
+        },
+        {
+          "role": "B",
+          "native": "당연한 반응입니다. 자신들의 직접적인 통제 범위를 벗어난 현지 규제 변동에 대해 무제한 책임을 떠안는 데 부담을 느끼는 것이겠죠.",
+          "romaji": "Dangyeonhan baneungimnida. Jasindeurui jikjeopjeogin tongje beomwireul beoseonan hyeonji gyuje byeondong-e daehae mujehan chaegimeul tteoanneun de budameul neukkineun geosigetjyo.",
+          "translation_id": "Reaksi yang wajar. Mereka tentu keberatan memikul tanggung jawab tak terbatas atas perubahan regulasi lokal di luar kendali langsung mereka.",
+          "notes": "'Tteoanda' artinya memikul beban atau tanggung jawab berat."
+        },
+        {
+          "role": "A",
+          "native": "그렇다면 중과실에 해당하는 사안만 예외로 분리해 두고, 배상 상한액을 직전 십이 개월 수수료 총액으로 연동하는 방안을 제안해 볼까요?",
+          "romaji": "Geureotamyeon junggwasire haedanghaneun saanman yeoero bullihae dugo, baesang sanghanaegeul jikjeon sibi gaewol susuryo chongaegeuro yeondonghaneun banganeul jeanhae bolkkayo?",
+          "translation_id": "Kalau begitu bagaimana jika kita memisahkan kasus kelalaian berat sebagai pengecualian, lalu mengaitkan batas atas ganti rugi pada total biaya dua belas bulan berjalan?",
+          "notes": "'Junggwasil' adalah istilah hukum untuk kelalaian berat (gross negligence)."
+        },
+        {
+          "role": "B",
+          "native": "상업적으로 매우 타당한 구조입니다. 다만 그 예외 조항이 상대측에만 일방적으로 적용되지 않고 상호 대칭적으로 작동해야 한다는 단서가 필요합니다.",
+          "romaji": "Sangeopjeogeuro maeu tadanghan gujoimnida. Daman geu yeoe johangi sangdaecheugeman ilbangjeogeuro jeokyongdoeji anko sangho daechingjeogeuro jakdonghaeya handaneun danseoga piryohamnida.",
+          "translation_id": "Struktur yang sangat sehat secara komersial. Namun diperlukan syarat bahwa klausul pengecualian tersebut berlaku simetris timbal balik, tidak hanya mengikat satu pihak.",
+          "notes": "'Danseo' dalam kontrak berarti syarat atau klausul pengikat tambahan."
+        },
+        {
+          "role": "A",
+          "native": "동의합니다. 동남아 전역으로 다년간 사업을 확장해 나가는 출발점에서 상호주의 원칙은 신뢰의 밑거름이 될 테니까요.",
+          "romaji": "Donguihamnida. Dongnama jeonyeogeuro danyeongan saeobeul hwakjanghae naganeun chulbaljeomeseo sanghojueui wonchigeun silloeui mitgeoreumi doel tenikkayo.",
+          "translation_id": "Sepakat. Pada titik awal ekspansi bisnis multitahun ke seluruh Asia Tenggara, prinsip timbal balik akan menjadi fondasi kepercayaan bersama.",
+          "notes": "'Mitgeoreum' berarti pupuk dasar atau landasan kokoh bagi pertumbuhan."
+        },
+        {
+          "role": "B",
+          "native": "오늘 오후 중으로 해당 문구를 수정 반영해 두겠습니다. 그러면 양사 이사회가 추가 협상 없이 조건표를 비준할 수 있을 겁니다.",
+          "romaji": "Oneul ohu jungeuro haedang munggureul sujeong banyeonghae dugesseumnida. Geureomyeon yangsa isahoega chuga hyeopsang eopsi jogeonpyoreul bijunhal su isseul geomnida.",
+          "translation_id": "Siang ini akan saya selesaikan revisi redaksi bagian tersebut. Dengan begitu dewan direksi kedua perusahaan dapat mengesahkan lembar ketentuan tanpa putaran negosiasi tambahan.",
+          "notes": "'Bijunhada' adalah istilah hukum/korporat untuk meratifikasi atau mengesahkan perjanjian."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-C2-3",
+      "level": "C2",
+      "title": "Kritik Sastra atas Novel Kontemporer",
+      "situation": "Dua pembaca dalam klub sastra membedah teknik narasi yang menahan emosi dalam sebuah novel baru.",
+      "register": "casual",
+      "roles": {
+        "A": "Anggota Klub A",
+        "B": "Anggota Klub B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "이번 작품에서 가장 인상 깊었던 건 작가의 절제력이야. 정서적 무게의 절반이 화자가 의도적으로 누락한 침묵 속에 놓여 있잖아.",
+          "romaji": "Ibeon jakpumeseo gajang insang gipeotdeon geon jakgaui jeoljeryeogiya. Jeongseojeok mugeui jeolbani hwajaga uidojeogeuro nurakhan chimmuk soge noyeo itjana.",
+          "translation_id": "Yang paling berkesan bagiku dari karya ini adalah pengendalian diri penulisnya. Separuh bobot emosionalnya justru terletak pada keheningan yang sengaja dilewatkan narator.",
+          "notes": "'Jeoljeryeok' berarti kemampuan menahan diri atau tidak berlebihan."
+        },
+        {
+          "role": "B",
+          "native": "맞아, 초반부의 그 냉철할 만큼 건조한 태도가 독자를 안심시켰다가, 후반에 이르러 화자의 맹점이 서서히 풀려 나오는 구조가 기가 막히지.",
+          "romaji": "Maja, chobanbuui geu naengcheolhal mankeum geonjohan taedoga dokjareul ansimsikyootdaga, hubane ireureo hwajaui maengjeomi seoseohi pullyeo naoneun gujoga giga makiji.",
+          "translation_id": "Benar, sikap sedingin dan sedatar itu di bagian awal memancing rasa percaya pembaca, lalu di paruh akhir titik buta sang narator perlahan terurai dengan brilian.",
+          "notes": "'Maengjeom' berarti titik buta dalam persepsi atau ingatan."
+        },
+        {
+          "role": "A",
+          "native": "그런데 3부에서 갑자기 서간체 단편 형식으로 넘어가는 전환은 서사적 필연성이 느껴졌어, 아니면 다소 기교적으로 보였어?",
+          "romaji": "Geureonde sambueseo gapjagi seoganche danpyeon hyeongsigeuro neomeoganeun jeonhwaneun seosajeok piryeonseongi neukkyeojyeosseo, animyeon daso gigyojeogeuro boyeosseo?",
+          "translation_id": "Tapi peralihan mendadak ke fragmen surat-menyurat di bagian ketiga menurutmu terasa sebagai keniscayaan naratif, atau agak terkesan pamer teknik?",
+          "notes": "'Seoganche' adalah bentuk karya sastra yang disusun lewat surat-surat."
+        },
+        {
+          "role": "B",
+          "native": "처음엔 살짝 멈칫했는데, 마지막 편지를 읽고 나니 여동생이 같은 10년을 얼마나 다르게 기억해 왔는지 선명하게 결정화되더라고.",
+          "romaji": "Cheoeumen saljjak meomchitaenneunde, majimak pyeonjireul ilgo nani yeodongsaengi gateun simnyeoneul eolmana dareuge gieokhae wanneunji seonmyeonghage gyeoljeonghwadoedeorago.",
+          "translation_id": "Awalnya sempat mengernyit sedikit, tapi setelah baca surat terakhir jadi tampak bening sekali bagaimana adiknya mengingat satu dekade yang sama secara jauh berbeda.",
+          "notes": "'Gyeoljeonghwadoeda' secara kiasan berarti mengkristal menjadi makna yang jernih."
+        },
+        {
+          "role": "A",
+          "native": "그렇지, 덕분에 한 개인의 고백이 말끔한 독백으로 닫히지 않고 서로 충돌하는 기억의 기록보관소로 탈바꿈하잖아.",
+          "romaji": "Geureochi, deokbune han gaeinui gobaegi malkkeumhan dokbaegeuro dachiji anko seoro chungdolhaneun gieogui girokbgwansoro talbakkumhajana.",
+          "translation_id": "Persis, berkat itu pengakuan satu individu tidak ditutup sebagai monolog yang rapi, melainkan berubah menjadi arsip ingatan yang saling bertabrakan.",
+          "notes": "'Talbakkumhada' berarti bertransformasi secara mendasar."
+        },
+        {
+          "role": "B",
+          "native": "요즘 현대 소설 중에 결말의 모호함을 독자 스스로 감당하도록 이토록 믿어 주는 작품은 정말 드물어.",
+          "romaji": "Yojeum hyeondae soseol junge gyeolmarui mohohameul dokja seuseuro gamdanghadorok itorok mideo juneun jakpumeun jeongmal deumureo.",
+          "translation_id": "Di antara novel kontemporer sekarang, jarang sekali ada karya yang begitu memercayai pembacanya untuk menanggung sendiri ambiguitas di akhir cerita.",
+          "notes": "'Gamdanghada' berarti memikul atau menghadapi beban emosional/makna secara mandiri."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-C2-4",
+      "level": "C2",
+      "title": "Menjawab Pertanyaan Tajam Investor soal Profitabilitas",
+      "situation": "Pendiri startup menghadapi pertanyaan kritis investor institusional terkait efisiensi biaya pertumbuhan.",
+      "register": "polite",
+      "roles": {
+        "A": "Investor",
+        "B": "Pendiri Perusahaan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "외형 매출이 가파르게 성장하고 있다는 점은 부인할 수 없으나, 일각에서는 값싼 자본으로 신규 고객 유치를 보조하고 있을 뿐이라는 비판도 제기됩니다.",
+          "romaji": "Oehyeong mae churi gapareuge seongjanghago itdaneun jeomeun buinhal su eopseuna, ilgageseoneun gapssan jaboneuro singyu gogaek yuchireul bojohago isseul ppuniraneun bipando jegidoemnida.",
+          "translation_id": "Memang tidak dapat dimungkiri pertumbuhan pendapatan kotor Anda melesat tajam, namun sebagian kalangan melontarkan kritik bahwa Anda sekadar menyubsidi akuisisi pelanggan baru dengan modal murah.",
+          "notes": "'Oehyeong maechul' berarti pendapatan bruto di permukaan laporan."
+        },
+        {
+          "role": "B",
+          "native": "업계 전반을 향한 그와 같은 의구심은 충분히 일리가 있습니다만, 당사의 투자 회수 기간 추이는 사뭇 다른 궤적을 보여 줍니다.",
+          "romaji": "Eopgye jeonbaneul hyanghan geuwa gateun uigusimeun chungbunhi illiga itseumnidaman, dangsaui tuja hoesu gigan chuineun samut dareun gwejeogeul boyeo jumnida.",
+          "translation_id": "Keraguan seperti itu terhadap industri secara umum memang beralasan, namun tren masa balik modal perusahaan kami memperlihatkan lintasan yang cukup berbeda.",
+          "notes": "'Samut dareun' artinya 'cukup / sangat berbeda dari dugaan umum'."
+        },
+        {
+          "role": "A",
+          "native": "기저 코호트 수치를 짚어 보죠. 초기 프로모션 할인이 종료된 이후에도 순 달러 유지율이 꺾이지 않고 방어되나요?",
+          "romaji": "Gijeo kohoteu suchireul jipeo bojyo. Chogi peuromosyeon harini jongnyodoen ihuedo sun dalleo yujiyuri kkeokkiji anko bangeodoenayo?",
+          "translation_id": "Mari kita bedah angka kohort dasarnya. Apakah rasio retensi dolar bersih tetap terjaga tanpa patah setelah diskon promosi awal berakhir?",
+          "notes": "'Kkeokkiji anta' menggambarkan tren grafik yang tidak turun atau patah."
+        },
+        {
+          "role": "B",
+          "native": "오히려 도입 십이 개월 시점에는 백십팔 퍼센트까지 확대됩니다. 업무 흐름에 제품이 자리 잡으면서 고객사 내부에서 자발적으로 계정을 늘리기 때문입니다.",
+          "romaji": "Ohiryeo doip sibi gaewol sijeomeneun baeksippal peosenteukkaji hwakdaedoemnida. Eommu heureume jepumi jari jabeumyeonseo gogaeksa naebueseo jabaljeogeuro gyejeongeul neulligi ttaemunimnida.",
+          "translation_id": "Justru pada bulan kedua belas setelah adopsi angkanya melebar menjadi seratus delapan belas persen. Begitu produk tertanam dalam alur kerja, klien menambah akun secara organik dari dalam.",
+          "notes": "'Jari japda' berarti mapan atau berakar kuat dalam rutinitas."
+        },
+        {
+          "role": "A",
+          "native": "고무적인 지표군요. 다만 내년에 대기업 IT 예산이 본격적으로 긴축 국면에 접어들더라도 그 확장세가 버텨 줄지가 관건이겠습니다.",
+          "romaji": "Gomujeogin jipyogunyo. Daman naenyeone daegieop ai ti yesani bongyeokjeogeuro ginchuk gungmyeone jeobeodeuldeorado geu hwakjangsega beotyeo juljiga gwanggeonigesseumnida.",
+          "translation_id": "Indikator yang menggembirakan. Hanya saja kuncinya adalah apakah tren ekspansi itu mampu bertahan jika anggaran TI korporasi besar benar-benar memasuki fase pengetatan tahun depan.",
+          "notes": "'Ginchuk gungmyeon' adalah istilah ekonomi untuk fase pengetatan anggaran."
+        },
+        {
+          "role": "B",
+          "native": "정곡을 찌르셨습니다. 바로 그 이유 때문에 최근에는 기존 레거시 도구 두 개를 하나로 통합해 비용 절감을 입증하는 전략으로 영업 무게중심을 옮겼습니다.",
+          "romaji": "Jeonggogeul jjireusyeotseumnida. Baro geu iyu ttaemune choegeuneneun gijon regeosi dogu du gaereul hanaro tonghapae biyong jeolgameul ipjeunghaneun jeollyageuro eongeop mugejungsimeul omgyeosseumnida.",
+          "translation_id": "Anda tepat sekali mengenai sasaran. Justru karena itulah belakangan ini kami menggeser titik berat penjualan ke strategi konsolidasi yang menggabungkan dua perangkat lama menjadi satu demi membuktikan penghematan biaya.",
+          "notes": "'Jeonggogeul jjireuda' berarti tepat menyentuh inti persoalan."
+        }
+      ]
+    },
+    {
+      "id": "rp-ko-C2-5",
+      "level": "C2",
+      "title": "Filosofi Tata Ruang Kota dan Ruang Publik",
+      "situation": "Dua sahabat berjalan di alun-alun kota sambil membahas desain ruang publik yang manusiawi.",
+      "register": "casual",
+      "roles": {
+        "A": "Sahabat A",
+        "B": "Sahabat B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "이 광장은 특유의 생명력이 살아 있는 게 느껴지지 않아? 커피 한 잔을 사지 않아도 누구나 눈치 보지 않고 머무를 수 있어서 그런가 봐.",
+          "romaji": "I gwangjangeun teugyuui saengmyeongnyeogi sara inneun ge neukkyeojiji ana? Keopi han janeul saji anado nuguna nunchi boji anko meomureul su isseoseo geureonga bwa.",
+          "translation_id": "Terasa nggak sih alun-alun ini punya daya hidup yang khas? Mungkin karena siapa pun bisa singgah tanpa sungkan meski tidak membeli segelas kopi dulu.",
+          "notes": "'Nunchi boda' berarti merasa sungkan atau terus mengawasi reaksi orang sekitar."
+        },
+        {
+          "role": "B",
+          "native": "도심 한복판이랑 대조되네. 거긴 앉기 불편한 벤치랑 차가운 유리 로비로 누가 머물 수 있고 누가 지나가야 하는지 은근히 선을 긋잖아.",
+          "romaji": "Dosim hanbokpanirang daejodoene. Geogin anki bulpyeonhan benchirang chagaun yuri robiro nuga meomul su itgo nuga jinagaya haneunji eungeunhi seoneul geutjana.",
+          "translation_id": "Kontras sekali dengan pusat kota. Di sana bangku yang sengaja dibuat tak nyaman dan lobi kaca yang dingin diam-diam menarik garis siapa yang boleh tinggal dan siapa yang harus berlalu.",
+          "notes": "'Seoneul geutda' berarti menarik batas pemisah yang tegas."
+        },
+        {
+          "role": "A",
+          "native": "맞아. 도시가 이동 효율과 소비 회전율만 극대화하려 들면, 동네를 공동체로 묶어 주는 예측 불가능한 마주침까지 깎아내 버리게 돼.",
+          "romaji": "Maja. Dosiga idong hyoyulgwa sobi hoejeonyulman geukdaehwaryeo deulmyeon, dongnereul gongdongchero mukkeo juneun yecheuk bulganeunghan majuchimkkaji kkakka nae beorige dwae.",
+          "translation_id": "Betul. Ketika kota hanya mengejar efisiensi mobilitas dan perputaran konsumsi, perjumpaan tak terduga yang merekatkan warga sebagai komunitas ikut tergerus.",
+          "notes": "'Majuchim' artinya perjumpaan tak sengaja antarmanusia."
+        },
+        {
+          "role": "B",
+          "native": "반면에 선의가 과해도 역효과가 나더라. 잔디밭 출입까지 촘촘한 금지 표지판으로 채운 공원은 깔끔하지만 숨이 막히잖아.",
+          "romaji": "Banmyeone seonuiga gwahaedo yeokhyogwaga nadeora. Jandibat churipkkaji chomchomhan geumji pyojipaneuro chaeun gongwoneun kkalkkeumhajiman sumi makijana.",
+          "translation_id": "Sebaliknya niat baik yang berlebihan juga bisa berbalik arah. Taman yang sampai akses rumputnya dipenuhi papan larangan memang rapi, tapi rasanya menyesakkan.",
+          "notes": "'Yeokhyogwa' artinya efek balik yang merugikan."
+        },
+        {
+          "role": "A",
+          "native": "결국 도시 건축의 가장 고차원적인 미덕은 모든 용도를 미리 규정하지 않고 남겨 두는 감각에 있는 것 같아.",
+          "romaji": "Gyeolguk dosi geonchugui gajang gochawonjeogin mideogeun modeun yongdoreul miri gyujeonghaji anko namgyeo duneun gamgage inneun geot gata.",
+          "translation_id": "Pada akhirnya keutamaan tertinggi arsitektur kota tampaknya terletak pada kepekaan untuk membiarkan ruang tidak terdefinisi kaku sejak awal.",
+          "notes": "'Gochawonjeogin mideok' berarti kebajikan atau nilai seni tingkat tinggi."
+        },
+        {
+          "role": "B",
+          "native": "정말 명쾌한 정리다. 그늘과 옮길 수 있는 의자 몇 개, 그리고 일상의 우연이 깃들 여백이 거창한 마스터플랜을 이기는 법이지.",
+          "romaji": "Jeongmal myeongkwaehan jeongnida. Geuneulgwa omgil su inneun uija myeot gae, geurigo ilsangui uyeoni gitdeul yeobaegi geochanghan maseuteopeullaeneul igineun beobiji.",
+          "translation_id": "Kesimpulan yang jernih sekali. Keteduhan, beberapa kursi yang bisa digeser, serta ruang kosong bagi kebetulan sehari-hari selalu mengalahkan rencana induk yang megah.",
+          "notes": "'Gitdeulda' adalah kata puitis untuk sesuatu yang bersemayam atau singgah dengan lembut."
+        }
+      ]
+    }
+  ]
+}

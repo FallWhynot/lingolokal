@@ -1,0 +1,1941 @@
+{
+  "A0": [
+    {
+      "id": "rp-fr-a0-1",
+      "level": "A0",
+      "title": "Sapaan & Perkenalan Baru",
+      "situation": "Dua orang baru saling menyapa dan memperkenalkan nama di acara orientasi.",
+      "register": "polite",
+      "roles": {
+        "A": "Rekan Baru",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Bonjour ! Je m'appelle Claire.",
+          "romaji": "",
+          "translation_id": "Halo, selamat pagi! Nama saya Claire.",
+          "notes": "Bonjour dipakai sebagai sapaan sopan sejak pagi hingga sore hari."
+        },
+        {
+          "role": "B",
+          "native": "Bonjour, Claire. Je m'appelle Budi.",
+          "romaji": "",
+          "translation_id": "Halo, Claire. Nama saya Budi.",
+          "notes": "Je m'appelle secara harfiah berarti saya menyebut diri saya."
+        },
+        {
+          "role": "A",
+          "native": "Enchantée ! Vous êtes indonésien ?",
+          "romaji": "",
+          "translation_id": "Senang bertemu Anda! Anda orang Indonesia?",
+          "notes": "Penutur perempuan menambahkan huruf -e pada kata enchantée."
+        },
+        {
+          "role": "B",
+          "native": "Oui, je suis de Jakarta. Et vous ?",
+          "romaji": "",
+          "translation_id": "Ya, saya dari Jakarta. Dan Anda?",
+          "notes": "Et vous ? adalah bentuk sopan untuk menanyakan balik."
+        },
+        {
+          "role": "A",
+          "native": "Je suis française, de Lyon. Bienvenue ici !",
+          "romaji": "",
+          "translation_id": "Saya orang Prancis, dari Lyon. Selamat datang di sini!",
+          "notes": "Française adalah bentuk feminin untuk kewarganegaraan Prancis."
+        },
+        {
+          "role": "B",
+          "native": "Merci beaucoup ! À bientôt.",
+          "romaji": "",
+          "translation_id": "Terima kasih banyak! Sampai jumpa lagi.",
+          "notes": "À bientôt digunakan saat akan bertemu lagi dalam waktu dekat."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-a0-2",
+      "level": "A0",
+      "title": "Membeli Croissant di Toko Roti",
+      "situation": "Pembeli membeli roti croissant hangat di toko roti lingkungan.",
+      "register": "polite",
+      "roles": {
+        "A": "Penjual",
+        "B": "Pembeli"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Bonjour ! Qu'est-ce que vous voulez ?",
+          "romaji": "",
+          "translation_id": "Selamat pagi! Anda mau pesan apa?",
+          "notes": "Penjual di toko roti sering menyapa pelanggan terlebih dahulu dengan Bonjour."
+        },
+        {
+          "role": "B",
+          "native": "Deux croissants, s'il vous plaît.",
+          "romaji": "",
+          "translation_id": "Dua croissant, tolong.",
+          "notes": "Selalu tambahkan s'il vous plaît saat memesan di Prancis."
+        },
+        {
+          "role": "A",
+          "native": "Voilà. Et avec ceci ?",
+          "romaji": "",
+          "translation_id": "Ini dia. Ada tambahan lagi?",
+          "notes": "Et avec ceci ? adalah ungkapan khas kasir untuk menanyakan pesanan tambahan."
+        },
+        {
+          "role": "B",
+          "native": "C'est tout, merci. C'est combien ?",
+          "romaji": "",
+          "translation_id": "Itu saja, terima kasih. Berapa totalnya?",
+          "notes": "C'est combien ? cara paling singkat menanyakan harga."
+        },
+        {
+          "role": "A",
+          "native": "Ça fait trois euros, s'il vous plaît.",
+          "romaji": "",
+          "translation_id": "Totalnya tiga euro, silakan.",
+          "notes": "Ça fait... digunakan untuk menyebutkan total belanja."
+        },
+        {
+          "role": "B",
+          "native": "Voici. Merci, bonne journée !",
+          "romaji": "",
+          "translation_id": "Ini uangnya. Terima kasih, semoga hari Anda menyenangkan!",
+          "notes": "Bonne journée ! selalu diucapkan saat keluar dari toko di siang hari."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-a0-3",
+      "level": "A0",
+      "title": "Memesan Teh di Kafe",
+      "situation": "Pelanggan memesan minuman sederhana di teras sebuah kafe.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelayan",
+        "B": "Pelanggan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Bonjour, monsieur. Vous désirez boire quelque chose ?",
+          "romaji": "",
+          "translation_id": "Selamat siang, Pak. Anda ingin minum sesuatu?",
+          "notes": "Vous désirez...? terdengar lebih halus daripada vous voulez...?."
+        },
+        {
+          "role": "B",
+          "native": "Oui, un thé vert, s'il vous plaît.",
+          "romaji": "",
+          "translation_id": "Ya, satu teh hijau, tolong.",
+          "notes": "Un thé vert berarti teh hijau (kata sifat warna diletakkan setelah kata benda)."
+        },
+        {
+          "role": "A",
+          "native": "Très bien. Vous voulez du sucre ou du citron ?",
+          "romaji": "",
+          "translation_id": "Baik sekali. Anda mau gula atau lemon?",
+          "notes": "Du dipakai sebelum kata benda tak terhitung maskulin seperti sucre dan citron."
+        },
+        {
+          "role": "B",
+          "native": "Du citron, s'il vous plaît. Pas de sucre.",
+          "romaji": "",
+          "translation_id": "Pakai lemon, tolong. Tanpa gula.",
+          "notes": "Dalam kalimat negatif, du berubah menjadi de (pas de sucre)."
+        },
+        {
+          "role": "A",
+          "native": "D'accord, ça arrive tout de suite.",
+          "romaji": "",
+          "translation_id": "Baik, segera datang.",
+          "notes": "Tout de suite berarti sekarang juga atau sebentar lagi."
+        },
+        {
+          "role": "B",
+          "native": "Merci beaucoup.",
+          "romaji": "",
+          "translation_id": "Terima kasih banyak.",
+          "notes": "Ungkapan terima kasih paling dasar dan sopan."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-a0-4",
+      "level": "A0",
+      "title": "Menyapa Teman di Kampus",
+      "situation": "Dua teman sebaya bertemu sebentar di halaman kampus sebelum kelas dimulai.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Salut ! Ça va aujourd'hui ?",
+          "romaji": "",
+          "translation_id": "Hai! Apa kabar hari ini?",
+          "notes": "Salut dan Ça va dipakai antar teman atau sebaya."
+        },
+        {
+          "role": "B",
+          "native": "Salut ! Oui, ça va bien, merci. Et toi ?",
+          "romaji": "",
+          "translation_id": "Hai! Ya, kabarku baik, makasih. Kamu gimana?",
+          "notes": "Et toi ? adalah bentuk santai dari Et vous ?."
+        },
+        {
+          "role": "A",
+          "native": "Ça va super ! Tu as cours maintenant ?",
+          "romaji": "",
+          "translation_id": "Baik banget! Kamu ada kelas sekarang?",
+          "notes": "Avoir cours berarti memiliki jam kuliah atau pelajaran."
+        },
+        {
+          "role": "B",
+          "native": "Oui, à dix heures. Et toi ?",
+          "romaji": "",
+          "translation_id": "Ya, jam sepuluh. Kalau kamu?",
+          "notes": "Gunakan preposisi à untuk menyebutkan jam."
+        },
+        {
+          "role": "A",
+          "native": "Moi aussi ! On y va ensemble ?",
+          "romaji": "",
+          "translation_id": "Aku juga! Kita ke sana bareng?",
+          "notes": "On y va berarti ayo kita berangkat ke sana."
+        },
+        {
+          "role": "B",
+          "native": "Oui, bonne idée ! Allons-y.",
+          "romaji": "",
+          "translation_id": "Ya, ide bagus! Ayo jalan.",
+          "notes": "Allons-y adalah ajakan langsung untuk mulai bergerak bersama."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-a0-5",
+      "level": "A0",
+      "title": "Meminta Tagihan di Bistro",
+      "situation": "Tamu selesai makan dan meminta tagihan kepada pelayan.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu",
+        "B": "Pelayan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Excusez-moi, l'addition, s'il vous plaît.",
+          "romaji": "",
+          "translation_id": "Permisi, tolong minta tagihannya.",
+          "notes": "L'addition adalah kata khusus untuk tagihan makanan di restoran atau kafe."
+        },
+        {
+          "role": "B",
+          "native": "Bien sûr. Tout était bon ?",
+          "romaji": "",
+          "translation_id": "Tentu. Semuanya enak?",
+          "notes": "Pertanyaan singkat yang biasa diajukan pelayan sebelum membawa nota."
+        },
+        {
+          "role": "A",
+          "native": "Oui, c'était très bon, merci.",
+          "romaji": "",
+          "translation_id": "Ya, sangat enak, terima kasih.",
+          "notes": "C'était sangat berguna untuk memuji makanan yang baru selesai disantap."
+        },
+        {
+          "role": "B",
+          "native": "Parfait. Ça fait dix-huit euros. Vous payez par carte ?",
+          "romaji": "",
+          "translation_id": "Sempurna. Totalnya delapan belas euro. Anda bayar pakai kartu?",
+          "notes": "Payer par carte berarti membayar dengan kartu."
+        },
+        {
+          "role": "A",
+          "native": "Non, en espèces, s'il vous plaît. Voilà vingt euros.",
+          "romaji": "",
+          "translation_id": "Tidak, tunai saja. Ini dua puluh euro.",
+          "notes": "En espèces berarti membayar secara tunai."
+        },
+        {
+          "role": "B",
+          "native": "Voici deux euros de monnaie. Merci et au revoir !",
+          "romaji": "",
+          "translation_id": "Ini kembalian dua euro. Terima kasih dan sampai jumpa!",
+          "notes": "La monnaie dalam konteks kasir berarti uang kembalian."
+        }
+      ]
+    }
+  ],
+  "A1": [
+    {
+      "id": "rp-fr-a1-1",
+      "level": "A1",
+      "title": "Menanyakan Arah ke Museum",
+      "situation": "Turis bertanya jalan menuju museum seni terdekat kepada warga sekitar.",
+      "register": "polite",
+      "roles": {
+        "A": "Turis",
+        "B": "Warga Lokal"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Excusez-moi, madame. Où se trouve le musée d'art, s'il vous plaît ?",
+          "romaji": "",
+          "translation_id": "Permisi, Bu. Di mana letak museum seni?",
+          "notes": "Où se trouve...? terdengar lebih alami untuk lokasi bangunan."
+        },
+        {
+          "role": "B",
+          "native": "Ce n'est pas loin. Vous continuez tout droit pendant cinq minutes.",
+          "romaji": "",
+          "translation_id": "Tidak jauh. Anda jalan lurus terus selama lima menit.",
+          "notes": "Tout droit berarti lurus ke depan."
+        },
+        {
+          "role": "A",
+          "native": "D'accord. Et après, je tourne à gauche ou à droite ?",
+          "romaji": "",
+          "translation_id": "Baik. Setelah itu, saya belok kiri atau kanan?",
+          "notes": "Tourner à gauche (belok kiri) dan à droite (belok kanan)."
+        },
+        {
+          "role": "B",
+          "native": "Au grand carrefour, vous tournez à droite. Le musée est juste en face du parc.",
+          "romaji": "",
+          "translation_id": "Di perempatan besar, Anda belok kanan. Museumnya persis di seberang taman.",
+          "notes": "En face de berarti berhadapan atau di seberang."
+        },
+        {
+          "role": "A",
+          "native": "Savez-vous s'il est ouvert aujourd'hui ?",
+          "romaji": "",
+          "translation_id": "Apakah Anda tahu apakah museumnya buka hari ini?",
+          "notes": "Banyak museum di Prancis tutup pada hari Senin atau Selasa."
+        },
+        {
+          "role": "B",
+          "native": "Oui, il ouvre tous les jours jusqu'à dix-huit heures. Bonne visite !",
+          "romaji": "",
+          "translation_id": "Ya, buka setiap hari sampai pukul enam sore. Selamat berkunjung!",
+          "notes": "Bonne visite ! ucapan ramah untuk pengunjung tempat wisata."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-a1-2",
+      "level": "A1",
+      "title": "Check-in di Hotel",
+      "situation": "Tamu baru tiba di meja resepsionis hotel untuk melakukan check-in kamar.",
+      "register": "polite",
+      "roles": {
+        "A": "Resepsionis",
+        "B": "Tamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Bonsoir et bienvenue à l'Hôtel du Parc. Vous avez une réservation ?",
+          "romaji": "",
+          "translation_id": "Selamat malam dan selamat datang di Hotel du Parc. Anda sudah memesan kamar?",
+          "notes": "Bonsoir dipakai mulai sekitar pukul enam sore."
+        },
+        {
+          "role": "B",
+          "native": "Bonsoir. Oui, j'ai réservé une chambre pour deux nuits au nom de Pratama.",
+          "romaji": "",
+          "translation_id": "Selamat malam. Ya, saya memesan satu kamar untuk dua malam atas nama Pratama.",
+          "notes": "Au nom de... berarti atas nama...."
+        },
+        {
+          "role": "A",
+          "native": "Très bien, je vois votre dossier. Puis-je voir votre passeport, s'il vous plaît ?",
+          "romaji": "",
+          "translation_id": "Baik, saya lihat datanya. Boleh saya lihat paspor Anda?",
+          "notes": "Puis-je...? adalah bentuk sopan dan formal dari Est-ce que je peux...?."
+        },
+        {
+          "role": "B",
+          "native": "Le voici. À quelle heure est le petit-déjeuner demain ?",
+          "romaji": "",
+          "translation_id": "Ini paspornya. Sarapan besok jam berapa?",
+          "notes": "Le voici merujuk kembali ke benda maskulin yang disebut sebelumnya (le passeport)."
+        },
+        {
+          "role": "A",
+          "native": "De sept heures à dix heures au rez-de-chaussée. Voici la clé de la chambre 204.",
+          "romaji": "",
+          "translation_id": "Dari pukul tujuh sampai sepuluh di lantai dasar. Ini kunci kamar 204.",
+          "notes": "Le rez-de-chaussée adalah lantai dasar dalam sistem gedung Eropa."
+        },
+        {
+          "role": "B",
+          "native": "Merci beaucoup, bonne soirée !",
+          "romaji": "",
+          "translation_id": "Terima kasih banyak, selamat malam!",
+          "notes": "Bonne soirée ! digunakan saat berpamitan di malam hari."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-a1-3",
+      "level": "A1",
+      "title": "Mengajak Teman Menonton Film",
+      "situation": "Dua teman merencanakan kegiatan menonton bioskop pada hari Minggu.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Dis donc, tu es libre dimanche après-midi ?",
+          "romaji": "",
+          "translation_id": "Eh, kamu kosong hari Minggu sore?",
+          "notes": "Dis donc dipakai untuk membuka obrolan akrab dengan teman."
+        },
+        {
+          "role": "B",
+          "native": "Oui, je n'ai rien de prévu. Pourquoi ?",
+          "romaji": "",
+          "translation_id": "Iya, aku belum ada rencana apa-apa. Kenapa?",
+          "notes": "Je n'ai rien de prévu artinya tidak punya rencana."
+        },
+        {
+          "role": "A",
+          "native": "Il y a un nouveau film français au cinéma. Tu veux venir avec moi ?",
+          "romaji": "",
+          "translation_id": "Ada film Prancis baru di bioskop. Kamu mau ikut denganku?",
+          "notes": "Il y a berarti ada."
+        },
+        {
+          "role": "B",
+          "native": "Avec plaisir ! La séance commence à quelle heure ?",
+          "romaji": "",
+          "translation_id": "Dengan senang hati! Jadwal tayangnya mulai jam berapa?",
+          "notes": "La séance berarti jam tayang film di bioskop."
+        },
+        {
+          "role": "A",
+          "native": "À seize heures trente. On se retrouve devant le cinéma à seize heures ?",
+          "romaji": "",
+          "translation_id": "Jam setengah lima sore. Kita ketemu di depan bioskop jam empat?",
+          "notes": "Se retrouver berarti bertemu janjian di suatu tempat."
+        },
+        {
+          "role": "B",
+          "native": "Parfait, j'achète les billets en ligne ce soir !",
+          "romaji": "",
+          "translation_id": "Sip, aku beli tiketnya online malam ini!",
+          "notes": "En ligne berarti secara daring atau online."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-a1-4",
+      "level": "A1",
+      "title": "Membeli Buah di Pasar",
+      "situation": "Pembeli memilih buah-buahan segar di lapak pasar pagi.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Pedagang"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Bonjour, monsieur ! Elles ont l'air bonnes, vos fraises. Elles sont sucrées ?",
+          "romaji": "",
+          "translation_id": "Selamat pagi, Pak! Stroberinya kelihatan segar sekali. Apakah manis?",
+          "notes": "Avoir l'air berarti terlihat atau tampak."
+        },
+        {
+          "role": "B",
+          "native": "Oui, elles viennent de la région ce matin ! Vous en voulez combien ?",
+          "romaji": "",
+          "translation_id": "Ya, baru datang dari kebun sekitar pagi ini! Anda mau berapa banyak?",
+          "notes": "En menggantikan kata benda yang sudah disebut (des fraises)."
+        },
+        {
+          "role": "A",
+          "native": "Je voudrais une barquette de cinq cents grammes, s'il vous plaît.",
+          "romaji": "",
+          "translation_id": "Saya mau satu keranjang kecil isi lima ratus gram, tolong.",
+          "notes": "Une barquette adalah wadah plastik atau kardus kecil untuk buah beri."
+        },
+        {
+          "role": "B",
+          "native": "Voilà pour vous. Vous voulez aussi des pommes ou des oranges ?",
+          "romaji": "",
+          "translation_id": "Ini untuk Anda. Mau sekalian apel atau jeruk?",
+          "notes": "Des dipakai untuk bentuk jamak tak tentu."
+        },
+        {
+          "role": "A",
+          "native": "Juste quatre pommes rouges, s'il vous plaît. C'est combien en tout ?",
+          "romaji": "",
+          "translation_id": "Empat apel merah saja, tolong. Jadi berapa semuanya?",
+          "notes": "En tout berarti secara keseluruhan atau total."
+        },
+        {
+          "role": "B",
+          "native": "Ça vous fait six euros cinquante. Merci et bonne journée !",
+          "romaji": "",
+          "translation_id": "Totalnya enam euro lima puluh sen. Terima kasih dan semoga harinya menyenangkan!",
+          "notes": "Angka desimal pada harga diucapkan euro lalu sen."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-a1-5",
+      "level": "A1",
+      "title": "Berbicara tentang Hobi",
+      "situation": "Dua teman baru saling bertanya tentang kegiatan favorit di waktu luang.",
+      "register": "casual",
+      "roles": {
+        "A": "Kenalan",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Qu'est-ce que tu aimes faire pendant ton temps libre ?",
+          "romaji": "",
+          "translation_id": "Apa yang suka kamu lakukan saat waktu luang?",
+          "notes": "Le temps libre berarti waktu luang."
+        },
+        {
+          "role": "B",
+          "native": "J'aime beaucoup écouter de la musique et cuisiner pour mes amis.",
+          "romaji": "",
+          "translation_id": "Aku suka sekali mendengarkan musik dan memasak untuk teman-temanku.",
+          "notes": "Setelah aimer, kata kerja kedua tetap dalam bentuk dasar (infinitif)."
+        },
+        {
+          "role": "A",
+          "native": "C'est chouette ! Tu cuisines quels plats en général ?",
+          "romaji": "",
+          "translation_id": "Seru banget! Biasanya kamu masak hidangan apa?",
+          "notes": "Chouette adalah kata sifat santai yang berarti asyik atau keren."
+        },
+        {
+          "role": "B",
+          "native": "Surtout des plats indonésiens et des pâtes. Et toi, tu fais du sport ?",
+          "romaji": "",
+          "translation_id": "Terutama masakan Indonesia dan pasta. Kalau kamu, suka olahraga?",
+          "notes": "Faire du sport adalah frasa baku untuk berolahraga."
+        },
+        {
+          "role": "A",
+          "native": "Oui, je fais du vélo le samedi matin et je nage parfois le mercredi.",
+          "romaji": "",
+          "translation_id": "Ya, aku bersepeda setiap Sabtu pagi dan kadang berenang hari Rabu.",
+          "notes": "Le + nama hari (le samedi) berarti rutin setiap hari Sabtu."
+        },
+        {
+          "role": "B",
+          "native": "Génial ! Un jour, tu devrais goûter ma cuisine après le sport.",
+          "romaji": "",
+          "translation_id": "Keren! Kapan-kapan kamu harus coba masakanku habis olahraga.",
+          "notes": "Un jour bisa berarti kapan-kapan di masa depan."
+        }
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "id": "rp-fr-a2-1",
+      "level": "A2",
+      "title": "Memesan Meja untuk Rombongan",
+      "situation": "Pelanggan menelepon restoran untuk memesan meja bagi empat orang malam ini.",
+      "register": "polite",
+      "roles": {
+        "A": "Resepsionis Restoran",
+        "B": "Pemesan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Restaurant Le Jardin, bonjour ! Comment puis-je vous aider ?",
+          "romaji": "",
+          "translation_id": "Restoran Le Jardin, halo! Ada yang bisa saya bantu?",
+          "notes": "Cara standar menjawab telepon bisnis di Prancis."
+        },
+        {
+          "role": "B",
+          "native": "Bonjour. Je voudrais réserver une table pour quatre personnes ce soir, vers vingt heures.",
+          "romaji": "",
+          "translation_id": "Halo. Saya ingin memesan meja untuk empat orang malam ini, sekitar pukul delapan malam.",
+          "notes": "Vers + jam berarti kira-kira pukul sekian."
+        },
+        {
+          "role": "A",
+          "native": "Laissez-moi vérifier. À vingt heures c'est complet, mais j'ai une table à vingt heures trente. Cela vous convient ?",
+          "romaji": "",
+          "translation_id": "Sebentar saya cek. Pukul delapan sudah penuh, tapi ada meja pukul setengah sembilan. Apakah cocok untuk Anda?",
+          "notes": "Cela vous convient ? cara sopan menanyakan kesediaan."
+        },
+        {
+          "role": "B",
+          "native": "Oui, vingt heures trente, c'est parfait. Est-ce que nous pourrions être sur la terrasse ?",
+          "romaji": "",
+          "translation_id": "Ya, setengah sembilan pas sekali. Bisakah kami duduk di area teras?",
+          "notes": "Nous pourrions (conditionnel) memperhalus permintaan."
+        },
+        {
+          "role": "A",
+          "native": "Bien sûr, je vous note sur la terrasse. À quel nom dois-je mettre la réservation ?",
+          "romaji": "",
+          "translation_id": "Tentu, saya catat di teras. Atas nama siapa reservasinya?",
+          "notes": "Noter berarti mencatat."
+        },
+        {
+          "role": "B",
+          "native": "Au nom de Putri. Merci beaucoup et à ce soir !",
+          "romaji": "",
+          "translation_id": "Atas nama Putri. Terima kasih banyak dan sampai ketemu nanti malam!",
+          "notes": "À ce soir ! dipakai jika akan bertemu pada malam hari yang sama."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-a2-2",
+      "level": "A2",
+      "title": "Ketinggalan Kereta di Stasiun",
+      "situation": "Penumpang terlambat tiba di stasiun dan bertanya tentang jadwal kereta berikutnya.",
+      "register": "polite",
+      "roles": {
+        "A": "Penumpang",
+        "B": "Petugas Loket"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Bonjour, madame. Je suis désolé, j'ai raté mon train de dix heures pour Lyon à cause des embouteillages.",
+          "romaji": "",
+          "translation_id": "Selamat pagi, Bu. Maaf, saya ketinggalan kereta pukul sepuluh ke Lyon karena macet.",
+          "notes": "Rater berarti ketinggalan atau melewatkan sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "Je comprends. Montrez-moi votre billet, je vais regarder les conditions d'échange.",
+          "romaji": "",
+          "translation_id": "Saya mengerti. Tunjukkan tiket Anda, saya cek syarat penukarannya.",
+          "notes": "Les conditions d'échange adalah ketentuan penukaran tiket."
+        },
+        {
+          "role": "A",
+          "native": "Le voilà. Est-ce que je peux prendre le prochain train avec ce billet ?",
+          "romaji": "",
+          "translation_id": "Ini tiketnya. Apakah saya bisa naik kereta berikutnya dengan tiket ini?",
+          "notes": "Le prochain train berarti kereta berikutnya."
+        },
+        {
+          "role": "B",
+          "native": "Votre tarif est modifiable, mais il y a un supplément de quinze euros pour le train de onze heures vingt.",
+          "romaji": "",
+          "translation_id": "Tarif tiket Anda bisa diubah, tapi ada biaya tambahan lima belas euro untuk kereta pukul 11.20.",
+          "notes": "Un supplément adalah biaya selisih tambahan."
+        },
+        {
+          "role": "A",
+          "native": "D'accord, ce n'est pas grave, je le prends. De quel quai part-il ?",
+          "romaji": "",
+          "translation_id": "Baik, tidak apa-apa, saya ambil yang itu. Berangkat dari peron mana?",
+          "notes": "Le quai berarti peron kereta."
+        },
+        {
+          "role": "B",
+          "native": "Il part du quai G. Voici votre nouveau billet, bon voyage !",
+          "romaji": "",
+          "translation_id": "Berangkat dari peron G. Ini tiket baru Anda, selamat jalan!",
+          "notes": "Bon voyage ! ucapan untuk perjalanan."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-a2-3",
+      "level": "A2",
+      "title": "Cerita Pengalaman Liburan",
+      "situation": "Dua teman mengobrol tentang liburan singkat yang baru saja dijalani di selatan Prancis.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Alors, comment s'est passé ton séjour à Nice la semaine dernière ?",
+          "romaji": "",
+          "translation_id": "Jadi, gimana liburanmu ke Nice minggu lalu?",
+          "notes": "Comment s'est passé...? menanyakan bagaimana suatu acara atau perjalanan berlangsung."
+        },
+        {
+          "role": "B",
+          "native": "C'était génial ! Il a fait super beau et j'ai mangé des spécialités locales tous les jours.",
+          "romaji": "",
+          "translation_id": "Seru banget! Cuacanya cerah sekali dan aku makan hidangan khas setempat setiap hari.",
+          "notes": "Il a fait beau adalah bentuk lampau untuk cuaca cerah."
+        },
+        {
+          "role": "A",
+          "native": "Quelle chance ! Tu as eu le temps de visiter d'autres villages autour ?",
+          "romaji": "",
+          "translation_id": "Beruntung banget! Kamu sempat mampir ke desa-desa lain di sekitarnya?",
+          "notes": "Avoir le temps de... berarti sempat melakukan sesuatu."
+        },
+        {
+          "role": "B",
+          "native": "Oui, je suis allé à Èze en bus. La vue sur la mer depuis la colline était incroyable.",
+          "romaji": "",
+          "translation_id": "Ya, aku naik bus ke Èze. Pemandangan laut dari atas bukitnya luar biasa.",
+          "notes": "Kata kerja aller memakai kata bantu être dalam bentuk lampau (je suis allé)."
+        },
+        {
+          "role": "A",
+          "native": "Tu as pris plein de photos, j'imagine ? J'aimerais bien voir ça !",
+          "romaji": "",
+          "translation_id": "Pasti kamu ambil banyak foto ya? Aku pengin banget lihat!",
+          "notes": "Prendre des photos berarti memotret."
+        },
+        {
+          "role": "B",
+          "native": "Bien sûr, je t'envoie l'album ce soir quand je rentre chez moi.",
+          "romaji": "",
+          "translation_id": "Tentu, nanti malam kukirim albumnya pas aku sampai rumah.",
+          "notes": "Rentrer chez soi artinya pulang ke rumah sendiri."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-a2-4",
+      "level": "A2",
+      "title": "Pengembalian Barang di Toko",
+      "situation": "Pembeli datang ke layanan pelanggan untuk mengembalikan pakaian yang jahitannya lepas.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Staf Layanan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Bonjour. J'ai acheté ce pull mardi dernier, mais j'ai remarqué un petit défaut sur la manche.",
+          "romaji": "",
+          "translation_id": "Selamat siang. Saya membeli sweter ini Selasa lalu, tapi saya melihat ada cacat kecil di bagian lengan.",
+          "notes": "Un défaut berarti cacat atau kerusakan produksi."
+        },
+        {
+          "role": "B",
+          "native": "Ah oui, en effet, la couture est abîmée. Avez-vous gardé le ticket de caisse ?",
+          "romaji": "",
+          "translation_id": "Oh ya, memang jahitannya rusak. Apakah Anda masih menyimpan struk belanjanya?",
+          "notes": "Le ticket de caisse adalah struk kasir."
+        },
+        {
+          "role": "A",
+          "native": "Oui, le voici. Est-ce qu'il est possible de l'échanger contre un autre ?",
+          "romaji": "",
+          "translation_id": "Ya, ini dia. Apakah bisa ditukar dengan yang lain?",
+          "notes": "Échanger contre... berarti menukar dengan barang pengganti."
+        },
+        {
+          "role": "B",
+          "native": "Malheureusement, nous n'avons plus votre taille en stock. Préférez-vous un avoir ou un remboursement ?",
+          "romaji": "",
+          "translation_id": "Sayangnya ukuran Anda sudah habis di stok. Anda lebih suka voucher belanja atau pengembalian uang?",
+          "notes": "Un avoir adalah voucher kredit toko, sedangkan remboursement adalah pengembalian uang."
+        },
+        {
+          "role": "A",
+          "native": "Je préfère un remboursement sur ma carte, s'il vous plaît.",
+          "romaji": "",
+          "translation_id": "Saya lebih memilih pengembalian dana ke kartu saya, tolong.",
+          "notes": "Préférer berarti lebih memilih."
+        },
+        {
+          "role": "B",
+          "native": "Très bien, je fais le nécessaire tout de suite. Le montant arrivera sous deux jours.",
+          "romaji": "",
+          "translation_id": "Baik, saya proses sekarang juga. Dananya akan masuk dalam dua hari.",
+          "notes": "Faire le nécessaire adalah ungkapan sopan yang berarti mengurus prosedur yang diperlukan."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-a2-5",
+      "level": "A2",
+      "title": "Mendaftar di Perpustakaan",
+      "situation": "Pengunjung baru mendaftar untuk membuat kartu anggota perpustakaan kota.",
+      "register": "polite",
+      "roles": {
+        "A": "Pengunjung",
+        "B": "Pustakawan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Bonjour ! Je viens d'arriver dans le quartier et je voudrais m'inscrire à la bibliothèque.",
+          "romaji": "",
+          "translation_id": "Selamat pagi! Saya baru pindah ke kawasan ini dan ingin mendaftar di perpustakaan.",
+          "notes": "Venir de + infinitif menyatakan hal yang baru saja terjadi."
+        },
+        {
+          "role": "B",
+          "native": "Bienvenue ! C'est gratuit pour les habitants de la ville. Vous avez une pièce d'identité ?",
+          "romaji": "",
+          "translation_id": "Selamat datang! Gratis untuk warga kota ini. Anda membawa kartu identitas?",
+          "notes": "Une pièce d'identité adalah dokumen identitas resmi."
+        },
+        {
+          "role": "A",
+          "native": "Oui, j'ai mon passeport et une attestation de domicile sur mon téléphone.",
+          "romaji": "",
+          "translation_id": "Ya, saya bawa paspor dan surat keterangan domisili di ponsel saya.",
+          "notes": "Une attestation de domicile sering diminta untuk pendaftaran layanan kota di Prancis."
+        },
+        {
+          "role": "B",
+          "native": "C'est parfait. Remplissez juste ce petit formulaire pendant que je prépare votre carte.",
+          "romaji": "",
+          "translation_id": "Pas sekali. Silakan isi formulir singkat ini sambil saya siapkan kartu Anda.",
+          "notes": "Pendant que berarti sementara atau selagi."
+        },
+        {
+          "role": "A",
+          "native": "Voilà, c'est fait. Combien de livres puis-je emprunter à la fois ?",
+          "romaji": "",
+          "translation_id": "Ini sudah selesai. Berapa buku yang boleh saya pinjam sekaligus?",
+          "notes": "Emprunter berarti meminjam dari orang lain atau perpustakaan."
+        },
+        {
+          "role": "B",
+          "native": "Jusqu'à dix documents pour une durée de trois semaines. Bonne lecture !",
+          "romaji": "",
+          "translation_id": "Maksimal sepuluh koleksi untuk masa pinjam tiga minggu. Selamat membaca!",
+          "notes": "Bonne lecture ! adalah ucapan khas pustakawan."
+        }
+      ]
+    }
+  ],
+  "B1": [
+    {
+      "id": "rp-fr-b1-1",
+      "level": "B1",
+      "title": "Mengatur Ulang Jadwal Rapat Tim",
+      "situation": "Koordinator proyek menghubungi rekan kerja untuk memajukan rapat persiapan sebelum presentasi klien.",
+      "register": "polite",
+      "roles": {
+        "A": "Koordinator",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Bonjour Karim. Comme le client a avancé la présentation à jeudi, j'aimerais qu'on décale notre réunion de préparation à demain matin.",
+          "romaji": "",
+          "translation_id": "Halo Karim. Karena klien memajukan jadwal presentasi ke hari Kamis, saya ingin kita menggeser rapat persiapan ke besok pagi.",
+          "notes": "Avancer berarti memajukan jadwal; décaler berarti menggeser."
+        },
+        {
+          "role": "B",
+          "native": "Bonjour Sophie. Demain matin ça m'arrange, mais je dois encore terminer l'analyse des chiffres avant qu'on se voie.",
+          "romaji": "",
+          "translation_id": "Halo Sophie. Besok pagi cocok untuk saya, tapi saya masih harus menyelesaikan analisis angka sebelum kita bertemu.",
+          "notes": "Avant que selalu diikuti bentuk subjonctif (qu'on se voie)."
+        },
+        {
+          "role": "A",
+          "native": "Pas de souci. Est-ce que dix heures trente vous laisserait assez de temps pour finaliser les graphiques ?",
+          "romaji": "",
+          "translation_id": "Tidak masalah. Apakah pukul setengah sebelas memberi Anda cukup waktu untuk merampungkan grafiknya?",
+          "notes": "Laisser assez de temps berarti memberi waktu yang cukup."
+        },
+        {
+          "role": "B",
+          "native": "Oui, à dix heures trente je serai prêt. D'ailleurs, faut-il aussi inviter Thomas pour la partie technique ?",
+          "romaji": "",
+          "translation_id": "Ya, pukul setengah sebelas saya sudah siap. Ngomong-ngomong, apakah kita juga perlu mengundang Thomas untuk bagian teknis?",
+          "notes": "D'ailleurs digunakan untuk menambah informasi atau pertanyaan terkait."
+        },
+        {
+          "role": "A",
+          "native": "Bonne remarque, je vais lui envoyer l'invitation tout de suite pour qu'il puisse préparer ses réponses.",
+          "romaji": "",
+          "translation_id": "Masukan bagus, saya langsung kirim undangannya supaya dia bisa menyiapkan jawabannya.",
+          "notes": "Pour que juga memicu penggunaan subjonctif (qu'il puisse)."
+        },
+        {
+          "role": "B",
+          "native": "Parfait, je vous enverrai le document mis à jour une heure avant la réunion.",
+          "romaji": "",
+          "translation_id": "Sempurna, saya akan kirim dokumen terbarunya satu jam sebelum rapat.",
+          "notes": "Mis à jour berarti telah diperbarui."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-b1-2",
+      "level": "B1",
+      "title": "Diskusi Gaya Hidup Sehat",
+      "situation": "Dua teman bertukar pengalaman mengenai perubahan kebiasaan tidur dan manajemen stres.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Tu as l'air beaucoup plus reposé ces derniers temps. Tu as changé quelque chose dans ta routine ?",
+          "romaji": "",
+          "translation_id": "Kamu kelihatan jauh lebih segar belakangan ini. Ada yang kamu ubah dari rutinitasmu?",
+          "notes": "Ces derniers temps berarti akhir-akhir ini."
+        },
+        {
+          "role": "B",
+          "native": "Oui, j'ai arrêté de regarder mon téléphone au lit et je ne bois plus de café après quatorze heures.",
+          "romaji": "",
+          "translation_id": "Iya, aku berhenti main ponsel di kasur dan nggak minum kopi lagi setelah jam dua siang.",
+          "notes": "Ne... plus berarti tidak lagi."
+        },
+        {
+          "role": "A",
+          "native": "Sérieux ? Et tu as vu une vraie différence rapidement ?",
+          "romaji": "",
+          "translation_id": "Serius? Terus langsung kerasa bedanya dalam waktu cepat?",
+          "notes": "Sérieux ? adalah respons santai untuk mengekspresikan keterkejutan."
+        },
+        {
+          "role": "B",
+          "native": "Au bout d'une semaine seulement ! Je m'endors plus vite et j'ai moins de coups de barre l'après-midi.",
+          "romaji": "",
+          "translation_id": "Cuma dalam seminggu! Aku lebih cepat terlelap dan nggak gampang mengantuk berat pas siang.",
+          "notes": "Un coup de barre adalah ungkapan sehari-hari untuk rasa lelah atau kantuk mendadak."
+        },
+        {
+          "role": "A",
+          "native": "Il faudrait vraiment que j'essaie, parce qu'en ce moment je dors à peine six heures par nuit.",
+          "romaji": "",
+          "translation_id": "Aku kayaknya beneran harus coba deh, soalnya sekarang tidurku paling cuma enam jam semalam.",
+          "notes": "À peine berarti hampir tidak sampai atau nyaris hanya."
+        },
+        {
+          "role": "B",
+          "native": "Commence juste par laisser ton chargeur dans le salon ce soir, tu verras que c'est déjà plus facile.",
+          "romaji": "",
+          "translation_id": "Mulai saja dari naruh pengisi dayamu di ruang tamu malam ini, nanti kerasa jauh lebih gampang.",
+          "notes": "Commencer par + infinitif berarti memulai suatu langkah dengan melakukan sesuatu."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-b1-3",
+      "level": "B1",
+      "title": "Konsultasi Alergi di Apotek",
+      "situation": "Pelanggan menjelaskan gejala alergi musiman kepada apoteker untuk mendapatkan obat yang tepat.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Apoteker"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Bonjour. Depuis deux ou trois jours, j'éternue sans arrêt et j'ai les yeux qui piquent.",
+          "romaji": "",
+          "translation_id": "Selamat siang. Sejak dua tiga hari lalu saya bersin terus-menerus dan mata terasa perih.",
+          "notes": "Sans arrêt berarti tanpa henti."
+        },
+        {
+          "role": "B",
+          "native": "Avez-vous de la fièvre ou des courbatures, ou est-ce que cela ressemble plutôt à une allergie saisonnière ?",
+          "romaji": "",
+          "translation_id": "Apakah Anda demam atau pegal-pegal, atau gejalanya lebih mirip alergi musiman?",
+          "notes": "Les courbatures berarti nyeri otot atau badan pegal."
+        },
+        {
+          "role": "A",
+          "native": "Je n'ai pas de fièvre du tout, mais ça s'aggrave dès que je sors dans le parc.",
+          "romaji": "",
+          "translation_id": "Saya tidak demam sama sekali, tapi langsung memburuk begitu saya keluar ke taman.",
+          "notes": "Dès que berarti begitu atau segera setelah."
+        },
+        {
+          "role": "B",
+          "native": "C'est typique du pollen au printemps. Je peux vous donner des antihistaminiques sans ordonnance et un collyre apaisant.",
+          "romaji": "",
+          "translation_id": "Itu ciri khas alergi serbuk sari musim semi. Saya bisa beri obat antihistamin tanpa resep dan obat tetes mata penenang.",
+          "notes": "Sans ordonnance berarti dapat dibeli tanpa resep dokter."
+        },
+        {
+          "role": "A",
+          "native": "Merci. Est-ce que ces comprimés donnent sommeil ? Je dois conduire cet après-midi.",
+          "romaji": "",
+          "translation_id": "Terima kasih. Apakah tablet ini menyebabkan kantuk? Saya harus menyetir siang ini.",
+          "notes": "Donner sommeil berarti membuat mengantuk."
+        },
+        {
+          "role": "B",
+          "native": "Cette formule-là ne provoque généralement pas de somnolence, prenez-en un comprimé par jour pendant le repas.",
+          "romaji": "",
+          "translation_id": "Formula yang ini umumnya tidak menyebabkan kantuk, minum satu tablet sehari saat makan.",
+          "notes": "La somnolence adalah istilah medis yang tepat untuk rasa kantuk."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-b1-4",
+      "level": "B1",
+      "title": "Menawar Harga di Pasar Barang Antik",
+      "situation": "Pembeli bernegosiasi dengan sopan untuk membeli cermin tua di pasar loak akhir pekan.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Pedagang"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Bonjour, ce petit miroir doré est superbe. Vous l'avez depuis longtemps ?",
+          "romaji": "",
+          "translation_id": "Selamat pagi, cermin kecil berwarna emas ini bagus sekali. Sudah lama Anda simpan?",
+          "notes": "Superbe menyatakan kekaguman secara alami."
+        },
+        {
+          "role": "B",
+          "native": "Merci ! Je l'ai trouvé dans une brocante en Normandie, il date des années cinquante.",
+          "romaji": "",
+          "translation_id": "Terima kasih! Saya menemukannya di pasar antik di Normandia, berasal dari tahun lima puluhan.",
+          "notes": "Dater des années... berarti berasal dari era tahun sekian."
+        },
+        {
+          "role": "A",
+          "native": "Il est affiché à quatre-vingts euros, mais j'ai remarqué une légère rayure sur le cadre. Pourriez-vous faire un geste ?",
+          "romaji": "",
+          "translation_id": "Harganya tertera delapan puluh euro, tapi saya lihat ada goresan halus di bingkainya. Bisakah diberi potongan sedikit?",
+          "notes": "Faire un geste (commercial) adalah ungkapan sopan untuk meminta diskon."
+        },
+        {
+          "role": "B",
+          "native": "C'est vrai qu'il a vécu, c'est aussi ce qui fait son charme. Je peux descendre à soixante-dix euros.",
+          "romaji": "",
+          "translation_id": "Memang ada bekas pemakaian, justru itu yang memberi daya tariknya. Saya bisa turunkan ke tujuh puluh euro.",
+          "notes": "Faire son charme berarti menjadi daya tarik khasnya."
+        },
+        {
+          "role": "A",
+          "native": "Si je vous prends aussi ce vieux bougeoir en laiton, vous me faites le lot à quatre-vingts euros ?",
+          "romaji": "",
+          "translation_id": "Kalau saya sekalian ambil tempat lilin kuningan tua ini, boleh sepaket delapan puluh euro?",
+          "notes": "Faire le lot à... artinya memberi harga paket gabungan."
+        },
+        {
+          "role": "B",
+          "native": "Allez, c'est d'accord pour quatre-vingts euros les deux. Je vais vous les emballer avec du papier journal.",
+          "romaji": "",
+          "translation_id": "Baiklah, sepakat delapan puluh euro untuk keduanya. Saya bungkuskan dengan kertas koran ya.",
+          "notes": "Allez, c'est d'accord menandakan kesepakatan harga tercapai."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-b1-5",
+      "level": "B1",
+      "title": "Membahas Film yang Baru Ditonton",
+      "situation": "Dua teman mengobrol di kafe setelah menonton film drama terbaru.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Franchement, qu'est-ce que tu as pensé du film ? Tu n'as pas trouvé le rythme un peu lent au début ?",
+          "romaji": "",
+          "translation_id": "Jujur deh, menurutmu filmnya gimana? Menurutmu temponya nggak agak lambat di awal?",
+          "notes": "Franchement dipakai untuk meminta atau memberi pendapat jujur."
+        },
+        {
+          "role": "B",
+          "native": "Un peu, c'est vrai, mais cette lenteur servait bien à installer l'ambiance entre les personnages.",
+          "romaji": "",
+          "translation_id": "Agak sih, betul, tapi tempo lambat itu membantu membangun suasana antarkarakter.",
+          "notes": "Servir à + infinitif berarti berfungsi untuk sesuatu."
+        },
+        {
+          "role": "A",
+          "native": "C'est pas faux. En revanche, la scène finale m'a complètement pris par surprise.",
+          "romaji": "",
+          "translation_id": "Ada benarnya juga. Sebaliknya, adegan penutupnya benar-benar bikin aku kaget.",
+          "notes": "En revanche berfungsi sebagai kata hubung kontras (sebaliknya)."
+        },
+        {
+          "role": "B",
+          "native": "Moi aussi ! Je ne m'attendais pas du tout à ce qu'elle décide de rester malgré tout.",
+          "romaji": "",
+          "translation_id": "Aku juga! Sama sekali nggak nyangka dia bakal memutuskan tinggal meski ada masalah itu.",
+          "notes": "S'attendre à ce que selalu diikuti subjonctif (qu'elle décide)."
+        },
+        {
+          "role": "A",
+          "native": "Et la musique était magnifique. On sent que le réalisateur a soigné chaque détail.",
+          "romaji": "",
+          "translation_id": "Dan musiknya indah banget. Terasa kalau sutradaranya menggarap tiap detail dengan teliti.",
+          "notes": "Soigner berarti merawat atau mengerjakan dengan sangat rapi."
+        },
+        {
+          "role": "B",
+          "native": "Totalement d'accord. Je crois même que je le reverrai quand il sortira en streaming.",
+          "romaji": "",
+          "translation_id": "Setuju seratus persen. Aku bahkan kayaknya mau nonton ulang pas rilis di streaming nanti.",
+          "notes": "Je le reverrai adalah bentuk futur simple dari revoir (menonton ulang)."
+        }
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "id": "rp-fr-b2-1",
+      "level": "B2",
+      "title": "Presentasi Fitur Produk Baru",
+      "situation": "Manajer produk menanyakan landasan data sebelum menyetujui pengembangan fitur baru.",
+      "register": "polite",
+      "roles": {
+        "A": "Manajer Produk",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Merci pour votre présentation, Clara. Avant de mobiliser l'équipe technique, j'aimerais savoir sur quels retours concrets repose cette nouvelle fonctionnalité.",
+          "romaji": "",
+          "translation_id": "Terima kasih atas presentasinya, Clara. Sebelum mengerahkan tim teknis, saya ingin tahu umpan balik nyata apa yang mendasari fitur baru ini.",
+          "notes": "Reposer sur berarti bertumpu atau didasarkan pada suatu bukti."
+        },
+        {
+          "role": "B",
+          "native": "Elle répond directement à une demande récurrente : près de quarante pour cent de nos abonnés abandonnent leur panier faute de pouvoir comparer deux offres côte à côte.",
+          "romaji": "",
+          "translation_id": "Fitur ini menjawab langsung keluhan berulang: hampir empat puluh persen pelanggan batal berlangganan karena tidak bisa membandingkan dua paket secara berdampingan.",
+          "notes": "Faute de berarti karena kekurangan atau ketiadaan sesuatu."
+        },
+        {
+          "role": "A",
+          "native": "Ce chiffre est parlant. Néanmoins, n'y a-t-il pas un risque d'alourdir une interface que nos utilisateurs apprécient justement pour sa simplicité ?",
+          "romaji": "",
+          "translation_id": "Angka itu cukup meyakinkan. Meski demikian, bukankah ada risiko membebani antarmuka yang justru disukai pengguna karena kesederhanaannya?",
+          "notes": "Alourdir berarti membuat sesuatu terasa lebih berat atau rumit."
+        },
+        {
+          "role": "B",
+          "native": "C'est une préoccupation légitime. C'est pourquoi nous avons conçu un tiroir dépliable qui reste discret tant que l'utilisateur n'en a pas besoin.",
+          "romaji": "",
+          "translation_id": "Itu kekhawatiran yang wajar. Karena itulah kami merancang panel lipat yang tetap ringkas selama pengguna belum memerlukannya.",
+          "notes": "Tant que berarti selama kondisi tertentu berlangsung."
+        },
+        {
+          "role": "A",
+          "native": "Bien pensé. Dans ce cas, pourrions-nous d'abord tester ce prototype auprès d'un panel restreint pendant deux semaines ?",
+          "romaji": "",
+          "translation_id": "Dirancang dengan baik. Kalau begitu, bisakah kita menguji purwarupa ini dulu pada kelompok kecil pengguna selama dua minggu?",
+          "notes": "Auprès de digunakan untuk merujuk kelompok sasaran survei atau uji coba."
+        },
+        {
+          "role": "B",
+          "native": "Absolument. Nous mesurerons le taux de conversion sur ce groupe avant d'envisager un déploiement général.",
+          "romaji": "",
+          "translation_id": "Tentu. Kami akan mengukur rasio konversi pada kelompok itu sebelum mempertimbangkan peluncuran menyeluruh.",
+          "notes": "Envisager berarti mempertimbangkan atau merencanakan secara matang."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-b2-2",
+      "level": "B2",
+      "title": "Menyikapi Berita di Media Sosial",
+      "situation": "Seorang jurnalis dan temannya mendiskusikan penyebaran informasi keliru akibat judul berita yang sensasional.",
+      "register": "casual",
+      "roles": {
+        "A": "Jurnalis",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "À force de relayer des titres choc sans même lire l'article, les internautes finissent par amplifier les rumeurs autant que certains médias.",
+          "romaji": "",
+          "translation_id": "Karena terus membagikan judul sensasional tanpa membaca isinya, warganet akhirnya ikut membesarkan rumor sama seperti sebagian media.",
+          "notes": "À force de + infinitif menunjukkan akibat dari kebiasaan yang berulang."
+        },
+        {
+          "role": "B",
+          "native": "Je suis d'accord, mais il faut aussi reconnaître que les plateformes récompensent l'indignation immédiate plutôt que la nuance.",
+          "romaji": "",
+          "translation_id": "Aku setuju, tapi perlu diakui juga bahwa platform digital lebih menguntungkan kemarahan instan daripada pembahasan yang bernuansa.",
+          "notes": "Plutôt que berarti alih-alih atau ketimbang."
+        },
+        {
+          "role": "A",
+          "native": "C'est indéniable. Le problème, c'est qu'une fois qu'une fausse information a circulé pendant vingt-quatre heures, le démenti touche dix fois moins de monde.",
+          "romaji": "",
+          "translation_id": "Itu tak terbantahkan. Masalahnya, begitu informasi keliru beredar selama dua puluh empat jam, klarifikasinya menjangkau sepuluh kali lebih sedikit orang.",
+          "notes": "Un démenti adalah bantahan atau klarifikasi resmi."
+        },
+        {
+          "role": "B",
+          "native": "D'où l'importance d'apprendre très tôt à recouper les sources, non ? Sinon chacun s'enferme dans sa propre bulle d'opinion.",
+          "romaji": "",
+          "translation_id": "Dari situlah pentingnya belajar memeriksa silang sumber sejak dini, bukan? Kalau tidak, semua orang terkunci di gelembung opininya masing-masing.",
+          "notes": "Recouper les sources adalah istilah jurnalistik untuk memverifikasi dari beberapa sumber."
+        },
+        {
+          "role": "A",
+          "native": "Tout à fait. Et en tant que lecteurs, prendre trente secondes pour vérifier la date et l'auteur change déjà beaucoup de choses.",
+          "romaji": "",
+          "translation_id": "Betul sekali. Dan sebagai pembaca, meluangkan tiga puluh detik untuk mengecek tanggal dan penulisnya saja sudah sangat membantu.",
+          "notes": "En tant que berarti dalam kapasitas sebagai...."
+        },
+        {
+          "role": "B",
+          "native": "C'est un réflexe simple à adopter, encore faut-il accepter de douter de ce qui confirme nos propres préjugés.",
+          "romaji": "",
+          "translation_id": "Itu kebiasaan sederhana untuk diterapkan, asalkan kita juga mau meragukan hal yang kebetulan membenarkan prasangka kita sendiri.",
+          "notes": "Encore faut-il... adalah struktur B2 untuk menekankan syarat yang tidak mudah."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-b2-3",
+      "level": "B2",
+      "title": "Menangani Keterlambatan Pemasok",
+      "situation": "Manajer operasional meminta penjelasan dan rencana pemulihan kepada pemasok logistik yang terlambat mengirim barang.",
+      "register": "polite",
+      "roles": {
+        "A": "Manajer Operasional",
+        "B": "Pemasok"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Monsieur Laurent, c'est la troisième livraison consécutive qui arrive hors délai. Cela met nos propres engagements vis-à-vis de nos distributeurs en difficulté.",
+          "romaji": "",
+          "translation_id": "Pak Laurent, ini sudah pengiriman ketiga berturut-turut yang datang melewati batas waktu. Hal ini menyulitkan komitmen kami kepada para distributor.",
+          "notes": "Hors délai berarti melewati tenggat waktu yang ditetapkan."
+        },
+        {
+          "role": "B",
+          "native": "Je vous présente toutes nos excuses, madame. Une panne sur notre ligne d'emballage a perturbé toute la chaîne cette semaine.",
+          "romaji": "",
+          "translation_id": "Saya menyampaikan permohonan maaf sebesar-besarnya, Bu. Gangguan pada lini pengemasan kami mengacaukan seluruh rantai kerja minggu ini.",
+          "notes": "Perturber berarti mengganggu jalannya suatu sistem."
+        },
+        {
+          "role": "A",
+          "native": "Je peux entendre l'incident technique, mais nous devons désormais sécuriser les livraisons du mois prochain. Quelles mesures concrètes mettez-vous en place ?",
+          "romaji": "",
+          "translation_id": "Saya bisa memahami kendala teknisnya, tetapi sekarang kita harus mengamankan pengiriman bulan depan. Langkah konkret apa yang Anda terapkan?",
+          "notes": "Mettre en place berarti menerapkan atau menyiapkan suatu tindakan."
+        },
+        {
+          "role": "B",
+          "native": "Dès lundi, nous transférons trente pour cent de votre volume vers notre second entrepôt afin d'éviter tout goulet d'étranglement.",
+          "romaji": "",
+          "translation_id": "Mulai Senin, kami mengalihkan tiga puluh persen volume Anda ke gudang kedua kami agar tidak terjadi penumpukan antrean.",
+          "notes": "Un goulet d'étranglement adalah istilah operasional untuk bottleneck atau titik sumbatan."
+        },
+        {
+          "role": "A",
+          "native": "Très bien, mais j'attends également un suivi hebdomadaire chaque vendredi matin pour anticiper le moindre décalage.",
+          "romaji": "",
+          "translation_id": "Baik, tetapi saya juga mengharapkan laporan pemantauan mingguan setiap Jumat pagi agar setiap pergeseran jadwal bisa diantisipasi.",
+          "notes": "Le moindre berarti sekecil apa pun."
+        },
+        {
+          "role": "B",
+          "native": "C'est entendu. Je vous transmettrai personnellement ce point de situation dès la fin de la semaine.",
+          "romaji": "",
+          "translation_id": "Disepakati. Saya pribadi akan mengirimkan laporan status tersebut mulai akhir minggu ini.",
+          "notes": "C'est entendu menandakan persetujuan profesional atas suatu syarat."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-b2-4",
+      "level": "B2",
+      "title": "Konsultasi Keuangan Pribadi",
+      "situation": "Klien berkonsultasi dengan perencana keuangan mengenai keseimbangan antara dana darurat dan investasi.",
+      "register": "polite",
+      "roles": {
+        "A": "Perencana Keuangan",
+        "B": "Klien"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Avant d'orienter votre épargne vers des placements plus dynamiques, il serait prudent de vérifier si votre matelas de sécurité couvre au moins quatre mois de dépenses.",
+          "romaji": "",
+          "translation_id": "Sebelum mengarahkan tabungan Anda ke instrumen yang lebih agresif, sebaiknya pastikan dulu dana darurat Anda menutupi minimal empat bulan pengeluaran.",
+          "notes": "Le matelas de sécurité adalah istilah populer untuk dana darurat."
+        },
+        {
+          "role": "B",
+          "native": "Actuellement, j'ai mis de côté l'équivalent de trois mois seulement, car je craignais de laisser trop d'argent dormir sur un livret peu rémunérateur.",
+          "romaji": "",
+          "translation_id": "Saat ini saya baru menyisihkan setara tiga bulan saja, karena saya khawatir terlalu banyak uang mengendap di rekening berbunga rendah.",
+          "notes": "Mettre de côté berarti menyisihkan uang atau menabung."
+        },
+        {
+          "role": "A",
+          "native": "C'est compréhensible face à l'inflation, pourtant cette réserve disponible vous évite de devoir vendre vos actifs au pire moment en cas d'imprévu.",
+          "romaji": "",
+          "translation_id": "Hal itu wajar di tengah inflasi, namun cadangan cair ini mencegah Anda terpaksa menjual aset di waktu terburuk bila ada kebutuhan mendadak.",
+          "notes": "En cas d'imprévu berarti apabila terjadi kejadian tak terduga."
+        },
+        {
+          "role": "B",
+          "native": "Vu sous cet angle, c'est logique. Donc vous me conseillez de compléter d'abord ce fonds pendant deux mois ?",
+          "romaji": "",
+          "translation_id": "Dilihat dari sudut pandang itu memang masuk akal. Jadi Anda menyarankan saya melengkapi dana ini dulu selama dua bulan?",
+          "notes": "Vu sous cet angle artinya jika dilihat dari perspektif tersebut."
+        },
+        {
+          "role": "A",
+          "native": "Oui, tout en automatisant dès maintenant un petit virement mensuel vers un fonds diversifié pour prendre l'habitude d'investir régulièrement.",
+          "romaji": "",
+          "translation_id": "Ya, sembari mengotomatiskan transfer bulanan kecil ke reksa dana terdiversifikasi mulai sekarang agar terbiasa berinvestasi rutin.",
+          "notes": "Tout en + participe présent menunjukkan dua tindakan yang berjalan beriringan."
+        },
+        {
+          "role": "B",
+          "native": "Cette approche progressive me rassure beaucoup. Pouvons-nous établir la répartition exacte ensemble dès aujourd'hui ?",
+          "romaji": "",
+          "translation_id": "Pendekatan bertahap ini membuat saya jauh lebih tenang. Bisakah kita menyusun pembagian pastinya bersama hari ini juga?",
+          "notes": "La répartition berarti alokasi atau pembagian porsi."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-b2-5",
+      "level": "B2",
+      "title": "Diskusi Sistem Pendidikan Modern",
+      "situation": "Seorang mahasiswa dan dosen tamu membahas keseimbangan antara teori akademik dan praktik kerja.",
+      "register": "casual",
+      "roles": {
+        "A": "Mahasiswa",
+        "B": "Dosen Tamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Tu ne trouves pas que l'université privilégie encore trop les cours magistraux au détriment de l'expérience pratique ?",
+          "romaji": "",
+          "translation_id": "Menurutmu bukankah universitas masih terlalu mengutamakan kuliah teori dengan mengorbankan pengalaman praktik?",
+          "notes": "Au détriment de berarti dengan merugikan atau mengesampingkan pihak lain."
+        },
+        {
+          "role": "B",
+          "native": "Il y a du vrai dans ce que tu dis, mais une base théorique solide permet justement de ne pas être dépassé quand les outils du métier évoluent.",
+          "romaji": "",
+          "translation_id": "Ada benarnya ucapanmu, tapi fondasi teori yang kuat justru membuat kita tidak ketinggalan zaman ketika alat kerja berubah.",
+          "notes": "Être dépassé berarti tertinggal atau tidak lagi relevan."
+        },
+        {
+          "role": "A",
+          "native": "Certes, mais beaucoup d'étudiants obtiennent leur diplôme sans avoir jamais géré un vrai projet en équipe sous contrainte de temps.",
+          "romaji": "",
+          "translation_id": "Betul sih, tapi banyak mahasiswa lulus tanpa pernah menangani proyek nyata dalam tim di bawah tekanan waktu.",
+          "notes": "Certes berfungsi untuk mengakui poin lawan sebelum memberi sanggahan."
+        },
+        {
+          "role": "B",
+          "native": "Sur ce point, je te rejoins entièrement : les ateliers encadrés par des professionnels devraient intervenir bien plus tôt dans le cursus.",
+          "romaji": "",
+          "translation_id": "Di poin itu aku sepakat penuh denganmu: lokakarya yang dibimbing praktisi seharusnya hadir jauh lebih awal di kurikulum.",
+          "notes": "Rejoindre quelqu'un sur un point berarti sependapat pada bagian tertentu."
+        },
+        {
+          "role": "A",
+          "native": "Exactement, un semestre en alternance ou un projet réel dès la deuxième année changerait déjà la donne.",
+          "romaji": "",
+          "translation_id": "Tepat sekali, satu semester magang terstruktur atau proyek nyata sejak tahun kedua saja sudah akan mengubah keadaan.",
+          "notes": "Changer la donne adalah idiom yang berarti mengubah situasi secara signifikan."
+        },
+        {
+          "role": "B",
+          "native": "C'est d'ailleurs ce que nous essayons d'intégrer au département dès la rentrée prochaine, avec de vrais cas d'entreprise.",
+          "romaji": "",
+          "translation_id": "Justru itulah yang sedang kami upayakan masuk ke jurusan mulai tahun ajaran depan, lengkap dengan studi kasus perusahaan nyata.",
+          "notes": "La rentrée mengacu pada awal tahun ajaran atau musim masuk kerja/kuliah."
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "id": "rp-fr-c1-1",
+      "level": "C1",
+      "title": "Tata Kelola Data & Privasi",
+      "situation": "Petugas perlindungan data dan arsitek sistem mengevaluasi risiko kepatuhan penyimpanan log akses.",
+      "register": "polite",
+      "roles": {
+        "A": "Petugas Privasi Data",
+        "B": "Arsitek Sistem"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Bien que votre architecture chiffre les données au repos et en transit, la conservation des journaux bruts pendant dix-huit mois me semble difficilement justifiable au regard du principe de minimisation.",
+          "romaji": "",
+          "translation_id": "Meskipun arsitektur Anda mengenkripsi data saat tersimpan maupun dikirim, penyimpanan log mentah selama delapan belas bulan sulit dibenarkan berdasarkan prinsip minimisasi data.",
+          "notes": "Bien que selalu menuntut bentuk subjonctif (chiffre kebetulan sama dengan indikatif, namun strukturnya subjunctive)."
+        },
+        {
+          "role": "B",
+          "native": "Je comprends votre réserve, toutefois nos équipes de sécurité s'appuient sur cet historique pour détecter des schémas d'intrusion étalés dans le temps.",
+          "romaji": "",
+          "translation_id": "Saya memahami keberatan Anda, namun tim keamanan kami bergantung pada riwayat itu untuk mendeteksi pola penyusupan jangka panjang.",
+          "notes": "Une réserve dalam diskusi formal berarti catatan keberatan atau keraguan."
+        },
+        {
+          "role": "A",
+          "native": "N'est-il pas possible de dissocier l'analyse comportementale de l'identité civile en pseudonymisant les identifiants dès la trentième journée ?",
+          "romaji": "",
+          "translation_id": "Tidakkah memungkinkan memisahkan analisis perilaku dari identitas asli dengan melakukan pseudonimisasi pengenal sejak hari ketiga puluh?",
+          "notes": "Dissocier berarti memisahkan dua hal yang sebelumnya terikat."
+        },
+        {
+          "role": "B",
+          "native": "C'est techniquement réalisable, à condition de conserver une table de correspondance isolée dans un coffre distinct pour les cas d'audit légal.",
+          "romaji": "",
+          "translation_id": "Secara teknis itu dapat diwujudkan, dengan syarat tabel pemetaan disimpan terpisah di brankas khusus untuk keperluan audit hukum.",
+          "notes": "À condition de + infinitif menyatakan prasyarat."
+        },
+        {
+          "role": "A",
+          "native": "Sous réserve d'une journalisation stricte des accès à ce coffre et d'une purge automatique à échéance, ce compromis répondrait pleinement aux exigences réglementaires.",
+          "romaji": "",
+          "translation_id": "Dengan syarat pencatatan ketat atas akses ke brankas tersebut dan penghapusan otomatis saat jatuh tempo, kompromi ini sepenuhnya memenuhi ketentuan regulasi.",
+          "notes": "Sous réserve de berarti dengan ketentuan atau bergantung pada terpenuhinya syarat."
+        },
+        {
+          "role": "B",
+          "native": "Entendu, je rédige les spécifications techniques d'ici vendredi afin que nous puissions les valider en comité de conformité.",
+          "romaji": "",
+          "translation_id": "Baik, saya susun spesifikasi teknisnya paling lambat Jumat agar dapat kita sahkan di komite kepatuhan.",
+          "notes": "D'ici vendredi berarti antara sekarang hingga hari Jumat."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-c1-2",
+      "level": "C1",
+      "title": "Strategi Transisi Energi Hijau",
+      "situation": "Peneliti energi dan pembuat kebijakan membahas tantangan dekarbonisasi bagi industri menengah.",
+      "register": "polite",
+      "roles": {
+        "A": "Peneliti Energi",
+        "B": "Pembuat Kebijakan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Sans mécanismes d'accompagnement financier ciblés, la taxe carbone risque de fragiliser les PME industrielles avant même qu'elles n'aient les moyens d'électrifier leurs procédés.",
+          "romaji": "",
+          "translation_id": "Tanpa mekanisme pendampingan finansial yang tepat sasaran, pajak karbon berisiko melemahkan UKM industri sebelum mereka mampu mengelektrifikasi proses produksinya.",
+          "notes": "Fragiliser berarti membuat rentan atau melemahkan ketahanan."
+        },
+        {
+          "role": "B",
+          "native": "C'est précisément pour éviter cet écueil que nous envisageons d'adosser les recettes de cette taxe à un fonds de subvention dédié à la modernisation thermique.",
+          "romaji": "",
+          "translation_id": "Justru untuk menghindari jebakan itu kami berencana mengaitkan penerimaan pajak tersebut dengan dana subsidi khusus modernisasi sistem termal.",
+          "notes": "Un écueil berarti batu sandungan atau bahaya tersembunyi."
+        },
+        {
+          "role": "A",
+          "native": "L'intention est louable, encore faut-il que les démarches administratives ne dissuadent pas les petites structures dépourvues d'équipes juridiques dédiées.",
+          "romaji": "",
+          "translation_id": "Niatnya patut diapresiasi, namun prosedur administratifnya jangan sampai menyurutkan minat perusahaan kecil yang tidak memiliki tim hukum khusus.",
+          "notes": "Dépourvu de berarti tidak memiliki atau kekurangan suatu sumber daya."
+        },
+        {
+          "role": "B",
+          "native": "Vous avez raison. Nous travaillons avec les chambres régionales sur un guichet unique capable de pré-qualifier les dossiers en moins de quinze jours.",
+          "romaji": "",
+          "translation_id": "Anda benar. Kami bekerja sama dengan kamar dagang daerah untuk membuat layanan satu pintu yang mampu memverifikasi berkas dalam kurang dari lima belas hari.",
+          "notes": "Un guichet unique adalah layanan terpadu satu pintu."
+        },
+        {
+          "role": "A",
+          "native": "Par ailleurs, la stabilité du cadre réglementaire compte autant que l'aide directe : aucune entreprise n'investit sur dix ans si les normes changent à chaque législature.",
+          "romaji": "",
+          "translation_id": "Selain itu, stabilitas kerangka regulasi sama pentingnya dengan bantuan langsung: tak ada perusahaan yang berani berinvestasi sepuluh tahun jika aturan berubah tiap periode legislatif.",
+          "notes": "Par ailleurs dipakai untuk menambah argumen penting yang sejajar."
+        },
+        {
+          "role": "B",
+          "native": "Ce constat fait consensus au ministère. C'est pourquoi la trajectoire tarifaire sera inscrite dans une loi de programmation pluriannuelle.",
+          "romaji": "",
+          "translation_id": "Temuan itu sudah menjadi konsensus di kementerian. Karena itulah jalur tarif akan dikunci dalam undang-undang perencanaan multitahun.",
+          "notes": "Faire consensus berarti disepakati bersama secara luas."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-c1-3",
+      "level": "C1",
+      "title": "Evaluasi Risiko Portofolio Investasi",
+      "situation": "Investor institusional menantang asumsi proyeksi imbal hasil yang dipaparkan analis keuangan.",
+      "register": "polite",
+      "roles": {
+        "A": "Investor",
+        "B": "Analis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Monsieur Garnier, vos projections de rendement reposent sur une détente rapide des taux directeurs qui me paraît passablement optimiste au vu des derniers indicateurs.",
+          "romaji": "",
+          "translation_id": "Pak Garnier, proyeksi imbal hasil Anda bertumpu pada pelonggaran cepat suku bunga acuan yang menurut saya agak terlalu optimistis melihat indikator terbaru.",
+          "notes": "Passablement berarti cukup atau agak berlebihan dalam nada formal."
+        },
+        {
+          "role": "B",
+          "native": "Effectivement, le scénario central suppose une baisse graduelle dès le troisième trimestre, mais nous avons également modélisé un scénario de plateau prolongé.",
+          "romaji": "",
+          "translation_id": "Memang benar skenario utama mengasumsikan penurunan bertahap mulai kuartal ketiga, tetapi kami juga memodelkan skenario suku bunga tinggi yang bertahan lama.",
+          "notes": "Un plateau prolongé mengacu pada kondisi stagnan di level tinggi."
+        },
+        {
+          "role": "A",
+          "native": "Et comment se comporte la liquidité du portefeuille si les taux restent élevés douze mois de plus que prévu ?",
+          "romaji": "",
+          "translation_id": "Lalu bagaimana likuiditas portofolio tersebut jika suku bunga tetap tinggi dua belas bulan lebih lama dari perkiraan?",
+          "notes": "Se comporter dalam analisis finansial berarti menunjukkan performa atau reaksi."
+        },
+        {
+          "role": "B",
+          "native": "Dans cette hypothèse dégradée, la poche obligataire à courte duration amortit le repli et nous permet de honorer les rachats sans céder d'actifs illiquides à perte.",
+          "romaji": "",
+          "translation_id": "Dalam asumsi terburuk itu, porsi obligasi berdurasi pendek meredam penurunan dan memungkinkan kami memenuhi penarikan dana tanpa melepas aset tak likuid secara rugi.",
+          "notes": "À perte berarti menjual di bawah harga beli atau rugi."
+        },
+        {
+          "role": "A",
+          "native": "Reste la question de l'exposition sectorielle : quarante pour cent sur les infrastructures numériques, n'est-ce pas un biais de concentration excessif ?",
+          "romaji": "",
+          "translation_id": "Masih ada soal eksposur sektor: empat puluh persen pada infrastruktur digital, bukankah itu bias konsentrasi yang berlebihan?",
+          "notes": "Reste la question de... adalah transisi elegan untuk berpindah ke keberatan berikutnya."
+        },
+        {
+          "role": "B",
+          "native": "Vous soulevez un point juste. Nous pouvons plafonner cette exposition à vingt-cinq pour cent et réallouer l'écart vers des actifs réels indexés sur l'inflation.",
+          "romaji": "",
+          "translation_id": "Anda mengangkat poin yang tepat. Kami dapat membatasi eksposur itu di dua puluh lima persen dan mengalokasikan selisihnya ke aset riil yang terindeks inflasi.",
+          "notes": "Plafonner berarti menetapkan batas atas maksimum."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-c1-4",
+      "level": "C1",
+      "title": "Kolaborasi Tim Lintas Budaya",
+      "situation": "Dua manajer proyek membahas kesalahpahaman gaya komunikasi antara kantor Paris dan mitra di Asia.",
+      "register": "casual",
+      "roles": {
+        "A": "Mitra Kerja",
+        "B": "Kamu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "J'ai eu l'impression lors de la visioconférence que nos partenaires restaient évasifs sur les délais, comme s'ils hésitaient à trancher.",
+          "romaji": "",
+          "translation_id": "Pas rapat video tadi aku merasa mitra kita agak menghindar soal tenggat, seolah mereka ragu mengambil keputusan tegas.",
+          "notes": "Rester évasif berarti menjawab secara tidak langsung atau mengambang."
+        },
+        {
+          "role": "B",
+          "native": "Je ne crois pas que ce soit de l'indécision. Dans leur culture professionnelle, on évite d'opposer un refus frontal en séance plénière tant que l'équipe locale n'a pas été consultée.",
+          "romaji": "",
+          "translation_id": "Kurasa itu bukan keraguan. Dalam budaya kerja mereka, orang menghindari penolakan terbuka di rapat besar sebelum tim lokal diajak berembuk.",
+          "notes": "Un refus frontal berarti penolakan langsung dan blak-blakan."
+        },
+        {
+          "role": "A",
+          "native": "Ah, je comprends mieux ! Chez nous, on attend presque qu'un désaccord s'exprime immédiatement pour avancer plus vite.",
+          "romaji": "",
+          "translation_id": "Oh, sekarang aku lebih paham! Di tempat kita, ketidaksetujuan justru diharapkan langsung diucapkan supaya bisa bergerak lebih cepat.",
+          "notes": "S'exprimer berarti diungkapkan secara terbuka."
+        },
+        {
+          "role": "B",
+          "native": "Exactement. Si tu lis entre les lignes, leurs demandes de précisions techniques signalaient justement que le calendrier initial leur semblait irréaliste.",
+          "romaji": "",
+          "translation_id": "Persis. Kalau kamu baca maksud tersiratnya, pertanyaan mereka soal detail teknis tadi sebenarnya sinyal bahwa jadwal awal terasa tidak realistis.",
+          "notes": "Lire entre les lignes adalah idiom yang sama dengan membaca makna tersirat."
+        },
+        {
+          "role": "A",
+          "native": "Merci de m'avoir éclairé là-dessus. Comment ajuster nos prochains échanges pour que chacun se sente à l'aise ?",
+          "romaji": "",
+          "translation_id": "Makasih sudah kasih pencerahan soal itu. Gimana caranya menyesuaikan rapat berikutnya supaya semua pihak merasa nyaman?",
+          "notes": "Éclairer quelqu'un sur un sujet berarti memberi pemahaman baru."
+        },
+        {
+          "role": "B",
+          "native": "Envoyons l'ordre du jour et les points sensibles quarante-huit heures à l'avance par écrit : ils pourront consulter leurs responsables avant la réunion.",
+          "romaji": "",
+          "translation_id": "Kirim saja agenda dan poin-poin krusial secara tertulis empat puluh delapan jam sebelumnya: jadi mereka bisa berkonsultasi dengan pimpinan mereka sebelum rapat.",
+          "notes": "L'ordre du jour berarti agenda rapat."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-c1-5",
+      "level": "C1",
+      "title": "Reformasi Kurikulum & Berpikir Kritis",
+      "situation": "Dekan fakultas dan pengamat pendidikan membahas pembaruan kurikulum sekolah menengah.",
+      "register": "polite",
+      "roles": {
+        "A": "Pengamat Pendidikan",
+        "B": "Dekan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Monsieur le Doyen, alléger les programmes scolaires n'a de portée véritable que si l'on réforme simultanément des modalités d'évaluation encore trop centrées sur la restitution.",
+          "romaji": "",
+          "translation_id": "Bapak Dekan, menyederhanakan materi pelajaran baru berdampak nyata apabila kita sekaligus mereformasi sistem penilaian yang masih terlalu berpusat pada hafalan.",
+          "notes": "La restitution dalam pedagogi berarti mengulang kembali materi yang dihafal."
+        },
+        {
+          "role": "B",
+          "native": "C'est un diagnostic difficile à contester. Tant que les examens sanctionneront la mémorisation rapide, enseignants et élèves auront intérêt à privilégier le bachotage.",
+          "romaji": "",
+          "translation_id": "Diagnosis itu sulit dibantah. Selama ujian mengutamakan hafalan cepat, guru dan siswa akan terdorong mengandalkan belajar sistem kebut.",
+          "notes": "Le bachotage adalah istilah khas pendidikan Prancis untuk belajar intensif demi lulus ujian tanpa pemahaman mendalam."
+        },
+        {
+          "role": "A",
+          "native": "Dès lors, ne faudrait-il pas introduire davantage d'épreuves de synthèse argumentée où les élèves mobilisent plusieurs disciplines sur un problème inédit ?",
+          "romaji": "",
+          "translation_id": "Kalau begitu, tidakkah sebaiknya kita memperbanyak ujian sintesis argumentatif di mana siswa memadukan beberapa disiplin ilmu untuk memecahkan persoalan baru?",
+          "notes": "Dès lors berarti oleh karena itu atau sejak titik itu."
+        },
+        {
+          "role": "B",
+          "native": "Oui, mais cela suppose un accompagnement massif du corps enseignant : corriger des travaux ouverts exige bien plus de temps et de grilles rigoureuses qu'un questionnaire standardisé.",
+          "romaji": "",
+          "translation_id": "Ya, tetapi hal itu menuntut dukungan besar bagi tenaga pengajar: memeriksa esai terbuka memerlukan waktu lebih lama dan rubrik ketat dibanding soal pilihan ganda.",
+          "notes": "Le corps enseignant berarti jajaran tenaga pengajar secara kolektif."
+        },
+        {
+          "role": "A",
+          "native": "Sans doute, et pourtant c'est le seul moyen d'ancrer l'esprit critique dans la pratique quotidienne plutôt que dans les seuls discours officiels.",
+          "romaji": "",
+          "translation_id": "Tentu saja, namun itulah satu-satunya cara menanamkan nalar kritis dalam praktik harian, bukan sekadar dalam pidato resmi.",
+          "notes": "Ancrer dans... berarti menanamkan kuat ke dalam suatu praktik."
+        },
+        {
+          "role": "B",
+          "native": "Nous lançons justement une expérimentation dans douze lycées pilotes dès septembre afin de mesurer l'impact réel sur la charge de correction.",
+          "romaji": "",
+          "translation_id": "Kami kebetulan meluncurkan uji coba di dua belas sekolah percontohan mulai September untuk mengukur dampak nyatanya terhadap beban koreksi guru.",
+          "notes": "Lycées pilotes berarti sekolah menengah percontohan."
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "id": "rp-fr-c2-1",
+      "level": "C2",
+      "title": "Debat Seni & Komersialisasi",
+      "situation": "Kurator seni kontemporer dan seorang perupa memperdebatkan ketegangan antara kritik sosial dan pasar kolektor.",
+      "register": "casual",
+      "roles": {
+        "A": "Kurator",
+        "B": "Seniman"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "À force d'institutionnaliser la subversion, le marché de l'art contemporain ne parvient-il pas à neutraliser ce qu'il prétend précisément célébrer ?",
+          "romaji": "",
+          "translation_id": "Karena terus melembagakan pemberontakan artistik, bukankah pasar seni kontemporer akhirnya menumpulkan daya kritis yang justru diklaimnya sedang dirayakan?",
+          "notes": "Institutionnaliser la subversion menggambarkan paradoks ketika karya anti-kemapanan dijadikan komoditas mapan."
+        },
+        {
+          "role": "B",
+          "native": "Le paradoxe est réel, mais refuser par principe toute visibilité marchande revient souvent à se condamner à l'entre-soi confidentiel sans incidence sur l'espace public.",
+          "romaji": "",
+          "translation_id": "Paradoks itu nyata, tetapi menolak mentah-mentah segala keterlihatan pasar sering kali sama dengan mengurung diri di lingkaran sempit tanpa dampak di ruang publik.",
+          "notes": "L'entre-soi adalah istilah sosiologis Prancis untuk lingkungan eksklusif yang tertutup."
+        },
+        {
+          "role": "A",
+          "native": "Pourtant, dès qu'une démarche plastique devient immédiatement reconnaissable comme une signature rentable, l'exigence formelle cède vite le pas à la déclinaison en série.",
+          "romaji": "",
+          "translation_id": "Namun begitu pendekatan visual langsung terbaca sebagai ciri khas yang laris, tuntutan kedalaman bentuk cepat tergantikan oleh pengulangan produksi seri.",
+          "notes": "Céder le pas à berarti kalah atau memberi jalan kepada sesuatu yang lain."
+        },
+        {
+          "role": "B",
+          "native": "C'est là que se joue la probité de l'artiste : accepter l'économie de l'exposition comme un moyen de production, jamais comme l'horizon ultime de l'œuvre.",
+          "romaji": "",
+          "translation_id": "Di situlah integritas seniman diuji: menerima ekonomi pameran sebagai sarana produksi, bukan sekali-kali sebagai tujuan akhir karya.",
+          "notes": "La probité berarti kejujuran moral dan integritas tinggi."
+        },
+        {
+          "role": "A",
+          "native": "Encore faut-il que les galeries et les fondations acceptent de financer l'échec ou la bifurcation plutôt que d'exiger une continuité rassurante.",
+          "romaji": "",
+          "translation_id": "Syaratnya galeri dan yayasan pun harus mau membiayai kegagalan atau belokan artistik, alih-alih menuntut konsistensi gaya yang aman bagi pasar.",
+          "notes": "Une bifurcation berarti perubahan haluan atau percabangan arah baru."
+        },
+        {
+          "role": "B",
+          "native": "C'est pourquoi les lieux indépendants restent irremplaçables : ils préservent un droit à l'expérimentation brute que la spéculation finit toujours par policer.",
+          "romaji": "",
+          "translation_id": "Itulah sebabnya ruang seni independen tetap tak tergantikan: mereka menjaga hak bereksperimen mentah yang pada akhirnya selalu dijinakkan oleh spekulasi pasar.",
+          "notes": "Policer dalam arti kiasan berarti merapikan atau membatasi agar sesuai norma."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-c2-2",
+      "level": "C2",
+      "title": "Analisis Tren Demografi & Kota",
+      "situation": "Demografer dan perencana wilayah membedah implikasi penuaan penduduk terhadap infrastruktur perkotaan.",
+      "register": "polite",
+      "roles": {
+        "A": "Demografer",
+        "B": "Perencana Wilayah"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Madame la Directrice, réduire le vieillissement démographique à une simple équation budgétaire occulte la transformation profonde des usages urbains qu'il induit.",
+          "romaji": "",
+          "translation_id": "Ibu Direktur, menyederhanakan penuaan demografis menjadi sekadar hitungan anggaran justru menutupi perubahan mendalam pola ruang kota yang ditimbulkannya.",
+          "notes": "Occulter berarti menyembunyikan atau mengaburkan fakta penting."
+        },
+        {
+          "role": "B",
+          "native": "Je vous l'accorde volontiers. Nos métropoles ont été dessinées pour des actifs hypermobiles, laissant peu de place à la perte d'autonomie progressive.",
+          "romaji": "",
+          "translation_id": "Saya sependapat dengan Anda. Kota-kota besar kita dirancang untuk pekerja bermobilitas tinggi, sehingga kurang memberi ruang bagi penurunan kemandirian secara bertahap.",
+          "notes": "Je vous l'accorde volontiers adalah ungkapan sopan tingkat tinggi untuk mengakui kebenaran argumen lawan."
+        },
+        {
+          "role": "A",
+          "native": "Sans compter le contraste territorial : tandis que les centres s'embourgeoisent et se densifient, les couronnes périurbaines vieillissent dans un isolement croissant.",
+          "romaji": "",
+          "translation_id": "Belum lagi ketimpangan wilayah: sementara pusat kota kian mahal dan padat, kawasan pinggiran menua dalam keterisolasian yang meningkat.",
+          "notes": "S'embourgeoiser mengacu pada proses gentrifikasi atau naiknya kelas sosial kawasan."
+        },
+        {
+          "role": "B",
+          "native": "C'est précisément ce qui nous conduit à réorienter nos investissements vers des logements intergénérationnels adossés à des pôles de santé de proximité.",
+          "romaji": "",
+          "translation_id": "Justru hal itulah yang mendorong kami mengarahkan ulang investasi ke hunian lintas generasi yang terhubung dengan pusat layanan kesehatan terdekat.",
+          "notes": "Adossé à berarti ditopang atau terintegrasi langsung dengan suatu fasilitas."
+        },
+        {
+          "role": "A",
+          "native": "Encore conviendrait-il d'intégrer les transports à la demande dans ce maillage, sans quoi les services de proximité demeurent hors d'atteinte des plus fragiles.",
+          "romaji": "",
+          "translation_id": "Selain itu, transportasi berbasis permintaan juga perlu dimasukkan dalam jejaring ini, kalau tidak layanan terdekat pun tetap tak terjangkau bagi warga paling rentan.",
+          "notes": "Sans quoi berfungsi seperti jika tidak, maka dalam ragam formal."
+        },
+        {
+          "role": "B",
+          "native": "C'est acté dans notre schéma directeur : l'accessibilité universelle devient le critère préalable à toute nouvelle autorisation d'aménagement.",
+          "romaji": "",
+          "translation_id": "Hal itu sudah ditetapkan dalam rencana induk kami: aksesibilitas universal menjadi syarat awal bagi setiap izin penataan kawasan baru.",
+          "notes": "C'est acté berarti telah diputuskan secara resmi dan mengikat."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-c2-3",
+      "level": "C2",
+      "title": "Diplomasi & Mediasi Perdagangan",
+      "situation": "Mediator internasional mencari titik temu antara dua delegasi yang berselisih mengenai standar regulasi ekspor.",
+      "register": "polite",
+      "roles": {
+        "A": "Mediator",
+        "B": "Delegasi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Excellences, plutôt que d'ériger vos normes sanitaires en lignes rouges infranchissables, ne pourrait-on envisager une reconnaissance d'équivalence encadrée par des audits conjoints ?",
+          "romaji": "",
+          "translation_id": "Yang Mulia sekalian, alih-alih menjadikan standar sanitasi masing-masing sebagai garis merah yang tak dapat dilanggar, tidakkah kita bisa mempertimbangkan pengakuan kesetaraan yang diawasi audit bersama?",
+          "notes": "Une ligne rouge infranchissable adalah metafora diplomasi untuk batas tuntutan mutlak."
+        },
+        {
+          "role": "B",
+          "native": "Notre délégation n'est pas fermée par principe à l'équivalence, mais notre opinion publique tolérerait mal un compromis perçu comme un nivellement par le bas.",
+          "romaji": "",
+          "translation_id": "Delegasi kami pada prinsipnya tidak menolak kesetaraan, namun publik kami tidak akan menerima kompromi yang dianggap menurunkan standar ke level terendah.",
+          "notes": "Le nivellement par le bas berarti penyamarataan dengan menurunkan standar mutu."
+        },
+        {
+          "role": "A",
+          "native": "C'est pourquoi l'accord devrait sanctuariser un socle d'exigences non négociables tout en laissant à chaque partie la latitude de choisir les procédés de contrôle.",
+          "romaji": "",
+          "translation_id": "Karena itulah perjanjian harus mengamankan fondasi syarat yang tak dapat ditawar sembari memberi keleluasaan bagi tiap pihak memilih metode pengawasannya.",
+          "notes": "Sanctuariser berarti melindungi suatu prinsip agar tidak tersentuh perubahan."
+        },
+        {
+          "role": "B",
+          "native": "La distinction entre finalité sanitaire et modalité technique mérite d'être explorée, pour peu que des clauses de sauvegarde restent activables sans délai en cas d'alerte.",
+          "romaji": "",
+          "translation_id": "Pembedaan antara tujuan sanitasi dan tata cara teknis layak dikaji, asalkan klausul pengaman tetap dapat diaktifkan seketika bila terjadi keadaan darurat.",
+          "notes": "Pour peu que selalu memicu subjonctif dan berarti asalkan atau sepanjang."
+        },
+        {
+          "role": "A",
+          "native": "Je prends bonne note de cette exigence. Nous pouvons inscrire un mécanisme de suspension préventive limité à trente jours le temps d'une contre-expertise.",
+          "romaji": "",
+          "translation_id": "Saya mencatat dengan saksama tuntutan tersebut. Kita dapat mencantumkan mekanisme penangguhan preventif maksimal tiga puluh hari selama pemeriksaan ulang berlangsung.",
+          "notes": "Prendre bonne note adalah frasa diplomatik resmi yang berarti mencatat secara serius."
+        },
+        {
+          "role": "B",
+          "native": "Dans ces conditions, j'ai mandat pour soumettre cette architecture révisée à nos experts dès la reprise des travaux cet après-midi.",
+          "romaji": "",
+          "translation_id": "Dengan ketentuan tersebut, saya memiliki mandat untuk menyerahkan rancangan revisi ini kepada tim pakar kami saat sidang dilanjutkan siang nanti.",
+          "notes": "Avoir mandat pour... berarti berwenang secara resmi mewakili delegasi."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-c2-4",
+      "level": "C2",
+      "title": "Filsafat Waktu & Perhatian Modern",
+      "situation": "Seorang esais dan editor majalah sastra merefleksikan hilangnya kedalaman berpikir di tengah budaya serba cepat.",
+      "register": "casual",
+      "roles": {
+        "A": "Esais",
+        "B": "Editor"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "La tyrannie du flux continu nous déshabitue lentement de la nuance et finit par confondre la réactivité réflexe avec la pensée critique.",
+          "romaji": "",
+          "translation_id": "Tirani arus informasi tanpa henti pelan-pelan membuat kita asing terhadap nuansa dan akhirnya menyamakan reaksi refleks dengan pemikiran kritis.",
+          "notes": "Déshabituer quelqu'un de berarti membuat seseorang kehilangan kebiasaan tertentu."
+        },
+        {
+          "role": "B",
+          "native": "Tu touches du doigt ce qui explique le succès paradoxal des revues longues : plus tout s'accélère, plus certains lecteurs ressentent une faim de lenteur structurée.",
+          "romaji": "",
+          "translation_id": "Kamu menyentuh tepat alasan di balik sukses paradoksal majalah esai panjang: makin segalanya dipercepat, makin sebagian pembaca merindukan kelambatan yang terstruktur.",
+          "notes": "Toucher du doigt berarti menyentuh inti persoalan secara langsung."
+        },
+        {
+          "role": "A",
+          "native": "Encore faut-il que cette lenteur ne devienne pas un simple luxe esthétique réservé à quelques privilégiés épargnés par l'urgence économique.",
+          "romaji": "",
+          "translation_id": "Namun kelambatan itu jangan sampai berubah sekadar menjadi kemewahan estetis bagi segelintir kalangan yang terbebas dari desakan ekonomi.",
+          "notes": "Épargné par berarti luput atau terhindar dari tekanan tertentu."
+        },
+        {
+          "role": "B",
+          "native": "Remarque salutaire. Défendre le temps long n'a de sens politique que si l'on interroge aussi les conditions matérielles qui fragmentent notre attention.",
+          "romaji": "",
+          "translation_id": "Catatan yang sangat sehat. Membela waktu perenungan yang panjang baru bermakna secara politis jika kita turut menyoal kondisi material yang memecah perhatian kita.",
+          "notes": "Salutaire berarti sangat bermanfaat atau menyelamatkan arah diskusi."
+        },
+        {
+          "role": "A",
+          "native": "Au fond, apprendre à soutenir une pensée complexe sans chercher de formule toute faite relève presque aujourd'hui d'un exercice d'émancipation.",
+          "romaji": "",
+          "translation_id": "Pada dasarnya, belajar menopang gagasan yang kompleks tanpa langsung mencari rumusan instan kini nyaris menjadi latihan pembebasan diri.",
+          "notes": "Une formule toute faite berarti ungkapan atau jawaban klise siap pakai."
+        },
+        {
+          "role": "B",
+          "native": "Garde exactement cette chute pour ton essai d'ouverture : elle résume à merveille l'ambition de notre prochain numéro.",
+          "romaji": "",
+          "translation_id": "Pertahankan persis kalimat penutup itu untuk esai pembukamu: kalimat itu merangkum ambisi edisi kami berikutnya dengan sangat apik.",
+          "notes": "La chute dalam penulisan adalah kalimat penutup yang tajam dan berkesan."
+        }
+      ]
+    },
+    {
+      "id": "rp-fr-c2-5",
+      "level": "C2",
+      "title": "Wawancara Eksekutif Senior",
+      "situation": "Ketua dewan komisaris menguji visi strategis kandidat direktur transformasi untuk perusahaan manufaktur mapan.",
+      "register": "polite",
+      "roles": {
+        "A": "Komisaris",
+        "B": "Kandidat"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "Notre groupe demeure bénéficiaire, mais ses processus se sont sclérosés au fil des décennies. Par où amorceriez-vous une transformation sans briser la cohésion interne ?",
+          "romaji": "",
+          "translation_id": "Grup kami masih mencetak laba, tetapi proses kerjanya telah mengeras selama puluhan tahun. Dari mana Anda akan memulai transformasi tanpa merusak kekompakan internal?",
+          "notes": "Se scléroser adalah metafora medis untuk organisasi yang menjadi kaku dan enggan berubah."
+        },
+        {
+          "role": "B",
+          "native": "Je commencerais par dissocier la légitimité historique de la pertinence opérationnelle : honorer le savoir-faire des ateliers tout en simplifiant radicalement la chaîne de validation.",
+          "romaji": "",
+          "translation_id": "Saya akan mulai dengan memisahkan legitimasi sejarah dari relevansi operasional: menghormati keahlian pabrik sembari menyederhanakan rantai persetujuan secara radikal.",
+          "notes": "Le savoir-faire mengacu pada kepiawaian dan pengetahuan teknis yang diwariskan."
+        },
+        {
+          "role": "A",
+          "native": "Ce discours séduit, mais chacun sait que les cadres intermédiaires neutralisent souvent les réformes par inertie passive dès qu'ils se sentent dépossédés de leur pouvoir.",
+          "romaji": "",
+          "translation_id": "Gagasan itu memikat, namun semua tahu manajer menengah kerap meredam reformasi lewat kelambanan pasif begitu merasa kekuasaannya dipangkas.",
+          "notes": "L'inertie passive berarti penolakan halus dengan cara menunda atau tidak bertindak."
+        },
+        {
+          "role": "B",
+          "native": "Justement, on ne contourne pas l'encadrement intermédiaire, on redéfinit son mandat : moins de contrôle hiérarchique, davantage de responsabilité sur la levée des blocages terrain.",
+          "romaji": "",
+          "translation_id": "Justru itulah, manajemen menengah tidak dilewati, melainkan didefinisikan ulang mandatnya: lebih sedikit kontrol hierarkis, lebih banyak tanggung jawab menyelesaikan hambatan di lapangan.",
+          "notes": "Contourner berarti memotong jalur atau menghindari pihak tertentu."
+        },
+        {
+          "role": "A",
+          "native": "Et quel indicateur vous permettrait de savoir, au bout de six mois, que le mouvement est véritablement irréversible ?",
+          "romaji": "",
+          "translation_id": "Lalu indikator apa yang memungkinkan Anda tahu, setelah enam bulan, bahwa perubahan ini benar-benar tak dapat berbalik arah?",
+          "notes": "Irréversible berarti sudah mengakar sehingga tidak kembali ke pola lama."
+        },
+        {
+          "role": "B",
+          "native": "Le jour où les équipes locales décideront d'abandonner d'elles-mêmes un produit non rentable sans attendre une injonction venue du siège.",
+          "romaji": "",
+          "translation_id": "Hari ketika tim di daerah memutuskan sendiri menghentikan produk yang tidak menguntungkan tanpa menunggu instruksi dari kantor pusat.",
+          "notes": "Une injonction berarti perintah tegas dari atasan atau otoritas."
+        }
+      ]
+    }
+  ]
+}

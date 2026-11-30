@@ -1,0 +1,1941 @@
+{
+  "A0": [
+    {
+      "id": "rp-th-A0-1",
+      "level": "A0",
+      "title": "Sapaan Pertama",
+      "situation": "Dua murid baru saling menyapa dan memperkenalkan nama di ruang kelas.",
+      "register": "polite",
+      "roles": {
+        "A": "Murid baru (pria)",
+        "B": "Teman sekelas (wanita)"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "สวัสดีครับ!",
+          "romaji": "Sawatdi khrap!",
+          "translation_id": "Halo!",
+          "notes": "Pembicara laki-laki menutup kalimat sopan dengan partikel 'khrap'."
+        },
+        {
+          "role": "B",
+          "native": "สวัสดีค่ะ! คุณชื่ออะไรคะ?",
+          "romaji": "Sawatdi kha! Khun chue arai kha?",
+          "translation_id": "Halo! Siapa nama Anda?",
+          "notes": "Pembicara perempuan memakai 'kha' nada turun untuk pernyataan dan nada tinggi untuk tanya."
+        },
+        {
+          "role": "A",
+          "native": "ผมชื่อรินครับ แล้วคุณล่ะครับ?",
+          "romaji": "Phom chue Rin khrap. Laeo khun la khrap?",
+          "translation_id": "Nama saya Rin. Kalau Anda?",
+          "notes": "'Phom' adalah kata ganti 'saya' untuk laki-laki."
+        },
+        {
+          "role": "B",
+          "native": "ดิฉันชื่อเมย์ค่ะ ยินดีที่ได้รู้จักนะคะ",
+          "romaji": "Dichan chue May kha. Yindi thi dai ruchak na kha.",
+          "translation_id": "Nama saya May. Senang berkenalan dengan Anda.",
+          "notes": "'Dichan' adalah bentuk sopan 'saya' untuk perempuan."
+        },
+        {
+          "role": "A",
+          "native": "ยินดีที่ได้รู้จักเช่นกันครับ",
+          "romaji": "Yindi thi dai ruchak chen kan khrap.",
+          "translation_id": "Senang berkenalan juga.",
+          "notes": "'Chen kan' berarti 'sama halnya / juga'."
+        },
+        {
+          "role": "B",
+          "native": "แล้วเจอกันนะคะ!",
+          "romaji": "Laeo choe kan na kha!",
+          "translation_id": "Sampai ketemu lagi ya!",
+          "notes": "'Laeo choe kan' adalah sapaan perpisahan yang ramah."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-A0-2",
+      "level": "A0",
+      "title": "Meminta Air Minum",
+      "situation": "Seorang tamu meminta segelas air kepada tuan rumah.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu",
+        "B": "Tuan rumah"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ขอโทษครับ ผมหิวน้ำนิดหน่อย",
+          "romaji": "Khor thot khrap, phom hio nam nit noi.",
+          "translation_id": "Permisi, saya agak haus.",
+          "notes": "'Hio nam' secara harfiah berarti haus air."
+        },
+        {
+          "role": "B",
+          "native": "ได้เลยค่ะ อยากดื่มน้ำไหมคะ?",
+          "romaji": "Dai loei kha. Yak duem nam mai kha?",
+          "translation_id": "Boleh sekali. Mau minum air?",
+          "notes": "Tambahkan 'mai' di akhir kalimat untuk membentuk pertanyaan ya/tidak."
+        },
+        {
+          "role": "A",
+          "native": "ครับ ขอน้ำหนึ่งแก้วครับ ขอบคุณครับ",
+          "romaji": "Khrap, khor nam nueng kaeo khrap. Khorp khun khrap.",
+          "translation_id": "Ya, minta satu gelas air. Terima kasih.",
+          "notes": "'Khor...' berarti 'minta/mohon' dengan sopan."
+        },
+        {
+          "role": "B",
+          "native": "เอาน้ำเย็นหรือน้ำไม่เย็นคะ?",
+          "romaji": "Ao nam yen rue nam mai yen kha?",
+          "translation_id": "Mau air dingin atau air biasa?",
+          "notes": "'Rue' berarti 'atau' dalam pilihan pertanyaan."
+        },
+        {
+          "role": "A",
+          "native": "เอาน้ำเย็นครับ ขอบคุณมากครับ",
+          "romaji": "Ao nam yen khrap. Khorp khun mak khrap.",
+          "translation_id": "Mau air dingin. Terima kasih banyak.",
+          "notes": "'Nam yen' berarti air dingin."
+        },
+        {
+          "role": "B",
+          "native": "ไม่เป็นไรค่ะ เชิญดื่มค่ะ",
+          "romaji": "Mai pen rai kha, choen duem kha.",
+          "translation_id": "Sama-sama, silakan diminum.",
+          "notes": "'Choen' sebelum kata kerja berarti 'silakan'."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-A0-3",
+      "level": "A0",
+      "title": "Menanyakan Asal Negara",
+      "situation": "Dua peserta kelas singkat saling menanyakan asal negara saat istirahat.",
+      "register": "casual",
+      "roles": {
+        "A": "Peserta A",
+        "B": "Peserta B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "สวัสดี สบายดีไหม?",
+          "romaji": "Sawatdi, sabai di mai?",
+          "translation_id": "Hai, apa kabar?",
+          "notes": "'Sabai di mai?' adalah cara standar menanyakan kabar."
+        },
+        {
+          "role": "B",
+          "native": "สบายดี แล้วเธอเป็นคนประเทศอะไร?",
+          "romaji": "Sabai di. Laeo thoe pen khon prathet arai?",
+          "translation_id": "Baik. Terus kamu orang negara mana?",
+          "notes": "'Thoe' dipakai untuk menyebut 'kamu' secara akrab."
+        },
+        {
+          "role": "A",
+          "native": "เราเป็นคนอินโดนีเซีย แล้วเธอล่ะ?",
+          "romaji": "Rao pen khon In-do-ni-sia. Laeo thoe la?",
+          "translation_id": "Aku orang Indonesia. Kalau kamu?",
+          "notes": "'Rao' umum dipakai sebagai 'aku/saya' dalam percakapan santai."
+        },
+        {
+          "role": "B",
+          "native": "เราเป็นคนไทย มาจากกรุงเทพฯ",
+          "romaji": "Rao pen khon Thai, ma chak Krung Thep.",
+          "translation_id": "Aku orang Thailand, berasal dari Bangkok.",
+          "notes": "Orang Thailand menyebut Bangkok sebagai 'Krung Thep'."
+        },
+        {
+          "role": "A",
+          "native": "กรุงเทพฯ สวยมาก เราชอบกรุงเทพฯ!",
+          "romaji": "Krung Thep suai mak, rao chop Krung Thep!",
+          "translation_id": "Bangkok indah sekali, aku suka Bangkok!",
+          "notes": "'Suai mak' berarti sangat indah atau cantik."
+        },
+        {
+          "role": "B",
+          "native": "ยินดีต้อนรับสู่กรุงเทพฯ นะ!",
+          "romaji": "Yindi tonrap su Krung Thep na!",
+          "translation_id": "Selamat datang di Bangkok ya!",
+          "notes": "'Na' melembutkan kalimat agar terdengar hangat dan akrab."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-A0-4",
+      "level": "A0",
+      "title": "Membeli Es Kopi",
+      "situation": "Pelanggan memesan segelas es kopi di kedai minuman pinggir jalan.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Penjual minuman"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "สวัสดีครับ!",
+          "romaji": "Sawatdi khrap!",
+          "translation_id": "Selamat pagi/siang!",
+          "notes": "Di Thailand, 'Sawatdi' berlaku sepanjang hari."
+        },
+        {
+          "role": "B",
+          "native": "สวัสดีค่ะ รับอะไรดีคะ?",
+          "romaji": "Sawatdi kha! Rap arai di kha?",
+          "translation_id": "Halo! Mau pesan apa?",
+          "notes": "'Rap arai di?' adalah sapaan khas pelayan toko atau kafe."
+        },
+        {
+          "role": "A",
+          "native": "ขอกาแฟเย็นหนึ่งแก้วครับ",
+          "romaji": "Khor kafae yen nueng kaeo khrap.",
+          "translation_id": "Minta satu gelas es kopi.",
+          "notes": "'Kafae yen' adalah es kopi."
+        },
+        {
+          "role": "B",
+          "native": "ได้ค่ะ ทั้งหมดสี่สิบบาทค่ะ",
+          "romaji": "Dai kha, thangmot si-sip bat kha.",
+          "translation_id": "Baik, semuanya empat puluh baht.",
+          "notes": "'Thangmot' berarti total keseluruhan."
+        },
+        {
+          "role": "A",
+          "native": "นี่ครับเงิน ขอบคุณครับ",
+          "romaji": "Ni khrap ngoen, khorp khun khrap.",
+          "translation_id": "Ini uangnya, terima kasih.",
+          "notes": "'Ngoen' berarti uang."
+        },
+        {
+          "role": "B",
+          "native": "ขอบคุณค่ะ นี่กาแฟของคุณค่ะ",
+          "romaji": "Khorp khun kha, ni kafae khong khun kha.",
+          "translation_id": "Terima kasih, ini kopi Anda.",
+          "notes": "'Khong khun' berarti milik Anda."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-A0-5",
+      "level": "A0",
+      "title": "Minta Maaf karena Terlambat",
+      "situation": "Seorang teman meminta maaf karena baru tiba beberapa menit terlambat.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman yang terlambat",
+        "B": "Teman yang menunggu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ขอโทษนะ เรามาสาย",
+          "romaji": "Khor thot na, rao ma sai.",
+          "translation_id": "Maaf ya, aku datang telat.",
+          "notes": "'Ma sai' berarti datang terlambat."
+        },
+        {
+          "role": "B",
+          "native": "ไม่เป็นไร เราก็เพิ่งมาถึงเหมือนกัน",
+          "romaji": "Mai pen rai, rao ko phoeng ma thueng muean kan.",
+          "translation_id": "Tidak apa-apa, aku juga baru saja sampai.",
+          "notes": "'Phoeng' berarti baru saja."
+        },
+        {
+          "role": "A",
+          "native": "รอนานไหม?",
+          "romaji": "Ror nan mai?",
+          "translation_id": "Menunggunya lama tidak?",
+          "notes": "'Ror' = menunggu, 'nan' = lama."
+        },
+        {
+          "role": "B",
+          "native": "ไม่นาน แค่ห้านาทีเอง",
+          "romaji": "Mai nan, khae ha na-thi eng.",
+          "translation_id": "Tidak lama, cuma lima menit saja.",
+          "notes": "'Khae... eng' memberi penekanan 'cuma segitu saja'."
+        },
+        {
+          "role": "A",
+          "native": "ดีเลย! ไปกันเถอะ",
+          "romaji": "Di loei! Pai kan thoe.",
+          "translation_id": "Baguslah! Ayo kita jalan.",
+          "notes": "'Pai kan thoe' adalah ajakan akrab 'ayo pergi'."
+        },
+        {
+          "role": "B",
+          "native": "โอเค ไปเลย!",
+          "romaji": "O-khe, pai loei!",
+          "translation_id": "Oke, ayo berangkat!",
+          "notes": "Respons santai dan antusias."
+        }
+      ]
+    }
+  ],
+  "A1": [
+    {
+      "id": "rp-th-A1-1",
+      "level": "A1",
+      "title": "Membeli Mangga di Pasar",
+      "situation": "Pembeli menanyakan harga mangga per kilo di lapak buah.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Penjual buah"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "สวัสดีค่ะ มะม่วงกิโลละเท่าไหร่คะ?",
+          "romaji": "Sawatdi kha, ma-muang ki-lo la thao-rai kha?",
+          "translation_id": "Halo, mangga sekilonya berapa harganya?",
+          "notes": "'...la thao-rai' adalah pola umum menanyakan harga per satuan."
+        },
+        {
+          "role": "B",
+          "native": "กิโลละหกสิบบาทครับ หวานมากเลย!",
+          "romaji": "Ki-lo la hok-sip bat khrap, wan mak loei!",
+          "translation_id": "Sekilonya enam puluh baht, manis sekali!",
+          "notes": "'Wan' berarti manis."
+        },
+        {
+          "role": "A",
+          "native": "งั้นเอาสองกิโลค่ะ ทั้งหมดเท่าไหร่คะ?",
+          "romaji": "Ngan ao song ki-lo kha, thangmot thao-rai kha?",
+          "translation_id": "Kalau begitu ambil dua kilo. Semuanya berapa?",
+          "notes": "'Ngan' berarti 'kalau begitu' dalam percakapan."
+        },
+        {
+          "role": "B",
+          "native": "สองกิโลหนึ่งร้อยยี่สิบบาทครับ เอาอย่างอื่นเพิ่มไหมครับ?",
+          "romaji": "Song ki-lo nueng-roi yi-sip bat khrap. Ao yang uen phoem mai khrap?",
+          "translation_id": "Dua kilo seratus dua puluh baht. Mau tambah yang lain?",
+          "notes": "'Yang uen' berarti hal atau barang lainnya."
+        },
+        {
+          "role": "A",
+          "native": "ไม่เอาแล้วค่ะ นี่ค่ะเงินพอดี",
+          "romaji": "Mai ao laeo kha, ni kha ngoen phor di.",
+          "translation_id": "Tidak usah lagi, ini uang pasnya.",
+          "notes": "'Ngoen phor di' berarti uang pas tanpa perlu kembalian."
+        },
+        {
+          "role": "B",
+          "native": "ขอบคุณมากครับ โอกาสหน้าเชิญใหม่นะครับ",
+          "romaji": "Khorp khun mak khrap, o-kat na choen mai na khrap.",
+          "translation_id": "Terima kasih banyak, lain kali silakan mampir lagi ya.",
+          "notes": "Ucapan ramah penutup transaksi dari penjual Thailand."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-A1-2",
+      "level": "A1",
+      "title": "Menanyakan Jam dan Rencana Makan Siang",
+      "situation": "Dua teman sekelas mengecek jam dan menyepakati waktu makan siang.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ตอนนี้กี่โมงแล้ว?",
+          "romaji": "Ton ni ki mong laeo?",
+          "translation_id": "Sekarang jam berapa?",
+          "notes": "'Ki mong' dipakai untuk menanyakan pukul berapa."
+        },
+        {
+          "role": "B",
+          "native": "ตอนนี้สิบเอ็ดโมงครึ่งแล้ว",
+          "romaji": "Ton ni sip-et mong khrueng laeo.",
+          "translation_id": "Sekarang sudah jam sebelas lewat tiga puluh.",
+          "notes": "'Khrueng' berarti setengah atau tiga puluh menit."
+        },
+        {
+          "role": "A",
+          "native": "เราจะไปกินข้าวเที่ยงกันกี่โมงดี?",
+          "romaji": "Rao cha pai kin khao thiang kan ki mong di?",
+          "translation_id": "Kita pergi makan siang jam berapa bagusnya?",
+          "notes": "'Kin khao' secara harfiah makan nasi, dipakai untuk makan secara umum."
+        },
+        {
+          "role": "B",
+          "native": "เที่ยงตรงนะ เรามีงานต้องทำอีกนิดหน่อย",
+          "romaji": "Thiang trong na, rao mi ngan tong tham ik nit noi.",
+          "translation_id": "Jam dua belas pas ya, aku masih ada sedikit tugas yang harus dikerjakan.",
+          "notes": "'Thiang trong' berarti tepat pukul 12 siang."
+        },
+        {
+          "role": "A",
+          "native": "โอเค เจอกันที่โรงอาหารใช่ไหม?",
+          "romaji": "O-khe, choe kan thi rong ahan chai mai?",
+          "translation_id": "Oke, ketemu di kantin kan?",
+          "notes": "'Chai mai?' di akhir kalimat untuk memastikan persetujuan."
+        },
+        {
+          "role": "B",
+          "native": "ใช่ เที่ยงเจอกัน!",
+          "romaji": "Chai, thiang choe kan!",
+          "translation_id": "Iya, ketemu jam dua belas!",
+          "notes": "Penutup singkat untuk janji temu."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-A1-3",
+      "level": "A1",
+      "title": "Bertanya Jalan ke Stasiun BTS",
+      "situation": "Seorang pelancong menanyakan arah stasiun skytrain terdekat kepada pejalan kaki.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelancong",
+        "B": "Warga lokal"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ขอโทษครับ สถานีบีทีเอสอยู่ที่ไหนครับ?",
+          "romaji": "Khor thot khrap, satha-ni Bi-Thi-Et yu thi nai khrap?",
+          "translation_id": "Permisi, stasiun BTS ada di mana?",
+          "notes": "'Yu thi nai' adalah pola standar menanyakan lokasi."
+        },
+        {
+          "role": "B",
+          "native": "อยู่ใกล้ๆ นี่เองค่ะ เดินตรงไปข้างหน้า",
+          "romaji": "Yu klai-klai ni eng kha, doen trong pai khang na.",
+          "translation_id": "Ada di dekat sini saja, jalan lurus ke depan.",
+          "notes": "'Doen trong pai' berarti berjalan lurus terus."
+        },
+        {
+          "role": "A",
+          "native": "ต้องเลี้ยวซ้ายหรือเลี้ยวขวาไหมครับ?",
+          "romaji": "Tong liao sai rue liao khwa mai khrap?",
+          "translation_id": "Harus belok kiri atau belok kanan tidak?",
+          "notes": "'Liao sai' = belok kiri, 'liao khwa' = belok kanan."
+        },
+        {
+          "role": "B",
+          "native": "เลี้ยวขวาตรงสี่แยกหน้า แล้วเดินประมาณห้านาทีก็ถึงค่ะ",
+          "romaji": "Liao khwa trong si yaek na, laeo doen praman ha na-thi ko thueng kha.",
+          "translation_id": "Belok kanan di perempatan depan, lalu jalan sekitar lima menit langsung sampai.",
+          "notes": "'Si yaek' berarti perempatan jalan."
+        },
+        {
+          "role": "A",
+          "native": "เข้าใจแล้วครับ ขอบคุณมากครับ",
+          "romaji": "Khao chai laeo khrap, khorp khun mak khrap.",
+          "translation_id": "Sudah mengerti, terima kasih banyak.",
+          "notes": "'Khao chai laeo' berarti 'sudah paham'."
+        },
+        {
+          "role": "B",
+          "native": "ยินดีค่ะ เดินทางปลอดภัยนะคะ",
+          "romaji": "Yindi kha, doen thang plotphai na kha.",
+          "translation_id": "Sama-sama, selamat jalan ya.",
+          "notes": "'Yindi' sering dipakai untuk menjawab terima kasih."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-A1-4",
+      "level": "A1",
+      "title": "Bercerita tentang Keluarga",
+      "situation": "Dua teman baru saling bertanya mengenai jumlah anggota keluarga dan saudara mereka.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ครอบครัวเธอมีกี่คน?",
+          "romaji": "Khropkhrua thoe mi ki khon?",
+          "translation_id": "Keluargamu ada berapa orang?",
+          "notes": "'Khon' adalah kata penggolong untuk orang."
+        },
+        {
+          "role": "B",
+          "native": "มีสี่คน มีพ่อ แม่ น้องสาว แล้วก็เรา",
+          "romaji": "Mi si khon, mi phor, mae, nong sao, laeo ko rao.",
+          "translation_id": "Ada empat orang: ayah, ibu, adik perempuan, dan aku.",
+          "notes": "'Nong' berarti adik; tambah 'sao' untuk perempuan, 'chai' untuk laki-laki."
+        },
+        {
+          "role": "A",
+          "native": "น้องสาวเธออายุเท่าไหร่แล้ว เรียนอยู่หรือเปล่า?",
+          "romaji": "Nong sao thoe ayu thao-rai laeo? Rian yu rue plao?",
+          "translation_id": "Adik perempuanmu umur berapa? Masih sekolah atau kuliah?",
+          "notes": "'...rue plao?' dipakai untuk menanyakan ya/tidak secara kasual."
+        },
+        {
+          "role": "B",
+          "native": "อายุสิบเก้าปี เรียนอยู่ที่มหาวิทยาลัย",
+          "romaji": "Ayu sip-kao pi, rian yu thi mahawitthayalai.",
+          "translation_id": "Umur sembilan belas tahun, kuliah di universitas.",
+          "notes": "'Mahawitthayalai' berarti universitas."
+        },
+        {
+          "role": "A",
+          "native": "เก่งจัง เราก็มีน้องชายหนึ่งคนเหมือนกัน",
+          "romaji": "Keng chang! Rao ko mi nong chai nueng khon muean kan.",
+          "translation_id": "Hebat ya! Aku juga punya satu adik laki-laki.",
+          "notes": "'Chang' setelah kata sifat memberi penekanan kagum ('banget')."
+        },
+        {
+          "role": "B",
+          "native": "วันหลังพามาเจอกันบ้างนะ!",
+          "romaji": "Wan lang pha ma choe kan bang na!",
+          "translation_id": "Lain kali ajak ketemuan bareng ya!",
+          "notes": "'Wan lang' berarti lain hari atau suatu hari nanti."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-A1-5",
+      "level": "A1",
+      "title": "Memesan Makanan di Warung Makan",
+      "situation": "Pelanggan memesan nasi goreng babi/ayam tidak pedas di warung makan.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Penjual makanan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ขอโทษครับ มีเมนูภาษาอังกฤษไหมครับ?",
+          "romaji": "Khor thot khrap, mi me-nu phasa Angkrit mai khrap?",
+          "translation_id": "Permisi, ada menu bahasa Inggris?",
+          "notes": "'Phasa Angkrit' adalah bahasa Inggris."
+        },
+        {
+          "role": "B",
+          "native": "มีค่ะ นี่ค่ะเมนู จะสั่งอะไรดีคะ?",
+          "romaji": "Mi kha, ni kha me-nu. Cha sang arai di kha?",
+          "translation_id": "Ada, ini menunya. Mau pesan apa?",
+          "notes": "'Sang' berarti memesan makanan atau barang."
+        },
+        {
+          "role": "A",
+          "native": "เอาข้าวผัดไก่หนึ่งจานครับ ขอไม่เผ็ดนะครับ",
+          "romaji": "Ao khao phat kai nueng chan khrap. Khor mai phet na khrap.",
+          "translation_id": "Pesan satu piring nasi goreng ayam. Tolong tidak pedas ya.",
+          "notes": "'Mai phet' berarti tidak pedas; 'phet nit noi' berarti sedikit pedas."
+        },
+        {
+          "role": "B",
+          "native": "ได้ค่ะ ไม่ใส่พริกนะคะ แล้วเครื่องดื่มล่ะคะ?",
+          "romaji": "Dai kha, mai sai phrik na kha. Laeo khrueang duem la kha?",
+          "translation_id": "Baik, tanpa cabai ya. Lalu minumannya apa?",
+          "notes": "'Mai sai phrik' berarti tidak pakai cabai."
+        },
+        {
+          "role": "A",
+          "native": "ขอชาเย็นหนึ่งแก้วครับ",
+          "romaji": "Khor cha yen nueng kaeo khrap.",
+          "translation_id": "Minta satu gelas es teh susu Thailand.",
+          "notes": "'Cha yen' terkenal sebagai teh susu oranye khas Thailand."
+        },
+        {
+          "role": "B",
+          "native": "รับทราบค่ะ รอสักครู่นะคะ",
+          "romaji": "Rap sap kha, ror sak khru na kha.",
+          "translation_id": "Baik dimengerti, tunggu sebentar ya.",
+          "notes": "'Ror sak khru' berarti mohon tunggu sebentar."
+        }
+      ]
+    }
+  ],
+  "A2": [
+    {
+      "id": "rp-th-A2-1",
+      "level": "A2",
+      "title": "Membahas Cuaca dan Rencana Akhir Pekan",
+      "situation": "Dua teman membicarakan cuaca besok sebelum sepakat olahraga pagi di taman.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "พรุ่งนี้อากาศจะเป็นยังไงบ้าง ฝนจะตกไหม?",
+          "romaji": "Phrung ni akat cha pen yang ngai bang? Fon cha tok mai?",
+          "translation_id": "Besok cuacanya bakal seperti apa? Bakal turun hujan tidak?",
+          "notes": "'Fon tok' berarti hujan turun."
+        },
+        {
+          "role": "B",
+          "native": "ดูพยากรณ์อากาศแล้ว พรุ่งนี้แดดออก ไม่ร้อนมาก",
+          "romaji": "Du phayakorn akat laeo, phrung ni daet ork, mai ron mak.",
+          "translation_id": "Sudah lihat ramalan cuaca, besok cerah dan tidak terlalu panas.",
+          "notes": "'Daet ork' berarti matahari bersinar cerah."
+        },
+        {
+          "role": "A",
+          "native": "ดีเลย งั้นพรุ่งนี้เช้าเราไปวิ่งที่สวนสาธารณะกันไหม?",
+          "romaji": "Di loei! Ngan phrung ni chao rao pai wing thi suan satharana kan mai?",
+          "translation_id": "Bagus! Kalau begitu besok pagi kita lari di taman umum yuk?",
+          "notes": "'Suan satharana' berarti taman kota atau taman umum."
+        },
+        {
+          "role": "B",
+          "native": "ดีนะ แต่เราตื่นสายหน่อย น่าจะออกได้ตอนแปดโมง",
+          "romaji": "Di na, tae rao tuen sai noi, na cha ork dai ton paet mong.",
+          "translation_id": "Boleh juga, tapi aku bangun agak siang, kayaknya baru bisa keluar jam delapan.",
+          "notes": "'Na cha...' berarti 'kemungkinan / sepertinya'."
+        },
+        {
+          "role": "A",
+          "native": "ไม่มีปัญหา เจอกันที่ประตูทางเข้าสวนตอนแปดโมงครึ่งแล้วกัน",
+          "romaji": "Mai mi panha, choe kan thi pratu thang khao suan ton paet mong khrueng laeo kan.",
+          "translation_id": "Tidak masalah, ketemu di gerbang masuk taman jam setengah sembilan saja.",
+          "notes": "'Laeo kan' di akhir kalimat berarti 'saja / deh'."
+        },
+        {
+          "role": "B",
+          "native": "ตกลง อย่าลืมเอาน้ำดื่มไปด้วยนะ!",
+          "romaji": "Toklong, ya luem ao nam duem pai duai na!",
+          "translation_id": "Sepakat, jangan lupa bawa air minum juga ya!",
+          "notes": "'Ya luem' berarti 'jangan lupa'."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-A2-2",
+      "level": "A2",
+      "title": "Mencoba Ukuran Baju di Toko",
+      "situation": "Pembeli mencoba jaket di toko pakaian dan menanyakan ukuran lebih besar.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Pramuniaga"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ขอโทษนะคะ เสื้อแจ็กเก็ตตัวนี้ลองใส่ได้ไหมคะ?",
+          "romaji": "Khor thot na kha, suea chaek-ket tua ni long sai dai mai kha?",
+          "translation_id": "Permisi, jaket ini boleh dicoba pakai?",
+          "notes": "'Tua' adalah kata penggolong untuk pakaian."
+        },
+        {
+          "role": "B",
+          "native": "ได้ค่ะ ห้องลองชุดอยู่ทางด้านซ้ายนะคะ ปกติใส่ไซส์อะไรคะ?",
+          "romaji": "Dai kha, hong long chut yu thang dan sai na kha. Pokkati sai sai arai kha?",
+          "translation_id": "Boleh, kamar pas ada di sebelah kiri. Biasanya pakai ukuran apa?",
+          "notes": "'Hong long chut' berarti ruang ganti/kamar pas."
+        },
+        {
+          "role": "A",
+          "native": "ปกติใส่ไซส์เอ็มค่ะ แต่ตัวนี้รู้สึกคับไปนิดหนึ่ง",
+          "romaji": "Pokkati sai sai Em kha, tae tua ni rusuek khap pai nit nueng.",
+          "translation_id": "Biasanya pakai ukuran M, tapi yang ini terasa agak kesempitan sedikit.",
+          "notes": "'Khap' berarti sempit atau sesak untuk pakaian."
+        },
+        {
+          "role": "B",
+          "native": "รอสักครู่นะคะ เดี๋ยวไปหยิบไซส์แอลมาให้ลองค่ะ",
+          "romaji": "Ror sak khru na kha, diao pai yip sai Aeo ma hai long kha.",
+          "translation_id": "Tunggu sebentar ya, saya ambilkan ukuran L untuk Anda coba.",
+          "notes": "'Diao' menandakan tindakan yang segera dilakukan sebentar lagi."
+        },
+        {
+          "role": "A",
+          "native": "ตัวนี้พอดีเลยค่ะ ใส่สบายมาก ราคาเท่าไหร่คะ?",
+          "romaji": "Tua ni phor di loei kha, sai sabai mak. Rakha thao-rai kha?",
+          "translation_id": "Yang ini pas sekali, nyaman dipakai. Harganya berapa?",
+          "notes": "'Phor di' berarti pas ukurannya."
+        },
+        {
+          "role": "B",
+          "native": "วันนี้ลดราคายี่สิบเปอร์เซ็นต์ เหลือเจ็ดร้อยบาทค่ะ เชิญจ่ายที่เคาน์เตอร์ได้เลยค่ะ",
+          "romaji": "Wan ni lot rakha yi-sip poe-sen, luea chet-roi bat kha. Choen chai thi khao-toe dai loei kha.",
+          "translation_id": "Hari ini diskon dua puluh persen, jadi tujuh ratus baht. Silakan bayar di kasir.",
+          "notes": "'Lot rakha' berarti diskon atau turun harga."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-A2-3",
+      "level": "A2",
+      "title": "Naik Taksi ke Bandara",
+      "situation": "Penumpang memberi tahu sopir taksi terminal tujuan dan menanyakan kemacetan.",
+      "register": "polite",
+      "roles": {
+        "A": "Penumpang",
+        "B": "Sopir taksi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "สวัสดีครับ ไปสนามบินสุวรรณภูมิครับ",
+          "romaji": "Sawatdi khrap, pai sanam-bin Suwannaphum khrap.",
+          "translation_id": "Halo Pak, ke Bandara Suvarnabhumi.",
+          "notes": "'Sanam-bin' berarti bandara."
+        },
+        {
+          "role": "B",
+          "native": "ครับ ขึ้นรถเลยครับ เที่ยวบินกี่โมงครับ?",
+          "romaji": "Khrap, khuen rot loei khrap. Thiao bin ki mong khrap?",
+          "translation_id": "Baik, silakan naik. Penerbangannya jam berapa?",
+          "notes": "'Thiao bin' berarti jadwal penerbangan."
+        },
+        {
+          "role": "A",
+          "native": "บ่ายสามโมงครับ ตอนนี้รถติดไหมครับ?",
+          "romaji": "Bai sam mong khrap. Ton ni rot tit mai khrap?",
+          "translation_id": "Jam tiga sore. Sekarang lalu lintasnya macet tidak?",
+          "notes": "'Rot tit' berarti jalanan macet."
+        },
+        {
+          "role": "B",
+          "native": "ในเมืองติดนิดหน่อย แต่ขึ้นทางด่วนจะเร็ว ประมาณสี่สิบนาทีก็ถึงครับ",
+          "romaji": "Nai mueang tit nit noi, tae khuen thang duan cha reo, praman si-sip na-thi ko thueng khrap.",
+          "translation_id": "Di dalam kota agak macet sedikit, tapi naik jalan tol bakal cepat, sekitar empat puluh menit sampai.",
+          "notes": "'Thang duan' berarti jalan tol atau jalan layang berbayar."
+        },
+        {
+          "role": "A",
+          "native": "ดีครับ รบกวนขึ้นทางด่วนเลยนะครับ ค่าทางด่วนเดี๋ยวผมจ่ายเอง",
+          "romaji": "Di khrap, ropkuan khuen thang duan loei na khrap, kha thang duan diao phom chai eng.",
+          "translation_id": "Bagus, tolong lewat jalan tol saja ya, biaya tolnya nanti saya bayar sendiri.",
+          "notes": "Di Thailand, penumpang taksi menanggung tarif tol secara langsung."
+        },
+        {
+          "role": "B",
+          "native": "ได้เลยครับ ไม่ต้องห่วง ผมจะขับให้ถึงทันเวลาครับ",
+          "romaji": "Dai loei khrap, mai tong huang, phom cha khap hai thueng than wela khrap.",
+          "translation_id": "Siap, jangan khawatir, saya akan menyetir agar sampai tepat waktu.",
+          "notes": "'Than wela' berarti tepat pada waktunya sebelum terlambat."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-A2-4",
+      "level": "A2",
+      "title": "Membicarakan Hobi dan Masakan",
+      "situation": "Dua teman mengobrol soal kegiatan favorit di akhir pekan dan bertukar resep.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "วันหยุดสุดสัปดาห์เธอชอบทำอะไรเป็นพิเศษ?",
+          "romaji": "Wan yut sut sapda thoe chop tham arai pen phiset?",
+          "translation_id": "Hari libur akhir pekan kamu paling suka ngapain?",
+          "notes": "'Pen phiset' berarti secara khusus."
+        },
+        {
+          "role": "B",
+          "native": "เราชอบไปขี่จักรยานกับดูหนัง แล้วเธอล่ะ?",
+          "romaji": "Rao chop pai khi chakkrayan kap du nang. Laeo thoe la?",
+          "translation_id": "Aku suka bersepeda dan nonton film. Kalau kamu?",
+          "notes": "'Khi chakkrayan' berarti naik sepeda."
+        },
+        {
+          "role": "A",
+          "native": "เราชอบทำอาหารแล้วก็ฟังเพลงอยู่บ้าน",
+          "romaji": "Rao chop tham ahan laeo ko fang phleng yu ban.",
+          "translation_id": "Aku suka masak dan dengerin musik di rumah.",
+          "notes": "'Tham ahan' berarti memasak."
+        },
+        {
+          "role": "B",
+          "native": "จริงเหรอ! เธอทำอาหารไทยเป็นบ้างไหม?",
+          "romaji": "Ching roe! Thoe tham ahan Thai pen bang mai?",
+          "translation_id": "Benarkah! Kamu bisa masak makanan Thailand juga?",
+          "notes": "Kata kerja + 'pen' berarti memiliki keahlian melakukannya."
+        },
+        {
+          "role": "A",
+          "native": "เป็นนิดหน่อย เพิ่งหัดทำต้มยำกุ้งกับผัดไทย",
+          "romaji": "Pen nit noi, phoeng hat tham Tom Yam Kung kap Phat Thai.",
+          "translation_id": "Bisa sedikit-sedikit, baru belajar bikin Tom Yam Kung sama Pad Thai.",
+          "notes": "'Hat' berarti berlatih mempelajari keterampilan baru."
+        },
+        {
+          "role": "B",
+          "native": "สุดยอดเลย คราวหน้าทำให้เราชิมหน่อยนะ!",
+          "romaji": "Sut yot loei, khrao na tham hai rao chim noi na!",
+          "translation_id": "Keren banget, lain kali buatin buat aku cicipin ya!",
+          "notes": "'Sut yot' berarti top atau luar biasa."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-A2-5",
+      "level": "A2",
+      "title": "Membeli Tiket Kereta ke Chiang Mai",
+      "situation": "Pelancong memesan tiket kereta malam di loket stasiun.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelancong",
+        "B": "Petugas stasiun"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "สวัสดีครับ อยากซื้อตั๋วรถไฟไปเชียงใหม่วันพรุ่งนี้หนึ่งใบครับ",
+          "romaji": "Sawatdi khrap, yak sue tua rotfai pai Chiang Mai wan phrung ni nueng bai khrap.",
+          "translation_id": "Halo, saya mau beli satu tiket kereta ke Chiang Mai untuk besok.",
+          "notes": "'Bai' adalah kata penggolong untuk tiket, kartu, atau daun."
+        },
+        {
+          "role": "B",
+          "native": "พรุ่งนี้มีรถด่วนตอนหกโมงเย็นกับสองทุ่มค่ะ สนใจขบวนไหนคะ?",
+          "romaji": "Phrung ni mi rot duan ton hok mong yen kap song thum kha. Sonchai khabuan nai kha?",
+          "translation_id": "Besok ada kereta ekspres jam enam sore dan jam delapan malam. Tertarik kereta yang mana?",
+          "notes": "'Song thum' adalah pukul 20.00 dalam sistem penyebutan jam Thailand."
+        },
+        {
+          "role": "A",
+          "native": "เอาขบวนสองทุ่มครับ เป็นตู้นอนชั้นสองยังมีที่ว่างไหมครับ?",
+          "romaji": "Ao khabuan song thum khrap. Pen tu non chan song yang mi thi wang mai khrap?",
+          "translation_id": "Ambil yang jam delapan malam. Gerbong tidur kelas dua masih ada tempat kosong tidak?",
+          "notes": "'Tu non' berarti gerbong tidur."
+        },
+        {
+          "role": "B",
+          "native": "ยังเหลือเตียงล่างสองที่ค่ะ ราคาแปดร้อยห้าสิบบาทค่ะ",
+          "romaji": "Yang luea tiang lang song thi kha. Rakha paet-roi ha-sip bat kha.",
+          "translation_id": "Masih sisa dua tempat tidur bagian bawah. Harganya delapan ratus lima puluh baht.",
+          "notes": "'Tiang lang' adalah ranjang bawah yang umumnya lebih luas dan diminati."
+        },
+        {
+          "role": "A",
+          "native": "ดีเลยครับ ขอเตียงล่างหนึ่งที่ นี่ครับพาสปอร์ตของผม",
+          "romaji": "Di loei khrap, khor tiang lang nueng thi. Ni khrap phat-sa-pot khong phom.",
+          "translation_id": "Bagus sekali, minta satu ranjang bawah. Ini paspor saya.",
+          "notes": "Pembelian tiket kereta antarkota memerlukan paspor atau KTP."
+        },
+        {
+          "role": "B",
+          "native": "เรียบร้อยค่ะ นี่ตั๋วกับพาสปอร์ตนะคะ พรุ่งนี้มารอก่อนรถออกสามสิบนาทีค่ะ",
+          "romaji": "Riaproi kha, ni tua kap phat-sa-pot na kha. Phrung ni ma ror kon rot ork sam-sip na-thi kha.",
+          "translation_id": "Sudah selesai, ini tiket dan paspor Anda. Besok datang menunggu tiga puluh menit sebelum kereta berangkat.",
+          "notes": "'Riaproi' berarti beres atau sudah tuntas."
+        }
+      ]
+    }
+  ],
+  "B1": [
+    {
+      "id": "rp-th-B1-1",
+      "level": "B1",
+      "title": "Check-in di Hotel dan Meminta Kamar Tenang",
+      "situation": "Tamu hotel melakukan check-in dan meminta dipindahkan ke sisi bangunan yang tidak bising.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu hotel",
+        "B": "Resepsionis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "สวัสดีค่ะ ดิฉันจองห้องพักไว้ทางออนไลน์ ชื่อกานดา พักสามคืนค่ะ",
+          "romaji": "Sawatdi kha, dichan chong hong phak wai thang on-lai, chue Kanda, phak sam khuen kha.",
+          "translation_id": "Halo, saya sudah memesan kamar lewat online, atas nama Kanda, menginap tiga malam.",
+          "notes": "'Chong... wai' berarti sudah memesan sebelumnya."
+        },
+        {
+          "role": "B",
+          "native": "สักครู่นะครับคุณกานดา... เจอข้อมูลแล้วครับ เป็นห้องเตียงใหญ่รวมอาหารเช้า ถูกต้องไหมครับ?",
+          "romaji": "Sak khru na khrap Khun Kanda... Choe khomun laeo khrap. Pen hong tiang yai ruam ahan chao, thuk tong mai khrap?",
+          "translation_id": "Sebentar ya Bu Kanda... Datanya sudah ketemu. Kamar ranjang besar termasuk sarapan, benar ya?",
+          "notes": "'Ruam...' berarti termasuk atau sudah mencakup."
+        },
+        {
+          "role": "A",
+          "native": "ถูกต้องค่ะ พอดีดิฉันนอนหลับยากนิดหน่อย ไม่ทราบว่าขอห้องที่เงียบๆ ไม่ติดถนนใหญ่ได้ไหมคะ?",
+          "romaji": "Thuk tong kha. Phor di dichan non lap yak nit noi, mai sap wa khor hong thi ngiap-ngiap mai tit thanon yai dai mai kha?",
+          "translation_id": "Betul. Kebetulan saya agak susah tidur, kira-kira boleh minta kamar yang tenang dan tidak menempel jalan raya?",
+          "notes": "'Mai sap wa...' adalah pembuka permintaan yang sangat halus."
+        },
+        {
+          "role": "B",
+          "native": "ได้เลยครับ เดี๋ยวผมจัดห้องชั้นเจ็ดฝั่งสวนด้านหลังให้ ซึ่งจะเงียบกว่าฝั่งถนนมากครับ",
+          "romaji": "Dai loei khrap, diao phom chat hong chan chet fang suan dan lang hai, sueng cha ngiap kwa fang thanon mak khrap.",
+          "translation_id": "Bisa sekali, saya aturkan kamar lantai tujuh sisi taman belakang yang jauh lebih tenang daripada sisi jalan.",
+          "notes": "'Fang' berarti sisi atau bagian menghadap ke arah tertentu."
+        },
+        {
+          "role": "A",
+          "native": "ขอบคุณมากค่ะ แล้วอาหารเช้าเริ่มตั้งแต่กี่โมงถึงกี่โมงคะ?",
+          "romaji": "Khorp khun mak kha. Laeo ahan chao roem tangtae ki mong thueng ki mong kha?",
+          "translation_id": "Terima kasih banyak. Lalu sarapannya mulai dari jam berapa sampai jam berapa?",
+          "notes": "'Tangtae... thueng...' menyatakan rentang waktu."
+        },
+        {
+          "role": "B",
+          "native": "เปิดให้บริการตั้งแต่หกโมงครึ่งถึงสิบโมงที่ห้องอาหารชั้นหนึ่งครับ นี่คีย์การ์ดของท่านครับ",
+          "romaji": "Poet hai borikan tangtae hok mong khrueng thueng sip mong thi hong ahan chan nueng khrap. Ni khi-kat khong than khrap.",
+          "translation_id": "Buka melayani mulai pukul 06.30 sampai 10.00 di restoran lantai satu. Ini kartu kunci Anda.",
+          "notes": "'Poet hai borikan' berarti buka melayani tamu."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-B1-2",
+      "level": "B1",
+      "title": "Konsultasi Flu di Klinik",
+      "situation": "Pasien berkonsultasi mengenai gejala demam serta batuk ringan dengan dokter.",
+      "register": "polite",
+      "roles": {
+        "A": "Pasien",
+        "B": "Dokter"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "สวัสดีครับคุณหมอ ตั้งแต่เมื่อคืนผมเริ่มมีไข้แล้วก็เจ็บคอมากเลยครับ",
+          "romaji": "Sawatdi khrap khun mor, tangtae muea khuen phom roem mi khai laeo ko chep khor mak loei khrap.",
+          "translation_id": "Halo Dokter, sejak semalam saya mulai demam dan tenggorokan juga sakit sekali.",
+          "notes": "'Mi khai' = demam, 'chep khor' = sakit tenggorokan."
+        },
+        {
+          "role": "B",
+          "native": "วัดไข้ดูหรือยังคะ แล้วมีอาการไอหรือน้ำมูกไหลร่วมด้วยไหมคะ?",
+          "romaji": "Wat khai du rue yang kha? Laeo mi akan ai rue nam muk lai ruam duai mai kha?",
+          "translation_id": "Sudah cek suhu belum? Lalu ada gejala batuk atau hidung meler juga?",
+          "notes": "'Nam muk lai' berarti pilek atau hidung berair."
+        },
+        {
+          "role": "A",
+          "native": "วัดแล้วครับ สามสิบแปดจุดสององศา มีไอแห้งๆ นิดหน่อยครับ",
+          "romaji": "Wat laeo khrap, sam-sip paet chut song ongsa, mi ai haeng-haeng nit noi khrap.",
+          "translation_id": "Sudah diukur, tiga puluh delapan koma dua derajat, ada batuk kering sedikit.",
+          "notes": "'Chut' digunakan untuk tanda desimal angka."
+        },
+        {
+          "role": "B",
+          "native": "อ้าปากให้หมอตรวจคอหน่อยนะคะ คอแดงนิดหน่อย น่าจะเป็นไข้หวัดธรรมดาค่ะ",
+          "romaji": "A pak hai mor truat khor noi na kha. Khor daeng nit noi, na cha pen khai wat thammada kha.",
+          "translation_id": "Buka mulutnya biar dokter periksa tenggorokan sebentar ya. Tenggorokan agak merah, kemungkinan flu biasa.",
+          "notes": "'Truat' berarti memeriksa secara medis."
+        },
+        {
+          "role": "A",
+          "native": "ต้องฉีดยาไหมครับ หรือแค่กินยาก็พอครับ?",
+          "romaji": "Tong chit ya mai khrap, rue khae kin ya ko phor khrap?",
+          "translation_id": "Perlu disuntik tidak, atau minum obat saja sudah cukup?",
+          "notes": "'Chit ya' berarti menyuntikkan obat."
+        },
+        {
+          "role": "B",
+          "native": "ไม่ต้องฉีดค่ะ หมอจะสั่งยาลดไข้กับยาแก้ไอให้ กลับไปดื่มน้ำอุ่นเยอะๆ แล้วพักผ่อนให้เพียงพอนะคะ",
+          "romaji": "Mai tong chit kha, mor cha sang ya lot khai kap ya kae ai hai. Klap pai duem nam un yoe-yoe laeo phakphon hai phiang phor na kha.",
+          "translation_id": "Tidak perlu suntik. Dokter resepkan obat penurun demam dan obat batuk. Pulanglah minum air hangat yang banyak dan istirahat cukup.",
+          "notes": "'Phakphon hai phiang phor' adalah anjuran standar untuk istirahat secukupnya."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-B1-3",
+      "level": "B1",
+      "title": "Mengirim Paket di Kantor Pos",
+      "situation": "Pengirim mengirim paket berisi pakaian ke Chiang Rai dan menanyakan estimasi tiba.",
+      "register": "polite",
+      "roles": {
+        "A": "Pengirim",
+        "B": "Petugas pos"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "สวัสดีค่ะ อยากส่งพัสดุกล่องนี้ไปจังหวัดเชียงรายค่ะ",
+          "romaji": "Sawatdi kha, yak song phatsadu klong ni pai changwat Chiang Rai kha.",
+          "translation_id": "Halo, saya mau kirim paket kotak ini ke Provinsi Chiang Rai.",
+          "notes": "'Phatsadu' berarti paket pengiriman."
+        },
+        {
+          "role": "B",
+          "native": "ได้ครับ ข้างในเป็นสิ่งของประเภทไหนครับ มีของแตกหักง่ายหรือเปล่า?",
+          "romaji": "Dai khrap, khang nai pen singkhong praphet nai khrap? Mi khong taek hak ngai rue plao?",
+          "translation_id": "Boleh, di dalamnya barang jenis apa? Ada barang pecah belah tidak?",
+          "notes": "'Khong taek hak ngai' berarti barang mudah pecah/rusak."
+        },
+        {
+          "role": "A",
+          "native": "เป็นเสื้อผ้ากับหนังสือสองเล่มค่ะ ดิฉันห่อกันกระแทกไว้เรียบร้อยแล้ว",
+          "romaji": "Pen sueapha kap nangsue song lem kha, dichan hor kan krathaek wai riaproi laeo.",
+          "translation_id": "Isinya pakaian dan dua buku, sudah saya bungkus pelindung benturan dengan rapi.",
+          "notes": "'Kan krathaek' berarti pelindung benturan (bubble wrap)."
+        },
+        {
+          "role": "B",
+          "native": "ขอชั่งน้ำหนักสักครู่นะครับ หนักสองกิโลครึ่ง ถ้าส่งแบบด่วนพิเศษจะถึงในสองวัน ค่าส่งเก้าสิบบาทครับ",
+          "romaji": "Khor chang namnak sak khru na khrap. Nak song ki-lo khrueng. Tha song baep duan phiset cha thueng nai song wan, kha song kao-sip bat khrap.",
+          "translation_id": "Saya timbang dulu sebentar. Beratnya dua setengah kilo. Kalau kirim ekspres khusus sampai dalam dua hari, ongkosnya sembilan puluh baht.",
+          "notes": "'Duan phiset' merujuk pada layanan kiriman kilat (EMS)."
+        },
+        {
+          "role": "A",
+          "native": "เอาแบบด่วนพิเศษเลยค่ะ มีเลขพัสดุให้ติดตามไหมคะ?",
+          "romaji": "Ao baep duan phiset loei kha. Mi lek phatsadu hai tittam mai kha?",
+          "translation_id": "Pakai yang ekspres khusus saja. Ada nomor resi untuk melacaknya tidak?",
+          "notes": "'Lek phatsadu' adalah nomor pelacakan paket."
+        },
+        {
+          "role": "B",
+          "native": "มีครับ เลขติดตามจะพิมพ์อยู่ในใบเสร็จนี้ รบกวนขอบัตรประชาชนด้วยนะครับ",
+          "romaji": "Mi khrap, lek tittam cha phim yu nai baiset ni. Ropkuan khor bat prachachon duai na khrap.",
+          "translation_id": "Ada, nomor pelacakannya tercetak di struk ini. Mohon kartu identitasnya juga ya.",
+          "notes": "'Baiset' berarti kwitansi atau struk."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-B1-4",
+      "level": "B1",
+      "title": "Membagi Tugas Presentasi Kelompok",
+      "situation": "Dua mahasiswa membagi peran riset dan pembuatan slide untuk presentasi minggu depan.",
+      "register": "casual",
+      "roles": {
+        "A": "Mahasiswa A",
+        "B": "Mahasiswa B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "อาทิตย์หน้าต้องพรีเซนต์งานกลุ่มวิชาประวัติศาสตร์แล้วนะ เราเริ่มแบ่งหน้าที่กันเถอะ",
+          "romaji": "Athit na tong phri-sen ngan klum wicha prawattisat laeo na, rao roem baeng nathi kan thoe.",
+          "translation_id": "Minggu depan sudah harus presentasi tugas kelompok mata kuliah sejarah nih, yuk mulai bagi tugas.",
+          "notes": "'Baeng nathi' berarti membagi tanggung jawab tugas."
+        },
+        {
+          "role": "B",
+          "native": "เห็นด้วย เดี๋ยวเราช่วยหาข้อมูลกับสรุปประเด็นหลัก ส่วนเธอทำสไลด์ดีไหม?",
+          "romaji": "Hen duai, diao rao chuai ha khomun kap sarup praden lak, suan thoe tham sa-lai di mai?",
+          "translation_id": "Setuju, biar aku bantu cari data dan merangkum poin utama, sementara kamu bikin slide-nya, oke?",
+          "notes": "'Hen duai' berarti setuju atau sepakat."
+        },
+        {
+          "role": "A",
+          "native": "ได้สิ แต่ขอข้อมูลก่อนวันพฤหัสนะ จะได้มีเวลาจัดหน้าสไลด์ให้สวยๆ",
+          "romaji": "Dai si, tae khor khomun kon wan Pharuehat na, cha dai mi wela chat na sa-lai hai suai-suai.",
+          "translation_id": "Boleh dong, tapi minta bahannya sebelum hari Kamis ya, biar ada waktu merapikan tata letak slide.",
+          "notes": "'Cha dai...' berarti 'supaya nantinya bisa...'."
+        },
+        {
+          "role": "B",
+          "native": "โอเค เย็นวันพุธจะส่งร่างแรกให้ แล้ววันเสาร์เรานัดซ้อมพูดด้วยกัน",
+          "romaji": "O-khe, yen wan Phut cha song rang raek hai, laeo wan Sao rao nat som phut duai kan.",
+          "translation_id": "Oke, Rabu sore aku kirim draf pertamanya, terus hari Sabtu kita janjian latihan bicara bareng.",
+          "notes": "'Som phut' berarti latihan berbicara atau gladi resik presentasi."
+        },
+        {
+          "role": "A",
+          "native": "ดีเลย เพราะอาจารย์จำกัดเวลาไว้แค่สิบนาที ต้องคุมเวลาให้เป๊ะ",
+          "romaji": "Di loei, phror achan chamkat wela wai khae sip na-thi, tong khum wela hai pe.",
+          "translation_id": "Sip, soalnya dosen membatasi waktunya cuma sepuluh menit, harus jaga durasi dengan pas.",
+          "notes": "'Khum wela' berarti mengendalikan durasi waktu."
+        },
+        {
+          "role": "B",
+          "native": "ได้เลย เดี๋ยวเจอกันที่ห้องสมุดชั้นสองตอนบ่ายโมงวันเสาร์นะ",
+          "romaji": "Dai loei, diao choe kan thi hong samut chan song ton bai mong wan Sao na.",
+          "translation_id": "Siap, nanti ketemu di perpustakaan lantai dua jam satu siang hari Sabtu ya.",
+          "notes": "'Bai mong' adalah pukul 13.00 siang."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-B1-5",
+      "level": "B1",
+      "title": "Menukar Barang Rusak di Toko Elektronik",
+      "situation": "Pembeli membawa pengisi daya portabel yang tidak mau mengisi daya ke konter toko.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Staf toko"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ขอโทษครับ ผมซื้อพาวเวอร์แบงก์ตัวนี้จากที่นี่เมื่อสองวันก่อน แต่ชาร์จไฟไม่เข้าเลยครับ",
+          "romaji": "Khor thot khrap, phom sue phaowoe-baeng tua ni chak thi ni muea song wan kon, tae chat fai mai khao loei khrap.",
+          "translation_id": "Permisi, saya beli power bank ini dari sini dua hari lalu, tapi dayanya tidak mau masuk sama sekali.",
+          "notes": "'Chat fai mai khao' berarti pengisian daya tidak masuk."
+        },
+        {
+          "role": "B",
+          "native": "ขออภัยในความไม่สะดวกด้วยนะคะ คุณลูกค้าเอาใบเสร็จกับกล่องเดิมมาด้วยไหมคะ?",
+          "romaji": "Khor aphai nai khwam mai saduak duai na kha. Khun lukkha ao baiset kap klong doem ma duai mai kha?",
+          "translation_id": "Mohon maaf atas ketidaknyamanannya. Apakah Anda membawa struk dan kotak aslinya juga?",
+          "notes": "Ungkapan standar layanan pelanggan di Thailand."
+        },
+        {
+          "role": "A",
+          "native": "เอามาครบครับ ยังอยู่ในประกันเปลี่ยนสินค้าเจ็ดวันใช่ไหมครับ?",
+          "romaji": "Ao ma khrop khrap. Yang yu nai prakan plian sinkha chet wan chai mai khrap?",
+          "translation_id": "Saya bawa lengkap. Masih masuk garansi tukar barang tujuh hari kan?",
+          "notes": "'Prakan' berarti garansi atau jaminan."
+        },
+        {
+          "role": "B",
+          "native": "ใช่ค่ะ เดี๋ยวให้ช่างเช็กดูสักครู่ หากไม่ได้เกิดจากการตกกระแทกก็เปลี่ยนตัวใหม่ให้ทันทีเลยค่ะ",
+          "romaji": "Chai kha, diao hai chang chek du sak khru. Hak mai dai koet chak kan tok krathaek ko plian tua mai hai thanthi loei kha.",
+          "translation_id": "Betul, biar teknisi cek sebentar. Jika bukan disebabkan jatuh atau terbentur, langsung kami tukar unit baru.",
+          "notes": "'Thanthi' berarti segera atau seketika itu juga."
+        },
+        {
+          "role": "A",
+          "native": "รบกวนลองเทสต์ตัวใหม่ให้ดูหน้าร้านด้วยนะครับ จะได้มั่นใจว่าใช้งานได้ปกติ",
+          "romaji": "Ropkuan long thet tua mai hai du na ran duai na khrap, cha dai manchai wa chai ngan dai pokkati.",
+          "translation_id": "Tolong sekalian tes unit barunya di depan toko ya, supaya yakin berfungsi normal.",
+          "notes": "'Manchai' berarti merasa yakin."
+        },
+        {
+          "role": "B",
+          "native": "ได้เลยค่ะ ตัวใหม่ชาร์จเข้าปกติเรียบร้อย รบกวนเซ็นชื่อรับสินค้าตรงนี้ด้วยนะคะ",
+          "romaji": "Dai loei kha, tua mai chat khao pokkati riaproi. Ropkuan sen chue rap sinkha trong ni duai na kha.",
+          "translation_id": "Bisa, unit baru mengisi daya normal dan beres. Tolong tanda tangan penerimaan barang di sebelah sini ya.",
+          "notes": "'Sen chue' berarti membubuhkan tanda tangan."
+        }
+      ]
+    }
+  ],
+  "B2": [
+    {
+      "id": "rp-th-B2-1",
+      "level": "B2",
+      "title": "Membahas Penyesuaian Jadwal Proyek Kantor",
+      "situation": "Manajer dan anggota tim membahas permintaan revisi dari klien menjelang tenggat akhir.",
+      "register": "polite",
+      "roles": {
+        "A": "Manajer proyek",
+        "B": "Anggota tim"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "คุณนนท์ครับ เมื่อเช้าลูกค้าส่งอีเมลขอปรับแก้แบบงานเพิ่มเติม ไม่ทราบว่าวันศุกร์นี้เราจะส่งงานทันตามกำหนดไหมครับ?",
+          "romaji": "Khun Non khrap, muea chao lukkha song i-meo khor prap kae baep ngan phoemtoem. Mai sap wa wan Suk ni rao cha song ngan than tam kamnot mai khrap?",
+          "translation_id": "Pak Non, pagi tadi klien kirim surel minta revisi desain tambahan. Kira-kira Jumat ini kita masih sempat menyerahkan sesuai jadwal tidak?",
+          "notes": "'Than tam kamnot' berarti selesai tepat pada batas waktu."
+        },
+        {
+          "role": "B",
+          "native": "ผมลองดูรายละเอียดแล้วครับ ตัวโครงสร้างหลักไม่ได้เปลี่ยนเยอะ แต่ต้องทดสอบระบบใหม่ทั้งหมดเพื่อความชัวร์",
+          "romaji": "Phom long du rai-la-iat laeo khrap. Tua khrong-sang lak mai dai plian yoe, tae tong thotsop rabop mai thangmot phuea khwam chua.",
+          "translation_id": "Saya sudah cek rinciannya. Struktur utamanya tidak banyak berubah, tapi sistemnya harus dites ulang menyeluruh demi kepastian.",
+          "notes": "'Thotsop rabop' berarti menguji sistem."
+        },
+        {
+          "role": "A",
+          "native": "ถ้าผมให้ทีมคิวเอมาช่วยแบ่งงานทดสอบส่วนย่อย จะช่วยให้ปิดงานได้เร็วขึ้นไหมครับ?",
+          "romaji": "Tha phom hai thim Khiu-E ma chuai baeng ngan thotsop suan yoi, cha chuai hai pit ngan dai reo khuen mai khrap?",
+          "translation_id": "Kalau saya minta tim QA bantu membagi tugas uji bagian kecilnya, apakah bisa mempercepat penyelesaian kerja?",
+          "notes": "'Pit ngan' adalah istilah kerja untuk menuntaskan proyek."
+        },
+        {
+          "role": "B",
+          "native": "ช่วยได้มากเลยครับ ถ้ามีคนช่วยเช็กเคสย่อย เราน่าจะประหยัดเวลาไปได้เกือบหนึ่งวันเต็ม และส่งวันศุกร์ได้แน่นอน",
+          "romaji": "Chuai dai mak loei khrap. Tha mi khon chuai chek khet yoi, rao na cha prayat wela pai dai kueap nueng wan tem, lae song wan Suk dai naenon.",
+          "translation_id": "Sangat membantu. Kalau ada yang bantu cek skenario kecilnya, kita bisa hemat hampir satu hari penuh dan pasti terkejar kirim hari Jumat.",
+          "notes": "'Prayat wela' berarti menghemat waktu."
+        },
+        {
+          "role": "A",
+          "native": "ดีเลย งั้นเดี๋ยวผมประสานงานกับหัวหน้าทีมคิวเอให้ แล้วพรุ่งนี้บ่ายเรามาอัปเดตความคืบหน้ากันอีกที",
+          "romaji": "Di loei, ngan diao phom prasan ngan kap huana thim Khiu-E hai, laeo phrung ni bai rao ma ap-det khwam khuep na kan ik thi.",
+          "translation_id": "Bagus, kalau begitu saya koordinasikan dengan ketua tim QA dulu, lalu besok siang kita perbarui progresnya lagi.",
+          "notes": "'Khwam khuep na' berarti kemajuan atau progres pekerjaan."
+        },
+        {
+          "role": "B",
+          "native": "รับทราบครับ ผมจะเริ่มปรับแก้โค้ดตามฟีดแบ็กทันที แล้วส่งสรุปเบื้องต้นให้ภายในเย็นนี้ครับ",
+          "romaji": "Rap sap khrap, phom cha roem prap kae khot tam fit-baek thanthi, laeo song sarup bueangton hai phai nai yen ni khrap.",
+          "translation_id": "Baik Pak, saya langsung mulai sesuaikan kodenya sesuai masukan dan kirim ringkasan awalnya sebelum sore ini selesai.",
+          "notes": "'Phai nai...' berarti dalam batas waktu paling lambat."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-B2-2",
+      "level": "B2",
+      "title": "Menyewa Kondominium Satu Tahun",
+      "situation": "Calon penyewa menanyakan syarat kontrak sewa, uang jaminan, dan biaya bulanan kepada agen.",
+      "register": "polite",
+      "roles": {
+        "A": "Calon penyewa",
+        "B": "Agen properti"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ห้องนี้แสงธรรมชาติเข้าดีมากเลยค่ะ แล้วก็เดินทางไปทำงานสะดวก ขอสอบถามเงื่อนไขสัญญาก่อนตัดสินใจนะคะ",
+          "romaji": "Hong ni saeng thammachat khao di mak loei kha, laeo ko doen thang pai tham ngan saduak. Khor soptham ngueankhai sanya kon tatsinchai na kha.",
+          "translation_id": "Unit ini cahaya alaminya bagus sekali dan akses ke kantor juga mudah. Boleh tanya syarat kontraknya dulu sebelum memutuskan?",
+          "notes": "'Ngueankhai sanya' berarti ketentuan atau klausul kontrak."
+        },
+        {
+          "role": "B",
+          "native": "ยินดีครับ สัญญาขั้นต่ำหนึ่งปี ค่าเช่าเดือนละหมื่นห้าพันบาท รวมค่าส่วนกลางแล้ว แต่ค่าน้ำค่าไฟจ่ายตามมิเตอร์จริงครับ",
+          "romaji": "Yindi khrap, sanya khantam nueng pi. Kha chao duean la muen ha phan bat, ruam kha suan klang laeo, tae kha nam kha fai chai tam mi-toe ching khrap.",
+          "translation_id": "Silakan, kontrak minimal satu tahun. Sewa per bulan lima belas ribu baht sudah termasuk iuran gedung, tapi air dan listrik bayar sesuai meteran.",
+          "notes": "'Kha suan klang' adalah biaya perawatan fasilitas bersama apartemen."
+        },
+        {
+          "role": "A",
+          "native": "ค่ามัดจำต้องวางกี่เดือนคะ แล้วตอนย้ายออกจะได้คืนเต็มจำนวนไหมคะ?",
+          "romaji": "Kha matcham tong wang ki duean kha, laeo ton yai ork cha dai khuen tem chamnuan mai kha?",
+          "translation_id": "Uang depositnya harus bayar berapa bulan, dan saat pindah keluar apakah dikembalikan penuh?",
+          "notes": "'Kha matcham' berarti uang jaminan/deposit."
+        },
+        {
+          "role": "B",
+          "native": "วางมัดจำสองเดือนและจ่ายล่วงหน้าหนึ่งเดือนครับ หากห้องและเฟอร์นิเจอร์ไม่มีความเสียหาย ก็ได้คืนเต็มจำนวนครับ",
+          "romaji": "Wang matcham song duean lae chai luang na nueng duean khrap. Hak hong lae foe-ni-choe mai mi khwam sia-hai, ko dai khuen tem chamnuan khrap.",
+          "translation_id": "Deposit dua bulan dan bayar sewa di muka satu bulan. Jika unit dan perabot tidak ada kerusakan, dikembalikan penuh.",
+          "notes": "'Chai luang na' berarti membayar di muka."
+        },
+        {
+          "role": "A",
+          "native": "ถ้าดิฉันตั้งใจอยู่ยาวและขอทำสัญญาเช่าสองปี พอจะต่อรองค่าเช่าลงอีกนิดได้ไหมคะ?",
+          "romaji": "Tha dichan tangchai yu yao lae khor tham sanya chao song pi, phor cha tor-rong kha chao long ik nit dai mai kha?",
+          "translation_id": "Kalau saya niat tinggal lama dan langsung bikin kontrak sewa dua tahun, kira-kira bisa nego turun harga sewanya sedikit?",
+          "notes": "'Tor-rong' berarti menawar atau bernegosiasi harga."
+        },
+        {
+          "role": "B",
+          "native": "เดี๋ยวผมลองคุยกับเจ้าของห้องให้นะครับ น่าจะลดให้ได้เดือนละห้าร้อยถึงหนึ่งพันบาท พรุ่งนี้แจ้งผลนะครับ",
+          "romaji": "Diao phom long khui kap chaokhong hong hai na khrap, na cha lot hai dai duean la ha-roi thueng nueng phan bat, phrung ni chaeng phon na khrap.",
+          "translation_id": "Nanti saya coba bicarakan dengan pemilik unitnya, kemungkinan bisa turun lima ratus sampai seribu baht per bulan, besok saya kabari hasilnya.",
+          "notes": "'Chaeng phon' berarti menyampaikan hasil keputusan."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-B2-3",
+      "level": "B2",
+      "title": "Membicarakan Gaya Hidup Sehat",
+      "situation": "Dua sahabat membahas perubahan pola tidur dan rutin berolahraga agar tidak cepat lelah.",
+      "register": "casual",
+      "roles": {
+        "A": "Sahabat A",
+        "B": "Sahabat B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ช่วงนี้ดูเธอสดใสขึ้นเยอะเลยนะ เริ่มหันมาดูแลสุขภาพจริงจังแล้วเหรอ?",
+          "romaji": "Chuang ni du thoe sotsai khuen yoe loei na, roem han ma dulae sukkhaphap chingchang laeo roe?",
+          "translation_id": "Belakangan ini kamu kelihatan jauh lebih segar deh, mulai serius jaga kesehatan ya?",
+          "notes": "'Sotsai' berarti segar dan ceria."
+        },
+        {
+          "role": "B",
+          "native": "ใช่เลย เมื่อก่อนเรานอนดึกเพราะไถมือถือตลอด ตื่นมาก็เพลีย ไม่มีสมาธิทำงาน",
+          "romaji": "Chai loei, muea kon rao non duek phror thai mue-thue talot, tuen ma ko phlia, mai mi samathi tham ngan.",
+          "translation_id": "Iya nih, dulu aku tidur larut terus gara-gara main HP melulu, bangun-bangun lemas dan nggak fokus kerja.",
+          "notes": "'Thai mue-thue' adalah ungkapan sehari-hari untuk scrolling ponsel."
+        },
+        {
+          "role": "A",
+          "native": "อาการเดียวกันเป๊ะ แล้วเธอปรับตัวยังไงถึงเลิกนอนดึกได้ล่ะ?",
+          "romaji": "Akan diao kan pe, laeo thoe prap tua yang ngai thueng loek non duek dai la?",
+          "translation_id": "Persis banget kondisiku, terus kamu gimana cara menyesuaikan diri sampai bisa berhenti begadang?",
+          "notes": "'Prap tua' berarti beradaptasi atau mengubah kebiasaan diri."
+        },
+        {
+          "role": "B",
+          "native": "เราใช้วิธีวางมือถือไว้นอกห้องนอนก่อนห้าทุ่ม แล้วก็บังคับตัวเองไปว่ายน้ำสัปดาห์ละสองครั้ง",
+          "romaji": "Rao chai withi wang mue-thue wai nok hong non kon ha thum, laeo ko bangkhap tua eng pai wai nam sapda la song khrang.",
+          "translation_id": "Aku pakai cara taruh ponsel di luar kamar sebelum jam sebelas malam, terus memaksa diri berenang seminggu dua kali.",
+          "notes": "'Ha thum' adalah pukul 23.00 malam."
+        },
+        {
+          "role": "A",
+          "native": "ฟังดูเป็นวิธีที่ทำตามได้จริงไม่เครียดเกินไป เดี๋ยวคืนนี้เราลองเริ่มทำบ้างดีกว่า",
+          "romaji": "Fang du pen withi thi tham tam dai ching mai khriat koen pai, diao khuen ni rao long roem tham bang di kwa.",
+          "translation_id": "Kedengarannya cara yang realistis dan nggak terlalu bikin stres, malam ini aku coba mulai juga deh.",
+          "notes": "'Fang du...' berarti 'kedengarannya...'."
+        },
+        {
+          "role": "B",
+          "native": "ทำต่อเนื่องสักสองอาทิตย์จะเห็นผลชัดเลย เสาร์นี้ไปว่ายน้ำด้วยกันไหมล่ะ?",
+          "romaji": "Tham tor-nueang sak song athit cha hen phon chat loei, Sao ni pai wai nam duai kan mai la?",
+          "translation_id": "Lakukan rutin sekitar dua minggu bakal kerasa banget hasilnya, Sabtu ini berenang bareng yuk?",
+          "notes": "'Tor-nueang' berarti secara berkelanjutan atau konsisten."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-B2-4",
+      "level": "B2",
+      "title": "Merencanakan Rute Wisata Ayutthaya",
+      "situation": "Dua teman merencanakan perjalanan satu hari dari Bangkok ke kota sejarah Ayutthaya.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "พรุ่งนี้เรามีเวลาเที่ยวอยุธยาแค่วันเดียว วางแผนไปวัดไหนก่อนดี?",
+          "romaji": "Phrung ni rao mi wela thiao Ayutthaya khae wan diao, wang phaen pai wat nai kon di?",
+          "translation_id": "Besok kita cuma punya waktu sehari jalan-jalan ke Ayutthaya, enaknya rencanain ke kuil mana dulu?",
+          "notes": "'Wang phaen' berarti menyusun rencana."
+        },
+        {
+          "role": "B",
+          "native": "เราเช็กข้อมูลมาแล้ว ช่วงเช้าคนยังไม่เยอะ ควรไปวัดมหาธาตุกับวัดไชยวัฒนารามก่อนแดดแรง",
+          "romaji": "Rao chek khomun ma laeo, chuang chao khon yang mai yoe, khuan pai Wat Mahathat kap Wat Chaiwatthanaram kon daet raeng.",
+          "translation_id": "Aku sudah cek infonya, pagi hari belum terlalu ramai, sebaiknya ke Wat Mahathat dan Wat Chaiwatthanaram sebelum matahari terik.",
+          "notes": "'Daet raeng' berarti sinar matahari sangat terik."
+        },
+        {
+          "role": "A",
+          "native": "เห็นด้วยเลย แล้วการเดินทางในเมืองควรเช่าจักรยานหรือเหมารถตุ๊กตุ๊กดี?",
+          "romaji": "Hen duai loei, laeo kan doen thang nai mueang khuan chao chakkrayan rue mao rot tuk-tuk di?",
+          "translation_id": "Setuju banget, terus keliling kotanya enaknya sewa sepeda atau sewa tuk-tuk seharian?",
+          "notes": "'Mao' berarti menyewa borongan untuk rute atau waktu tertentu."
+        },
+        {
+          "role": "B",
+          "native": "ช่วงบ่ายอากาศน่าจะร้อน เหมารถตุ๊กตุ๊กสักสามชั่วโมงคุ้มกว่า แถมคนขับช่วยแนะนำร้านอร่อยได้ด้วย",
+          "romaji": "Chuang bai akat na cha ron, mao rot tuk-tuk sak sam chuamong khum kwa, thaem khon khap chuai naenam ran aroi dai duai.",
+          "translation_id": "Siang kayaknya bakal panas, sewa tuk-tuk sekitar tiga jam lebih sepadan, plus sopirnya bisa sekalian rekomendasikan restoran enak.",
+          "notes": "'Khum' berarti sepadan atau menguntungkan."
+        },
+        {
+          "role": "A",
+          "native": "จริงด้วย พอเที่ยงก็แวะกินกุ้งแม่น้ำเผาแถวตลาดกลางก่อนค่อยไปต่อ",
+          "romaji": "Ching duai, phor thiang ko wae kin kung maenam phao thaeo talat klang kon khoi pai tor.",
+          "translation_id": "Benar juga, pas siang mampir makan udang sungai bakar di area pasar tengah dulu baru lanjut lagi.",
+          "notes": "Udang sungai bakar adalah kuliner terkenal khas Ayutthaya."
+        },
+        {
+          "role": "B",
+          "native": "เยี่ยมเลย งั้นพรุ่งนี้ออกรถไฟรอบเจ็ดโมงเช้า จะได้มีเวลาเที่ยวแบบไม่เร่งรีบ",
+          "romaji": "Yiam loei, ngan phrung ni ork rotfai rop chet mong chao, cha dai mi wela thiao baep mai reng rip.",
+          "translation_id": "Mantap, kalau begitu besok berangkat naik kereta jadwal jam tujuh pagi, biar punya waktu wisata santai nggak buru-buru.",
+          "notes": "'Mai reng rip' berarti santai tanpa tergesa."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-B2-5",
+      "level": "B2",
+      "title": "Membuka Rekening Bank untuk Pekerja Asing",
+      "situation": "Warga negara asing berkonsultasi dengan petugas bank mengenai syarat pembukaan rekening tabungan.",
+      "register": "polite",
+      "roles": {
+        "A": "Calon nasabah",
+        "B": "Petugas bank"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "สวัสดีครับ ผมเพิ่งย้ายมาทำงานที่กรุงเทพฯ และต้องการเปิดบัญชีออมทรัพย์กับแอปธนาคารครับ",
+          "romaji": "Sawatdi khrap, phom phoeng yai ma tham ngan thi Krung Thep lae tongkan poet banchi omsap kap aep thanakhan khrap.",
+          "translation_id": "Halo, saya baru pindah bekerja di Bangkok dan ingin membuka rekening tabungan sekaligus aplikasi bank.",
+          "notes": "'Banchi omsap' berarti rekening tabungan."
+        },
+        {
+          "role": "B",
+          "native": "ยินดีให้บริการค่ะ สำหรับชาวต่างชาติ ต้องใช้หนังสือเดินทางตัวจริงพร้อมใบอนุญาตทำงานนะคะ",
+          "romaji": "Yindi hai borikan kha. Samrap chao tangchat tong chai nangsue doen thang tua ching phrom bai anuyat tham ngan na kha.",
+          "translation_id": "Dengan senang hati. Untuk warga negara asing wajib memakai paspor asli beserta izin kerja.",
+          "notes": "'Bai anuyat tham ngan' adalah work permit."
+        },
+        {
+          "role": "A",
+          "native": "ผมนำเอกสารทั้งสองอย่างมาครบครับ ต้องมีหนังสือรับรองที่อยู่หรือเอกสารจากบริษัทเพิ่มเติมไหมครับ?",
+          "romaji": "Phom nam ekkasan thang song yang ma khrop khrap. Tong mi nangsue raprong thi yu rue ekkasan chak borisat phoemtoem mai khrap?",
+          "translation_id": "Saya bawa kedua dokumennya lengkap. Perlu surat keterangan domisili atau dokumen tambahan dari perusahaan tidak?",
+          "notes": "'Nangsue raprong' berarti surat keterangan resmi."
+        },
+        {
+          "role": "B",
+          "native": "หากมีใบอนุญาตทำงานที่ระบุชื่อบริษัทแล้ว ก็ไม่ต้องใช้หนังสือรับรองเพิ่มค่ะ เพียงแต่ต้องมีเบอร์โทรศัพท์ไทยที่ลงทะเบียนชื่อคุณนะคะ",
+          "romaji": "Hak mi bai anuyat tham ngan thi rabu chue borisat laeo, ko mai tong chai nangsue raprong phoem kha, phiangtae tong mi boe thorasap Thai thi long thabian chue khun na kha.",
+          "translation_id": "Kalau sudah ada izin kerja yang mencantumkan nama perusahaan, tidak perlu surat tambahan, hanya wajib punya nomor ponsel Thailand yang terdaftar atas nama Anda.",
+          "notes": "'Phiangtae' berarti 'hanya saja / asalkan'."
+        },
+        {
+          "role": "A",
+          "native": "เบอร์โทรศัพท์ผมลงทะเบียนด้วยพาสปอร์ตเรียบร้อยแล้วครับ แล้วต้องฝากเงินขั้นต่ำเท่าไหร่ครับ?",
+          "romaji": "Boe thorasap phom long thabian duai phat-sa-pot riaproi laeo khrap. Laeo tong fak ngoen khantam thao-rai khrap?",
+          "translation_id": "Nomor ponsel saya sudah terdaftar pakai paspor. Lalu setoran awal minimalnya berapa?",
+          "notes": "'Fak ngoen khantam' berarti setoran minimum pembukaan rekening."
+        },
+        {
+          "role": "B",
+          "native": "เริ่มต้นที่ห้าร้อยบาทค่ะ เชิญกรอกแบบฟอร์มนี้สักครู่ เดี๋ยวเจ้าหน้าที่ช่วยตั้งค่าแอปบนมือถือให้จนใช้งานได้ทันทีค่ะ",
+          "romaji": "Roemton thi ha-roi bat kha. Choen krok baep fom ni sak khru, diao chaonathi chuai tang kha aep bon mue-thue hai chon chai ngan dai thanthi kha.",
+          "translation_id": "Mulai dari lima ratus baht. Silakan isi formulir ini sebentar, nanti petugas bantu atur aplikasi di ponsel sampai langsung bisa dipakai.",
+          "notes": "'Krok baep fom' berarti mengisi formulir."
+        }
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "id": "rp-th-C1-1",
+      "level": "C1",
+      "title": "Wawancara Kerja Posisi Strategi Pemasaran",
+      "situation": "Pewawancara menggali kemampuan kandidat dalam mengelola kampanye digital dengan anggaran terbatas.",
+      "register": "polite",
+      "roles": {
+        "A": "Pewawancara",
+        "B": "Kandidat"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ยินดีต้อนรับสู่การสัมภาษณ์นะครับ จากประวัติการทำงาน เห็นว่าคุณเคยดูแลแคมเปญเปิดตัวผลิตภัณฑ์ใหม่ ช่วยเล่าถึงความท้าทายหลักที่เจอให้ฟังหน่อยครับ",
+          "romaji": "Yindi tonrap su kan samphat na khrap. Chak prawat kan tham ngan hen wa khun khoei dulae khaempen poet tua phalitphan mai, chuai lao thueng khwam thathai lak thi choe hai fang noi khrap.",
+          "translation_id": "Selamat datang di sesi wawancara. Dari riwayat kerja Anda, terlihat Anda pernah menangani kampanye peluncuran produk baru, tolong ceritakan tantangan utama yang Anda hadapi.",
+          "notes": "'Khwam thathai lak' berarti tantangan utama."
+        },
+        {
+          "role": "B",
+          "native": "ขอบคุณครับ อุปสรรคสำคัญที่สุดในตอนนั้นคือการสร้างการรับรู้ในกลุ่มเป้าหมายอย่างรวดเร็วภายใต้ข้อจำกัดด้านงบประมาณครับ",
+          "romaji": "Khorp khun khrap. Uppasak samkhan thi sut nai ton nan khue kan sang kan rap ru nai klum paomai yang ruatreo phai tai khor chamkat dan ngoppraman khrap.",
+          "translation_id": "Terima kasih. Kendala paling penting saat itu adalah membangun kesadaran di kalangan target audiens secara cepat di bawah keterbatasan anggaran.",
+          "notes": "'Phai tai khor chamkat' berarti di bawah kendala atau batasan tertentu."
+        },
+        {
+          "role": "A",
+          "native": "แล้วคุณมีแนวทางวัดผลความคุ้มค่าของช่องทางสื่อสารแต่ละประเภทอย่างไร เพื่อไม่ให้งบประมาณรั่วไหลครับ?",
+          "romaji": "Laeo khun mi naeothang wat phon khwam khumkha khong chongthang suesan taela praphet yang rai, phuea mai hai ngoppraman rua-lai khrap?",
+          "translation_id": "Lalu pendekatan apa yang Anda pakai untuk mengukur efektivitas biaya tiap saluran komunikasi agar anggaran tidak bocor?",
+          "notes": "'Wat phon khwam khumkha' berarti mengukur efektivitas/ROI."
+        },
+        {
+          "role": "B",
+          "native": "ผมเริ่มต้นด้วยการทดสอบกลุ่มย่อยเป็นเวลาสองสัปดาห์ จากนั้นจึงนำข้อมูลอัตราการเปลี่ยนเป็นยอดขายมาจัดสรรงบใหม่ไปยังคอนเทนต์ที่ให้ผลตอบแทนสูงสุดครับ",
+          "romaji": "Phom roemton duai kan thotsop klum yoi pen wela song sapda, chak nan chueng nam khomun attra kan plian pen yot khai ma chat san ngop mai pai yang khonthen thi hai phon topthaen sung sut khrap.",
+          "translation_id": "Saya awali dengan uji coba kelompok kecil selama dua minggu, lalu memakai data tingkat konversi penjualan untuk mengalokasikan ulang anggaran ke konten dengan imbal hasil tertinggi.",
+          "notes": "'Chat san ngop' berarti mengalokasikan anggaran."
+        },
+        {
+          "role": "A",
+          "native": "เป็นกระบวนการคิดที่เป็นระบบมากครับ วัฒนธรรมองค์กรของเราค่อนข้างคล่องตัวและปรับแผนตามตลาดบ่อย คุณรับมือกับสถานการณ์แบบนี้ได้ดีแค่ไหนครับ?",
+          "romaji": "Pen krabuankan khit thi pen rabop mak khrap. Watthanatham ongkon khong rao khonkhang khlongtua lae prap phaen tam talat boi. Khun rap mue kap sathanakan baep ni dai di khae nai khrap?",
+          "translation_id": "Proses berpikir yang sangat sistematis. Budaya organisasi kami cukup lincah dan sering menyesuaikan rencana mengikuti pasar, sebaik apa Anda menangani situasi semacam itu?",
+          "notes": "'Khlongtua' berarti gesit atau lincah beradaptasi (agile)."
+        },
+        {
+          "role": "B",
+          "native": "ผมมองว่าความเปลี่ยนแปลงเป็นเรื่องปกติของงานสายนี้ครับ โดยจะวางแผนสำรองไว้เสมอและเน้นการสื่อสารที่โปร่งใสกับทีมเพื่อให้ทุกคนปรับทิศทางได้ทันท่วงทีครับ",
+          "romaji": "Phom mong wa khwam plianplaeng pen rueang pokkati khong ngan sai ni khrap, doi cha wang phaen samrong wai samoe lae nen kan suesan thi prong sai kap thim phuea hai thuk khon prap thitthang dai than thuangthi khrap.",
+          "translation_id": "Saya memandang perubahan sebagai hal wajar di bidang ini, dengan selalu menyiapkan rencana cadangan serta mengutamakan komunikasi transparan bersama tim agar semua dapat menyesuaikan arah tepat waktu.",
+          "notes": "'Than thuangthi' berarti tepat pada waktunya secara sigap."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-C1-2",
+      "level": "C1",
+      "title": "Negosiasi Harga dengan Pemasok Kemasan",
+      "situation": "Manajer pengadaan bernegosiasi dengan pemasok terkait potongan harga pembelian skala besar dan kepastian jadwal kirim.",
+      "register": "polite",
+      "roles": {
+        "A": "Manajer pengadaan",
+        "B": "Perwakilan pemasok"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "คุณวิชัยครับ คุณภาพตัวอย่างบรรจุภัณฑ์ที่ส่งมาผ่านมาตรฐานของเราทุกข้อ แต่ราคาเสนอต่อหน่วยยังสูงกว่าเพดานงบที่เราตั้งไว้พอสมควรครับ",
+          "romaji": "Khun Wichai khrap, khunnaphap tua-yang banchuphan thi song ma phan mattrathan khong rao thuk khor, tae rakha sanoe tor nuai yang sung kwa phedan ngop thi rao tang wai phor somkhuan khrap.",
+          "translation_id": "Pak Wichai, kualitas sampel kemasan yang Anda kirim lolos semua standar kami, tetapi harga penawaran per unitnya masih cukup jauh di atas batas anggaran yang kami tetapkan.",
+          "notes": "'Phedan ngop' berarti plafon atau batas atas anggaran."
+        },
+        {
+          "role": "B",
+          "native": "ทางเราเข้าใจความกังวลของคุณครับ แต่ปีนี้ต้นทุนวัตถุดิบในตลาดโลกปรับตัวสูงขึ้นเกือบสิบเปอร์เซ็นต์ ทำให้เราแทบไม่เหลือก้อนกำไรแล้วจริง ๆ ครับ",
+          "romaji": "Thang rao khao chai khwam kangwon khong khun khrap, tae pi ni tonthun watthudip nai talat lok prap tua sung khuen kueap sip poe-sen, tham hai rao thaep mai luea kon kamrai laeo ching-ching khrap.",
+          "translation_id": "Pihak kami memahami kekhawatiran Anda, tetapi tahun ini biaya bahan baku di pasar global naik hampir sepuluh persen sehingga margin keuntungan kami nyaris tidak tersisa.",
+          "notes": "'Tonthun watthudip' berarti biaya bahan baku."
+        },
+        {
+          "role": "A",
+          "native": "ผมเข้าใจแรงกดดันฝั่งผู้ผลิตครับ แต่รอบนี้เราวางแผนสั่งซื้อต่อเนื่องตลอดปี เฉลี่ยเดือนละหนึ่งหมื่นชิ้น ซึ่งถือเป็นปริมาณที่แน่นอนมากนะครับ",
+          "romaji": "Phom khao chai raeng kotdan fang phu phalit khrap, tae rop ni rao wang phaen sang sue tor-nueang talot pi, chalia duean la nueng muen chin, sueng thue pen pariman thi naenon mak na khrap.",
+          "translation_id": "Saya paham tekanan di sisi produsen, tetapi kali ini kami berencana memesan rutin sepanjang tahun, rata-rata sepuluh ribu buah per bulan, yang merupakan volume sangat pasti.",
+          "notes": "'Raeng kotdan' berarti tekanan."
+        },
+        {
+          "role": "B",
+          "native": "หากการันตีปริมาณสั่งซื้อระดับนั้นได้ ผมสามารถขออนุมัติส่วนลดเพิ่มอีกห้าเปอร์เซ็นต์ แต่ขอให้ฝ่ายคุณรับผิดชอบค่าขนส่งปลายทางเองนะครับ",
+          "romaji": "Hak ka-ran-ti pariman sang sue radap nan dai, phom samat khor anumat suan lot phoem ik ha poe-sen, tae khor hai fai khun rapphitchop kha khonsong plai thang eng na khrap.",
+          "translation_id": "Jika volume pemesanan setingkat itu bisa dijamin, saya dapat memintakan persetujuan diskon tambahan lima persen, tapi mohon pihak Anda menanggung sendiri ongkos kirim tujuan.",
+          "notes": "'Suang lot' adalah diskon; 'kha khonsong' adalah biaya logistik."
+        },
+        {
+          "role": "A",
+          "native": "ข้อเสนอน่าสนใจครับ ถ้ายอมลดห้าเปอร์เซ็นต์และทางคุณช่วยรับผิดชอบค่าขนส่งครึ่งหนึ่ง พร้อมระบุเงื่อนไขส่งตรงเวลาไว้ในสัญญา เราก็พร้อมเซ็นทันที",
+          "romaji": "Khor sanoe na sonchai khrap. Tha yom lot ha poe-sen lae thang khun chuai rapphitchop kha khonsong khrueng nueng, phrom rabu ngueankhai song trong wela wai nai sanya, rao ko phrom sen thanthi.",
+          "translation_id": "Penawaran menarik. Kalau setuju diskon lima persen dan pihak Anda menanggung separuh ongkos kirim, disertai klausul pengiriman tepat waktu dalam kontrak, kami siap tanda tangan segera.",
+          "notes": "'Khor sanoe' berarti proposal atau penawaran."
+        },
+        {
+          "role": "B",
+          "native": "ตกลงในหลักการเลยครับ เดี๋ยวผมส่งรายละเอียดให้ผู้บริหารลงนามอนุมัติภายในบ่ายนี้ แล้วจะส่งร่างสัญญาฉบับสมบูรณ์ให้ตรวจสอบพรุ่งนี้ครับ",
+          "romaji": "Toklong nai lakkan loei khrap. Diao phom song rai-la-iat hai phu borihan long nam anumat phai nai bai ni, laeo cha song rang sanya chabap sombun hai truatsop phrung ni khrap.",
+          "translation_id": "Sepakat secara prinsip. Saya kirim rinciannya ke pimpinan untuk disetujui sore ini, lalu besok saya kirimkan draf kontrak lengkap untuk diperiksa.",
+          "notes": "'Toklong nai lakkan' berarti sepakat pada garis besar prinsipnya."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-C1-3",
+      "level": "C1",
+      "title": "Meluruskan Miskomunikasi Antar-Tim",
+      "situation": "Dua koordinator tim menyelesaikan kesalahpahaman terkait laporan mingguan yang tertunda.",
+      "register": "polite",
+      "roles": {
+        "A": "Koordinator tim analisis",
+        "B": "Koordinator tim pemasaran"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "คุณพลอยครับ ในที่ประชุมเมื่อกี้เห็นว่ารายงานสรุปสัปดาห์ก่อนยังรวบรวมข้อมูลไม่ครบ ไม่ทราบว่าก่อนหน้านี้ผมสื่อสารเรื่องการแบ่งงานไม่ชัดเจนตรงไหนหรือเปล่าครับ?",
+          "romaji": "Khun Phloi khrap, nai thi prachum muea ki hen wa raingan sarup sapda kon yang ruapruam khomun mai khrop. Mai sap wa kon na ni phom suesan rueang kan baeng ngan mai chatchen trong nai rue plao khrap?",
+          "translation_id": "Bu Ploy, di rapat barusan terlihat laporan ringkasan minggu lalu datanya belum terkumpul lengkap. Apakah sebelumnya ada bagian pembagian tugas yang kurang jelas saya sampaikan?",
+          "notes": "'Ruapruam' berarti menghimpun atau mengumpulkan."
+        },
+        {
+          "role": "B",
+          "native": "ส่วนหนึ่งก็เป็นความเข้าใจคลาดเคลื่อนของดิฉันเองค่ะ ดิฉันนึกว่าข้อมูลฝั่งการตลาดทางคุณต้นจะเป็นคนส่งให้โดยตรง เลยรออยู่โดยไม่ได้ตามเรื่อง",
+          "romaji": "Suan nueng ko pen khwam khao chai khlatkhluean khong dichan eng kha. Dichan nuek wa khomun fang kan talat thang Khun Ton cha pen khon song hai doi trong, loei ror yu doi mai dai tam rueang.",
+          "translation_id": "Sebagian juga salah paham dari saya sendiri. Saya mengira data sisi pemasaran Pak Ton yang akan kirim langsung, jadi saya cuma menunggu tanpa menindaklanjuti.",
+          "notes": "'Khwam khao chai khlatkhluean' berarti miskomunikasi atau kesalahpahaman."
+        },
+        {
+          "role": "A",
+          "native": "ที่แท้ก็เกิดช่องว่างในการประสานงานนี่เองครับ จริง ๆ สัปดาห์ก่อนคุณต้นไปต่างจังหวัด แต่เขาอัปโหลดไฟล์ไว้ในโฟลเดอร์กลางเรียบร้อยแล้วครับ",
+          "romaji": "Thi thae ko koet chong wang nai kan prasan ngan ni eng khrap. Ching-ching sapda kon Khun Ton pai tang changwat, tae khao ap-lot fai wai nai fo-doe klang riaproi laeo khrap.",
+          "translation_id": "Ternyata terjadi celah koordinasi di situ. Sebenarnya minggu lalu Pak Ton tugas ke luar kota, tapi dia sudah mengunggah berkasnya di folder bersama.",
+          "notes": "'Chong wang' berarti celah atau kekosongan."
+        },
+        {
+          "role": "B",
+          "native": "มิน่าล่ะ ดิฉันหาในอีเมลยังไงก็ไม่เจอ ช่วงบ่ายนี้ดิฉันจะรีบดึงข้อมูลส่วนนั้นมารวมให้เสร็จก่อนเลิกงานค่ะ",
+          "romaji": "Mina la, dichan ha nai i-meo yang ngai ko mai choe. Chuang bai ni dichan cha rip dueng khomun suan nan ma ruam hai set kon loek ngan kha.",
+          "translation_id": "Pantas saja, saya cari di surel bagaimanapun tidak ketemu. Siang ini saya segera tarik data itu dan gabungkan sampai selesai sebelum jam pulang.",
+          "notes": "'Mina la' berarti 'pantas saja!'."
+        },
+        {
+          "role": "A",
+          "native": "ขอบคุณมากครับ เพื่อป้องกันไม่ให้เกิดปัญหาแบบนี้อีก เราน่าจะตกลงกันว่าให้ส่งลิงก์แจ้งเตือนในกลุ่มแชตทุกครั้งที่อัปโหลดไฟล์เสร็จนะครับ",
+          "romaji": "Khorp khun mak khrap. Phuea pongkan mai hai koet panha baep ni ik, rao na cha toklong kan wa hai song ling chaeng tuean nai klum chaet thuk khrang thi ap-lot fai set na khrap.",
+          "translation_id": "Terima kasih banyak. Untuk mencegah masalah seperti ini terulang, sebaiknya kita sepakati kirim tautan pengingat di grup obrolan setiap selesai mengunggah berkas.",
+          "notes": "'Pongkan' berarti mencegah."
+        },
+        {
+          "role": "B",
+          "native": "เห็นด้วยอย่างยิ่งค่ะ ต่อไปนี้ทุกครั้งที่อัปเดตเอกสาร ดิฉันจะแท็กแจ้งทีมที่เกี่ยวข้องในกลุ่มทันทีค่ะ",
+          "romaji": "Hen duai yang ying kha. Tor pai ni thuk khrang thi ap-det ekkasan, dichan cha thaek chaeng thim thi kiaokhong nai klum thanthi kha.",
+          "translation_id": "Setuju sekali. Mulai sekarang setiap memperbarui dokumen, saya akan menandai tim terkait di grup seketika.",
+          "notes": "'Hen duai yang ying' adalah bentuk formal untuk sangat setuju."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-C1-4",
+      "level": "C1",
+      "title": "Berdiskusi tentang Sistem Kerja Fleksibel",
+      "situation": "Dua rekan bertukar pendapat soal manfaat dan tantangan sistem kerja jarak jauh di perusahaan modern.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan A",
+        "B": "Rekan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ได้ข่าวว่าบริษัทเธอเริ่มให้ทำงานจากที่บ้านสัปดาห์ละสองวันแล้ว รู้สึกว่าปรับตัวง่ายขึ้นไหม?",
+          "romaji": "Dai khao wa borisat thoe roem hai tham ngan chak thi ban sapda la song wan laeo, rusuek wa prap tua ngai khuen mai?",
+          "translation_id": "Dengar kabar kantormu sudah mulai kasih kerja dari rumah dua hari seminggu, rasanya gampang adaptasinya?",
+          "notes": "'Dai khao wa...' berarti 'kudengar bahwa...'."
+        },
+        {
+          "role": "B",
+          "native": "ชอบมากเลย แค่ประหยัดเวลาเดินทางไปกลับวันละสองชั่วโมง ก็ช่วยให้มีพลังเหลือมาทำงานที่มีประสิทธิภาพมากขึ้นแล้ว",
+          "romaji": "Chop mak loei, khae prayat wela doen thang pai klap wan la song chuamong ko chuai hai mi phalang luea ma tham ngan thi mi prasitthiphap mak khuen laeo.",
+          "translation_id": "Suka banget, cuma hemat waktu perjalanan pulang-pergi dua jam sehari saja sudah bikin energi tersisa buat kerja lebih produktif.",
+          "notes": "'Prasitthiphap' berarti efisiensi atau produktivitas."
+        },
+        {
+          "role": "A",
+          "native": "ก็จริงนะ แต่บางคนก็บ่นว่าพอทำงานที่บ้าน เส้นแบ่งระหว่างเวลางานกับเวลาส่วนตัวมันเริ่มเลือนลางลงเรื่อยๆ",
+          "romaji": "Ko ching na, tae bang khon ko bon wa phor tham ngan thi ban sen baeng rawang wela ngan kap wela suan tua man roem lueanlang long rueai-rueai.",
+          "translation_id": "Benar juga sih, tapi sebagian orang mengeluh kalau kerja di rumah batas antara jam kerja dan waktu pribadi makin kabur.",
+          "notes": "'Sen baeng' berarti garis pemisah."
+        },
+        {
+          "role": "B",
+          "native": "เราก็คิดถึงจุดนี้เหมือนกัน เลยจัดมุมทำงานแยกต่างหากไว้โดยเฉพาะ พอถึงเวลาเลิกงานปุ๊บก็ปิดคอมพิวเตอร์ทันที",
+          "romaji": "Rao ko khit thueng chut ni muean kan, loei chat mum tham ngan yaek tang hak wai doi chaphor. Phor thueng wela loek ngan pup ko pit khomphiutoe thanthi.",
+          "translation_id": "Aku juga kepikiran poin itu, makanya kutata sudut kerja terpisah secara khusus. Begitu jam pulang tiba langsung matikan komputer.",
+          "notes": "'Pup... ko...' menunjukkan aksi yang langsung dilakukan seketika."
+        },
+        {
+          "role": "A",
+          "native": "มีวินัยในตัวเองแบบนั้นถือว่าสำคัญมาก แล้วการสื่อสารในทีมยังราบรื่นเท่าตอนเจอกันที่ออฟฟิศไหม?",
+          "romaji": "Mi winai nai tua eng baep nan thue wa samkhan mak. Laeo kan suesan nai thim yang rapruen thao ton choe kan thi of-fit mai?",
+          "translation_id": "Punya disiplin diri seperti itu krusial banget. Terus komunikasi di tim tetap selancar waktu ketemu di kantor?",
+          "notes": "'Rapruen' berarti lancar dan mulus."
+        },
+        {
+          "role": "B",
+          "native": "เรื่องงานประจำคุยผ่านเครื่องมือออนไลน์ได้สบาย ส่วนการตัดสินใจใหญ่ๆ ก็เก็บไว้ประชุมตัวต่อตัวในวันที่ทุกคนเข้าออฟฟิศ",
+          "romaji": "Rueang ngan pracham khui phan khrueang mue on-lai dai sabai, suan kan tatsinchai yai-yai ko kep wai prachum tua tor tua nai wan thi thuk khon khao of-fit.",
+          "translation_id": "Urusan rutin dibahas lewat alat daring gampang saja, sedangkan keputusan besar disimpan untuk rapat tatap muka di hari semua orang masuk kantor.",
+          "notes": "'Tua tor tua' berarti secara langsung tatap muka."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-C1-5",
+      "level": "C1",
+      "title": "Mengulas Pameran Seni Kontemporer",
+      "situation": "Dua pengunjung berdiskusi mengenai kualitas kurasi dan karya instalasi setelah mengunjungi galeri.",
+      "register": "casual",
+      "roles": {
+        "A": "Pengunjung A",
+        "B": "Pengunjung B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ห้องจัดแสดงเมื่อกี้ที่นำจิตรกรรมไทยประเพณีมาผสมกับแอนิเมชันดิจิทัล เธอประทับใจที่สุดเลยใช่ไหม?",
+          "romaji": "Hong chat sadaeng muea ki thi nam chittrakam Thai prapheni ma phasom kap ae-ni-me-chan di-chi-than, thoe prathapchai thi sut loei chai mai?",
+          "translation_id": "Ruang pamer tadi yang memadukan seni lukis tradisional Thailand dengan animasi digital, kamu paling terkesan kan?",
+          "notes": "'Prathapchai' berarti terkesan secara mendalam."
+        },
+        {
+          "role": "B",
+          "native": "ใช่เลย โดยเฉพาะจังหวะที่คนเดินเข้าไปใกล้ แล้วลวดลายบนผนังขยับตอบสนองตามการเคลื่อนไหว มันสร้างการมีส่วนร่วมได้แยบยลมาก",
+          "romaji": "Chai loei, doi chaphor changwa thi khon doen khao pai klai laeo luat lai bon phanang khayap topsanong tam kan khluean wai. Man sang kan mi suan ruam dai yaepyon mak.",
+          "translation_id": "Betul, terutama momen saat orang mendekat lalu motif di dinding bergerak merespons gerakan, itu menciptakan interaksi yang sangat cerdas.",
+          "notes": "'Yaepyon' memuji gagasan yang halus dan cerdik."
+        },
+        {
+          "role": "A",
+          "native": "แต่ส่วนตัวเรารู้สึกว่างานศิลปะจัดวางบนชั้นสองดูตีความยากไปหน่อย ถ้าไม่มีคำอธิบายประกอบก็แทบไม่เข้าใจแก่นเรื่อง",
+          "romaji": "Tae suan tua rao rusuek wa ngan sinlapa chat wang bon chan song du tikhwam yak pai noi, tha mai mi kham athibai prakop ko thaep mai khao chai kaen rueang.",
+          "translation_id": "Tapi secara pribadi aku merasa karya seni instalasi di lantai dua agak terlalu sulit ditafsirkan, kalau tanpa penjelasan pendamping hampir nggak paham intinya.",
+          "notes": "'Tikhwam' berarti menafsirkan makna."
+        },
+        {
+          "role": "B",
+          "native": "จริง ศิลปะร่วมสมัยมักเปิดพื้นที่ให้ผู้ชมตีความเองเยอะ ซึ่งบางทีก็อาจทำให้คนดูทั่วไปรู้สึกเข้าถึงยาก",
+          "romaji": "Ching, sinlapa ruam samai mak poet phuenthi hai phu chom tikhwam eng yoe, sueng bang thi ko at tham hai khon du thuapai rusuek khao thueng yak.",
+          "translation_id": "Memang, seni kontemporer sering membuka ruang tafsir yang sangat luas bagi pengunjung, yang kadang membuat audiens umum merasa sulit menjangkaunya.",
+          "notes": "'Khao thueng yak' berarti sulit diakses atau dipahami awam."
+        },
+        {
+          "role": "A",
+          "native": "ยังดีที่งานนี้เขียนป้ายบรรยายได้เข้าใจง่าย แถมสแกนคิวอาร์โค้ดฟังเสียงนำชมได้ทันที",
+          "romaji": "Yang di thi ngan ni khian pai banyai dai khao chai ngai, thaem sa-kaen khio-a-khot fang siang nam chom dai thanthi.",
+          "translation_id": "Untungnya pameran ini menulis papan keterangannya dengan mudah dipahami, plus bisa pindai kode QR untuk dengar pemandu audio langsung.",
+          "notes": "'Yang di thi...' berarti 'untungnya...'."
+        },
+        {
+          "role": "B",
+          "native": "โดยรวมถือว่าคุ้มค่าตั๋วมากเลย ไปดูที่ร้านขายของที่ระลึกกันเถอะ เผื่อมีหนังสือรวมภาพนิทรรศการให้ซื้อเก็บไว้",
+          "romaji": "Doi ruam thue wa khum kha tua mak loei. Pai du thi ran khai khong thi raluek kan thoe, phuea mi nangsue ruam phap nitthatsakan hai sue kep wai.",
+          "translation_id": "Secara keseluruhan sepadan banget dengan harga tiketnya. Ayo lihat ke toko suvenir, siapa tahu ada buku katalog pamerannya untuk dibeli.",
+          "notes": "'Nitthatsakan' berarti pameran."
+        }
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "id": "rp-th-C2-1",
+      "level": "C2",
+      "title": "Debat Revitalisasi Kawasan Industri Lama",
+      "situation": "Dua pakar tata kota berdiskusi dalam simposium mengenai pelestarian warisan kota versus pengembangan komersial.",
+      "register": "polite",
+      "roles": {
+        "A": "Perencana tata kota",
+        "B": "Arsitek konservasi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "อาจารย์สุวิทย์ครับ ประเด็นการฟื้นฟูย่านอุตสาหกรรมเก่าทางฝั่งตะวันออกยังคงมีความเห็นต่างกันระหว่างการรื้อถอนเพื่อพัฒนาเชิงพาณิชย์กับการอนุรักษ์ภูมิทัศน์ประวัติศาสตร์ครับ",
+          "romaji": "Achan Suwit khrap, praden kan fuenfu yan utsahakam kao thang fang tawan-ok yang khong mi khwam hen tang kan rawang kan ruethon phuea phatthana choeng phanit kap kan anurak phumithat prawattisat khrap.",
+          "translation_id": "Profesor Suwit, isu revitalisasi kawasan industri lama di sisi timur masih memicu perbedaan pandangan antara pembongkaran demi pengembangan komersial dengan pelestarian lanskap bersejarah.",
+          "notes": "'Khwam hen tang' berarti perbedaan pendapat."
+        },
+        {
+          "role": "B",
+          "native": "การรื้อถอนอย่างเบ็ดเสร็จมักตัดขาดความทรงจำร่วมของชุมชนเมืองครับ ในทางกลับกัน เราสามารถคงโครงสร้างโรงงานเดิมไว้แล้วสอดแทรกพื้นที่สีเขียวและศูนย์สร้างสรรค์เข้าไปได้อย่างกลมกลืน",
+          "romaji": "Kan ruethon yang betset mak tat khat khwam songcham ruam khong chumchon mueang khrap. Nai thang klap kan, rao samat khong khrong-sang rong-ngan doem wai laeo sot saek phuenthi si khiao lae sun sangsan khao pai dai yang klomkluen.",
+          "translation_id": "Pembongkaran total kerap memutus memori kolektif warga kota; sebaliknya, kita dapat mempertahankan struktur pabrik lama sambil menyisipkan ruang terbuka hijau dan pusat kreatif secara selaras.",
+          "notes": "'Khwam songcham ruam' adalah memori kolektif; 'klomkluen' berarti harmonis."
+        },
+        {
+          "role": "A",
+          "native": "แนวคิดของคุณน่าสนใจมากครับ เพียงแต่กลุ่มนักลงทุนยังกังวลว่าพื้นที่สาธารณะเชิงวัฒนธรรมอาจไม่สามารถสร้างกระแสเงินสดที่หล่อเลี้ยงตัวเองได้ในระยะยาว",
+          "romaji": "Naeokhit khong khun na sonchai mak khrap, phiangtae klum nak longthun yang kangwon wa phuenthi satharana choeng watthanatham at mai samat sang krasaengoen sot thi lor liang tua eng dai nai raya yao.",
+          "translation_id": "Gagasan Anda sangat menarik, hanya saja kelompok investor masih mengkhawatirkan ruang publik berbasis budaya belum tentu mampu menghasilkan arus kas yang menopang dirinya sendiri dalam jangka panjang.",
+          "notes": "'Lor liang tua eng' berarti mandiri secara finansial tanpa terus disubsidi."
+        },
+        {
+          "role": "B",
+          "native": "เรื่องนี้ไม่ควรถูกจำกัดอยู่แค่ทางเลือกแบบสุดโต่งครับ หากวางผังอย่างมีวิสัยทัศน์ หมุดหมายทางวัฒนธรรมที่มีอัตลักษณ์ชัดเจนย่อมดึงดูดผู้มาเยือนและขับเคลื่อนเศรษฐกิจรายรอบได้อย่างยั่งยืน",
+          "romaji": "Rueang ni mai khuan thuk chamkat yu khae thang lueak baep sut tong khrap. Hak wang phang yang mi wisaithat, mutmai thang watthanatham thi mi attalak chatchen yom duengduet phu ma yuean lae khapkhluean setthakit rai rop dai yang yangyuen.",
+          "translation_id": "Persoalan ini tidak sepatutnya dibatasi pada pilihan ekstrem; jika ditata dengan visi yang tepat, tengara budaya beridentitas kuat niscaya menarik pengunjung dan menggerakkan ekonomi sekitarnya secara berkelanjutan.",
+          "notes": "'Mutmai thang watthanatham' berarti landmark atau tengara budaya."
+        },
+        {
+          "role": "A",
+          "native": "เห็นด้วยครับ และเราควรผนวกความต้องการใช้งานจริงของผู้อยู่อาศัยในท้องถิ่นเข้าสู่เกณฑ์ประเมิน เพื่อมิให้โครงการกลายเป็นเพียงกระแสฉาบฉวยที่ร่วงโรยไปตามกาลเวลา",
+          "romaji": "Hen duai khrap, lae rao khuan phanuak khwam tongkan chai ngan ching khong phu yu asai nai thongthin khao su ken pramoen, phuea mi hai khrongkan klai pen phiang krasae chapchuai thi ruangroi pai tam kanwela.",
+          "translation_id": "Setuju, dan kita patut mengintegrasikan kebutuhan pemanfaatan riil warga lokal ke dalam kriteria evaluasi agar proyek tidak sekadar menjadi tren dangkal yang memudar seiring waktu.",
+          "notes": "'Krasae chapchuai' berarti fenomena atau tren sesaat yang bersifat permukaan."
+        },
+        {
+          "role": "B",
+          "native": "ถูกต้องที่สุดครับ การพัฒนาเมืองที่แท้จริงต้องประสานทั้งคุณค่าทางประวัติศาสตร์และคุณภาพชีวิตของผู้คน หลังการประชุมผมจะรวบรวมข้อเสนอนี้นำเสนอเป็นเอกสารเชิงนโยบายครับ",
+          "romaji": "Thuk tong thi sut khrap. Kan phatthana mueang thi thae ching tong prasan thang khunkha thang prawattisat lae khunnaphap chiwit khong phukhon. Lang kan prachum phom cha ruapruam khor sanoe ni nam sanoe pen ekkasan choeng nayobai khrap.",
+          "translation_id": "Tepat sekali; pembangunan kota sejati harus memadukan nilai historis sekaligus kualitas hidup warganya. Seusai rapat saya rangkum usulan ini menjadi naskah kebijakan.",
+          "notes": "'Ekkasan choeng nayobai' berarti dokumen atau naskah kebijakan (policy paper)."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-C2-2",
+      "level": "C2",
+      "title": "Kolaborasi Riset AI dan Linguistik Klasik",
+      "situation": "Dua peneliti universitas membahas masalah akurasi pemrosesan naskah kuno pada model bahasa.",
+      "register": "polite",
+      "roles": {
+        "A": "Peneliti kecerdasan buatan",
+        "B": "Dosen linguistik"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "อาจารย์นภาครับ แบบจำลองภาษาของเรายังเกิดความคลาดเคลื่อนเชิงความหมายอยู่บ่อยครั้งเมื่อประมวลผลคลังข้อมูลวรรณกรรมโบราณ ซึ่งต้นตอสำคัญน่าจะมาจากการขาดมาตรฐานการกำกับข้อมูลที่สอดคล้องกันครับ",
+          "romaji": "Achan Napha khrap, baep chamlong phasa khong rao yang koet khwam khlatkhluean choeng khwammai yu boi khrang muea pramuan phon khlang khomun wannakam boran, sueng tontor samkhan na cha ma chak kan khat mattrathan kan kamkap khomun thi sotkhlong kan khrap.",
+          "translation_id": "Profesor Napha, model bahasa kami masih kerap mengalami penyimpangan makna saat memproses korpus sastra klasik, yang akar masalahnya tampaknya bersumber dari ketiadaan standar anotasi data yang seragam.",
+          "notes": "'Kan kamkap khomun' berarti anotasi atau pelabelan data."
+        },
+        {
+          "role": "B",
+          "native": "ไม่น่าแปลกใจเลยค่ะ เพราะวิวัฒนาการของถ้อยคำจากยุคโบราณสู่ปัจจุบันมีความซับซ้อนมาก การพึ่งพาเพียงอัลกอริทึมเชิงสถิติย่อมละเลยนัยแฝงและอุปมาที่ผูกติดอยู่กับบริบททางสังคมในยุคนั้นค่ะ",
+          "romaji": "Mai na plaekchai loei kha, phror wiwatthanakan khong thoi kham chak yuk boran su patchuban mi khwam sapson mak. Kan phuengpha phiang an-ko-ri-thuem choeng sathiti yom laloei nai faeng lae uppama thi phuk tit yu kap boribot thang sangkhom nai yuk nan kha.",
+          "translation_id": "Tidak mengherankan sama sekali, karena evolusi kosakata dari masa lampau ke masa kini sangat kompleks; bertumpu semata pada algoritma statistik niscaya mengabaikan makna tersirat dan kiasan yang terikat pada konteks sosial zamannya.",
+          "notes": "'Nai faeng lae uppama' merujuk pada implikasi tersembunyi dan metafora."
+        },
+        {
+          "role": "A",
+          "native": "ด้วยเหตุนี้เอง ทีมวิจัยของเราจึงจำเป็นต้องอาศัยความเชี่ยวชาญจากนักภาษาศาสตร์ในการคัดกรองและตรวจสอบคลังข้อความต้นแบบที่มีคุณภาพสูงครับ",
+          "romaji": "Duai het ni eng, thim wichai khong rao chueng champen tong asai khwam chiaowchan chak nak phasasat nai kan khatkrong lae truatsop khlang khor khwam tonbaep thi mi khunnaphap sung khrap.",
+          "translation_id": "Oleh karena itulah tim riset kami sangat memerlukan kepakaran para linguis untuk menyaring dan memverifikasi korpus acuan bermutu tinggi.",
+          "notes": "'Duai het ni eng' berarti 'justru karena alasan inilah'."
+        },
+        {
+          "role": "B",
+          "native": "ทางภาควิชายินดีจัดสรรนักศึกษาปริญญาเอกสามคนมาร่วมดำเนินการค่ะ แต่คาดหวังว่าในขั้นตอนออกแบบสถาปัตยกรรมระบบจะสะท้อนลำดับชั้นของความหมายเชิงวรรณศิลป์ด้วยนะคะ",
+          "romaji": "Thang phak wicha yindi chat san nak sueksa parinya ek sam khon ma ruam damnoen kan kha, tae khatwang wa nai khanton ork baep sathapattayakam rabop cha sathon lamdap chan khong khwammai choeng wannasin duai na kha.",
+          "translation_id": "Jurusan kami bersedia menugaskan tiga mahasiswa doktoral untuk berkolaborasi, namun kami berharap pada tahap perancangan arsitektur sistemnya turut merefleksikan hierarki makna kesusastraan.",
+          "notes": "'Khwammai choeng wannasin' berarti makna estetika dan gaya bahasa sastra."
+        },
+        {
+          "role": "A",
+          "native": "ยินดีอย่างยิ่งครับ นี่คือหัวใจของการบูรณาการข้ามศาสตร์ ที่สามารถแปรองค์ความรู้ด้านมนุษยศาสตร์ให้กลายเป็นตัวชี้วัดทางวิศวกรรมที่ตรวจสอบได้จริง",
+          "romaji": "Yindi yang ying khrap, ni khue huachai khong kan buranakan kham sat, thi samat prae ong khwamru dan manutsayasat hai klai pen tua chiwat thang witsawakam thi truatsop dai ching.",
+          "translation_id": "Dengan senang hati; inilah inti integrasi lintas disiplin yang mampu menerjemahkan khazanah pengetahuan humaniora menjadi metrik rekayasa yang terukur secara objektif.",
+          "notes": "'Buranakan kham sat' berarti integrasi lintas disiplin ilmu."
+        },
+        {
+          "role": "B",
+          "native": "ถ้าเช่นนั้นสัปดาห์หน้าเรานัดจัดประชุมเชิงปฏิบัติการร่วมกัน เพื่อกำหนดคู่มือการกำกับข้อมูลและกรอบระยะเวลาในแต่ละระยะให้ชัดเจนค่ะ",
+          "romaji": "Tha chen nan sapda na rao nat chat prachum choeng patibatkan ruam kan, phuea kamnot khumue kan kamkap khomun lae krop raya wela nai taela raya hai chatchen kha.",
+          "translation_id": "Kalau begitu minggu depan kita jadwalkan lokakarya bersama guna menetapkan pedoman anotasi serta kerangka waktu tiap fase secara tegas.",
+          "notes": "'Prachum choeng patibatkan' adalah istilah resmi untuk lokakarya (workshop)."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-C2-3",
+      "level": "C2",
+      "title": "Penanganan Krisis Reputasi Perusahaan",
+      "situation": "Direktur komunikasi dan kepala operasional menyusun pernyataan resmi atas gangguan sistem berskala luas.",
+      "register": "polite",
+      "roles": {
+        "A": "Direktur komunikasi",
+        "B": "Wakil direktur operasional"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "กระแสวิพากษ์วิจารณ์จากเหตุระบบล่มเมื่อคืนยังคงทวีความรุนแรงขึ้นต่อเนื่อง หากเราไม่ออกแถลงการณ์ที่ชัดเจนก่อนเที่ยงวันนี้ อาจส่งผลกระทบต่อความเชื่อมั่นของผู้ใช้อย่างไม่อาจประเมินค่าได้ครับ",
+          "romaji": "Krasaewiphakwichan chak het rabop lom muea khuen yang khong thawi khwam runraeng khuen tor-nueang. Hak rao mai ork thalaengkan thi chatchen kon thiang wan ni, at song phon krathop tor khwam chueaman khong phu chai yang mai at pramoen kha dai khrap.",
+          "translation_id": "Gelombang kritik publik akibat lumpuhnya sistem semalam terus menguat; apabila kita tidak merilis pernyataan resmi yang tegas sebelum tengah hari ini, dampaknya terhadap kepercayaan pengguna bisa tak ternilai besarnya.",
+          "notes": "'Thawi khwam runraeng' berarti makin meningkat intensitasnya."
+        },
+        {
+          "role": "B",
+          "native": "ทีมวิศวกรเร่งตรวจสอบตลอดทั้งคืนจนระบุต้นเหตุได้แล้วค่ะ แต่การยืนยันความสมบูรณ์ของข้อมูลในเซิร์ฟเวอร์สำรองบางส่วนยังต้องใช้เวลาอีกประมาณสองชั่วโมงเพื่อความรอบคอบสูงสุด",
+          "romaji": "Thim witsawakorn reng truatsop talot thang khuen chon rabu tonhet dai laeo kha, tae kan yuenyan khwam sombun khong khomun nai soef-woe samrong bang suan yang tong chai wela ik praman song chuamong phuea khwam ropkhop sung sut.",
+          "translation_id": "Tim insinyur bekerja nonstop semalaman hingga berhasil mengidentifikasi akar gangguannya, namun verifikasi keutuhan data pada sebagian peladen cadangan masih membutuhkan sekitar dua jam demi kehati-hatian maksimal.",
+          "notes": "'Khwam ropkhop' berarti ketelitian dan kehati-hatian."
+        },
+        {
+          "role": "A",
+          "native": "หลักสำคัญของการสื่อสารในภาวะวิกฤตคือห้ามบ่ายเบี่ยงหรือปัดความรับผิดชอบครับ เราควรขออภัยอย่างจริงใจ พร้อมชี้แจงสาเหตุที่แท้จริงและแนวทางแก้ไขอย่างโปร่งใส",
+          "romaji": "Lak samkhan khong kan suesan nai phawa wikrit khue ham bai biang rue pat khwam rapphitchop khrap. Rao khuan khor aphai yang chingchai, phrom chichaeng sahet thi thae ching lae naeothang kae khai yang prong sai.",
+          "translation_id": "Prinsip utama komunikasi krisis adalah pantang berkelit atau melempar tanggung jawab; kita wajib meminta maaf secara tulus seraya memaparkan penyebab sebenarnya dan langkah pemulihan secara transparan.",
+          "notes": "'Bai biang' berarti mengelak atau berbelit-belit."
+        },
+        {
+          "role": "B",
+          "native": "เห็นพ้องด้วยค่ะ และเพื่อไม่ให้เป็นเพียงคำพูดลอยๆ คณะผู้บริหารได้อนุมัติมาตรการชดเชยที่เหมาะสมแก่ผู้ได้รับผลกระทบ ซึ่งสะท้อนความรับผิดชอบขององค์กรอย่างเป็นรูปธรรมค่ะ",
+          "romaji": "Hen phong duai kha, lae phuea mai hai pen phiang kham phut loi-loi, khana phu borihan dai anumat mattrakan chotchoei thi mosom kae phu dai rap phon krathop, sueng sathon khwam rapphitchop khong ongkon yang pen ruppatham kha.",
+          "translation_id": "Sependapat; dan agar tidak sekadar menjadi ucapan kosong, jajaran manajemen telah menyetujui skema kompensasi yang pantas bagi pihak terdampak guna mencerminkan tanggung jawab perusahaan secara nyata.",
+          "notes": "'Pen ruppatham' berarti bersifat konkret dan nyata."
+        },
+        {
+          "role": "A",
+          "native": "เมื่อความจริงใจควบคู่กับมาตรการเยียวยาที่เป็นธรรม วิกฤตครั้งนี้ก็จะกลายเป็นบทพิสูจน์ความแข็งแกร่งของระบบบริการเราได้ครับ ผมจะเริ่มร่างแถลงการณ์เดี๋ยวนี้เลย",
+          "romaji": "Muea khwam chingchai khuap khu kap mattrakan yiaoya thi pen tham, wikrit khrang ni ko cha klai pen bot phisut khwam khaeng-kraeng khong rabop borikan rao dai khrap. Phom cha roem rang thalaengkan diao ni loei.",
+          "translation_id": "Ketika ketulusan berpadu dengan langkah pemulihan yang adil, krisis ini justru dapat menjadi pembuktian ketangguhan layanan kita. Saya langsung mulai menyusun draf pernyataannya sekarang.",
+          "notes": "'Khuap khu kap...' berarti berjalan beriringan dengan."
+        },
+        {
+          "role": "B",
+          "native": "ขอบคุณมากค่ะ ดิฉันได้ประสานฝ่ายกฎหมายไว้เรียบร้อยแล้ว เมื่อร่างเสร็จสามารถส่งเข้าช่องทางตรวจสอบเร่งด่วนได้ทันทีค่ะ",
+          "romaji": "Khorp khun mak kha, dichan dai prasan fai kotmai wai riaproi laeo, muea rang set samat song khao chongthang truatsop reng duan dai thanthi kha.",
+          "translation_id": "Terima kasih banyak, saya sudah mengoordinasikan bagian hukum; begitu draf selesai bisa langsung masuk jalur peninjauan kilat.",
+          "notes": "'Reng duan' berarti prioritas mendesak."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-C2-4",
+      "level": "C2",
+      "title": "Kritik Sastra atas Novel Penghargaan Tahunan",
+      "situation": "Dua kritikus sastra membedah struktur naratif dan kekuatan bahasa sebuah novel kontemporer.",
+      "register": "casual",
+      "roles": {
+        "A": "Kritikus sastra A",
+        "B": "Kritikus sastra B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "เธออ่านนวนิยายรางวัลใหญ่ประจำปีเล่มนั้นจบหรือยัง? ส่วนตัวเรารู้สึกว่าแรงตึงเครียดของการเล่าเรื่องในช่วงท้ายค่อนข้างแผ่วลงไปอย่างเห็นได้ชัด",
+          "romaji": "Thoe an nawaniyai rangwan yai pracham pi lem nan chop rue yang? Suan tua rao rusuek wa raeng tueng khriat khong kan lao rueang nai chuang thai khonkhang phaeo long pai yang hen dai chat.",
+          "translation_id": "Kamu sudah selesai baca novel peraih penghargaan besar tahunan itu belum? Menurutku secara pribadi ketegangan penceritaan di bagian akhir tampak mengendur cukup jelas.",
+          "notes": "'Phaeo long' berarti melemah atau mereda intensitasnya."
+        },
+        {
+          "role": "B",
+          "native": "กลับกันเลยนะ เรามองว่าผู้เขียนจงใจชะลอจังหวะลง เพื่อขับเน้นความรู้สึกอับจนหนทางของตัวเอกท่ามกลางกระแสความเปลี่ยนแปลงของยุคสมัย",
+          "romaji": "Klap kan loei na, rao mong wa phu khian chongchai chalor changwa long, phuea khap nen khwam rusuek apchon honthang khong tua ek thamklang krasae khwam plianplaeng khong yuk samai.",
+          "translation_id": "Justru sebaliknya menurutku; penulis sengaja memperlambat ritme demi menonjolkan rasa buntu dan tak berdaya sang tokoh utama di tengah arus perubahan zaman.",
+          "notes": "'Apchon honthang' adalah ungkapan sastra untuk keadaan buntu tanpa jalan keluar."
+        },
+        {
+          "role": "A",
+          "native": "เจตนาทางศิลปะน่าชื่นชมก็จริง แต่โครงสร้างที่เล่าคู่ขนานหลายเส้นเรื่องกลับปิดฉากอย่างเร่งรีบ จนปมปริศนาหลายจุดแทบไม่ได้รับการคลี่คลาย",
+          "romaji": "Chettana thang sinlapa na chuenchom ko ching, tae khrong-sang thi lao khu khanan lai sen rueang klap pit chak yang reng rip, chon pom pritsana lai chut thaep mai dai rap kan khlikhlai.",
+          "translation_id": "Niat artistiknya memang patut dipuji, tetapi struktur alur paralel yang bercabang justru ditutup terlalu terburu-buru sehingga sejumlah simpul teka-teki nyaris tidak terurai.",
+          "notes": "'Khlikhlai' berarti mengurai persoalan atau simpul cerita."
+        },
+        {
+          "role": "B",
+          "native": "ยอมรับว่าความลงตัวของพล็อตยังมีข้อบกพร่องอยู่บ้าง ทว่าความประณีตทางภาษาและการเจาะลึกจิตวิทยาตัวละครก็ยังจัดอยู่ในระดับแถวหน้าของวงการช่วงหลายปีมานี้",
+          "romaji": "Yomrap wa khwam longtua khong phlot yang mi khor bokphrong yu bang, thawa khwam pranit thang phasa lae kan cho luek chittawitthaya tua lakhon ko yang chat yu nai radap thaeo na khong wongkan chuang lai pi ma ni.",
+          "translation_id": "Kuakui kesatuan plotnya masih menyisakan celah, namun kehalusan bahasa serta pendalaman psikologi karakternya tetap berada di jajaran terdepan dalam beberapa tahun terakhir.",
+          "notes": "'Thawa' adalah kata penghubung sastra yang berarti 'namun demikian'."
+        },
+        {
+          "role": "A",
+          "native": "ข้อนี้ปฏิเสธไม่ได้เลย โดยเฉพาะฉากสนทนาบนโต๊ะอาหารของครอบครัวที่กินความยาวสิบหน้า ทุกประโยคล้วนกลั่นกรองมาอย่างคมคายและชวนให้ขบคิดไม่รู้จบ",
+          "romaji": "Khor ni patiset mai dai loei, doi chaphor chak sonthana bon to ahan khong khropkhrua thi kin khwam yao sip na. Thuk prayok luan klankrong ma yang khomkhai lae chuan hai khopkhit mai ru chop.",
+          "translation_id": "Poin itu tidak terbantahkan, terlebih adegan percakapan meja makan keluarga sepanjang sepuluh halaman; setiap kalimatnya tersaring tajam dan mengundang perenungan tanpa henti.",
+          "notes": "'Khopkhit' berarti merenungkan secara mendalam."
+        },
+        {
+          "role": "B",
+          "native": "วรรณกรรมที่ทรงพลังมักก่อให้เกิดการตีความที่หลากหลายเสมอ วงเสวนาหนังสือครั้งหน้าเราน่าจะหยิบเล่มนี้มาเป็นประเด็นหลักเพื่อแลกเปลี่ยนมุมมองกัน",
+          "romaji": "Wannakam thi song phalang mak kor hai koet kan tikhwam thi laklai samoe. Wong sewana nangsue khrang na rao na cha yip lem ni ma pen praden lak phuea laekplian mummong kan.",
+          "translation_id": "Karya sastra yang bertenaga selalu memantik penafsiran beragam; di forum diskusi buku berikutnya pas sekali kita angkat buku ini sebagai topik utama untuk bertukar sudut pandang.",
+          "notes": "'Wong sewana' berarti lingkaran diskusi atau forum sastra."
+        }
+      ]
+    },
+    {
+      "id": "rp-th-C2-5",
+      "level": "C2",
+      "title": "Kerja Sama Transisi Energi Hijau Regional",
+      "situation": "Dua delegasi forum ekonomi membahas peluang alih teknologi energi terbarukan dan rantai pasok kawasan.",
+      "register": "polite",
+      "roles": {
+        "A": "Delegasi Indonesia",
+        "B": "Perwakilan asosiasi energi Thailand"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "ท่านผู้อำนวยการครับ ปัจจุบันประเทศของเรากำลังเร่งขับเคลื่อนการเปลี่ยนผ่านด้านพลังงานอย่างเป็นระบบ จึงมีความต้องการเทคโนโลยีโซลาร์เซลล์แบบกระจายศูนย์และระบบกักเก็บพลังงานอย่างเร่งด่วนครับ",
+          "romaji": "Than phu amnuaikan khrap, patchuban prathet khong rao kamlang reng khapkhluean kan plian phan dan phalang-ngan yang pen rabop, chueng mi khwam tongkan thekno-lo-yi so-la-seo baep krachai sun lae rabop kak kep phalang-ngan yang reng duan khrap.",
+          "translation_id": "Direktur yang terhormat, saat ini negara kami tengah memacu transisi energi secara sistematis sehingga memiliki kebutuhan mendesak terhadap teknologi surya terdistribusi dan sistem penyimpanan daya.",
+          "notes": "'Kan plian phan dan phalang-ngan' berarti transisi energi."
+        },
+        {
+          "role": "B",
+          "native": "อินโดนีเซียมีความได้เปรียบเชิงภูมิศาสตร์ทั้งความเข้มแสงอาทิตย์และแร่ธาตุสำคัญ ซึ่งสอดประสานกับความเชี่ยวชาญด้านอุตสาหกรรมต่อเนื่องและเทคโนโลยีสะอาดของเราได้เป็นอย่างดีค่ะ",
+          "romaji": "In-do-ni-sia mi khwam dai priap choeng phumisat thang khwam khem saeng athit lae raethat samkhan, sueng sotprasan kap khwam chiaowchan dan utsahakam tor-nueang lae thekno-lo-yi sa-at khong rao dai pen yang di kha.",
+          "translation_id": "Indonesia memiliki keunggulan geografis baik dari intensitas cahaya matahari maupun mineral kritis, yang selaras sempurna dengan kepakaran kami di industri hilir dan teknologi bersih.",
+          "notes": "'Sotprasan' berarti saling bersinergi secara serasi."
+        },
+        {
+          "role": "A",
+          "native": "อย่างไรก็ตาม การพึ่งพาเพียงการนำเข้าอุปกรณ์มักไม่อาจสร้างฐานที่มั่นคงในตลาดท้องถิ่นได้ เราจึงให้ความสำคัญกับการถ่ายทอดกระบวนการผลิตในประเทศและการพัฒนาบุคลากรทางวิศวกรรมร่วมกันครับ",
+          "romaji": "Yang rai ko tam, kan phuengpha phiang kan namkhao uppakorn mak mai at sang than thi mankhong nai talat thongthin dai. Rao chueng hai khwam samkhan kap kan thaithot krabuankan phalit nai prathet lae kan phatthana bukkhalakorn thang witsawakam ruam kan khrap.",
+          "translation_id": "Meskipun demikian, ketergantungan semata pada impor peralatan sulit membangun fondasi kokoh di pasar lokal; oleh karena itu kami memprioritaskan alih proses produksi dalam negeri serta pengembangan SDM teknik bersama.",
+          "notes": "'Kan thaithot' berarti transfer atau alih pengetahuan dan teknologi."
+        },
+        {
+          "role": "B",
+          "native": "แนวทางนี้สอดคล้องกับยุทธศาสตร์การลงทุนในภูมิภาคของเราอย่างยิ่งค่ะ เพราะโครงการจะเติบโตได้อย่างยั่งยืนก็ต่อเมื่อเกิดการแบ่งปันองค์ความรู้และผลประโยชน์ร่วมกันของทั้งสองฝ่าย",
+          "romaji": "Naeothang ni sotkhlong kap yutthasat kan longthun nai phumiphak khong rao yang ying kha, phror khrongkan cha toepto dai yang yangyuen ko tor muea koet kan baengpan ong khwamru lae phonprayot ruam kan khong thang song fai.",
+          "translation_id": "Pendekatan ini amat selaras dengan strategi investasi regional kami, sebab sebuah proyek hanya dapat tumbuh berkelanjutan apabila tercipta pertukaran pengetahuan dan manfaat bersama bagi kedua belah pihak.",
+          "notes": "'Ko tor muea...' berarti 'hanya apabila...'."
+        },
+        {
+          "role": "A",
+          "native": "หากเราสามารถจัดตั้งศูนย์วิจัยและพัฒนาร่วมกันภายในเขตนิคมอุตสาหกรรมสีเขียว ย่อมช่วยเสริมสร้างความยืดหยุ่นให้แก่ห่วงโซ่อุปทานระดับภูมิภาคได้อย่างมีนัยสำคัญครับ",
+          "romaji": "Hak rao samat chat tang sun wichai lae phatthana ruam kan phai nai khet nikhom utsahakam si khiao, yom chuai soemsang khwam yuet yun hai kae huang so uppathan radap phumiphak dai yang mi nai samkhan khrap.",
+          "translation_id": "Apabila kita mampu mendirikan pusat riset dan pengembangan bersama di kawasan industri hijau, hal itu niscaya memperkuat ketahanan rantai pasok tingkat kawasan secara signifikan.",
+          "notes": "'Huang so uppathan' berarti rantai pasok (supply chain)."
+        },
+        {
+          "role": "B",
+          "native": "ภายหลังการประชุมสุดยอด ดิฉันยินดีเป็นเจ้าภาพประสานคณะผู้เชี่ยวชาญเดินทางไปสำรวจพื้นที่จริงที่กรุงจาการ์ตา เพื่อผลักดันความร่วมมือให้เกิดผลเป็นรูปธรรมโดยเร็วค่ะ",
+          "romaji": "Phai lang kan prachum sut yot, dichan yindi pen chaophap prasan khana phu chiaowchan doen thang pai samruat phuenthi ching thi Krung Cha-ka-ta, phuea phlakdan khwam ruammue hai koet phon pen ruppatham doi reo kha.",
+          "translation_id": "Seusai KTT nanti, saya bersedia memprakarsai tim pakar berkunjung untuk meninjau lapangan di Jakarta guna mendorong kerja sama ini segera terwujud nyata.",
+          "notes": "'Kan prachum sut yot' berarti Konferensi Tingkat Tinggi (KTT)."
+        }
+      ]
+    }
+  ]
+}

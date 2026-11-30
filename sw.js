@@ -1,5 +1,5 @@
 /* LingoLokal Service Worker: Offline-First App Shell + Network-First Fresh Updates */
-const CACHE_NAME = 'lingolokal-v28';
+const CACHE_NAME = 'lingolokal-v29';
 
 const CORE_ASSETS = [
   './',
@@ -17,6 +17,7 @@ const CORE_ASSETS = [
   './data/korean.js',
   './data/extra-packs.js',
   './data/mega-packs.js',
+  './data/roleplays.js',
   './js/storage.js',
   './js/content-engine.js',
   './js/app.js'

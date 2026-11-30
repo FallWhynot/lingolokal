@@ -1,0 +1,1941 @@
+{
+  "A0": [
+    {
+      "id": "rp-zh-A0-1",
+      "level": "A0",
+      "title": "Sapaan Pertama",
+      "situation": "Dua kenalan baru saling menyapa untuk pertama kali di lobi kelas bahasa.",
+      "register": "polite",
+      "roles": {
+        "A": "Murid baru",
+        "B": "Teman sekelas"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "你好！",
+          "romaji": "Nǐ hǎo!",
+          "translation_id": "Halo!",
+          "notes": "Sapaan standar dan sopan untuk segala waktu."
+        },
+        {
+          "role": "B",
+          "native": "你好！请问，你叫什么名字？",
+          "romaji": "Nǐ hǎo! Qǐngwèn, nǐ jiào shénme míngzi?",
+          "translation_id": "Halo! Permisi, siapa namamu?",
+          "notes": "Qǐngwèn (permisi/numpang tanya) membuat pertanyaan lebih sopan."
+        },
+        {
+          "role": "A",
+          "native": "我叫安迪。你呢？",
+          "romaji": "Wǒ jiào Āndí. Nǐ ne?",
+          "translation_id": "Nama saya Andi. Kamu?",
+          "notes": "Partikel 'ne' dipakai untuk menanyakan balik hal yang sama."
+        },
+        {
+          "role": "B",
+          "native": "我叫小美。很高兴认识你！",
+          "romaji": "Wǒ jiào Xiǎoměi. Hěn gāoxìng rènshi nǐ!",
+          "translation_id": "Nama saya Xiaomei. Senang berkenalan denganmu!",
+          "notes": "Ungkapan klasik saat pertama kali berkenalan."
+        },
+        {
+          "role": "A",
+          "native": "我也很高兴认识你。",
+          "romaji": "Wǒ yě hěn gāoxìng rènshi nǐ.",
+          "translation_id": "Saya juga senang berkenalan denganmu.",
+          "notes": "'Yě' berarti 'juga' dan selalu diletakkan sebelum kata kerja atau adjektiva."
+        },
+        {
+          "role": "B",
+          "native": "待会儿见！",
+          "romaji": "Dāihuìr jiàn!",
+          "translation_id": "Sampai ketemu nanti!",
+          "notes": "Sapaan perpisahan singkat jika akan bertemu lagi hari itu."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-A0-2",
+      "level": "A0",
+      "title": "Meminta Air Minum",
+      "situation": "Seorang tamu meminta segelas air kepada tuan rumah setelah berjalan jauh.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu",
+        "B": "Tuan rumah"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "打扰一下，我有点渴。",
+          "romaji": "Dǎrǎo yīxià, wǒ yǒudiǎn kě.",
+          "translation_id": "Maaf mengganggu sebentar, saya agak haus.",
+          "notes": "Yǒudiǎn berarti 'agak' sebelum kata sifat."
+        },
+        {
+          "role": "B",
+          "native": "没关系。你想喝水吗？",
+          "romaji": "Méiguānxi. Nǐ xiǎng hē shuǐ ma?",
+          "translation_id": "Tidak apa-apa. Kamu mau minum air?",
+          "notes": "Tambahkan 'ma' di akhir kalimat untuk membuat pertanyaan ya/tidak."
+        },
+        {
+          "role": "A",
+          "native": "是的，我要一杯水，谢谢。",
+          "romaji": "Shì de, wǒ yào yī bēi shuǐ, xièxie.",
+          "translation_id": "Ya, saya mau segelas air, terima kasih.",
+          "notes": "'Bēi' adalah kata penggolong untuk gelas atau cangkir."
+        },
+        {
+          "role": "B",
+          "native": "你要冰水还是热水？",
+          "romaji": "Nǐ yào bīngshuǐ háishi rèshuǐ?",
+          "translation_id": "Kamu mau air es atau air panas?",
+          "notes": "'Háishi' digunakan untuk pilihan dalam kalimat tanya."
+        },
+        {
+          "role": "A",
+          "native": "热水，谢谢你。",
+          "romaji": "Rèshuǐ, xièxie nǐ.",
+          "translation_id": "Air panas, terima kasih.",
+          "notes": "Di Tiongkok, minum air hangat/panas sangat umum."
+        },
+        {
+          "role": "B",
+          "native": "不客气，请喝。",
+          "romaji": "Bù kèqi, qǐng hē.",
+          "translation_id": "Sama-sama, silakan minum.",
+          "notes": "'Qǐng' sebelum kata kerja berarti 'silakan'."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-A0-3",
+      "level": "A0",
+      "title": "Menanyakan Asal Negara",
+      "situation": "Dua peserta seminar singkat saling bertanya asal negara mereka saat istirahat.",
+      "register": "casual",
+      "roles": {
+        "A": "Peserta dari Indonesia",
+        "B": "Peserta lokal"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "嗨，你好吗？",
+          "romaji": "Hāi, nǐ hǎo ma?",
+          "translation_id": "Hai, apa kabar?",
+          "notes": "'Hāi' adalah serapan santai yang sering dipakai anak muda."
+        },
+        {
+          "role": "B",
+          "native": "我很好，你呢？你是哪国人？",
+          "romaji": "Wǒ hěn hǎo, nǐ ne? Nǐ shì nǎ guó rén?",
+          "translation_id": "Saya baik, kamu? Kamu orang negara mana?",
+          "notes": "Pola 'Nǐ shì nǎ guó rén?' adalah cara dasar menanyakan kewarganegaraan."
+        },
+        {
+          "role": "A",
+          "native": "我是印度尼西亚人。你呢？",
+          "romaji": "Wǒ shì Yìndùníxīyà rén. Nǐ ne?",
+          "translation_id": "Saya orang Indonesia. Kalau kamu?",
+          "notes": "Tambahkan 'rén' setelah nama negara untuk menyebut warga negaranya."
+        },
+        {
+          "role": "B",
+          "native": "我是中国人，来自北京。",
+          "romaji": "Wǒ shì Zhōngguó rén, láizì Běijīng.",
+          "translation_id": "Saya orang Tiongkok, berasal dari Beijing.",
+          "notes": "'Láizì' berarti berasal dari suatu tempat."
+        },
+        {
+          "role": "A",
+          "native": "北京很大！我喜欢北京。",
+          "romaji": "Běijīng hěn dà! Wǒ xǐhuan Běijīng.",
+          "translation_id": "Beijing sangat besar! Saya suka Beijing.",
+          "notes": "Kata sifat Mandarin sering memakai 'hěn' sebagai penghubung alami."
+        },
+        {
+          "role": "B",
+          "native": "欢迎你来北京玩！",
+          "romaji": "Huānyíng nǐ lái Běijīng wán!",
+          "translation_id": "Selamat datang berkunjung ke Beijing!",
+          "notes": "'Wán' di sini berarti jalan-jalan atau menikmati waktu."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-A0-4",
+      "level": "A0",
+      "title": "Membeli Kopi Pagi",
+      "situation": "Seorang pelanggan memesan satu gelas kopi di konter kedai kecil.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Barista"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "早上好！",
+          "romaji": "Zǎoshang hǎo!",
+          "translation_id": "Selamat pagi!",
+          "notes": "Sapaan khusus untuk pagi hari."
+        },
+        {
+          "role": "B",
+          "native": "早上好！您要喝点什么？",
+          "romaji": "Zǎoshang hǎo! Nín yào hē diǎn shénme?",
+          "translation_id": "Selamat pagi! Anda mau minum apa?",
+          "notes": "'Nín' adalah bentuk sopan dari 'nǐ' (Anda)."
+        },
+        {
+          "role": "A",
+          "native": "我要一杯热咖啡。",
+          "romaji": "Wǒ yào yī bēi rè kāfēi.",
+          "translation_id": "Saya mau satu gelas kopi panas.",
+          "notes": "Rè kāfēi = kopi panas."
+        },
+        {
+          "role": "B",
+          "native": "好的，一共十五块。",
+          "romaji": "Hǎo de, yīgòng shíwǔ kuài.",
+          "translation_id": "Baik, totalnya lima belas yuan.",
+          "notes": "'Kuài' adalah sebutan sehari-hari untuk satuan mata uang yuan."
+        },
+        {
+          "role": "A",
+          "native": "给你钱。谢谢！",
+          "romaji": "Gěi nǐ qián. Xièxie!",
+          "translation_id": "Ini uangnya. Terima kasih!",
+          "notes": "'Gěi' berarti memberi."
+        },
+        {
+          "role": "B",
+          "native": "谢谢，请拿好您的咖啡。",
+          "romaji": "Xièxie, qǐng náhǎo nín de kāfēi.",
+          "translation_id": "Terima kasih, silakan ambil kopi Anda.",
+          "notes": "'Náhǎo' berarti pegang atau ambil dengan baik."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-A0-5",
+      "level": "A0",
+      "title": "Minta Maaf karena Terlambat",
+      "situation": "Seorang teman meminta maaf karena datang sedikit terlambat ke pertemuan.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman yang terlambat",
+        "B": "Teman yang menunggu"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "对不起，我迟到了。",
+          "romaji": "Duìbuqǐ, wǒ chídào le.",
+          "translation_id": "Maaf, saya terlambat.",
+          "notes": "Partikel 'le' menandakan kejadian yang sudah terjadi."
+        },
+        {
+          "role": "B",
+          "native": "没关系，我也刚到。",
+          "romaji": "Méiguānxi, wǒ yě gāng dào.",
+          "translation_id": "Tidak apa-apa, saya juga baru sampai.",
+          "notes": "'Méiguānxi' adalah jawaban standar untuk 'Duìbuqǐ'."
+        },
+        {
+          "role": "A",
+          "native": "你等了很久吗？",
+          "romaji": "Nǐ děng le hěn jiǔ ma?",
+          "translation_id": "Apakah kamu menunggu lama?",
+          "notes": "'Hěn jiǔ' berarti waktu yang lama."
+        },
+        {
+          "role": "B",
+          "native": "没有，只等了五分钟。",
+          "romaji": "Méiyǒu, zhǐ děng le wǔ fēnzhōng.",
+          "translation_id": "Tidak, cuma menunggu lima menit.",
+          "notes": "'Zhǐ' berarti 'hanya/cuma'."
+        },
+        {
+          "role": "A",
+          "native": "太好了！我们走吧。",
+          "romaji": "Tài hǎo le! Wǒmen zǒu ba.",
+          "translation_id": "Baguslah! Ayo kita jalan.",
+          "notes": "Partikel 'ba' di akhir kalimat dipakai untuk mengajak."
+        },
+        {
+          "role": "B",
+          "native": "好，走吧！",
+          "romaji": "Hǎo, zǒu ba!",
+          "translation_id": "Oke, ayo jalan!",
+          "notes": "Jawaban singkat dan akrab untuk ajakan."
+        }
+      ]
+    }
+  ],
+  "HSK1": [
+    {
+      "id": "rp-zh-HSK1-1",
+      "level": "HSK1",
+      "title": "Membeli Apel di Toko Buah",
+      "situation": "Pembeli menanyakan harga apel per setengah kilo di kios buah.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Penjual buah"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "老板，这个苹果多少钱一斤？",
+          "romaji": "Lǎobǎn, zhège píngguǒ duōshao qián yī jīn?",
+          "translation_id": "Bos, apel ini berapa harganya per setengah kilo?",
+          "notes": "Di pasar Tiongkok, 1 'jīn' sama dengan 500 gram."
+        },
+        {
+          "role": "B",
+          "native": "红苹果六块钱一斤，很甜！",
+          "romaji": "Hóng píngguǒ liù kuài qián yī jīn, hěn tián!",
+          "translation_id": "Apel merah enam yuan per setengah kilo, manis sekali!",
+          "notes": "Penjual sering memanggil kualitas barang dengan kata 'hěn tián'."
+        },
+        {
+          "role": "A",
+          "native": "那我买三个吧，大概多少钱？",
+          "romaji": "Nà wǒ mǎi sān gè ba, dàgài duōshao qián?",
+          "translation_id": "Kalau begitu saya beli tiga buah saja, kira-kira berapa?",
+          "notes": "'Gè' adalah kata penggolong umum untuk buah seperti apel."
+        },
+        {
+          "role": "B",
+          "native": "三个一共九块钱。",
+          "romaji": "Sān gè yīgòng jiǔ kuài qián.",
+          "translation_id": "Tiga buah totalnya sembilan yuan.",
+          "notes": "'Yīgòng' digunakan untuk menyebutkan harga total."
+        },
+        {
+          "role": "A",
+          "native": "好，这是十块钱。",
+          "romaji": "Hǎo, zhè shì shí kuài qián.",
+          "translation_id": "Baik, ini sepuluh yuan.",
+          "notes": "Frasa praktis saat menyerahkan uang tunai."
+        },
+        {
+          "role": "B",
+          "native": "找您一块钱，谢谢慢走！",
+          "romaji": "Zhǎo nín yī kuài qián, xièxie mànzǒu!",
+          "translation_id": "Kembaliannya satu yuan, terima kasih dan hati-hati di jalan!",
+          "notes": "'Zhǎo' berarti memberi uang kembalian."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK1-2",
+      "level": "HSK1",
+      "title": "Menanyakan Jam dan Jadwal Makan",
+      "situation": "Dua teman sekelas mengecek jam untuk makan siang bersama.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "请问，现在几点了？",
+          "romaji": "Qǐngwèn, xiànzài jǐ diǎn le?",
+          "translation_id": "Permisi, sekarang jam berapa?",
+          "notes": "'Jǐ diǎn' dipakai untuk menanyakan pukul berapa."
+        },
+        {
+          "role": "B",
+          "native": "现在十一点半了。",
+          "romaji": "Xiànzài shíyī diǎn bàn le.",
+          "translation_id": "Sekarang sudah jam sebelas lewat tiga puluh.",
+          "notes": "'Bàn' berarti setengah atau tiga puluh menit."
+        },
+        {
+          "role": "A",
+          "native": "我们几点去吃午饭？",
+          "romaji": "Wǒmen jǐ diǎn qù chī wǔfàn?",
+          "translation_id": "Kita jam berapa pergi makan siang?",
+          "notes": "'Wǔfàn' adalah makan siang; 'zǎofàn' sarapan; 'wǎnfàn' makan malam."
+        },
+        {
+          "role": "B",
+          "native": "十二点去吧，我还有一点儿工作。",
+          "romaji": "Shí'èr diǎn qù ba, wǒ hái yǒu yīdiǎnr gōngzuò.",
+          "translation_id": "Jam dua belas saja pergi, saya masih ada sedikit pekerjaan.",
+          "notes": "'Hái yǒu' berarti masih punya atau masih ada."
+        },
+        {
+          "role": "A",
+          "native": "好的，我们在学校餐厅见面吗？",
+          "romaji": "Hǎo de, wǒmen zài xuéxiào cāntīng jiànmiàn ma?",
+          "translation_id": "Oke, kita ketemu di kantin sekolah?",
+          "notes": "Keterangan tempat diletakkan sebelum kata kerja 'jiànmiàn'."
+        },
+        {
+          "role": "B",
+          "native": "对，十二点见！",
+          "romaji": "Duì, shí'èr diǎn jiàn!",
+          "translation_id": "Betul, sampai ketemu jam dua belas!",
+          "notes": "Penutup janji temu dengan menyebutkan jam + 'jiàn'."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK1-3",
+      "level": "HSK1",
+      "title": "Bertanya Lokasi Stasiun",
+      "situation": "Seorang wisatawan bertanya kepada pejalan kaki di mana letak stasiun kereta terdekat.",
+      "register": "polite",
+      "roles": {
+        "A": "Wisatawan",
+        "B": "Pejalan kaki"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "请问，火车站在哪儿？",
+          "romaji": "Qǐngwèn, huǒchēzhàn zài nǎr?",
+          "translation_id": "Permisi, stasiun kereta ada di mana?",
+          "notes": "'Zài nǎr' adalah bentuk lisan yang umum untuk menanyakan lokasi."
+        },
+        {
+          "role": "B",
+          "native": "火车站就在前面，不远。",
+          "romaji": "Huǒchēzhàn jiù zài qiánmiàn, bù yuǎn.",
+          "translation_id": "Stasiun kereta ada tepat di depan, tidak jauh.",
+          "notes": "'Jiù' memberi penekanan bahwa jaraknya dekat atau tepat di sana."
+        },
+        {
+          "role": "A",
+          "native": "我怎么去？可以走路去吗？",
+          "romaji": "Wǒ zěnme qù? Kěyǐ zǒulù qù ma?",
+          "translation_id": "Bagaimana saya ke sana? Bisa jalan kaki?",
+          "notes": "'Zěnme qù' berarti bagaimana cara pergi ke sana."
+        },
+        {
+          "role": "B",
+          "native": "可以，走路大概十分钟。",
+          "romaji": "Kěyǐ, zǒulù dàgài shí fēnzhōng.",
+          "translation_id": "Bisa, jalan kaki kira-kira sepuluh menit.",
+          "notes": "'Dàgài' berguna saat memperkirakan durasi atau jumlah."
+        },
+        {
+          "role": "A",
+          "native": "太好了，谢谢您的帮助！",
+          "romaji": "Tài hǎo le, xièxie nín de bāngzhù!",
+          "translation_id": "Bagus sekali, terima kasih atas bantuan Anda!",
+          "notes": "Ucapan terima kasih sopan atas bantuan arah."
+        },
+        {
+          "role": "B",
+          "native": "不客气，祝您旅途愉快！",
+          "romaji": "Bù kèqi, zhù nín lǚtú yúkuài!",
+          "translation_id": "Sama-sama, semoga perjalanan Anda menyenangkan!",
+          "notes": "'Zhù nín...' adalah pola untuk mendoakan hal baik."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK1-4",
+      "level": "HSK1",
+      "title": "Berbicara tentang Keluarga",
+      "situation": "Dua rekan kerja berbincang santai soal anggota keluarga saat istirahat minum teh.",
+      "register": "casual",
+      "roles": {
+        "A": "Rekan kerja A",
+        "B": "Rekan kerja B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "你家有几口人？",
+          "romaji": "Nǐ jiā yǒu jǐ kǒu rén?",
+          "translation_id": "Keluargamu ada berapa orang?",
+          "notes": "'Kǒu' adalah kata penggolong khusus untuk jumlah anggota keluarga."
+        },
+        {
+          "role": "B",
+          "native": "我家有四口人：爸爸、妈妈、妹妹和我。",
+          "romaji": "Wǒ jiā yǒu sì kǒu rén: bàba, māma, mèimei hé wǒ.",
+          "translation_id": "Keluarga saya ada empat orang: ayah, ibu, adik perempuan, dan saya.",
+          "notes": "'Hé' berarti 'dan' untuk menghubungkan kata benda."
+        },
+        {
+          "role": "A",
+          "native": "你妹妹今年多大了？她是学生吗？",
+          "romaji": "Nǐ mèimei jīnnián duō dà le? Tā shì xuésheng ma?",
+          "translation_id": "Adik perempuanmu tahun ini umur berapa? Dia pelajar?",
+          "notes": "'Duō dà le' umum dipakai menanyakan umur anak atau remaja."
+        },
+        {
+          "role": "B",
+          "native": "她十九岁，在大学学习汉语。",
+          "romaji": "Tā shíjiǔ suì, zài dàxué xuéxí Hànyǔ.",
+          "translation_id": "Dia sembilan belas tahun, kuliah jurusan bahasa Mandarin.",
+          "notes": "'Suì' menyatakan umur."
+        },
+        {
+          "role": "A",
+          "native": "真棒！我也有一个弟弟。",
+          "romaji": "Zhēn bàng! Wǒ yě yǒu yī gè dìdi.",
+          "translation_id": "Hebat! Saya juga punya satu adik laki-laki.",
+          "notes": "'Zhēn bàng' berarti keren atau hebat."
+        },
+        {
+          "role": "B",
+          "native": "以后有机会介绍他们认识一下！",
+          "romaji": "Yǐhòu yǒu jīhuì jièshào tāmen rènshi yīxià!",
+          "translation_id": "Nanti kalau ada kesempatan kenalkan mereka ya!",
+          "notes": "'Yǒu jīhuì' berarti jika ada kesempatan."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK1-5",
+      "level": "HSK1",
+      "title": "Memesan Makanan di Restoran Kecil",
+      "situation": "Pelanggan memesan nasi goreng dan teh di rumah makan sederhana.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Pelayan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "服务员，请给我看一下菜单。",
+          "romaji": "Fúwùyuán, qǐng gěi wǒ kàn yīxià càidān.",
+          "translation_id": "Pelayan, tolong berikan saya lihat menunya sebentar.",
+          "notes": "'Fúwùyuán' adalah panggilan standar untuk pelayan restoran."
+        },
+        {
+          "role": "B",
+          "native": "好的，给您菜单。您想吃什么？",
+          "romaji": "Hǎo de, gěi nín càidān. Nín xiǎng chī shénme?",
+          "translation_id": "Baik, ini menunya. Anda mau makan apa?",
+          "notes": "Nada ramah dan cepat tanggap dari pelayan."
+        },
+        {
+          "role": "A",
+          "native": "我要一碗牛肉面和一盘青菜。",
+          "romaji": "Wǒ yào yī wǎn niúròumiàn hé yī pán qīngcài.",
+          "translation_id": "Saya mau semangkuk mi daging sapi dan sepiring sayur hijau.",
+          "notes": "'Wǎn' untuk mangkuk, 'pán' untuk piring."
+        },
+        {
+          "role": "B",
+          "native": "您要喝什么饮料吗？",
+          "romaji": "Nín yào hē shénme yǐnliào ma?",
+          "translation_id": "Anda mau minum minuman apa?",
+          "notes": "'Yǐnliào' mencakup berbagai jenis minuman."
+        },
+        {
+          "role": "A",
+          "native": "一杯茶就可以了，谢谢。",
+          "romaji": "Yī bēi chá jiù kěyǐ le, xièxie.",
+          "translation_id": "Secangkir teh saja sudah cukup, terima kasih.",
+          "notes": "'...jiù kěyǐ le' berarti 'itu saja sudah cukup'."
+        },
+        {
+          "role": "B",
+          "native": "好的，请稍等，菜马上就好。",
+          "romaji": "Hǎo de, qǐng shāoděng, cài mǎshàng jiù hǎo.",
+          "translation_id": "Baik, mohon tunggu sebentar, makanannya segera siap.",
+          "notes": "'Mǎshàng' berarti segera/sebentar lagi."
+        }
+      ]
+    }
+  ],
+  "HSK2": [
+    {
+      "id": "rp-zh-HSK2-1",
+      "level": "HSK2",
+      "title": "Membicarakan Cuaca dan Rencana Akhir Pekan",
+      "situation": "Dua teman mengobrol tentang ramalan cuaca sebelum memutuskan pergi ke taman.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "明天的天气怎么样？会下雨吗？",
+          "romaji": "Míngtiān de tiānqì zěnmeyàng? Huì xiàyǔ ma?",
+          "translation_id": "Cuaca besok bagaimana? Bakal turun hujan tidak?",
+          "notes": "'Huì... ma?' menanyakan kemungkinan di masa depan."
+        },
+        {
+          "role": "B",
+          "native": "天气预报说明天晴天，不冷也不热。",
+          "romaji": "Tiānqì yùbào shuō míngtiān qíngtiān, bù lěng yě bù rè.",
+          "translation_id": "Prakiraan cuaca bilang besok cerah, tidak dingin dan tidak panas.",
+          "notes": "Pola 'bù A yě bù B' berarti 'tidak A juga tidak B'."
+        },
+        {
+          "role": "A",
+          "native": "那太好了！明天上午我们一起去公园跑步，好吗？",
+          "romaji": "Nà tài hǎo le! Míngtiān shàngwǔ wǒmen yīqǐ qù gōngyuán pǎobù, hǎo ma?",
+          "translation_id": "Wah bagus sekali! Besok pagi kita sama-sama ke taman lari pagi, mau?",
+          "notes": "'Hǎo ma?' di akhir kalimat untuk meminta persetujuan."
+        },
+        {
+          "role": "B",
+          "native": "好主意！不过我早上九点才起床。",
+          "romaji": "Hǎo zhǔyi! Bùguò wǒ zǎoshang jiǔ diǎn cái qǐchuáng.",
+          "translation_id": "Ide bagus! Tapi saya baru bangun jam sembilan pagi.",
+          "notes": "'Cái' sebelum kata kerja menekankan waktu yang dirasa agak lambat."
+        },
+        {
+          "role": "A",
+          "native": "没问题，那我们十点在公园门口见吧。",
+          "romaji": "Méi wèntí, nà wǒmen shí diǎn zài gōngyuán ménkǒu jiàn ba.",
+          "translation_id": "Tidak masalah, kalau begitu kita ketemu di gerbang taman jam sepuluh.",
+          "notes": "Menentukan tempat temu spesifik dengan 'zài + lokasi'."
+        },
+        {
+          "role": "B",
+          "native": "行，明天见，别忘了穿运动鞋！",
+          "romaji": "Xíng, míngtiān jiàn, bié wàng le chuān yùndòngxié!",
+          "translation_id": "Oke, sampai besok, jangan lupa pakai sepatu olahraga!",
+          "notes": "'Bié wàng le' berarti 'jangan lupa'."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK2-2",
+      "level": "HSK2",
+      "title": "Mencoba Ukuran Baju di Toko",
+      "situation": "Pembeli mencoba jaket di toko pakaian dan meminta ukuran lain kepada pramuniaga.",
+      "register": "polite",
+      "roles": {
+        "A": "Pembeli",
+        "B": "Pramuniaga"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "请问，这件白色的外套我可以试穿一下吗？",
+          "romaji": "Qǐngwèn, zhè jiàn báisè de wàitào wǒ kěyǐ shìchuān yīxià ma?",
+          "translation_id": "Permisi, bolehkah saya mencoba jaket putih ini sebentar?",
+          "notes": "'Jiàn' adalah kata penggolong untuk pakaian atas."
+        },
+        {
+          "role": "B",
+          "native": "当然可以，试衣间在那边。您穿多大号的？",
+          "romaji": "Dāngrán kěyǐ, shìyījiān zài nàbiān. Nín chuān duō dà hào de?",
+          "translation_id": "Tentu boleh, kamar pas ada di sebelah sana. Anda pakai ukuran berapa?",
+          "notes": "'Duō dà hào' menanyakan ukuran pakaian atau sepatu."
+        },
+        {
+          "role": "A",
+          "native": "我平时穿中号，可是这件好像有点小。",
+          "romaji": "Wǒ píngshí chuān zhōnghào, kěshì zhè jiàn hǎoxiàng yǒudiǎn xiǎo.",
+          "translation_id": "Biasanya saya pakai ukuran M, tapi yang ini sepertinya agak kecil.",
+          "notes": "'Hǎoxiàng' berarti 'sepertinya' atau 'kelihatannya'."
+        },
+        {
+          "role": "B",
+          "native": "您等一下，我去给您拿一件大号的。",
+          "romaji": "Nín děng yīxià, wǒ qù gěi nín ná yī jiàn dàhào de.",
+          "translation_id": "Anda tunggu sebentar, saya ambilkan satu yang ukuran L untuk Anda.",
+          "notes": "Xiǎohào = S, zhōnghào = M, dàhào = L."
+        },
+        {
+          "role": "A",
+          "native": "这件大号的非常合适，多少钱？",
+          "romaji": "Zhè jiàn dàhào de fēicháng héshì, duōshao qián?",
+          "translation_id": "Yang ukuran L ini pas sekali, berapa harganya?",
+          "notes": "'Héshì' berarti pas atau cocok."
+        },
+        {
+          "role": "B",
+          "native": "今天打八折，只要两百四十块。请到前面付款。",
+          "romaji": "Jīntiān dǎ bā zhé, zhǐ yào liǎngbǎi sìshí kuài. Qǐng dào qiánmiàn fùkuǎn.",
+          "translation_id": "Hari ini diskon 20 persen, hanya dua ratus empat puluh yuan. Silakan bayar di kasir depan.",
+          "notes": "Dalam Mandarin, 'dǎ bā zhé' berarti bayar 80% (diskon 20%)."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK2-3",
+      "level": "HSK2",
+      "title": "Naik Taksi ke Bandara",
+      "situation": "Penumpang memberi instruksi tujuan kepada sopir taksi dan menanyakan waktu tempuh.",
+      "register": "polite",
+      "roles": {
+        "A": "Penumpang",
+        "B": "Sopir taksi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "师傅您好，请送我去机场二号航站楼。",
+          "romaji": "Shīfu nínhǎo, qǐng sòng wǒ qù jīchǎng èr hào hángzhànlóu.",
+          "translation_id": "Halo Pak Sopir, tolong antar saya ke Terminal 2 bandara.",
+          "notes": "'Shīfu' adalah panggilan hormat yang umum untuk sopir atau tukang ahli."
+        },
+        {
+          "role": "B",
+          "native": "好的，您坐好。您的飞机是几点的？",
+          "romaji": "Hǎo de, nín zuò hǎo. Nín de fēijī shì jǐ diǎn de?",
+          "translation_id": "Baik, silakan duduk yang nyaman. Pesawat Anda jam berapa?",
+          "notes": "Sopir bertanya agar bisa memperkirakan rute tercepat."
+        },
+        {
+          "role": "A",
+          "native": "下午三点的。现在路上堵车吗？",
+          "romaji": "Xiàwǔ sān diǎn de. Xiànzài lùshang dǔchē ma?",
+          "translation_id": "Jam tiga sore. Sekarang di jalan macet tidak?",
+          "notes": "'Dǔchē' berarti macet lalu lintas."
+        },
+        {
+          "role": "B",
+          "native": "有点堵，不过走高架桥很快，四十分钟就能到。",
+          "romaji": "Yǒudiǎn dǔ, bùguò zǒu gāojiàqiáo hěn kuài, sìshí fēnzhōng jiù néng dào.",
+          "translation_id": "Agak macet, tapi lewat jalan layang cepat, empat puluh menit sudah bisa sampai.",
+          "notes": "'Jiù néng...' menekankan betapa cepatnya bisa tiba."
+        },
+        {
+          "role": "A",
+          "native": "那就好，麻烦您开快一点，但注意安全。",
+          "romaji": "Nà jiù hǎo, máfan nín kāi kuài yīdiǎn, dàn zhùyì ānquán.",
+          "translation_id": "Syukurlah, mohon menyetir agak cepat sedikit, tapi tetap hati-hati.",
+          "notes": "'Máfan nín' adalah cara sopan meminta tolong."
+        },
+        {
+          "role": "B",
+          "native": "放心吧，我一定会准时把您送到。",
+          "romaji": "Fàngxīn ba, wǒ yīdìng huì zhǔnshí bǎ nín sòng dào.",
+          "translation_id": "Tenang saja, saya pasti akan mengantar Anda tepat waktu.",
+          "notes": "'Fàngxīn' berarti jangan khawatir."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK2-4",
+      "level": "HSK2",
+      "title": "Membicarakan Hobi dan Olahraga",
+      "situation": "Dua kenalan baru membahas kegiatan favorit mereka di waktu luang.",
+      "register": "casual",
+      "roles": {
+        "A": "Kenalan A",
+        "B": "Kenalan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "你周末喜欢做什么？",
+          "romaji": "Nǐ zhōumò xǐhuan zuò shénme?",
+          "translation_id": "Akhir pekan kamu suka melakukan apa?",
+          "notes": "'Zhōumò' berarti akhir pekan."
+        },
+        {
+          "role": "B",
+          "native": "我喜欢踢足球，有时候也看看电影。你呢？",
+          "romaji": "Wǒ xǐhuan tī zúqiú, yǒu shíhou yě kànkan diànyǐng. Nǐ ne?",
+          "translation_id": "Saya suka bermain sepak bola, kadang-kadang juga nonton film. Kamu?",
+          "notes": "Pengulangan kata kerja seperti 'kànkan' memberi kesan santai."
+        },
+        {
+          "role": "A",
+          "native": "我比较喜欢做饭和听音乐。",
+          "romaji": "Wǒ bǐjiào xǐhuan zuòfàn hé tīng yīnyuè.",
+          "translation_id": "Saya lebih suka memasak dan mendengarkan musik.",
+          "notes": "'Bǐjiào' berarti relatif lebih."
+        },
+        {
+          "role": "B",
+          "native": "你会做什么菜？中国菜还是印尼菜？",
+          "romaji": "Nǐ huì zuò shénme cài? Zhōngguó cài háishi Yìnní cài?",
+          "translation_id": "Kamu bisa masak masakan apa? Masakan Tiongkok atau masakan Indonesia?",
+          "notes": "'Huì' di sini menyatakan keahlian atau kemampuan yang dipelajari."
+        },
+        {
+          "role": "A",
+          "native": "印尼菜我都会做，中国菜我刚学会做炒面。",
+          "romaji": "Yìnní cài wǒ dōu huì zuò, Zhōngguó cài wǒ gāng xuéhuì zuò chǎomiàn.",
+          "translation_id": "Masakan Indonesia saya bisa buat semua, kalau masakan Tiongkok saya baru bisa bikin mi goreng.",
+          "notes": "'Xuéhuì' berarti belajar sampai menguasai."
+        },
+        {
+          "role": "B",
+          "native": "真厉害！下次请你教我做印尼炒饭。",
+          "romaji": "Zhēn lìhai! Xià cì qǐng nǐ jiāo wǒ zuò Yìnní chǎofàn.",
+          "translation_id": "Keren banget! Lain kali tolong ajari saya membuat nasi goreng Indonesia.",
+          "notes": "'Jiāo' berarti mengajar atau mengajari."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK2-5",
+      "level": "HSK2",
+      "title": "Membeli Tiket Kereta",
+      "situation": "Pelancong membeli tiket kereta menuju Shanghai di loket stasiun.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelancong",
+        "B": "Petugas loket"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "您好，我想买一张明天上午去上海的火车票。",
+          "romaji": "Nínhǎo, wǒ xiǎng mǎi yī zhāng míngtiān shàngwǔ qù Shànghǎi de huǒchēpiào.",
+          "translation_id": "Halo, saya mau beli satu tiket kereta ke Shanghai untuk besok pagi.",
+          "notes": "'Zhāng' adalah kata penggolong untuk kertas, kartu, dan tiket."
+        },
+        {
+          "role": "B",
+          "native": "上午有九点和十点半的，您要哪一班？",
+          "romaji": "Shàngwǔ yǒu jiǔ diǎn hé shí diǎn bàn de, nín yào nǎ yī bān?",
+          "translation_id": "Pagi hari ada jadwal jam sembilan dan jam sepuluh tiga puluh, Anda mau yang mana?",
+          "notes": "'Bān' adalah kata penggolong untuk jadwal keberangkatan transportasi."
+        },
+        {
+          "role": "A",
+          "native": "我要九点的，坐几个小时能到？",
+          "romaji": "Wǒ yào jiǔ diǎn de, zuò jǐ gè xiǎoshí néng dào?",
+          "translation_id": "Saya mau yang jam sembilan, naik berapa jam bisa sampai?",
+          "notes": "'Zuò + durasi' dipakai untuk lama perjalanan naik kendaraan."
+        },
+        {
+          "role": "B",
+          "native": "坐高铁只要四个半小时。二等座五百五十块。",
+          "romaji": "Zuò gāotiě zhǐ yào sì gè bàn xiǎoshí. Èrděngzuò wǔbǎi wǔshí kuài.",
+          "translation_id": "Naik kereta cepat hanya butuh empat setengah jam. Kelas dua lima ratus lima puluh yuan.",
+          "notes": "'Gāotiě' adalah kereta cepat Tiongkok."
+        },
+        {
+          "role": "A",
+          "native": "好的，请给我一张二等座，这是我的护照。",
+          "romaji": "Hǎo de, qǐng gěi wǒ yī zhāng èrděngzuò, zhè shì wǒ de hùzhào.",
+          "translation_id": "Baik, tolong berikan satu kursi kelas dua, ini paspor saya.",
+          "notes": "Pembelian tiket kereta di Tiongkok memerlukan identitas resmi."
+        },
+        {
+          "role": "B",
+          "native": "票买好了，请收好护照和车票，明天提前半小时进站。",
+          "romaji": "Piào mǎi hǎo le, qǐng shōuhǎo hùzhào hé chēpiào, míngtiān tíqián bàn xiǎoshí jìnzhàn.",
+          "translation_id": "Tiketnya sudah dibeli, silakan simpan paspor dan tiketnya, besok masuk stasiun setengah jam lebih awal.",
+          "notes": "'Tíqián' berarti lebih awal dari jadwal."
+        }
+      ]
+    }
+  ],
+  "HSK3": [
+    {
+      "id": "rp-zh-HSK3-1",
+      "level": "HSK3",
+      "title": "Check-in di Hotel",
+      "situation": "Tamu melakukan proses check-in di resepsionis hotel yang sudah dipesan sebelumnya.",
+      "register": "polite",
+      "roles": {
+        "A": "Tamu hotel",
+        "B": "Resepsionis"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "您好，我在网上预订了一间标准间，姓陈。",
+          "romaji": "Nínhǎo, wǒ zài wǎngshang yùdìng le yī jiān biāozhǔnjiān, xìng Chén.",
+          "translation_id": "Halo, saya sudah memesan satu kamar standar secara online, atas nama keluarga Chen.",
+          "notes": "'Yùdìng' berarti memesan di muka; 'jiān' adalah kata penggolong untuk kamar."
+        },
+        {
+          "role": "B",
+          "native": "陈先生您好，我查一下。您订了三个晚上，对吗？",
+          "romaji": "Chén xiānsheng nínhǎo, wǒ chá yīxià. Nín dìng le sān gè wǎnshang, duì ma?",
+          "translation_id": "Halo Pak Chen, saya cek sebentar. Anda memesan untuk tiga malam, betul?",
+          "notes": "'Chá yīxià' berarti mengecek atau memeriksa sebentar."
+        },
+        {
+          "role": "A",
+          "native": "对的。请问房间里包含早餐和无线网络吗？",
+          "romaji": "Duì de. Qǐngwèn fángjiān lǐ bāohán zǎocān hé wúxiàn wǎngluò ma?",
+          "translation_id": "Betul. Permisi, apakah kamarnya sudah termasuk sarapan dan Wi-Fi?",
+          "notes": "'Bāohán' berarti mencakup atau termasuk."
+        },
+        {
+          "role": "B",
+          "native": "都包含。早餐在一楼餐厅，早上七点到九点半。",
+          "romaji": "Dōu bāohán. Zǎocān zài yī lóu cāntīng, zǎoshang qī diǎn dào jiǔ diǎn bàn.",
+          "translation_id": "Semuanya termasuk. Sarapan di restoran lantai satu, dari jam tujuh sampai sembilan tiga puluh pagi.",
+          "notes": "Pola 'cóng A dào B' atau langsung 'A dào B' menunjukkan rentang waktu."
+        },
+        {
+          "role": "A",
+          "native": "太好了，还有能帮忙安排一间安静一点的房间吗？",
+          "romaji": "Tài hǎo le, hái yǒu néng bāngmáng ānpái yī jiān ānjìng yīdiǎn de fángjiān ma?",
+          "translation_id": "Bagus sekali, apakah bisa bantu aturkan kamar yang agak tenang?",
+          "notes": "'Ānpái' berarti mengatur atau menyiapkan."
+        },
+        {
+          "role": "B",
+          "native": "没问题，我给您安排在八楼不靠马路的那一边。这是您的房卡。",
+          "romaji": "Méi wèntí, wǒ gěi nín ānpái zài bā lóu bù kào mǎlù de nà yībiān. Zhè shì nín de fángkǎ.",
+          "translation_id": "Tidak masalah, saya aturkan di lantai delapan di sisi yang tidak menghadap jalan raya. Ini kartu kamar Anda.",
+          "notes": "'Kào' berarti dekat atau menghadap ke."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK3-2",
+      "level": "HSK3",
+      "title": "Berobat karena Masuk Angin di Klinik",
+      "situation": "Pasien berkonsultasi dengan dokter karena demam ringan dan sakit tenggorokan.",
+      "register": "polite",
+      "roles": {
+        "A": "Pasien",
+        "B": "Dokter"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "医生，我从昨天晚上开始发烧，嗓子也很疼。",
+          "romaji": "Yīshēng, wǒ cóng zuótiān wǎnshang kāishǐ fāshāo, sǎngzi yě hěn téng.",
+          "translation_id": "Dokter, saya sejak tadi malam mulai demam, tenggorokan juga sakit sekali.",
+          "notes": "'Fāshāo' adalah demam, 'sǎngzi téng' adalah sakit tenggorokan."
+        },
+        {
+          "role": "B",
+          "native": "你量过体温了吗？有没有咳嗽或者流鼻涕？",
+          "romaji": "Nǐ liáng guo tǐwēn le ma? Yǒu méiyǒu késou huòzhě liú bítì?",
+          "translation_id": "Kamu sudah ukur suhu badan? Ada batuk atau pilek tidak?",
+          "notes": "Partikel 'guo' setelah kata kerja menanyakan pengalaman yang sudah dilakukan."
+        },
+        {
+          "role": "A",
+          "native": "量过了，三十八度二，有一点咳嗽。",
+          "romaji": "Liáng guo le, sānshíbā dù èr, yǒu yīdiǎn késou.",
+          "translation_id": "Sudah diukur, 38,2 derajat, ada sedikit batuk.",
+          "notes": "Dalam Mandarin, angka desimal suhu dibaca langsung setelah 'dù'."
+        },
+        {
+          "role": "B",
+          "native": "你张开嘴我看看。嗯，喉咙有点红，是普通感冒。",
+          "romaji": "Nǐ zhāngkāi zuǐ wǒ kànkan. Ńg, hóulóng yǒudiǎn hóng, shì pǔtōng gǎnmào.",
+          "translation_id": "Buka mulutmu biar saya periksa. Hmm, tenggorokan agak merah, ini flu biasa.",
+          "notes": "'Pǔtōng gǎnmào' berarti flu atau masuk angin biasa."
+        },
+        {
+          "role": "A",
+          "native": "需要打针吗？还是吃药就可以了？",
+          "romaji": "Xūyào dǎzhēn ma? Háishi chīyào jiù kěyǐ le?",
+          "translation_id": "Perlu disuntik tidak? Atau minum obat saja sudah cukup?",
+          "notes": "'Dǎzhēn' berarti disuntik."
+        },
+        {
+          "role": "B",
+          "native": "不用打针，我给你开点药。回家多喝水，好好休息两天。",
+          "romaji": "Bùyòng dǎzhēn, wǒ gěi nǐ kāi diǎn yào. Huíjiā duō hē shuǐ, hǎohǎo xiūxi liǎng tiān.",
+          "translation_id": "Tidak usah disuntik, saya resepkan sedikit obat. Pulanglah perbanyak minum air dan istirahat yang cukup dua hari.",
+          "notes": "'Kāi yào' adalah ungkapan dokter untuk meresepkan obat."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK3-3",
+      "level": "HSK3",
+      "title": "Meminjam Buku di Perpustakaan",
+      "situation": "Mahasiswa meminjam buku referensi dari petugas perpustakaan kampus.",
+      "register": "polite",
+      "roles": {
+        "A": "Mahasiswa",
+        "B": "Petugas perpustakaan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "您好，我想借这几本关于中国历史的书。",
+          "romaji": "Nínhǎo, wǒ xiǎng jiè zhè jǐ běn guānyú Zhōngguó lìshǐ de shū.",
+          "translation_id": "Halo, saya ingin meminjam beberapa buku tentang sejarah Tiongkok ini.",
+          "notes": "'Guānyú' berarti tentang atau mengenai."
+        },
+        {
+          "role": "B",
+          "native": "好的，请把你的学生证给我刷一下。",
+          "romaji": "Hǎo de, qǐng bǎ nǐ de xuéshengzhèng gěi wǒ shuā yīxià.",
+          "translation_id": "Baik, tolong berikan kartu mahasiswamu untuk saya pindai sebentar.",
+          "notes": "Struktur 'bǎ + objek + kata kerja' memfokuskan perlakuan pada objek."
+        },
+        {
+          "role": "A",
+          "native": "给你。请问这些书可以借多长时间？",
+          "romaji": "Gěi nǐ. Qǐngwèn zhèxiē shū kěyǐ jiè duō cháng shíjiān?",
+          "translation_id": "Ini kartunya. Permisi, buku-buku ini boleh dipinjam berapa lama?",
+          "notes": "'Duō cháng shíjiān' menanyakan durasi waktu."
+        },
+        {
+          "role": "B",
+          "native": "最多可以借一个月。如果没看完，可以在网上续借。",
+          "romaji": "Zuìduō kěyǐ jiè yī gè yuè. Rúguǒ méi kàn wán, kěyǐ zài wǎngshang xùjiè.",
+          "translation_id": "Maksimal boleh pinjam satu bulan. Kalau belum selesai dibaca, bisa perpanjang secara online.",
+          "notes": "'Xùjiè' berarti memperpanjang masa pinjam."
+        },
+        {
+          "role": "A",
+          "native": "明白。要是迟还的话怎么算？",
+          "romaji": "Míngbai. Yàoshi chí huán dehuà zěnme suàn?",
+          "translation_id": "Mengerti. Kalau telat mengembalikan hitungannya bagaimana?",
+          "notes": "'Yàoshi... dehuà' berarti 'jika / seandainya'."
+        },
+        {
+          "role": "B",
+          "native": "过期每天每本罚五毛钱，所以请记得按时还书。",
+          "romaji": "Guòqī měi tiān měi běn fá wǔ máo qián, suǒyǐ qǐng jìde ànshí huán shū.",
+          "translation_id": "Jika lewat batas waktu, didenda lima mao per buku per hari, jadi ingat kembalikan tepat waktu ya.",
+          "notes": "'Ànshí' berarti tepat waktu sesuai jadwal."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK3-4",
+      "level": "HSK3",
+      "title": "Membahas Tugas Kelompok",
+      "situation": "Dua mahasiswa membagi tugas presentasi untuk minggu depan.",
+      "register": "casual",
+      "roles": {
+        "A": "Mahasiswa A",
+        "B": "Mahasiswa B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "下周三的文化课展示，我们得提前准备了。",
+          "romaji": "Xià zhōusān de wénhuà kè zhǎnshì, wǒmen děi tíqián zhǔnbèi le.",
+          "translation_id": "Presentasi kelas budaya Rabu depan, kita harus mulai siapkan lebih awal nih.",
+          "notes": "'Děi' berarti 'harus'."
+        },
+        {
+          "role": "B",
+          "native": "是啊，你觉得我们选什么主题比较好？",
+          "romaji": "Shì a, nǐ juéde wǒmen xuǎn shénme zhǔtí bǐjiào hǎo?",
+          "translation_id": "Iya benar, menurutmu kita pilih topik apa yang lebih bagus?",
+          "notes": "'Nǐ juéde...' dipakai untuk meminta pendapat."
+        },
+        {
+          "role": "A",
+          "native": "介绍中国茶文化怎么样？资料比较容易找。",
+          "romaji": "Jièshào Zhōngguó chá wénhuà zěnmeyàng? Zīliào bǐjiào róngyì zhǎo.",
+          "translation_id": "Memperkenalkan budaya teh Tiongkok bagaimana? Bahannya cukup mudah dicari.",
+          "notes": "'Zīliào' berarti data atau bahan referensi."
+        },
+        {
+          "role": "B",
+          "native": "不错！我来查资料和写大纲，你来做幻灯片行吗？",
+          "romaji": "Bùcuò! Wǒ lái chá zīliào hé xiě dàgāng, nǐ lái zuò huàndēngpiàn xíng ma?",
+          "translation_id": "Bagus! Biar saya yang cari bahan dan tulis kerangkanya, kamu yang buat salindia presentasi, oke?",
+          "notes": "'Huàndēngpiàn' adalah salindia (slide presentasi)."
+        },
+        {
+          "role": "A",
+          "native": "完全没问题。我们周日晚上再对一下内容。",
+          "romaji": "Wánquán méi wèntí. Wǒmen zhōurì wǎnshang zài duì yīxià nèiróng.",
+          "translation_id": "Sama sekali tidak masalah. Minggu malam kita cocokkan lagi isinya ya.",
+          "notes": "'Duì yīxià' berarti mengecek dan menyinkronkan bersama."
+        },
+        {
+          "role": "B",
+          "native": "好，到时候在图书馆二楼自习室见！",
+          "romaji": "Hǎo, dào shíhou zài túshūguǎn èr lóu zìxíshì jiàn!",
+          "translation_id": "Oke, nanti kita ketemu di ruang belajar lantai dua perpustakaan!",
+          "notes": "'Dào shíhou' berarti 'pada saatnya nanti'."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK3-5",
+      "level": "HSK3",
+      "title": "Mengirim Paket di Kantor Pos",
+      "situation": "Pelanggan ingin mengirim paket pakaian ke kota lain lewat jasa ekspedisi.",
+      "register": "polite",
+      "roles": {
+        "A": "Pengirim paket",
+        "B": "Petugas ekspedisi"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "您好，我想把这个包裹寄到广州去。",
+          "romaji": "Nínhǎo, wǒ xiǎng bǎ zhège bāoguǒ jì dào Guǎngzhōu qù.",
+          "translation_id": "Halo, saya mau mengirim paket ini ke Guangzhou.",
+          "notes": "'Bāoguǒ' adalah paket/bungkusan; 'jì' berarti mengirim pos."
+        },
+        {
+          "role": "B",
+          "native": "请问里面装的是什么东西？需要买纸箱吗？",
+          "romaji": "Qǐngwèn lǐmiàn zhuāng de shì shénme dōngxi? Xūyào mǎi zhǐxiāng ma?",
+          "translation_id": "Permisi, di dalamnya berisi barang apa? Perlu beli kardus?",
+          "notes": "Petugas selalu menanyakan isi paket untuk keamanan pengiriman."
+        },
+        {
+          "role": "A",
+          "native": "里面只是一些衣服和两本书，我已经自己包好了。",
+          "romaji": "Lǐmiàn zhǐshì yīxiē yīfu hé liǎng běn shū, wǒ yǐjīng zìjǐ bāohǎo le.",
+          "translation_id": "Isinya hanya beberapa pakaian dan dua buku, saya sudah bungkus sendiri dengan rapi.",
+          "notes": "'Bāohǎo' berarti membungkus dengan baik."
+        },
+        {
+          "role": "B",
+          "native": "好的，放秤上称一下。一共三公斤，普通快递二十五块。",
+          "romaji": "Hǎo de, fàng chèng shàng chēng yīxià. Yīgòng sān gōngjīn, pǔtōng kuàidì èrshíwǔ kuài.",
+          "translation_id": "Baik, taruh di atas timbangan sebentar. Total tiga kilo, pengiriman reguler dua puluh lima yuan.",
+          "notes": "'Gōngjīn' adalah kilogram (1 gōngjīn = 2 jīn)."
+        },
+        {
+          "role": "A",
+          "native": "大概要几天才能送到？",
+          "romaji": "Dàgài yào jǐ tiān cái néng sòng dào?",
+          "translation_id": "Kira-kira butuh berapa hari baru bisa sampai?",
+          "notes": "Penggunaan 'cái néng' menanyakan estimasi waktu tercepat."
+        },
+        {
+          "role": "B",
+          "native": "一般三天左右就能到，请您扫这个二维码填写地址。",
+          "romaji": "Yībān sān tiān zuǒyòu jiù néng dào, qǐng nín sǎo zhège èrwéimǎ tiánxiě dìzhǐ.",
+          "translation_id": "Biasanya sekitar tiga hari sudah sampai, silakan pindai kode QR ini untuk mengisi alamat.",
+          "notes": "'Èrwéimǎ' adalah kode QR, 'tiánxiě' berarti mengisi formulir."
+        }
+      ]
+    }
+  ],
+  "HSK4": [
+    {
+      "id": "rp-zh-HSK4-1",
+      "level": "HSK4",
+      "title": "Membahas Tenggat Waktu Proyek di Kantor",
+      "situation": "Dua rekan kerja mendiskusikan penyesuaian jadwal proyek karena ada tambahan revisi dari klien.",
+      "register": "polite",
+      "roles": {
+        "A": "Manajer proyek",
+        "B": "Anggota tim"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "小李，客户刚发邮件说设计方案还得再修改一下，这周五能按时交吗？",
+          "romaji": "Xiǎo Lǐ, kèhù gāng fā yóujiàn shuō shèjì fāng'àn hái děi zài xiūgǎi yīxià, zhè zhōuwǔ néng ànshí jiāo ma?",
+          "translation_id": "Xiao Li, klien baru mengirim surel bilang rancangan desain masih harus direvisi lagi, Jumat ini bisa diserahkan tepat waktu?",
+          "notes": "'Fāng'àn' berarti rencana atau rancangan; 'xiūgǎi' berarti merevisi."
+        },
+        {
+          "role": "B",
+          "native": "我看了一下客户的意见，改动不算太大，但需要重新测试数据。",
+          "romaji": "Wǒ kàn le yīxià kèhù de yìjian, gǎidòng bù suàn tài dà, dàn xūyào chóngxīn cèshì shùjù.",
+          "translation_id": "Saya sudah lihat masukan klien, perubahannya tidak terhitung besar, tapi perlu menguji ulang datanya.",
+          "notes": "'Bù suàn...' berarti tidak tergolong atau tidak terlalu."
+        },
+        {
+          "role": "A",
+          "native": "如果人手不够的话，我可以安排实习生帮你整理表格。",
+          "romaji": "Rúguǒ rénshǒu bù gòu dehuà, wǒ kěyǐ ānpái shíxíshēng bāng nǐ zhěnglǐ biǎogé.",
+          "translation_id": "Kalau tenaga kerjanya kurang, saya bisa atur anak magang bantu kamu merapikan tabel.",
+          "notes": "'Rénshǒu' mengacu pada jumlah orang atau tenaga yang tersedia."
+        },
+        {
+          "role": "B",
+          "native": "那太好了，有人分担这部分工作的话，进度肯定能加快。",
+          "romaji": "Nà tài hǎo le, yǒu rén fēndān zhè bùfen gōngzuò dehuà, jìndù kěndìng néng jiākuài.",
+          "translation_id": "Bagus sekali, kalau ada yang ikut menanggung bagian pekerjaan ini, progresnya pasti bisa dipercepat.",
+          "notes": "'Fēndān' berarti berbagi beban pekerjaan."
+        },
+        {
+          "role": "A",
+          "native": "好，那我们把最终确认时间定在周四下午四点，有问题随时跟我沟通。",
+          "romaji": "Hǎo, nà wǒmen bǎ zuìzhōng quèrèn shíjiān dìng zài zhōusì xiàwǔ sì diǎn, yǒu wèntí suíshí gēn wǒ gōutōng.",
+          "translation_id": "Baik, kalau begitu kita tetapkan waktu konfirmasi akhir pada Kamis jam empat sore, kalau ada masalah hubungi saya kapan saja.",
+          "notes": "'Suíshí' berarti kapan saja; 'gōutōng' berarti berkomunikasi."
+        },
+        {
+          "role": "B",
+          "native": "收到，我这就联系实习生，周四前一定把终稿发给您。",
+          "romaji": "Shōudào, wǒ zhè jiù liánxì shíxíshēng, zhōusì qián yīdìng bǎ zhōnggǎo fā gěi nín.",
+          "translation_id": "Siap diterima, saya langsung hubungi anak magangnya sekarang, sebelum Kamis pasti saya kirim draf akhirnya ke Anda.",
+          "notes": "'Shōudào' sangat sering dipakai di kantor sebagai balasan 'mengerti / siap'."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK4-2",
+      "level": "HSK4",
+      "title": "Menyewa Apartemen Dekat Stasiun",
+      "situation": "Calon penyewa menanyakan kondisi apartemen dan biaya tambahan kepada agen properti.",
+      "register": "polite",
+      "roles": {
+        "A": "Calon penyewa",
+        "B": "Agen properti"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "这套一室一厅的房子采光不错，离地铁站走路要多久？",
+          "romaji": "Zhè tào yī shì yī tīng de fángzi cǎiguāng bùcuò, lí dìtiězhàn zǒulù yào duō jiǔ?",
+          "translation_id": "Apartemen tipe satu kamar tidur satu ruang tamu ini pencahayaannya bagus, jalan kaki ke stasiun metro butuh berapa lama?",
+          "notes": "'Tào' adalah kata penggolong untuk satu unit rumah atau apartemen."
+        },
+        {
+          "role": "B",
+          "native": "非常近，大概七八分钟就到了，而且周围超市和饭馆都很齐全。",
+          "romaji": "Fēicháng jìn, dàgài qī bā fēnzhōng jiù dào le, érqiě zhōuwéi chāoshì hé fànguǎn dōu hěn qíquán.",
+          "translation_id": "Sangat dekat, kira-kira tujuh atau delapan menit sudah sampai, lagi pula di sekitar sini minimarket dan restoran lengkap semua.",
+          "notes": "'Qíquán' berarti lengkap dan tersedia."
+        },
+        {
+          "role": "A",
+          "native": "月租四千五包物业费和网费吗？押金怎么算？",
+          "romaji": "Yuèzū sìqiān wǔ bāo wùyèfèi hé wǎngfèi ma? Yājīn zěnme suàn?",
+          "translation_id": "Sewa bulanan empat ribu lima ratus apakah sudah termasuk biaya pengelolaan gedung dan internet? Uang jaminannya bagaimana?",
+          "notes": "'Wùyèfèi' adalah iuran perawatan lingkungan gedung."
+        },
+        {
+          "role": "B",
+          "native": "包含物业费，但网费和水电费得自己交。通常是押一付三。",
+          "romaji": "Bāohán wùyèfèi, dàn wǎngfèi hé shuǐdiànfèi děi zìjǐ jiāo. Tōngcháng shì yā yī fù sān.",
+          "translation_id": "Sudah termasuk iuran gedung, tapi internet dan listrik-air harus bayar sendiri. Biasanya deposit satu bulan, bayar sewa per tiga bulan.",
+          "notes": "'Yā yī fù sān' adalah sistem sewa umum di Tiongkok."
+        },
+        {
+          "role": "A",
+          "native": "我一个人住，如果签一年的合同，房租能稍微便宜一点吗？",
+          "romaji": "Wǒ yī gè rén zhù, rúguǒ qiān yī nián de hétong, fángzū néng shāowēi piányi yīdiǎn ma?",
+          "translation_id": "Saya tinggal sendiri, kalau tanda tangan kontrak satu tahun, apakah harga sewanya bisa sedikit lebih murah?",
+          "notes": "'Qiān hétong' berarti menandatangani kontrak."
+        },
+        {
+          "role": "B",
+          "native": "我帮您跟房东商量一下，争取给您减两百块，明天给您回复。",
+          "romaji": "Wǒ bāng nín gēn fángdōng shāngliang yīxià, zhēngqǔ gěi nín jiǎn liǎngbǎi kuài, míngtiān gěi nín huífù.",
+          "translation_id": "Saya bantu bicarakan dengan pemilik rumah, saya usahakan kurangi dua ratus yuan untuk Anda, besok saya beri kabar.",
+          "notes": "'Shāngliang' berarti berdiskusi atau berunding."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK4-3",
+      "level": "HSK4",
+      "title": "Menukar Barang yang Rusak di Toko",
+      "situation": "Pelanggan membawa kembali headphone yang bermasalah ke layanan pelanggan toko.",
+      "register": "polite",
+      "roles": {
+        "A": "Pelanggan",
+        "B": "Staf layanan pelanggan"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "你好，我前天在这儿买的耳机有点问题，右边完全没有声音。",
+          "romaji": "Nǐhǎo, wǒ qiántiān zài zhèr mǎi de ěrjī yǒudiǎn wèntí, yòubiān wánquán méiyǒu shēngyīn.",
+          "translation_id": "Halo, penyuara telinga yang saya beli dua hari lalu di sini agak bermasalah, sebelah kanannya sama sekali tidak ada suara.",
+          "notes": "'Qiántiān' berarti dua hari yang lalu (kemarin lusa)."
+        },
+        {
+          "role": "B",
+          "native": "真抱歉给您带来不便！请问您带发票和包装盒了吗？",
+          "romaji": "Zhēn bàoqiàn gěi nín dài lái bùbiàn! Qǐngwèn nín dài fāpiào hé bāozhuānghé le ma?",
+          "translation_id": "Mohon maaf sekali telah merepotkan Anda! Apakah Anda membawa struk pembelian dan kotaknya?",
+          "notes": "'Gěi nín dài lái bùbiàn' adalah ungkapan maaf formal layanan pelanggan."
+        },
+        {
+          "role": "A",
+          "native": "都带来了，而且还在七天退换期以内。我想换一个新的。",
+          "romaji": "Dōu dài lái le, érqiě hái zài qī tiān tuìhuàn qī yǐnèi. Wǒ xiǎng huàn yī gè xīn de.",
+          "translation_id": "Semua saya bawa, dan ini masih dalam masa retur tujuh hari. Saya ingin tukar dengan yang baru.",
+          "notes": "'Tuìhuàn' berarti pengembalian atau penukaran barang."
+        },
+        {
+          "role": "B",
+          "native": "我先用店里的手机帮您检测一下，确认不是人为损坏就可以直接换。",
+          "romaji": "Wǒ xiān yòng diàn lǐ de shǒujī bāng nín jiǎncè yīxià, quèrèn bù shì rénwéi sǔnhuài jiù kěyǐ zhíjiē huàn.",
+          "translation_id": "Saya tes dulu sebentar pakai ponsel toko, kalau dipastikan bukan kerusakan akibat pengguna, bisa langsung ditukar.",
+          "notes": "'Rénwéi sǔnhuài' berarti kerusakan karena kelalaian pemakai."
+        },
+        {
+          "role": "A",
+          "native": "好的，麻烦你现场也帮我试一下新的那副，免得再跑一趟。",
+          "romaji": "Hǎo de, máfan nǐ xiànchǎng yě bāng wǒ shì yīxià xīn de nà fù, miǎnde zài pǎo yī tàng.",
+          "translation_id": "Baik, tolong bantu saya coba yang baru di tempat juga, supaya tidak bolak-balik lagi.",
+          "notes": "'Miǎnde' berarti agar terhindar dari atau supaya tidak."
+        },
+        {
+          "role": "B",
+          "native": "没问题，这副两边音质都很清楚，请您在单子上签个字就行。",
+          "romaji": "Méi wèntí, zhè fù liǎngbiān yīnzhì dōu hěn qīngchu, qǐng nín zài dānzi shàng qiān gè zì jiù xíng.",
+          "translation_id": "Tidak masalah, kualitas suara kedua sisi di unit ini jernih semua, silakan tanda tangan di formulir ini saja.",
+          "notes": "'Fù' adalah kata penggolong untuk benda berpasangan seperti headphone atau kacamata."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK4-4",
+      "level": "HSK4",
+      "title": "Membicarakan Pola Hidup Sehat",
+      "situation": "Dua sahabat berbicara tentang kebiasaan olahraga dan mengurangi begadang.",
+      "register": "casual",
+      "roles": {
+        "A": "Sahabat A",
+        "B": "Sahabat B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "最近看你气色比以前好多了，是不是开始注意养生了？",
+          "romaji": "Zuìjìn kàn nǐ qìsè bǐ yǐqián hǎo duō le, shìbushì kāishǐ zhùyì yǎngshēng le?",
+          "translation_id": "Belakangan ini rona wajahmu kelihatan jauh lebih segar dari sebelumnya, mulai jaga kesehatan ya?",
+          "notes": "'Qìsè' merujuk pada rona wajah atau kondisi kebugaran."
+        },
+        {
+          "role": "B",
+          "native": "被你看出来了！我以前天天熬夜刷手机，结果白天总是没精神。",
+          "romaji": "Bèi nǐ kàn chūlái le! Wǒ yǐqián tiāntiān áoyè shuā shǒujī, jiéguǒ báitiān zǒngshì méi jīngshen.",
+          "translation_id": "Ketahuan deh sama kamu! Dulu aku tiap hari begadang main ponsel, akibatnya siang hari selalu lemas.",
+          "notes": "'Áoyè' berarti begadang; 'shuā shǒujī' berarti menggulir layar ponsel."
+        },
+        {
+          "role": "A",
+          "native": "那你现在是怎么调整过来的？我最近睡眠也不太好。",
+          "romaji": "Nà nǐ xiànzài shì zěnme tiáozhěng guòlái de? Wǒ zuìjìn shuìmián yě bù tài hǎo.",
+          "translation_id": "Terus sekarang gimana caramu memperbaiki polanya? Belakangan ini tidurku juga kurang nyenyak.",
+          "notes": "'Tiáozhěng' berarti menyesuaikan atau menata ulang."
+        },
+        {
+          "role": "B",
+          "native": "其实很简单，晚上十一点前把手机放客厅，每周再去游两次泳。",
+          "romaji": "Qíshí hěn jiǎndān, wǎnshang shíyī diǎn qián bǎ shǒujī fàng kètīng, měi zhōu zài qù yóu liǎng cì yǒng.",
+          "translation_id": "Sebenarnya simpel, sebelum jam sebelas malam taruh ponsel di ruang tamu, lalu tiap minggu berenang dua kali.",
+          "notes": "Pola 'yóu yǒng' dipisahkan saat menyisipkan frekuensi ('yóu liǎng cì yǒng')."
+        },
+        {
+          "role": "A",
+          "native": "这个办法听起来很有效，我也打算从今天晚上开始试试。",
+          "romaji": "Zhège bànfǎ tīng qǐlái hěn yǒuxiào, wǒ yě dǎsuàn cóng jīntiān wǎnshang kāishǐ shìshi.",
+          "translation_id": "Cara ini kedengarannya efektif banget, aku juga berencana mulai coba malam ini.",
+          "notes": "'Tīng qǐlái' berarti 'terdengarnya / kedengarannya'."
+        },
+        {
+          "role": "B",
+          "native": "坚持两周你就能感觉到变化，加油，周末一起去游泳馆！",
+          "romaji": "Jiānchí liǎng zhōu nǐ jiù néng gǎnjué dào biànhuà, jiāyóu, zhōumò yīqǐ qù yóuyǒngguǎn!",
+          "translation_id": "Pertahankan dua minggu saja pasti terasa perubahannya, semangat, akhir pekan nanti kita bareng ke kolam renang!",
+          "notes": "'Jiānchí' berarti bertahan konsisten melakukan sesuatu."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK4-5",
+      "level": "HSK4",
+      "title": "Merencanakan Rute Wisata Kota",
+      "situation": "Dua teman menyusun jadwal kunjungan ke beberapa tempat wisata terkenal dalam satu hari.",
+      "register": "casual",
+      "roles": {
+        "A": "Teman A",
+        "B": "Teman B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "我们明天只有一天时间逛苏州，你想先去哪里？",
+          "romaji": "Wǒmen míngtiān zhǐyǒu yī tiān shíjiān guàng Sūzhōu, nǐ xiǎng xiān qù nǎlǐ?",
+          "translation_id": "Besok kita cuma punya waktu sehari keliling Suzhou, kamu mau ke mana dulu?",
+          "notes": "'Guàng' berarti berjalan-jalan santai menikmati suatu tempat."
+        },
+        {
+          "role": "B",
+          "native": "我查过攻略了，早上游客少，最好先去拙政园拍照。",
+          "romaji": "Wǒ chá guo gōnglüè le, zǎoshang yóukè shǎo, zuìhǎo xiān qù Zhuōzhèngyuán pāizhào.",
+          "translation_id": "Aku sudah cek panduan wisata, pagi hari pengunjung masih sepi, paling bagus ke Taman Zhuozheng dulu untuk foto-foto.",
+          "notes": "'Gōnglüè' sering dipakai untuk menyebut panduan perjalanan atau tips wisata."
+        },
+        {
+          "role": "A",
+          "native": "有道理，听说苏州博物馆就在它旁边，顺便也能去看看。",
+          "romaji": "Yǒu dàolǐ, tīngshuō Sūzhōu Bówùguǎn jiù zài tā pángbiān, shùnbiàn yě néng qù kànkan.",
+          "translation_id": "Masuk akal, katanya Museum Suzhou persis di sebelahnya, sekalian bisa mampir lihat-lihat.",
+          "notes": "'Shùnbiàn' berarti sekalian atau mumpung searah."
+        },
+        {
+          "role": "B",
+          "native": "对，不过博物馆必须提前在网上预约门票，不能现场买。",
+          "romaji": "Duì, bùguò bówùguǎn bìxū tíqián zài wǎngshang yùyuē ménpiào, bù néng xiànchǎng mǎi.",
+          "translation_id": "Betul, tapi museumnya wajib pesan tiket reservasi online sebelumnya, tidak bisa beli di tempat.",
+          "notes": "'Yùyuē' berarti membuat reservasi terlebih dahulu."
+        },
+        {
+          "role": "A",
+          "native": "幸好你提醒我！我马上用小程序看看明天还有没有名额。",
+          "romaji": "Xìnghǎo nǐ tíxǐng wǒ! Wǒ mǎshàng yòng xiǎochéngxù kànkan míngtiān hái yǒu méiyǒu míng'é.",
+          "translation_id": "Untung kamu ingatkan aku! Aku langsung cek di mini program apakah besok masih ada kuota.",
+          "notes": "'Xìnghǎo' berarti untunglah."
+        },
+        {
+          "role": "B",
+          "native": "太好了，订好之后下午我们再去平江路尝尝当地小吃。",
+          "romaji": "Tài hǎo le, dìng hǎo zhīhòu xiàwǔ wǒmen zài qù Píngjiānglù chángchang dāngdì xiǎochī.",
+          "translation_id": "Sip, setelah dipesan nanti sore kita ke Jalan Pingjiang mencicipi jajanan khas setempat.",
+          "notes": "'Chángchang' berarti mencicipi."
+        }
+      ]
+    }
+  ],
+  "HSK5": [
+    {
+      "id": "rp-zh-HSK5-1",
+      "level": "HSK5",
+      "title": "Wawancara Kerja Posisi Pemasaran",
+      "situation": "Pewawancara menanyakan pengalaman kandidat dalam menangani kampanye digital.",
+      "register": "polite",
+      "roles": {
+        "A": "Pewawancara HRD",
+        "B": "Kandidat"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "欢迎参加今天的面试。我看过你的简历，你对新媒体运营很有经验，能举例说明吗？",
+          "romaji": "Huānyíng cānjiā jīntiān de miànshì. Wǒ kàn guo nǐ de jiǎnlì, nǐ duì xīnméitǐ yùnyíng hěn yǒu jīngyàn, néng jǔlì shuōmíng ma?",
+          "translation_id": "Selamat datang di wawancara hari ini. Saya sudah membaca CV Anda, Anda berpengalaman di operasional media baru, bisa beri contoh konkret?",
+          "notes": "'Jǔlì shuōmíng' berarti menjelaskan dengan memberikan contoh."
+        },
+        {
+          "role": "B",
+          "native": "谢谢您的认可。去年我负责过一次新品推广，通过短视频和达人合作，使曝光量提升了三倍。",
+          "romaji": "Xièxie nín de rènkě. Qùnián wǒ fùzé guo yī cì xīnpǐn tuīguǎng, tōngguò duǎn shìpín hé dárén hézuò, shǐ pùguāngliàng tíshēng le sān bèi.",
+          "translation_id": "Terima kasih atas apresiasinya. Tahun lalu saya menangani peluncuran produk baru, lewat video pendek dan kolaborasi kreator, jangkauannya naik tiga kali lipat.",
+          "notes": "'Rènkě' berarti pengakuan atau apresiasi profesional."
+        },
+        {
+          "role": "A",
+          "native": "数据表现确实很亮眼。在预算有限的情况下，你是如何分配投放渠道的？",
+          "romaji": "Shùjù biǎoxiàn quèshí hěn liàngyǎn. Zài yùsuàn yǒuxiàn de qíngkuàng xià, nǐ shì rúhé fēnpèi tóufàng qúdào de?",
+          "translation_id": "Performa datanya memang menonjol. Dalam kondisi anggaran terbatas, bagaimana Anda membagi saluran iklan?",
+          "notes": "'Zài... de qíngkuàng xià' berarti 'dalam situasi/kondisi...'."
+        },
+        {
+          "role": "B",
+          "native": "我会先做小规模测试，对比转化率后再把主要资金集中到回报率最高的平台。",
+          "romaji": "Wǒ huì xiān zuò xiǎo guīmó cèshì, duìbǐ zhuǎnhuàlǜ hòu zài bǎ zhǔyào zījīn jízhōng dào huíbàolǜ zuì gāo de píngtái.",
+          "translation_id": "Saya lakukan uji coba skala kecil dulu, setelah membandingkan rasio konversi baru memusatkan dana utama ke platform dengan imbal hasil tertinggi.",
+          "notes": "Istilah bisnis: zhuǎnhuàlǜ (conversion rate) dan huíbàolǜ (ROI)."
+        },
+        {
+          "role": "A",
+          "native": "思路很清晰。我们部门平时节奏比较快，加班也是常事，你对此有什么看法？",
+          "romaji": "Sīlù hěn qīngxī. Wǒmen bùmén píngshí jiézòu bǐjiào kuài, jiābān yě shì chángshì, nǐ duì cǐ yǒu shénme kànfǎ?",
+          "translation_id": "Alur pikirnya jelas sekali. Divisi kami ritme kerjanya cukup cepat dan lembur juga hal biasa, bagaimana pandangan Anda soal ini?",
+          "notes": "'Duì cǐ' adalah bentuk formal dari 'terhadap hal ini'."
+        },
+        {
+          "role": "B",
+          "native": "只要目标明确、团队协作顺畅，为了关键项目投入额外时间我完全能够接受，也会注重提高工作效率。",
+          "romaji": "Zhǐyào mùbiāo míngquè, tuánduì xiézuò shùnchàng, wèile guānjiàn xiàngmù tóurù éwài shíjiān wǒ wánquán nénggòu jiēshòu, yě huì zhùzhòng tígāo gōngzuò xiàolǜ.",
+          "translation_id": "Selama targetnya jelas dan kerja tim lancar, meluangkan waktu ekstra demi proyek penting sepenuhnya bisa saya terima, dan saya juga fokus meningkatkan efisiensi kerja.",
+          "notes": "'Zhǐyào...' (asalkan...) sering dipakai dalam jawaban wawancara yang terukur."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK5-2",
+      "level": "HSK5",
+      "title": "Negosiasi Harga dengan Pemasok",
+      "situation": "Staf pengadaan bernegosiasi dengan pemasok mengenai diskon pembelian grosir dan syarat pengiriman.",
+      "register": "polite",
+      "roles": {
+        "A": "Staf pengadaan",
+        "B": "Perwakilan pemasok"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "王经理，贵公司寄来的样品质量确实符合我们的标准，但报价比我们的心理预期高出不少。",
+          "romaji": "Wáng jīnglǐ, guì gōngsī jì lái de yàngpǐn zhìliàng quèshí fúhé wǒmen de biāozhǔn, dàn bàojià bǐ wǒmen de xīnlǐ yùqī gāochū bù shǎo.",
+          "translation_id": "Manajer Wang, kualitas sampel yang perusahaan Anda kirim memang sesuai standar kami, tapi penawaran harganya jauh di atas perkiraan kami.",
+          "notes": "'Guì gōngsī' adalah sebutan hormat untuk 'perusahaan Anda'."
+        },
+        {
+          "role": "B",
+          "native": "李小姐，今年原材料成本上涨了将近百分之十，我们已经是按最低利润率报价了。",
+          "romaji": "Lǐ xiǎojiě, jīnnián yuáncáiliào chéngběn shàngzhǎng le jiāngjìn bǎifēnzhī shí, wǒmen yǐjīng shì àn zuìdī lìrùnlǜ bàojià le.",
+          "translation_id": "Nona Li, tahun ini biaya bahan baku naik hampir sepuluh persen, kami sudah memberi harga berdasarkan margin keuntungan terendah.",
+          "notes": "'Yuáncáiliào chéngběn' berarti biaya bahan baku."
+        },
+        {
+          "role": "A",
+          "native": "我理解上游压力，但我们这次首批采购量就达到五千件，而且后续还有长期合作意向。",
+          "romaji": "Wǒ lǐjiě shàngyóu yālì, dàn wǒmen zhè cì shǒupī cǎigòuliàng jiù dádào wǔqiān jiàn, érqiě hòuxù hái yǒu chángqī hézuò yìxiàng.",
+          "translation_id": "Saya paham tekanan di sisi hulu, tetapi volume pembelian tahap pertama kami saja mencapai lima ribu unit, dan ke depan ada niat kerja sama jangka panjang.",
+          "notes": "'Hézuò yìxiàng' berarti niat atau rencana kerja sama."
+        },
+        {
+          "role": "B",
+          "native": "既然采购规模这么大，我可以向总部申请每件再优惠百分之五，不过物流费用得由贵方承担。",
+          "romaji": "Jìrán cǎigòu guīmó zhème dà, wǒ kěyǐ xiàng zǒngbù shēnqǐng měi jiàn zài yōuhuì bǎifēnzhī wǔ, bùguò wùliú fèiyòng děi yóu guìfāng chéngdān.",
+          "translation_id": "Karena skala pembeliannya sebesar ini, saya bisa ajukan ke kantor pusat diskon tambahan lima persen per unit, namun biaya logistik harus ditanggung pihak Anda.",
+          "notes": "'Jìrán...' berarti 'mengingat/karena sudah demikian...'."
+        },
+        {
+          "role": "A",
+          "native": "如果在单价优惠百分之五的基础上，你们能承担一半运费，我们今天就可以草签协议。",
+          "romaji": "Rúguǒ zài dānjià yōuhuì bǎifēnzhī wǔ de jīchǔ shàng, nǐmen néng chéngdān yībàn yùnfèi, wǒmen jīntiān jiù kěyǐ cǎoqiān xiéyì.",
+          "translation_id": "Kalau di atas diskon harga satuan lima persen itu kalian bersedia menanggung separuh ongkos kirim, hari ini kita bisa langsung paraf draf perjanjiannya.",
+          "notes": "'Zài... de jīchǔ shàng' berarti 'berdasarkan/di atas ketentuan tersebut'."
+        },
+        {
+          "role": "B",
+          "native": "爽快！我马上请示主管，如果批下来，下午就把正式合同发给您核对。",
+          "romaji": "Shuǎngkuài! Wǒ mǎshàng qǐngshì zhǔguǎn, rúguǒ pī xiàlái, xiàwǔ jiù bǎ zhèngshì hétong fā gěi nín héduì.",
+          "translation_id": "Tegas sekali! Saya segera minta persetujuan atasan, jika disetujui, sore ini langsung saya kirim kontrak resminya untuk Anda periksa.",
+          "notes": "'Shuǎngkuài' memuji sikap negosiasi yang lugas dan tidak bertele-tele."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK5-3",
+      "level": "HSK5",
+      "title": "Menyelesaikan Kesalahpahaman di Tim",
+      "situation": "Dua rekan kerja meluruskan miskomunikasi soal pembagian laporan mingguan.",
+      "register": "polite",
+      "roles": {
+        "A": "Rekan kerja A",
+        "B": "Rekan kerja B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "刚才开会时听说上周的数据分析还没汇总完，是不是我之前没把分工说清楚？",
+          "romaji": "Gāngcái kāihuì shí tīngshuō shàngzhōu de shùjù fēnxī hái méi huìzǒng wán, shìbushì wǒ zhīqián méi bǎ fēngōng shuō qīngchu?",
+          "translation_id": "Tadi saat rapat saya dengar analisis data minggu lalu belum selesai direkap, apa sebelumnya saya kurang jelas menyampaikan pembagian tugasnya?",
+          "notes": "Memulai dengan introspeksi membuat diskusi konflik lebih konstruktif."
+        },
+        {
+          "role": "B",
+          "native": "也有我的责任，我以为市场部那部分数据由张敏提供，所以一直等着没催她。",
+          "romaji": "Yě yǒu wǒ de zérèn, wǒ yǐwéi shìchǎngbù nà bùfen shùjù yóu Zhāng Mǐn tígōng, suǒyǐ yīzhí děngzhe méi cuī tā.",
+          "translation_id": "Ada tanggung jawab saya juga, saya kira data bagian pemasaran disediakan oleh Zhang Min, jadi saya terus menunggu tanpa menagihnya.",
+          "notes": "'Wǒ yǐwéi...' digunakan untuk dugaan keliru yang baru disadari."
+        },
+        {
+          "role": "A",
+          "native": "原来是信息对接断层了，她上周出差，那块数据其实早就发到共享网盘里了。",
+          "romaji": "Yuánlái shì xìnxī duìjiē duàncéng le, tā shàngzhōu chūchāi, nà kuài shùjù qíshí zǎojiù fā dào gòngxiǎng wǎngpán lǐ le.",
+          "translation_id": "Ternyata ada celah koordinasi informasi, minggu lalu dia dinas luar, data bagian itu sebenarnya sudah lama diunggah ke drive bersama.",
+          "notes": "'Yuánlái' berarti 'ternyata baru tahu'."
+        },
+        {
+          "role": "B",
+          "native": "难怪我在邮箱里怎么找都找不到。我下午优先把这部分整合进去，晚上前补交。",
+          "romaji": "Nánguài wǒ zài yóuxiāng lǐ zěnme zhǎo dōu zhǎo bù dào. Wǒ xiàwǔ yōuxiān bǎ zhè bùfen zhěnghé jìnqù, wǎnshang qián bǔjiāo.",
+          "translation_id": "Pantas saja saya cari di kotak masuk surel tidak ketemu-ketemu. Sore ini saya prioritaskan menggabungkan bagian ini dan susulkan sebelum malam.",
+          "notes": "'Nánguài' berarti 'pantas saja'."
+        },
+        {
+          "role": "A",
+          "native": "太好了，为了避免以后再出现类似情况，我们最好固定在群里同步一下文件链接。",
+          "romaji": "Tài hǎo le, wèile bìmiǎn yǐhòu zài chūxiàn lèisì qíngkuàng, wǒmen zuìhǎo gùdìng zài qún lǐ tóngbù yīxià wénjiàn liànjiē.",
+          "translation_id": "Baguslah, supaya ke depan tidak terulang hal serupa, sebaiknya kita biasakan menyinkronkan tautan berkas di grup kerja.",
+          "notes": "'Tóngbù' berarti menyelaraskan atau memberi pembaruan bersama."
+        },
+        {
+          "role": "B",
+          "native": "完全赞同，以后我每次上传完都会在群里圈一下相关同事。",
+          "romaji": "Wánquán zàntóng, yǐhòu wǒ měi cì shàngchuán wán dōu huì zài qún lǐ quān yīxià xiāngguān tóngshì.",
+          "translation_id": "Setuju sekali, nanti setiap selesai mengunggah saya akan mention rekan terkait di grup.",
+          "notes": "'Quān yīxià' dalam bahasa kerja modern berarti menyebut atau menandai (@mention) seseorang."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK5-4",
+      "level": "HSK5",
+      "title": "Berdiskusi tentang Kebiasaan Kerja Jarak Jauh",
+      "situation": "Dua kenalan bertukar pikiran tentang kelebihan dan kekurangan sistem kerja fleksibel.",
+      "register": "casual",
+      "roles": {
+        "A": "Kenalan A",
+        "B": "Kenalan B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "听说你们公司下个月开始实行每周两天居家办公了，你觉得适应吗？",
+          "romaji": "Tīngshuō nǐmen gōngsī xià gè yuè kāishǐ shíxíng měi zhōu liǎng tiān jūjiā bàngōng le, nǐ juéde shìyìng ma?",
+          "translation_id": "Dengar-dengar kantormu bulan depan mulai menerapkan kerja dari rumah dua hari seminggu, menurutmu bakal nyaman?",
+          "notes": "'Jūjiā bàngōng' adalah istilah untuk bekerja dari rumah (WFH)."
+        },
+        {
+          "role": "B",
+          "native": "我个人很期待，光每天省下的通勤时间就有两个小时，效率应该会高不少。",
+          "romaji": "Wǒ gèrén hěn qīdài, guāng měi tiān shěng xià de tōngqín shíjiān jiù yǒu liǎng gè xiǎoshí, xiàolǜ yīnggāi huì gāo bù shǎo.",
+          "translation_id": "Secara pribadi aku menantikannya, waktu komuter yang dihemat tiap hari saja sudah dua jam, produktivitas mestinya naik lumayan.",
+          "notes": "'Tōngqín' berarti perjalanan pulang-pergi kerja."
+        },
+        {
+          "role": "A",
+          "native": "确实省心，但也有人反映远程办公容易导致工作和生活的界限越来越模糊。",
+          "romaji": "Quèshí shěngxīn, dàn yě yǒu rén fǎnyìng yuǎnchéng bàngōng róngyì dǎozhì gōngzuò hé shēnghuó de jièxiàn yuèláiyuè móhu.",
+          "translation_id": "Memang praktis, tapi ada juga yang mengeluhkan kerja jarak jauh bikin batas antara pekerjaan dan kehidupan pribadi makin kabur.",
+          "notes": "'Dǎozhì' berarti mengakibatkan atau memicu dampak negatif."
+        },
+        {
+          "role": "B",
+          "native": "这点我也考虑过，所以我打算专门收拾出一个小书房，下班时间一到就关电脑。",
+          "romaji": "Zhè diǎn wǒ yě kǎolǜ guo, suǒyǐ wǒ dǎsuàn zhuānmén shōushi chū yī gè xiǎo shūfáng, xiàbān shíjiān yī dào jiù guān diànnǎo.",
+          "translation_id": "Hal itu juga sudah kupikirkan, makanya aku berencana menata ruang kerja kecil khusus, begitu jam pulang langsung matikan laptop.",
+          "notes": "'Yī... jiù...' menyatakan tindakan langsung begitu kondisi terpenuhi."
+        },
+        {
+          "role": "A",
+          "native": "有这种自律意识很关键，另外团队沟通会不会不如面对面那么顺畅？",
+          "romaji": "Yǒu zhè zhǒng zìlǜ yìshí hěn guānjiàn, lìngwài tuánduì gōutōng huìbuhuì bùrú miànduìmiàn nàme shùnchàng?",
+          "translation_id": "Punya kesadaran disiplin diri seperti itu krusial, selain itu komunikasi tim bakal kalah lancar dibanding tatap muka tidak?",
+          "notes": "'Bùrú' dipakai untuk membandingkan sesuatu yang lebih rendah kualitasnya."
+        },
+        {
+          "role": "B",
+          "native": "重大决策还是留到回办公室那天当面谈，日常事务靠线上协同工具就够了。",
+          "romaji": "Zhòngdà juécè háishi liú dào huí bàngōngshì nà tiān dāngmiàn tán, rìcháng shìwù kào xiànshàng xiétóng gōngjù jiù gòu le.",
+          "translation_id": "Keputusan besar tetap disimpan untuk dibahas langsung saat hari masuk kantor, urusan rutin cukup pakai alat kolaborasi daring.",
+          "notes": "'Dāngmiàn' berarti secara langsung bertatap muka."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK5-5",
+      "level": "HSK5",
+      "title": "Mengulas Pameran Seni dan Budaya",
+      "situation": "Dua pengunjung berdiskusi setelah keluar dari pameran seni kontemporer.",
+      "register": "casual",
+      "roles": {
+        "A": "Pengunjung A",
+        "B": "Pengunjung B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "刚才那个结合了传统水墨和数字投影的展厅，给你的印象最深吗？",
+          "romaji": "Gāngcái nàge jiéhé le chuántǒng shuǐmò hé shùzì tóuyǐng de zhǎntīng, gěi nǐ de yìnxiàng zuì shēn ma?",
+          "translation_id": "Galeri tadi yang memadukan lukisan tinta tradisional dengan proyeksi digital paling berkesan buatmu?",
+          "notes": "'Gěi... de yìnxiàng zuì shēn' berarti meninggalkan kesan terdalam."
+        },
+        {
+          "role": "B",
+          "native": "没错，特别是观众走近画面时，山水的墨迹还会跟着流动，互动感做得很巧妙。",
+          "romaji": "Méicuò, tèbié shì guānzhòng zǒujìn huàmiàn shí, shānshuǐ de mòjì hái huì gēnzhe liúdòng, hùdònggǎn zuò de hěn qiǎomiào.",
+          "translation_id": "Betul, terutama saat pengunjung mendekati layar, jejak tinta pegunungan dan airnya ikut mengalir, interaksi visualnya digarap sangat cerdas.",
+          "notes": "'Qiǎomiào' memuji rancangan atau gagasan yang cerdik dan halus."
+        },
+        {
+          "role": "A",
+          "native": "不过我觉得二楼那组装置艺术稍微有点晦涩，如果没有旁白解说很难看懂。",
+          "romaji": "Bùguò wǒ juéde èr lóu nà zǔ zhuāngzhì yìshù shāowēi yǒudiǎn huìsè, rúguǒ méiyǒu pángbái jiěshuō hěn nán kàndǒng.",
+          "translation_id": "Cuma menurutku instalasi seni di lantai dua agak sedikit sulit dicerna, kalau tidak ada narasi penjelas susah dipahami.",
+          "notes": "'Huìsè' berarti abstrak atau sulit dipahami maknanya."
+        },
+        {
+          "role": "B",
+          "native": "确实，当代艺术常常留出很大的解读空间，反而容易让普通观众产生距离感。",
+          "romaji": "Quèshí, dāngdài yìshù chángcháng liúchū hěn dà de jiědú kōngjiān, fǎn'ér róngyì ràng pǔtōng guānzhòng chǎnshēng jùlígǎn.",
+          "translation_id": "Memang, seni kontemporer sering menyisakan ruang tafsir yang luas, sehingga malah mudah membuat penonton awam merasa berjarak.",
+          "notes": "'Fǎn'ér' berarti 'justru sebaliknya'."
+        },
+        {
+          "role": "A",
+          "native": "好在这次的策展文字写得很接地气，扫展签就能听语音导览。",
+          "romaji": "Hǎozài zhè cì de cèzhǎn wénzì xiě de hěn jiē dìqì, sǎo zhǎnqiān jiù néng tīng yǔyīn dǎolǎn.",
+          "translation_id": "Untungnya teks kurasi kali ini ditulis dengan membumi, cukup pindai label karya sudah bisa dengar panduan audio.",
+          "notes": "'Jiē dìqì' adalah ungkapan populer untuk hal yang membumi dan mudah diterima publik."
+        },
+        {
+          "role": "B",
+          "native": "整体来说非常值回票价，走吧，去文创店看看有没有相关的画册可以买。",
+          "romaji": "Zhěngtǐ lái shuō fēicháng zhí huí piàojià, zǒu ba, qù wénchuàngdiàn kànkan yǒu méiyǒu xiāngguān de huàcè kěyǐ mǎi.",
+          "translation_id": "Secara keseluruhan sangat sepadan dengan harga tiketnya, ayo ke toko suvenir lihat apakah ada buku katalog pamerannya.",
+          "notes": "'Zhí huí piàojià' berarti sangat memuaskan dan sebanding dengan biaya tiket."
+        }
+      ]
+    }
+  ],
+  "HSK6": [
+    {
+      "id": "rp-zh-HSK6-1",
+      "level": "HSK6",
+      "title": "Membahas Tata Kota dan Ruang Hijau Publik",
+      "situation": "Dua perencana kota berdiskusi dalam forum tentang penataan ulang kawasan industri tua menjadi ruang publik.",
+      "register": "polite",
+      "roles": {
+        "A": "Perencana tata kota",
+        "B": "Arsitek lanskap"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "李老师，关于城东老工业区的更新改造，目前各方对保留历史风貌还是全面商业开发仍存在分歧。",
+          "romaji": "Lǐ lǎoshī, guānyú chéngdōng lǎo gōngyèqū de gēngxīn gǎizào, mùqián gèfāng duì bǎoliú lìshǐ fēngmào háishi quánmiàn shāngyè kāifā réng cúnzài fēnqí.",
+          "translation_id": "Profesor Li, terkait revitalisasi kawasan industri lama di timur kota, saat ini berbagai pihak masih berbeda pendapat antara mempertahankan wajah sejarah atau pengembangan komersial penuh.",
+          "notes": "'Cúnzài fēnqí' berarti terdapat perbedaan pendapat yang nyata."
+        },
+        {
+          "role": "B",
+          "native": "一味大拆大建往往会割裂城市的集体记忆，其实完全可以在保留厂房骨架的基础上植入生态绿地与文创空间。",
+          "romaji": "Yīwèi dà chāi dà jiàn wǎngwǎng huì gēliè chéngshì de jítǐ jìyì, qíshí wánquán kěyǐ zài bǎoliú chǎngfáng gǔjià de jīchǔ shàng zhírù shēngtài lǜdì yǔ wénchuàng kōngjiān.",
+          "translation_id": "Membongkar dan membangun besar-besaran secara membabi buta sering memutus memori kolektif kota, padahal ruang hijau ekologis dan sentra kreatif bisa disisipkan dengan tetap menjaga kerangka pabrik lamanya.",
+          "notes": "'Yīwèi' berarti melakukan sesuatu secara berlebihan tanpa mempertimbangkan sisi lain."
+        },
+        {
+          "role": "A",
+          "native": "您说得有道理，但投资方普遍担忧单纯依靠公益属性难以实现资金的良性循环。",
+          "romaji": "Nín shuō de yǒu dàolǐ, dàn tóuzīfāng pǔbiàn dānyōu dānchún yīkào gōngyì shǔxìng nányǐ shíxiàn zījīn de liángxìng xúnhuán.",
+          "translation_id": "Pendapat Anda masuk akal, tetapi pihak investor umumnya khawatir jika hanya mengandalkan fungsi sosial publik akan sulit mencapai perputaran dana yang sehat.",
+          "notes": "'Liángxìng xúnhuán' adalah siklus berkelanjutan yang sehat."
+        },
+        {
+          "role": "B",
+          "native": "这并非非此即彼的选择。只要规划得当，高辨识度的文化地标反而能持续吸引客流，带动周边商业活力。",
+          "romaji": "Zhè bìngfēi fēicǐjíbǐ de xuǎnzé. Zhǐyào guīhuà dédàng, gāo biànshídù de wénhuà dìbiāo fǎn'ér néng chíxù xīyǐn kèliú, dàidòng zhōubiān shāngyè huólì.",
+          "translation_id": "Ini bukanlah pilihan mutlak hitam-putih. Asal perencanaannya tepat, tengara budaya berkarakter kuat justru dapat menarik arus pengunjung secara berkelanjutan dan menggerakkan geliat komersial di sekitarnya.",
+          "notes": "'Fēicǐjíbǐ' adalah idiom untuk pilihan biner yang saling meniadakan."
+        },
+        {
+          "role": "A",
+          "native": "确实如此，我们可以把社区居民的日常使用需求也纳入评估体系，避免项目沦为昙花一现的网红打卡地。",
+          "romaji": "Quèshí rúcǐ, wǒmen kěyǐ bǎ shèqū jūmín de rìcháng shǐyòng xūqiú yě nàrù pínggū tǐxì, bìmiǎn xiàngmù lúnwéi tánhuā yīxiàn de wǎnghóng dǎkǎdì.",
+          "translation_id": "Memang demikian, kita bisa memasukkan kebutuhan harian warga sekitar ke dalam kerangka evaluasi agar proyek ini tidak sekadar menjadi tempat foto viral yang berumur pendek.",
+          "notes": "Idiom 'tánhuā yīxiàn' menggambarkan sesuatu yang populer atau indah sesaat lalu cepat lenyap."
+        },
+        {
+          "role": "B",
+          "native": "非常赞同，只有真正服务于市民生活，城市更新才能兼具温度与生命力。会后我把初步构想整理成报告供大家研讨。",
+          "romaji": "Fēicháng zàntóng, zhǐyǒu zhēnzhèng fúwù yú shìmín shēnghuó, chéngshì gēngxīn cái néng jiānjù wēndù yǔ shēngmìnglì. Huìhòu wǒ bǎ chūbù gòuxiǎng zhěnglǐ chéng bàogào gōng dàjiā yántǎo.",
+          "translation_id": "Sangat setuju, hanya jika sungguh-sungguh melayani kehidupan warga, peremajaan kota dapat memadukan kehangatan sekaligus daya hidup. Setelah rapat saya susun konsep awalnya menjadi laporan untuk didiskusikan bersama.",
+          "notes": "'Jiānjù A yǔ B' berarti memadukan dua kualitas penting sekaligus."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK6-2",
+      "level": "HSK6",
+      "title": "Kolaborasi Riset Lintas Disiplin",
+      "situation": "Dua peneliti universitas membahas kendala sinkronisasi data pada proyek riset gabungan kecerdasan buatan dan linguistik.",
+      "register": "polite",
+      "roles": {
+        "A": "Peneliti ilmu komputer",
+        "B": "Dosen linguistik"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "陈教授，模型在处理古汉语语料时频频出现语义偏差，核心症结似乎在于标注规范尚未统一。",
+          "romaji": "Chén jiàoshòu, móxíng zài chǔlǐ gǔ Hànyǔ yǔliào shí pínpín chūxiàn yǔyì piānchā, héxīn zhēngjié sìhū zàiyú biāozhù guīfàn shàngwèi tǒngyī.",
+          "translation_id": "Profesor Chen, saat memproses korpus bahasa Mandarin klasik, model kerap mengalami deviasi makna, simpul masalah utamanya tampaknya terletak pada standar anotasi yang belum seragam.",
+          "notes": "'Zhēngjié' berarti akar masalah atau simpul kendala utama."
+        },
+        {
+          "role": "B",
+          "native": "我也有同感。古今词义演变错综复杂，单纯依赖算法抓取上下文，难免会忽略历史语境中的微妙隐喻。",
+          "romaji": "Wǒ yě yǒu tónggǎn. Gǔjīn cíyì yǎnbiàn cuòzōng fùzá, dānchún yīlài suànfǎ zhuāqǔ shàngxiàwén, nánmiǎn huì hūlüè lìshǐ yǔjìng zhōng de wēimiào yǐnyù.",
+          "translation_id": "Saya sependapat. Evolusi makna kata dari masa klasik ke modern sangat pelik dan saling bertautan; jika semata mengandalkan algoritma menangkap konteks kalimat, mau tak mau metafora halus dalam konteks sejarah akan terlewat.",
+          "notes": "'Cuòzōng fùzá' berarti rumit dan saling berkaitan erat."
+        },
+        {
+          "role": "A",
+          "native": "正因如此，我们团队亟需语言学专家介入，先抽样校对一批高质量语料作为基准训练集。",
+          "romaji": "Zhèng yīn rúcǐ, wǒmen tuánduì jíxū yǔyánxué zhuānjiā jièrù, xiān chōuyàng jiàoduì yī pī gāo zhìliàng yǔliào zuòwéi jīzhǔn xùnliànjí.",
+          "translation_id": "Justru karena itulah, tim kami sangat membutuhkan keterlibatan pakar linguistik untuk menyunting sampel korpus berkualitas tinggi sebagai data latih acuan.",
+          "notes": "'Jíxū' berarti sangat mendesak untuk segera didapatkan."
+        },
+        {
+          "role": "B",
+          "native": "我们可以抽调三位博士生配合这项工作，但希望在算法设计阶段也能同步反映语义标注的层次结构。",
+          "romaji": "Wǒmen kěyǐ chōudiào sān wèi bóshìshēng pèihé zhè xiàng gōngzuò, dàn xīwàng zài suànfǎ shèjì jiēduàn yě néng tóngbù fǎnyìng yǔyì biāozhù de céngcì jiégòu.",
+          "translation_id": "Kami bisa menugaskan tiga mahasiswa doktoral untuk membantu pekerjaan ini, namun harapannya pada tahap perancangan algoritma struktur hierarki anotasi semantiknya juga dapat terwakili secara paralel.",
+          "notes": "'Chōudiào' berarti menarik atau menugaskan personel khusus untuk sementara."
+        },
+        {
+          "role": "A",
+          "native": "没问题，这正是跨学科合作的意义所在，能把人文洞察转化为可量化的技术指标。",
+          "romaji": "Méi wèntí, zhè zhèngshì kuà xuékē hézuò de yìyì suǒzài, néng bǎ rénwén dòngchá zhuǎnhuà wéi kě liànghuà de jìshù zhǐbiāo.",
+          "translation_id": "Tidak masalah, justru di situlah esensi kerja sama lintas disiplin, mampu menerjemahkan wawasan humaniora menjadi indikator teknis yang terukur.",
+          "notes": "'Yìyì suǒzài' berarti letak makna atau nilai terpentingnya."
+        },
+        {
+          "role": "B",
+          "native": "那就一言为定，下周一我们召开双边工作坊，正式敲定标注细则与阶段性节点。",
+          "romaji": "Nà jiù yīyánwéidìng, xià zhōuyī wǒmen zhàokāi shuāngbiān gōngzuòfāng, zhèngshì qiāodìng biāozhù xìzé yǔ jiēduànxìng jiédiǎn.",
+          "translation_id": "Kalau begitu sepakat, Senin depan kita selenggarakan lokakarya bilateral untuk meresmikan pedoman anotasi serta tonggak tiap tahapan.",
+          "notes": "Idiom 'yīyánwéidìng' dipakai untuk mengukuhkan kesepakatan final."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK6-3",
+      "level": "HSK6",
+      "title": "Menangani Krisis Reputasi Perusahaan",
+      "situation": "Direktur komunikasi dan perwakilan manajemen merumuskan respons resmi atas gangguan layanan yang memicu keluhan publik.",
+      "register": "polite",
+      "roles": {
+        "A": "Direktur komunikasi",
+        "B": "Wakil direktur operasional"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "昨晚系统宕机引发的舆论风波仍在持续发酵，如果今天中午之前不发布权威声明，恐将进一步动摇用户信任。",
+          "romaji": "Zuówǎn xìtǒng dàngjī yǐnfā de yúlùn fēngbō réng zài chíxù fājiào, rúguǒ jīntiān zhōngwǔ zhīqián bù fābù quánwēi shēngmíng, kǒng jiāng jìnyībù dòngyáo yònghù xìnrèn.",
+          "translation_id": "Gejolak opini publik akibat gangguan sistem semalam masih terus bergulir; jika sebelum siang ini tidak merilis pernyataan resmi yang kredibel, dikhawatirkan akan makin menggoyahkan kepercayaan pengguna.",
+          "notes": "'Fājiào' secara harfiah berarti berfermentasi, dalam konteks isu publik berarti makin meluas."
+        },
+        {
+          "role": "B",
+          "native": "技术团队已经彻夜排查并定位了故障源头，但部分边缘节点的数据核验还需要两小时才能彻底稳妥。",
+          "romaji": "Jìshù tuánduì yǐjīng chèyè páichá bìng dìngwèi le gùzhàng yuántóu, dàn bùfen biānyuán jiédiǎn de shùjù héyàn hái xūyào liǎng xiǎoshí cái néng chèdǐ wěntuǒ.",
+          "translation_id": "Tim teknis sudah menelusuri semalaman dan menemukan sumber kendalanya, tetapi verifikasi data di sebagian simpul pinggiran masih butuh dua jam agar sepenuhnya aman.",
+          "notes": "'Chèyè' berarti sepanjang malam tanpa tidur."
+        },
+        {
+          "role": "A",
+          "native": "公关口径切忌闪烁其词或推卸责任。我们应当坦诚致歉，如实披露故障原因与当前修复进展。",
+          "romaji": "Gōngguān kǒujìng qièjì shǎnshuò qí cí huò tuīxiè zérèn. Wǒmen yīngdāng tǎnchéng zhìqiàn, rúshí pīlù gùzhàng yuányīn yǔ dāngqián xiūfù jìnzhǎn.",
+          "translation_id": "Pernyataan humas pantang berbelit-belit atau melempar tanggung jawab. Kita harus meminta maaf secara terbuka serta mengungkap penyebab gangguan dan progres pemulihan secara apa adanya.",
+          "notes": "Idiom 'shǎnshuò qí cí' menggambarkan ucapan yang mengelak dan tidak terus terang."
+        },
+        {
+          "role": "B",
+          "native": "同意，而且不能停留在口头表态，管理层已经批复了一套合理的补偿方案，体现出企业的担当。",
+          "romaji": "Tóngyì, érqiě bù néng tíngliú zài kǒutóu biǎotài, guǎnlǐcéng yǐjīng pīfù le yī tào hélǐ de bǔcháng fāng'àn, tǐxiàn chū qǐyè de dāndāng.",
+          "translation_id": "Setuju, dan tidak boleh berhenti pada pernyataan lisan saja; jajaran manajemen telah menyetujui skema kompensasi yang wajar guna menunjukkan tanggung jawab perusahaan.",
+          "notes": "'Dāndāng' berarti keberanian memikul tanggung jawab."
+        },
+        {
+          "role": "A",
+          "native": "有实质性举措配合诚恳态度，危机反而能成为检验我们服务韧性的契机。我立刻着手起草公告初稿。",
+          "romaji": "Yǒu shízhìxìng jǔcuò pèihé chéngkěn tàidu, wēijī fǎn'ér néng chéngwéi jiǎnyàn wǒmen fúwù rènxìng de qìjī. Wǒ lìkè zhuóshǒu qǐcǎo gōnggào chūgǎo.",
+          "translation_id": "Adanya langkah nyata yang diiringi sikap tulus justru bisa menjadikan krisis ini momentum menguji ketangguhan layanan kita. Saya segera mulai menyusun draf awal pengumuman.",
+          "notes": "'Zhuóshǒu' berarti mulai mengerjakan secara konkret."
+        },
+        {
+          "role": "B",
+          "native": "辛苦了，法务部那边我已协调好，稿件拟定后直接走绿色通道加急审核。",
+          "romaji": "Xīnkǔ le, fǎwùbù nàbiān wǒ yǐ xiétiáo hǎo, gǎojiàn nǐdìng hòu zhíjiē zǒu lǜsè tōngdào jiājí shěnhé.",
+          "translation_id": "Terima kasih atas kerja kerasnya, bagian hukum sudah saya koordinasikan; begitu naskahnya selesai langsung masuk jalur cepat untuk peninjauan darurat.",
+          "notes": "'Lǜsè tōngdào' adalah jalur prioritas khusus tanpa antre panjang."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK6-4",
+      "level": "HSK6",
+      "title": "Kritik Sastra atas Novel Kontemporer",
+      "situation": "Dua kritikus atau pembaca sastra bertukar pandangan tajam mengenai gaya penceritaan novel terbaru.",
+      "register": "casual",
+      "roles": {
+        "A": "Pembaca sastra A",
+        "B": "Pembaca sastra B"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "你读完那部备受推崇的年度获奖长篇了吗？我总觉得它后半段的叙事张力略显松散。",
+          "romaji": "Nǐ dúwán nà bù bèishòu tuīchóng de niándù huòjiǎng chángpiān le ma? Wǒ zǒng juéde tā hòu bànduàn de xùshì zhānglì lüèxiǎn sōngsǎn.",
+          "translation_id": "Kamu sudah selesai membaca novel pemenang penghargaan tahunan yang banyak dipuji itu? Aku merasa ketegangan naratif di paruh akhirnya agak mengendur.",
+          "notes": "'Bèishòu tuīchóng' berarti sangat dijunjung atau mendapat banyak pujian."
+        },
+        {
+          "role": "B",
+          "native": "恰恰相反，我倒觉得作者刻意放缓节奏，正是为了烘托主人公在时代洪流下的无力感。",
+          "romaji": "Qiàqià xiāngfǎn, wǒ dào juéde zuòzhě kèyì fànghuǎn jiézòu, zhèngshì wèile hōngtuō zhǔréngōng zài shídài hóngliú xià de wúlìgǎn.",
+          "translation_id": "Justru sebaliknya, menurutku penulis sengaja memperlambat ritme demi menonjolkan rasa ketidakberdayaan tokoh utama di tengah arus besar zaman.",
+          "notes": "'Hōngtuō' adalah teknik menguatkan nuansa latar belakang agar fokus utama menonjol."
+        },
+        {
+          "role": "A",
+          "native": "意图固然可嘉，但多线并行的结构在收尾时显得过于仓促，几个伏笔几乎没有交代清楚。",
+          "romaji": "Yìtú gùrán kějiā, dàn duōxiàn bìngxíng de jiégòu zài shōuwěi shí xiǎnde guòyú cāngcù, jǐ gè fúbǐ jīhū méiyǒu jiāodài qīngchu.",
+          "translation_id": "Niatnya memang patut diapresiasi, tetapi struktur alur paralelnya terasa terlalu tergesa saat penutupan, beberapa petunjuk awal nyaris tidak dituntaskan dengan jelas.",
+          "notes": "'Gùrán..., dàn...' (memang benar demikian, namun...) sangat khas dalam argumen analitis."
+        },
+        {
+          "role": "B",
+          "native": "在情节闭环上确实留有遗憾，但它在语言质感与人物心理刻画上的细腻度，在近年作品中仍属上乘。",
+          "romaji": "Zài qíngjié bìhuán shàng quèshí liú yǒu yíhàn, dàn tā zài yǔyán zhìgǎn yǔ rénwù xīnlǐ kèhuà shàng de xìnìdù, zài jìnnián zuòpǐn zhōng réng shǔ shàngchéng.",
+          "translation_id": "Soal ketuntasan simpul alur memang menyisakan penyesalan, namun kepekaan tekstur bahasa dan pendalaman psikologis tokohnya tetap tergolong kelas atas di antara karya beberapa tahun terakhir.",
+          "notes": "'Shǔ shàngchéng' berarti masuk kategori kualitas unggul."
+        },
+        {
+          "role": "A",
+          "native": "这一点我无可否认，尤其是家族饭桌上那段长达十页的白描，几乎字字珠玑，耐人寻味。",
+          "romaji": "Zhè yīdiǎn wǒ wúkě fǒurèn, yóuqí shì jiāzú fànzhuō shàng nà duàn chángdá shí yè de báimiáo, jīhū zìzì zhūjī, nàirénxúnwèi.",
+          "translation_id": "Hal itu tak dapat kupungkiri, terutama adegan meja makan keluarga sepanjang sepuluh halaman bergaya deskriptif polos itu, hampir tiap katanya bernas dan mengundang perenungan.",
+          "notes": "'Nàirénxúnwèi' berarti kaya makna sehingga memancing orang merenunginya lagi."
+        },
+        {
+          "role": "B",
+          "native": "所以好作品往往褒贬不一，下次读书会正好可以把它作为核心议题，听听不同读者的碰撞。",
+          "romaji": "Suǒyǐ hǎo zuòpǐn wǎngwǎng bāobiǎn bùyī, xià cì dúshūhuì zhènghǎo kěyǐ bǎ tā zuòwéi héxīn yìtí, tīngting bùtóng dúzhě de pèngzhuàng.",
+          "translation_id": "Makanya karya bermutu kerap menuai pujian sekaligus kritik yang beragam; di klub buku berikutnya pas sekali menjadikannya topik utama agar mendengar benturan gagasan dari berbagai pembaca.",
+          "notes": "'Bāobiǎn bùyī' menggambarkan karya yang memicu reaksi pro dan kontra."
+        }
+      ]
+    },
+    {
+      "id": "rp-zh-HSK6-5",
+      "level": "HSK6",
+      "title": "Membahas Kerja Sama Transisi Energi Hijau",
+      "situation": "Dua delegasi forum ekonomi membahas peluang transfer teknologi energi terbarukan antarnegara.",
+      "register": "polite",
+      "roles": {
+        "A": "Perwakilan delegasi Indonesia",
+        "B": "Perwakilan asosiasi industri Tiongkok"
+      },
+      "lines": [
+        {
+          "role": "A",
+          "native": "周总监，当前我国正稳步推进能源转型，对于分布式光伏和储能技术有着极为迫切的实际需求。",
+          "romaji": "Zhōu zǒngjiān, dāngqián wǒguó zhèng wěnbù tuījìn néngyuán zhuǎnxíng, duìyú fēnbùshì guāngfú hé chǔnéng jìshù yǒuzhe jíwéi pòqiè de shíjì xūqiú.",
+          "translation_id": "Direktur Zhou, saat ini negara kami tengah mendorong transisi energi secara bertahap dan memiliki kebutuhan riil yang amat mendesak terhadap teknologi panel surya terdistribusi serta penyimpanan daya.",
+          "notes": "'Guāngfú' adalah fotovoltaik (tenaga surya); 'chǔnéng' adalah penyimpanan energi."
+        },
+        {
+          "role": "B",
+          "native": "印尼在热带光照条件与关键矿产资源方面禀赋优越，与我们在产业链下游的技术积累恰好形成高度互补。",
+          "romaji": "Yìnní zài rèdài guāngzhào tiáojiàn yǔ guānjiàn kuàngchǎn zīyuán fāngmiàn bǐngfù yōuyuè, yǔ wǒmen zài chǎnyèliàn xiàyóu de jìshù jīlěi qiàhǎo xíngchéng gāodù hùbǔ.",
+          "translation_id": "Indonesia memiliki keunggulan alam dalam intensitas sinar matahari tropis maupun sumber daya mineral kritis, yang kebetulan membentuk sifat saling melengkapi tingkat tinggi dengan akumulasi teknologi hilir kami.",
+          "notes": "'Bǐngfù yōuyuè' merujuk pada karunia atau potensi sumber daya yang unggul."
+        },
+        {
+          "role": "A",
+          "native": "不过单纯的设备出口往往难以扎根本地市场，我们更看重本土化生产与专业技术人才的联合培养。",
+          "romaji": "Bùguò dānchún de shèbèi chūkǒu wǎngwǎng nányǐ zhāgēn běndì shìchǎng, wǒmen gèng kànzhòng běntǔhuà shēngchǎn yǔ zhuānyè jìshù réncái de liánhé péiyǎng.",
+          "translation_id": "Namun ekspor peralatan semata sering sulit mengakar di pasar lokal; kami lebih menitikberatkan produksi terlokalisasi dan pembinaan bersama tenaga teknis profesional.",
+          "notes": "'Zhāgēn' berarti berakar kuat secara berkelanjutan."
+        },
+        {
+          "role": "B",
+          "native": "这一点与我们的出海战略不谋而合。唯有实现技术溢出与本地共赢，项目才具备可持续的生命力。",
+          "romaji": "Zhè yīdiǎn yǔ wǒmen de chūhǎi zhànlüè bùmóu'érhé. Wéiyǒu shíxiàn jìshù yìchū yǔ běndì gòngyíng, xiàngmù cái jùbèi kě chíxù de shēngmìnglì.",
+          "translation_id": "Poin ini sejalan tanpa direncanakan dengan strategi ekspansi luar negeri kami. Hanya dengan menghadirkan alih teknologi dan manfaat bersama bagi pihak lokal, proyek memiliki daya tahan jangka panjang.",
+          "notes": "Idiom 'bùmóu'érhé' berarti sepaham atau sejalan secara kebetulan tanpa berunding lebih dulu."
+        },
+        {
+          "role": "A",
+          "native": "如果双方能在园区层面设立联合研发中心，对区域供应链的韧性无疑是一大利好。",
+          "romaji": "Rúguǒ shuāngfāng néng zài yuánqū céngmiàn shèlì liánhé yánfā zhōngxīn, duì qūyù gōngyìngliàn de rènxìng wúyí shì yī dà lìhǎo.",
+          "translation_id": "Apabila kedua belah pihak dapat mendirikan pusat riset dan pengembangan bersama di tingkat kawasan industri, hal itu tak diragukan lagi menjadi dorongan besar bagi ketahanan rantai pasok regional.",
+          "notes": "'Wúyí' berarti tanpa diragukan lagi; 'lìhǎo' adalah faktor positif atau kabar baik ekonomi."
+        },
+        {
+          "role": "B",
+          "native": "峰会结束后，我方愿牵头组织技术考察团赴雅加达实地对接，推动合作意向早日落地生根。",
+          "romaji": "Fēnghuì jiéshù hòu, wǒfāng yuàn qiāntóu zǔzhī jìshù kǎochátuán fù Yǎjiādá shídì duìjiē, tuīdòng hézuò yìxiàng zǎorì luòdì shēnggēn.",
+          "translation_id": "Seusai KTT, pihak kami bersedia memprakarsai tim peninjau teknis ke Jakarta untuk penjajakan langsung di lapangan, guna mendorong rencana kerja sama segera terwujud nyata.",
+          "notes": "'Luòdì shēnggēn' berarti mendarat dan berakar (terimplementasi secara nyata)."
+        }
+      ]
+    }
+  ]
+}
