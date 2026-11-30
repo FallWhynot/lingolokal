@@ -307,10 +307,10 @@ h1, h2, h3, h4, p, ul, ol {
 
 .nav-list {
   list-style: none;
-  padding: 0;
+  padding: 2px 4px 4px 2px;
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 10px;
 }
 
 .nav-btn {
@@ -6004,9 +6004,9 @@ textarea {
 .hub-subtabs {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   overflow-x: auto;
-  padding: 2px 2px 12px;
+  padding: 4px 4px 12px;
   margin-bottom: 10px;
   scrollbar-width: none;
   max-width: 100%;

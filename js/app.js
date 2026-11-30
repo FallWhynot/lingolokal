@@ -888,11 +888,18 @@
     });
   }
 
+  function langSupportsWriting(langCode) {
+    const code = langCode || (state && state.activeLang);
+    return Boolean(SCRIPT_DATA && SCRIPT_DATA[code] && SCRIPT_DATA[code].isNonLatin);
+  }
+
   function renderHubSubtabs(activeViewId) {
     const hub = HUB_NAV.find((h) => h.views.includes(activeViewId));
     if (!hub || hub.views.length <= 1) return '';
     const gate = Store.getScriptGateStatus(state, state.activeLang);
-    const tabsHtml = hub.views.map((vid) => {
+    const visibleViews = hub.views.filter((vid) => vid !== 'writing' || langSupportsWriting(state.activeLang));
+    if (visibleViews.length <= 1) return '';
+    const tabsHtml = visibleViews.map((vid) => {
       const meta = NAV_ITEMS.find((n) => n.id === vid);
       if (!meta) return '';
       const active = vid === activeViewId;
@@ -1094,6 +1101,9 @@
   function setActiveLang(code) {
     if (!LANGUAGE_CATALOG.some((l) => l.code === code)) return;
     state.activeLang = code;
+    if (currentView === 'writing' && !langSupportsWriting(code)) {
+      currentView = 'modules';
+    }
     resetViewStateForLang();
     persistState();
     renderChrome();
@@ -1102,6 +1112,10 @@
 
   function navigate(viewId, opts = {}) {
     if (!NAV_ITEMS.some((n) => n.id === viewId)) viewId = 'dashboard';
+    const targetLang = (opts && opts.lang) || (state && state.activeLang);
+    if (viewId === 'writing' && !langSupportsWriting(targetLang)) {
+      viewId = 'modules';
+    }
     if (currentView === 'sprint' && viewId !== 'sprint') {
       stopSprintTimer();
       ui.sprintActive = false;
@@ -5516,6 +5530,9 @@
   function renderView(animate = false) {
     const main = document.getElementById('main-content');
     if (!main || !state) return;
+    if (currentView === 'writing' && !langSupportsWriting(state.activeLang)) {
+      currentView = 'modules';
+    }
 
     let html = '';
     const gate = Store.getScriptGateStatus(state, state.activeLang);
