@@ -657,32 +657,135 @@
       }
     }
 
+    function extractSubTopic(card) {
+      const mn = String((card && card.mnemonic) || '').trim().replace(/\.+$/, '');
+      const m = mn.match(/^(?:Kelompok|Topik):\s*(.+?)(?:\s*\([^)]+\))?$/i);
+      if (m && m[1]) {
+        const cleaned = m[1].replace(/^"+|"+$/g, '').replace(/\.+$/, '').trim();
+        if (cleaned && !/^kosakata inti$/i.test(cleaned)) return cleaned;
+      }
+      return '';
+    }
+
+    function cleanHumanTopic(raw, lvl) {
+      let t = String(raw || '').replace(/^"+|"+$/g, '').replace(/\.+$/, '').trim();
+      if (!t) return '';
+      if (/^NGSL\s*1\.2/i.test(t)) {
+        const map = {
+          A1: 'Kosakata Frekuensi Tinggi: Fondasi',
+          A2: 'Kosakata Frekuensi Tinggi: Aktivitas',
+          B1: 'Kosakata Frekuensi Tinggi: Opini & Kerja',
+          B2: 'Kosakata Frekuensi Tinggi: Profesional'
+        };
+        return map[lvl] || `Kosakata Frekuensi Tinggi ${lvl}`;
+      }
+      t = t.replace(/^Kosakata Inti\s+[A-Z0-9]+\s*[:·\-]\s*/i, '').trim();
+      t = t.replace(/^[A-Z0-9]+\s*[:·\-]\s*/i, '').trim();
+      t = t.replace(/\s*\(\d+\s*kata\)\s*$/i, '').trim();
+      t = t.replace(/\s*\([A-Z0-9\-–]+\)\s*\.?$/i, '').trim();
+      return t || String(raw || '').trim();
+    }
+
+    function pickKeywordAnchor(cards) {
+      const picks = [];
+      const seen = new Set();
+      for (let i = 0; i < cards.length && picks.length < 2; i++) {
+        const raw = String(cards[i].meaning_id || '').split(/[\/;,()]/)[0].trim();
+        if (!raw || raw.length < 3 || raw.length > 22) continue;
+        const word = raw.charAt(0).toUpperCase() + raw.slice(1);
+        const key = word.toLowerCase();
+        if (!seen.has(key)) {
+          seen.add(key);
+          picks.push(word);
+        }
+      }
+      return picks;
+    }
+
+    function deriveSmartUnitTitle(unitCards, fallbackTopics, lvl, usedTitles, fallbackModTitle) {
+      const subCounts = new Map();
+      unitCards.forEach((c) => {
+        const st = extractSubTopic(c);
+        if (st) subCounts.set(st, (subCounts.get(st) || 0) + 1);
+      });
+      const rankedSubs = Array.from(subCounts.entries()).sort((a, b) => b[1] - a[1]);
+
+      let baseTitle = '';
+      if (rankedSubs.length >= 2 && rankedSubs[0][1] < unitCards.length * 0.65 && rankedSubs[1][1] >= 4) {
+        const s1 = cleanHumanTopic(rankedSubs[0][0], lvl);
+        const s2 = cleanHumanTopic(rankedSubs[1][0], lvl);
+        const sep = (s1.includes('&') || s2.includes('&')) ? ' · ' : ' & ';
+        const combined = `${s1}${sep}${s2}`;
+        baseTitle = combined.length <= 50 ? combined : s1;
+      } else if (rankedSubs.length >= 1) {
+        baseTitle = cleanHumanTopic(rankedSubs[0][0], lvl);
+      } else {
+        baseTitle = cleanHumanTopic((fallbackTopics && fallbackTopics[0]) || fallbackModTitle, lvl);
+      }
+
+      if (!baseTitle) baseTitle = fallbackModTitle || `Materi ${lvl}`;
+
+      let candidate = baseTitle;
+      if (usedTitles.has(candidate.toLowerCase())) {
+        const anchors = pickKeywordAnchor(unitCards);
+        if (anchors.length >= 2) {
+          candidate = `${baseTitle}: ${anchors[0]} & ${anchors[1]}`;
+        } else if (anchors.length === 1) {
+          candidate = `${baseTitle}: ${anchors[0]}`;
+        }
+      }
+      let suffix = 2;
+      while (usedTitles.has(candidate.toLowerCase())) {
+        const extra = pickKeywordAnchor(unitCards.slice(suffix * 3));
+        candidate = extra.length ? `${baseTitle}: ${extra[0]}` : `${baseTitle} (Fokus ${suffix})`;
+        suffix++;
+      }
+      usedTitles.add(candidate.toLowerCase());
+      return candidate;
+    }
+
     const totalUnits = rawUnits.length;
+    const usedTitles = new Set();
+    const assignedGrammarIds = new Set();
+    const assignedDialogIds = new Set();
+    const assignedReadingIds = new Set();
+
+    // Assign each curated grammar / dialog / reading at most ONCE to its best-matching unit (no 7x recycling)
+    const claimUnique = (arr, uTopics, usedSet, unitIdx) => {
+      if (!arr.length) return [];
+      const matched = arr.filter((item) => !usedSet.has(item.id) && item.topic && uTopics.includes(item.topic));
+      if (matched.length) {
+        const chosen = matched[0];
+        usedSet.add(chosen.id);
+        return [chosen];
+      }
+      const nextUnclaimed = arr.find((item) => !usedSet.has(item.id));
+      if (nextUnclaimed && unitIdx < arr.length) {
+        usedSet.add(nextUnclaimed.id);
+        return [nextUnclaimed];
+      }
+      return [];
+    };
+
     return rawUnits.map((u, idx) => {
-      const primaryTopic = u.topics[0] || cleanModuleTitle(mod);
       const unitTitle = totalUnits === 1
-        ? cleanModuleTitle(mod)
-        : (u.topics.length === 1 ? primaryTopic : `${primaryTopic} & Pengayaan`);
+        ? cleanHumanTopic(cleanModuleTitle(mod), mod.level)
+        : deriveSmartUnitTitle(u.cards, u.topics, mod.level, usedTitles, cleanModuleTitle(mod));
 
-      // Distribute grammar, dialogs, readings, quizzes evenly across units
-      const pickSlice = (arr) => {
-        if (!arr.length) return [];
-        const matched = arr.filter((item) => item.topic && u.topics.includes(item.topic));
-        if (matched.length) return matched;
-        return [arr[idx % arr.length]];
-      };
-
-      const unitGrammar = pickSlice(allGrammar);
-      const unitDialogs = pickSlice(allDialogs);
-      const unitReadings = pickSlice(allReadings);
+      const unitGrammar = claimUnique(allGrammar, u.topics, assignedGrammarIds, idx);
+      const unitDialogs = claimUnique(allDialogs, u.topics, assignedDialogIds, idx);
+      const unitReadings = claimUnique(allReadings, u.topics, assignedReadingIds, idx);
       const unitQuizzes = allQuizzes.filter((_, qIdx) => qIdx % totalUnits === idx);
 
+      const sampleWords = u.cards.slice(0, 3).map((c) => c.front).filter(Boolean);
       const canDo = [];
       if (unitGrammar.length) {
-        canDo.push(`Memahami dan menerapkan pola ${unitGrammar[0].pattern} (${unitGrammar[0].meaning_id})`);
+        canDo.push(`Membedah pola ${unitGrammar[0].pattern} (${unitGrammar[0].meaning_id})`);
+      } else {
+        canDo.push(`Menganalisis struktur kalimat nyata dan kolokasi pada topik "${unitTitle}"`);
       }
-      canDo.push(`Menguasai ${u.cards.length} kosakata inti topik "${primaryTopic}" lengkap dengan pelafalan dan contoh kalimat`);
-      canDo.push(`Menyusun kalimat aktif serta lulus Ujian Pertemuan dengan skor minimal 75%`);
+      canDo.push(`Menguasai ${u.cards.length} kosakata inti${sampleWords.length ? ` (seperti ${sampleWords.join(', ')})` : ''} beserta pelafalan dan konteksnya`);
+      canDo.push(`Memproduksi kalimat aktif lewat Susun Kalimat & Ketik Rumpang hingga lulus >= 75%`);
 
       return {
         id: `${mod.id}::u${idx + 1}`,
@@ -692,7 +795,7 @@
         totalUnits,
         level: mod.level,
         title: unitTitle,
-        topicLabel: u.topics.join(' · '),
+        topicLabel: u.topics.map((t) => cleanHumanTopic(t, mod.level)).join(' · '),
         canDo,
         estimatedMinutes: Math.max(15, Math.min(25, Math.round(u.cards.length * 0.85 + 6))),
         cards: u.cards,
@@ -709,10 +812,11 @@
     const rng = makeRng(`${pack.language && pack.language.code}|${lesson.id}|deep-gr`);
     const cards = lesson.cards || [];
     const exCards = cards.filter((c) => c.example_native && c.example_id);
+    const anyExCards = exCards.length ? exCards : cards.filter((c) => c.example_native);
 
     const sections = [];
     (lesson.grammar || []).forEach((g, idx) => {
-      const sampleEx = exCards.slice(idx * 2, idx * 2 + 3);
+      const sampleEx = anyExCards.slice(idx * 2, idx * 2 + 3);
       sections.push({
         pattern: g.pattern || `Pola Inti ${lesson.level}`,
         meaning_id: g.meaning_id || `Struktur kalimat level ${lesson.level}`,
@@ -722,24 +826,30 @@
         examples: sampleEx.map((c) => ({
           native: c.example_native,
           romaji: c.example_romaji || c.romaji || '',
-          id: c.example_id,
+          id: c.example_id || `${c.front} = ${c.meaning_id}`,
           focus: c.front
         }))
       });
     });
 
     if (sections.length === 0) {
-      const mnemonicCards = cards.filter((c) => c.mnemonic).slice(0, 3);
+      const focusSamples = anyExCards.slice(0, 3);
+      const keyPreview = cards.slice(0, 4).map((c) => `${c.front} (${c.meaning_id})`).join(' · ');
+      const realNotes = cards
+        .filter((c) => c.mnemonic && !/^(?:Kelompok|Topik):/i.test(c.mnemonic))
+        .slice(0, 2);
       sections.push({
-        pattern: `Struktur & Pemakaian ${lesson.level}`,
-        meaning_id: lesson.title,
-        formula: 'Konteks Kalimat + Intonasi Natural',
-        explanation_id: `Pada pertemuan ini kamu akan mendalami ${cards.length} kosakata inti dan melihat langsung bagaimana masing-masing kata dipakai di dalam kalimat nyata.`,
-        common_mistakes_id: mnemonicCards.length ? mnemonicCards.map((c) => `${c.front}: ${c.mnemonic}`).join(' ') : '',
-        examples: exCards.slice(0, 3).map((c) => ({
+        pattern: `Pola Kalimat & Kolokasi: ${lesson.title}`,
+        meaning_id: `Penerapan langsung ${cards.length} kosakata level ${lesson.level} dalam kalimat natural`,
+        formula: keyPreview || `Fokus Level ${lesson.level}`,
+        explanation_id: `Perhatikan posisi kata kunci di dalam 3 kalimat autentik di bawah ini. Dengarkan intonasinya sebelum melatih pengucapan dan susun kalimat aktif.`,
+        common_mistakes_id: realNotes.length
+          ? realNotes.map((c) => `${c.front}: ${c.mnemonic}`).join(' ')
+          : `Fokus pada konteks pemakaian kata di kalimat utuh, bukan menerjemahkan kata per kata secara kaku.`,
+        examples: focusSamples.map((c) => ({
           native: c.example_native,
           romaji: c.example_romaji || c.romaji || '',
-          id: c.example_id,
+          id: c.example_id || `Kata kunci: ${c.front} (${c.meaning_id})`,
           focus: c.front
         }))
       });
@@ -772,7 +882,7 @@
       }
     }
 
-    const checkCards = shuffle(exCards.length ? exCards : cards, rng);
+    const checkCards = shuffle(anyExCards.length ? anyExCards : cards, rng);
     for (let i = 0; i < checkCards.length && conceptChecks.length < 2; i++) {
       const q = buildClozeQuestion(checkCards[i], distractorPool, rng, `cc-${lesson.id}`)
         || buildMeaningMc(checkCards[i], distractorPool, rng, `cc-${lesson.id}`);
@@ -792,6 +902,20 @@
 
   function buildCategorizedVocab(lesson) {
     const cards = (lesson && lesson.cards) || [];
+    const subMap = new Map();
+    let hasSubTopics = false;
+    cards.forEach((c) => {
+      const mn = String((c && c.mnemonic) || '').trim();
+      const m = mn.match(/^(?:Kelompok|Topik):\s*(.+?)(?:\s*\([^)]+\))?$/i);
+      const sub = m && m[1] ? m[1].replace(/^"+|"+$/g, '').trim() : '';
+      if (sub) hasSubTopics = true;
+      const label = sub || normalizeCategoryLabel(c.category);
+      if (!subMap.has(label)) subMap.set(label, []);
+      subMap.get(label).push(c);
+    });
+    if (hasSubTopics && subMap.size >= 2) {
+      return Array.from(subMap.entries()).map(([label, items]) => ({ label, items }));
+    }
     const groupsMap = new Map();
     cards.forEach((c) => {
       const label = normalizeCategoryLabel(c.category);
