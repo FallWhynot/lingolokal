@@ -1180,6 +1180,328 @@
     return out.slice(0, target);
   }
 
+  // ==========================================================================
+  // DIALOG ROLE-PLAY 2.0 (20+ SKENARIO PER LEVEL) & SUSUN KALIMAT STUDIO (v28)
+  // ==========================================================================
+  const ROLEPLAY_TIER_TEMPLATES = {
+    basic: [
+      { title: 'Sapaan & Perkenalan Baru', roleA: 'Rekan Baru', roleB: 'Kamu', kw: ['sapa', 'nama', 'halo', 'selamat', 'kenal', 'pagi'] },
+      { title: 'Pesan Kopi di Kafe', roleA: 'Barista', roleB: 'Pelanggan', kw: ['kopi', 'teh', 'minum', 'panas', 'dingin', 'gula'] },
+      { title: 'Belanja di Minimarket', roleA: 'Kasir', roleB: 'Pembeli', kw: ['beli', 'harga', 'uang', 'bayar', 'toko', 'tas'] },
+      { title: 'Menanyakan Arah ke Stasiun', roleA: 'Warga Lokal', roleB: 'Pelancong', kw: ['jalan', 'stasiun', 'kiri', 'kanan', 'dekat', 'jauh'] },
+      { title: 'Memesan Makanan di Restoran', roleA: 'Pelayan', roleB: 'Tamu', kw: ['makan', 'menu', 'nasi', 'air', 'enak', 'pesan'] },
+      { title: 'Memperkenalkan Keluarga', roleA: 'Teman', roleB: 'Kamu', kw: ['ibu', 'ayah', 'keluarga', 'anak', 'adik', 'kakak'] },
+      { title: 'Menanyakan Jam & Jadwal', roleA: 'Teman', roleB: 'Kamu', kw: ['jam', 'waktu', 'hari', 'besok', 'pagi', 'malam'] },
+      { title: 'Check-in Hotel Sederhana', roleA: 'Resepsionis', roleB: 'Tamu', kw: ['hotel', 'kamar', 'kunci', 'malam', 'nama', 'paspor'] },
+      { title: 'Beli Tiket Transportasi', roleA: 'Petugas', roleB: 'Penumpang', kw: ['tiket', 'kereta', 'bus', 'bandara', 'pergi', 'pulang'] },
+      { title: 'Cuaca & Rencana Hari Ini', roleA: 'Tetangga', roleB: 'Kamu', kw: ['cuaca', 'hujan', 'panas', 'dingin', 'cerah', 'hari'] },
+      { title: 'Membeli Buah di Pasar', roleA: 'Penjual', roleB: 'Pembeli', kw: ['buah', 'apel', 'sayur', 'segar', 'manis', 'berapa'] },
+      { title: 'Meminta Tolong dengan Sopan', roleA: 'Rekan', roleB: 'Kamu', kw: ['tolong', 'bantu', 'maaf', 'terima', 'bisa', 'mohon'] },
+      { title: 'Bertukar Nomor & Kontak', roleA: 'Kenalan', roleB: 'Kamu', kw: ['nomor', 'telepon', 'pesan', 'kirim', 'kontak', 'email'] },
+      { title: 'Di Apotek Membeli Obat Dasar', roleA: 'Apoteker', roleB: 'Pembeli', kw: ['obat', 'sakit', 'kepala', 'minum', 'sehat', 'dokter'] },
+      { title: 'Menyambut Tamu di Rumah', roleA: 'Tuan Rumah', roleB: 'Tamu', kw: ['rumah', 'duduk', 'masuk', 'minum', 'selamat', 'datang'] },
+      { title: 'Cerita Hobi Akhir Pekan', roleA: 'Teman', roleB: 'Kamu', kw: ['hobi', 'musik', 'film', 'baca', 'buku', 'suka'] },
+      { title: 'Berkenalan di Ruang Kelas', roleA: 'Guru', roleB: 'Murid', kw: ['belajar', 'kelas', 'bahasa', 'buku', 'tulis', 'baca'] },
+      { title: 'Mengucapkan Terima Kasih & Maaf', roleA: 'Teman', roleB: 'Kamu', kw: ['maaf', 'terima', 'kasih', 'salah', 'baik', 'sama'] },
+      { title: 'Memilih Warna & Ukuran Baju', roleA: 'Penjaga Toko', roleB: 'Pembeli', kw: ['baju', 'warna', 'besar', 'kecil', 'coba', 'baru'] },
+      { title: 'Janji Bertemu dengan Teman', roleA: 'Teman', roleB: 'Kamu', kw: ['temu', 'tempat', 'jam', 'tunggu', 'nanti', 'siap'] }
+    ],
+    elementary: [
+      { title: 'Wawancara Kerja Ringan', roleA: 'HRD', roleB: 'Pelamar', kw: ['kerja', 'pengalaman', 'kantor', 'tim', 'tugas', 'waktu'] },
+      { title: 'Konsultasi Dokter Umum', roleA: 'Dokter', roleB: 'Pasien', kw: ['sakit', 'demam', 'obat', 'istirahat', 'periksa', 'hari'] },
+      { title: 'Komplain Pesanan di Restoran', roleA: 'Manajer', roleB: 'Pelanggan', kw: ['pesan', 'salah', 'ganti', 'dingin', 'maaf', 'meja'] },
+      { title: 'Menyewa Apartemen Baru', roleA: 'Pemilik', roleB: 'Penyewa', kw: ['kamar', 'sewa', 'bulan', 'harga', 'dekat', 'fasilitas'] },
+      { title: 'Merencanakan Liburan Bersama', roleA: 'Teman', roleB: 'Kamu', kw: ['libur', 'pantai', 'gunung', 'tiket', 'foto', 'hotel'] },
+      { title: 'Membuka Rekening di Bank', roleA: 'Teller Bank', roleB: 'Nasabah', kw: ['bank', 'uang', 'kartu', 'akun', 'daftar', 'identitas'] },
+      { title: 'Menawar Harga di Pasar Lokal', roleA: 'Pedagang', roleB: 'Pembeli', kw: ['murah', 'mahal', 'diskon', 'beli', 'dua', 'harga'] },
+      { title: 'Rekomendasi Film & Buku', roleA: 'Teman', roleB: 'Kamu', kw: ['film', 'cerita', 'menarik', 'tonton', 'baca', 'akhir'] },
+      { title: 'Mengatur Jadwal Rapat Tim', roleA: 'Koordinator', roleB: 'Kamu', kw: ['rapat', 'jadwal', 'hari', 'jam', 'siap', 'materi'] },
+      { title: 'Pengembalian Barang di Toko', roleA: 'Staf CS', roleB: 'Pembeli', kw: ['rusak', 'struk', 'tukar', 'kembali', 'beli', 'uang'] },
+      { title: 'Pindah Rumah & Konfirmasi Alamat', roleA: 'Kurir', roleB: 'Penerima', kw: ['alamat', 'kirim', 'paket', 'rumah', 'jalan', 'terima'] },
+      { title: 'Mendaftar di Tempat Olahraga', roleA: 'Pelatih', roleB: 'Anggota', kw: ['olahraga', 'lari', 'sehat', 'latih', 'minggu', 'pagi'] },
+      { title: 'Memesan Meja untuk Rombongan', roleA: 'Resepsionis', roleB: 'Pemesan', kw: ['meja', 'orang', 'malam', 'reservasi', 'nama', 'jam'] },
+      { title: 'Ketinggalan Kereta & Jadwal Ulang', roleA: 'Petugas Loket', roleB: 'Penumpang', kw: ['kereta', 'terlambat', 'tiket', 'jadwal', 'berikut', 'jam'] },
+      { title: 'Berbagi Resep Masakan Rumahan', roleA: 'Teman', roleB: 'Kamu', kw: ['masak', 'bahan', 'rasa', 'pedas', 'manis', 'dapur'] },
+      { title: 'Meminjam Buku di Perpustakaan', roleA: 'Pustakawan', roleB: 'Pengunjung', kw: ['buku', 'pinjam', 'kartu', 'minggu', 'kembali', 'cari'] },
+      { title: 'Mengundang Teman ke Acara', roleA: 'Teman', roleB: 'Kamu', kw: ['acara', 'datang', 'sabtu', 'makan', 'senang', 'undang'] },
+      { title: 'Melaporkan Gangguan Internet', roleA: 'Teknisi', roleB: 'Pelanggan', kw: ['internet', 'sinyal', 'mati', 'perbaiki', 'koneksi', 'cepat'] },
+      { title: 'Cerita Pengalaman Perjalanan', roleA: 'Teman', roleB: 'Kamu', kw: ['kota', 'indah', 'makan', 'jalan', 'pengalaman', 'kembali'] },
+      { title: 'Diskusi Rutinitas Produktif', roleA: 'Rekan', roleB: 'Kamu', kw: ['bangun', 'kerja', 'belajar', 'istirahat', 'kebiasaan', 'fokus'] }
+    ],
+    intermediate: [
+      { title: 'Presentasi Ide Proyek Baru', roleA: 'Atasan', roleB: 'Kamu', kw: ['proyek', 'ide', 'rencana', 'hasil', 'tim', 'target'] },
+      { title: 'Negosiasi Tenggat Waktu', roleA: 'Klien', roleB: 'Kamu', kw: ['waktu', 'kualitas', 'selesai', 'jadwal', 'sepakat', 'kerja'] },
+      { title: 'Diskusi Karier & Pengembangan', roleA: 'Mentor', roleB: 'Kamu', kw: ['karier', 'kemampuan', 'tujuan', 'belajar', 'peluang', 'masa'] },
+      { title: 'Review Performa Kerja', roleA: 'Manajer', roleB: 'Karyawan', kw: ['kinerja', 'baik', 'tingkat', 'masukan', 'proyek', 'capai'] },
+      { title: 'Debat Kerja Remote vs Kantor', roleA: 'Rekan Kerja', roleB: 'Kamu', kw: ['kantor', 'rumah', 'efektif', 'komunikasi', 'fleksibel', 'fokus'] },
+      { title: 'Menyelesaikan Konflik Tim', roleA: 'Rekan Tim', roleB: 'Kamu', kw: ['masalah', 'solusi', 'dengar', 'pendapat', 'kerja', 'sama'] },
+      { title: 'Diskusi Tren Teknologi & AI', roleA: 'Analis', roleB: 'Kamu', kw: ['teknologi', 'data', 'masa', 'depan', 'ubah', 'kerja'] },
+      { title: 'Wawancara Seleksi Beasiswa', roleA: 'Pewawancara', roleB: 'Kandidat', kw: ['studi', 'riset', 'kontribusi', 'motivasi', 'rencana', 'bidang'] },
+      { title: 'Merencanakan Anggaran Bisnis', roleA: 'Akuntan', roleB: 'Pemilik', kw: ['biaya', 'anggaran', 'untung', 'investasi', 'hemat', 'laporan'] },
+      { title: 'Diskusi Gaya Hidup Sehat', roleA: 'Ahli Gizi', roleB: 'Klien', kw: ['sehat', 'tidur', 'makan', 'stres', 'energi', 'kebiasaan'] },
+      { title: 'Mengkritisi Berita & Media Sosial', roleA: 'Jurnalis', roleB: 'Kamu', kw: ['berita', 'informasi', 'fakta', 'sumber', 'opini', 'baca'] },
+      { title: 'Negosiasi Kontrak Freelance', roleA: 'Klien', roleB: 'Freelancer', kw: ['kontrak', 'harga', 'revisi', 'bayar', 'ruang', 'lingkup'] },
+      { title: 'Pitching Produk ke Calon Klien', roleA: 'Calon Klien', roleB: 'Pendiri', kw: ['produk', 'manfaat', 'pengguna', 'solusi', 'pasar', 'uji'] },
+      { title: 'Diskusi Pendidikan Modern', roleA: 'Dosen', roleB: 'Kamu', kw: ['belajar', 'sistem', 'sekolah', 'keterampilan', 'praktik', 'guru'] },
+      { title: 'Mengatasi Kendala Pengiriman', roleA: 'Vendor', roleB: 'Manajer Ops', kw: ['kirim', 'stok', 'gudang', 'terlambat', 'solusi', 'pelanggan'] },
+      { title: 'Konsultasi Keuangan Pribadi', roleA: 'Perencana', roleB: 'Klien', kw: ['tabung', 'investasi', 'risiko', 'tujuan', 'bulan', 'dana'] },
+      { title: 'Diskusi Budaya & Tradisi Lokal', roleA: 'Tuan Rumah', roleB: 'Tamu', kw: ['budaya', 'tradisi', 'sejarah', 'festival', 'unik', 'hormat'] },
+      { title: 'Kolaborasi Tim Lintas Negara', roleA: 'Partner', roleB: 'Kamu', kw: ['zona', 'waktu', 'bahasa', 'budaya', 'rapat', 'dokumen'] },
+      { title: 'Evaluasi Kampanye Pemasaran', roleA: 'Direktur', roleB: 'Pemasar', kw: ['hasil', 'data', 'audiens', 'strategi', 'tingkat', 'biaya'] },
+      { title: 'Menyusun Rencana 1 Tahun', roleA: 'Coach', roleB: 'Kamu', kw: ['target', 'prioritas', 'ukur', 'konsisten', 'evaluasi', 'tumbuh'] }
+    ],
+    advanced: [
+      { title: 'Debat Kebijakan Publik Kota', roleA: 'Panelis', roleB: 'Kamu', kw: ['kebijakan', 'publik', 'dampak', 'masyarakat', 'anggaran', 'jangka'] },
+      { title: 'Negosiasi Kemitraan Strategis', roleA: 'Direktur Mitra', roleB: 'Eksekutif', kw: ['mitra', 'strategi', 'nilai', 'risiko', 'kontrak', 'pasar'] },
+      { title: 'Panel Diskusi Ekonomi Global', roleA: 'Moderator', roleB: 'Ekonom', kw: ['ekonomi', 'inflasi', 'pasar', 'global', 'pertumbuhan', 'kebijakan'] },
+      { title: 'Manajemen Krisis Komunikasi', roleA: 'Juru Bicara', roleB: 'Konsultan', kw: ['krisis', 'transparan', 'publik', 'tanggung', 'jawab', 'langkah'] },
+      { title: 'Sidang Proposal Riset Akademik', roleA: 'Penguji', roleB: 'Peneliti', kw: ['metode', 'data', 'hipotesis', 'validitas', 'temuan', 'analisis'] },
+      { title: 'Analisis Etika Teknologi Modern', roleA: 'Etikawan', roleB: 'Insinyur', kw: ['etika', 'privasi', 'regulasi', 'inovasi', 'bias', 'dampak'] },
+      { title: 'Diplomasi & Mediasi Konflik', roleA: 'Mediator', roleB: 'Delegasi', kw: ['sepakat', 'kepentingan', 'kompromi', 'stabilitas', 'dialog', 'hormat'] },
+      { title: 'Wawancara Eksekutif Senior', roleA: 'Komisaris', roleB: 'Kandidat', kw: ['visi', 'kepemimpinan', 'transformasi', 'budaya', 'skala', 'hasil'] },
+      { title: 'Diskusi Filsafat & Masyarakat', roleA: 'Filsuf', roleB: 'Kamu', kw: ['nilai', 'makna', 'kebebasan', 'tanggung', 'manusia', 'sosial'] },
+      { title: 'Evaluasi Risiko Investasi', roleA: 'Investor', roleB: 'Analis', kw: ['risiko', 'imbal', 'proyeksi', 'modal', 'likuiditas', 'portofolio'] },
+      { title: 'Strategi Transisi Energi Hijau', roleA: 'Peneliti', roleB: 'Pembuat Kebijakan', kw: ['iklim', 'energi', 'berkelanjutan', 'emisi', 'industri', 'biaya'] },
+      { title: 'Bedah Buku & Kritik Sastra', roleA: 'Kritikus', roleB: 'Pembaca', kw: ['narasi', 'simbol', 'konteks', 'gaya', 'perspektif', 'karya'] },
+      { title: 'Strategi Ekspansi Pasar Baru', roleA: 'VP Growth', roleB: 'Strategis', kw: ['ekspansi', 'kompetitor', 'regulasi', 'lokalisasi', 'pangsa', 'tim'] },
+      { title: 'Diskusi Psikologi Organisasi', roleA: 'Psikolog', roleB: 'Pemimpin', kw: ['motivasi', 'kepercayaan', 'kelelahan', 'budaya', 'komunikasi', 'tim'] },
+      { title: 'Reformasi Sistem Pendidikan', roleA: 'Rektor', roleB: 'Pengamat', kw: ['kurikulum', 'kritis', 'akses', 'kualitas', 'evaluasi', 'guru'] },
+      { title: 'Tata Kelola Data & Privasi', roleA: 'DPO', roleB: 'Arsitek Sistem', kw: ['privasi', 'keamanan', 'kepatuhan', 'audit', 'akses', 'enkripsi'] },
+      { title: 'Tanya Jawab Konferensi Utama', roleA: 'Audiens', roleB: 'Pembicara', kw: ['argumen', 'bukti', 'implikasi', 'tantangan', 'praktis', 'visi'] },
+      { title: 'Analisis Tren Demografi', roleA: 'Demografer', roleB: 'Perencana', kw: ['populasi', 'usia', 'urbanisasi', 'tenaga', 'kerja', 'infrastruktur'] },
+      { title: 'Inovasi Kesehatan Publik', roleA: 'Epidemiolog', roleB: 'Direktur', kw: ['pencegahan', 'akses', 'sistem', 'kesehatan', 'data', 'komunitas'] },
+      { title: 'Debat Seni & Komersialisasi', roleA: 'Kurator', roleB: 'Seniman', kw: ['autentik', 'pasar', 'estetika', 'publik', 'kreativitas', 'nilai'] }
+    ]
+  };
+
+  function getRoleplayTierForLevel(level) {
+    const lv = String(level || '').toUpperCase();
+    if (['A0', 'A1', 'N5', 'HSK1'].includes(lv)) return 'basic';
+    if (['A2', 'N4', 'HSK2', 'HSK3'].includes(lv)) return 'elementary';
+    if (['B1', 'B2', 'N3', 'N2', 'HSK4', 'HSK5'].includes(lv)) return 'intermediate';
+    return 'advanced';
+  }
+
+  function buildRoleplayScenariosForLevel(pack, level, minCount) {
+    const targetCount = Math.max(20, minCount || 20);
+    if (!pack) return [];
+    const langCode = (pack.language && pack.language.code) || 'en';
+    const mods = Array.isArray(pack.modules) ? pack.modules : [];
+    const levelModIds = new Set(mods.filter((m) => m.level === level).map((m) => m.id));
+
+    // 1. Collect curated dialogs matching this level first
+    const curated = (pack.dialogs || []).filter((d) => {
+      if (d.level && d.level === level) return true;
+      if (d.module_id && levelModIds.has(d.module_id)) return true;
+      return false;
+    }).map((d) => ({ ...d, level: d.level || level, isCurated: true }));
+
+    // 2. Pool vocabulary cards for this level (prefer cards with full example_native + example_id)
+    const allCards = Array.isArray(pack.flashcards) ? pack.flashcards : [];
+    let levelCards = allCards.filter((c) => c.level === level || levelModIds.has(c.module_id));
+    if (levelCards.length < 18) levelCards = allCards;
+
+    const richCards = levelCards.filter((c) => c.example_native && String(c.example_native).trim().length > 2);
+    const cardPool = richCards.length >= 12 ? richCards : levelCards;
+
+    const tier = getRoleplayTierForLevel(level);
+    const templates = ROLEPLAY_TIER_TEMPLATES[tier] || ROLEPLAY_TIER_TEMPLATES.basic;
+    const out = curated.slice();
+
+    for (let i = 0; i < templates.length && out.length < targetCount; i++) {
+      const tpl = templates[i];
+      const rng = makeRng(`${langCode}|${level}|rp-v28|${i}|${tpl.title}`);
+      const kws = tpl.kw || [];
+
+      // Score cards by keyword match + deterministic jitter so all 20 scenarios draw distinct clusters
+      const scored = cardPool.map((c) => {
+        const hay = `${c.meaning_id || ''} ${c.example_id || ''} ${c.topic || ''} ${c.mnemonic || ''}`.toLowerCase();
+        let score = 0;
+        for (let k = 0; k < kws.length; k++) {
+          if (hay.includes(kws[k])) score += 3;
+        }
+        if (c.example_native && c.example_id) score += 2;
+        score += rng() * 2.5;
+        return { card: c, score };
+      });
+      scored.sort((a, b) => b.score - a.score);
+
+      // Offset selection slightly per scenario index so even fallback cards rotate cleanly
+      const picked = [];
+      const seenFront = new Set();
+      const offset = (i * 4) % Math.max(1, scored.length);
+      for (let step = 0; step < scored.length && picked.length < 6; step++) {
+        const c = scored[(offset + step) % scored.length].card;
+        const key = String(c.front || '').toLowerCase();
+        if (!key || seenFront.has(key)) continue;
+        seenFront.add(key);
+        picked.push(c);
+      }
+
+      if (picked.length < 2) continue;
+
+      const lines = picked.map((c, idx) => {
+        const role = idx % 2 === 0 ? 'A' : 'B';
+        const nativeText = (c.example_native && String(c.example_native).trim()) ? c.example_native : c.front;
+        const transText = (c.example_id && String(c.example_id).trim()) ? c.example_id : c.meaning_id;
+        return {
+          role,
+          native: nativeText,
+          romaji: c.romaji || '',
+          translation_id: transText,
+          notes: `Kosakata inti: ${c.front} (${c.meaning_id})`
+        };
+      });
+
+      out.push({
+        id: `rp-${langCode}-${level}-${i + 1}`,
+        level,
+        title: tpl.title,
+        roles: { A: tpl.roleA, B: tpl.roleB },
+        lines,
+        isCurated: false
+      });
+    }
+
+    return out;
+  }
+
+  const WORD_ORDER_GUIDES = {
+    en: {
+      formula: 'Subjek + Kata Kerja + Objek + Keterangan (S-V-O)',
+      tips: [
+        'Kata sifat selalu diletakkan SEBELUM kata benda (contoh: "hot coffee", bukan "coffee hot").',
+        'Kalimat tanya biasanya diawali kata bantu seperti Do/Does/Did/Is/Are/Can sebelum subjek.'
+      ]
+    },
+    ja: {
+      formula: 'Topik (は) + Keterangan + Objek (を) + Kata Kerja (S-O-V)',
+      tips: [
+        'Kata kerja atau bentuk sopan (です / ます) hampir selalu berada di paling AKHIR kalimat.',
+        'Perhatikan partikel penanda peran: は (topik), を (objek), に/で (tempat/waktu).'
+      ]
+    },
+    ko: {
+      formula: 'Subjek (은/는/이/가) + Objek (을/를) + Kata Kerja (S-O-V)',
+      tips: [
+        'Predikat atau akhiran sopan (-요 / -습니다) selalu diletakkan di akhir kalimat.',
+        'Kata keterangan tempat/waktu (에 / 에서) biasanya muncul sebelum objek dan kata kerja.'
+      ]
+    },
+    zh: {
+      formula: 'Subjek + Waktu + Tempat + Kata Kerja + Objek (S-T-P-V-O)',
+      tips: [
+        'Keterangan waktu & tempat diletakkan SEBELUM kata kerja, bukan di akhir seperti bahasa Indonesia.',
+        'Kata sifat/penjelas menggunakan 的 (de) diletakkan sebelum kata benda yang dijelaskan.'
+      ]
+    },
+    de: {
+      formula: 'Subjek + Kata Kerja (Posisi 2) + Keterangan + Objek (V2 / S-V-O)',
+      tips: [
+        'Pada kalimat berita, kata kerja utama yang terkonjugasi selalu menempati posisi ke-2.',
+        'Jika memakai kata bantu (modal/Perfekt), kata kerja kedua diletakkan di paling akhir kalimat.'
+      ]
+    },
+    ar: {
+      formula: 'Kata Kerja + Subjek + Objek (V-S-O) atau Subjek + Predikat (S-V-O)',
+      tips: [
+        'Baca urutan kata dari KANAN ke KIRI; kata sifat diletakkan SETELAH kata benda.',
+        'Perhatikan kesesuaian gender (mudzakkar/muannats) antara subjek dan kata kerja.'
+      ]
+    },
+    es: {
+      formula: 'Subjek + Kata Kerja + Objek + Keterangan (S-V-O)',
+      tips: [
+        'Kata sifat umumnya diletakkan SETELAH kata benda (contoh: "café caliente").',
+        'Kata ganti subjek (yo, tú, él) sering boleh dihilangkan karena sudah terlihat dari bentuk kata kerjanya.'
+      ]
+    },
+    fr: {
+      formula: 'Subjek + Kata Kerja + Objek + Keterangan (S-V-O)',
+      tips: [
+        'Bentuk negatif mengapit kata kerja dengan "ne ... pas" (contoh: "je ne sais pas").',
+        'Sebagian besar kata sifat diletakkan setelah kata benda, kecuali ukuran/usia/keindahan (petit, grand, bon).'
+      ]
+    },
+    nl: {
+      formula: 'Subjek + Kata Kerja (Posisi 2) + Waktu + Cara + Tempat (V2)',
+      tips: [
+        'Kata kerja terkonjugasi selalu di posisi ke-2 pada kalimat utama.',
+        'Urutan keterangan standar di bahasa Belanda mengikuti pola Waktu -> Cara -> Tempat.'
+      ]
+    },
+    ru: {
+      formula: 'Subjek + Kata Kerja + Objek (S-V-O fleksibel)',
+      tips: [
+        'Kata kerja "adalah" (быть) tidak ditulis pada kalimat bentuk sekarang (present tense).',
+        'Akhiran kata benda berubah sesuai kasus (perannya dalam kalimat) untuk menandai subjek vs objek.'
+      ]
+    },
+    th: {
+      formula: 'Subjek + Kata Kerja + Objek + Partikel Sopan (ครับ/ค่ะ)',
+      tips: [
+        'Urutan dasarnya mirip bahasa Indonesia (S-V-O), kata sifat muncul SETELAH kata benda.',
+        'Partikel kesopanan (ครับ untuk pria, ค่ะ untuk wanita) selalu berada di paling akhir kalimat.'
+      ]
+    }
+  };
+
+  function getWordOrderGuide(langCode) {
+    return WORD_ORDER_GUIDES[langCode] || WORD_ORDER_GUIDES.en;
+  }
+
+  function buildSentenceBuilderSession(pack, level, seed, count) {
+    const targetCount = count || 10;
+    if (!pack || !Array.isArray(pack.flashcards)) return [];
+    const langCode = (pack.language && pack.language.code) || 'en';
+    const mods = Array.isArray(pack.modules) ? pack.modules : [];
+    const levelModIds = new Set(mods.filter((m) => m.level === level).map((m) => m.id));
+
+    let pool = level && level !== 'ALL'
+      ? pack.flashcards.filter((c) => c.level === level || levelModIds.has(c.module_id))
+      : pack.flashcards.slice();
+    if (pool.length < 10) pool = pack.flashcards.slice();
+
+    const rng = makeRng(`${langCode}|${level || 'ALL'}|sb-studio|${seed || 0}`);
+    const withFull = shuffle(pool.filter((c) => c.example_native && c.example_id), rng);
+    const withNativeOnly = shuffle(pool.filter((c) => c.example_native && !c.example_id), rng);
+    const ordered = withFull.concat(withNativeOnly);
+
+    const items = [];
+    const seenSentence = new Set();
+    for (let i = 0; i < ordered.length && items.length < targetCount; i++) {
+      const c = ordered[i];
+      const sent = String(c.example_native || '').trim();
+      if (!sent || seenSentence.has(sent.toLowerCase())) continue;
+      const tokens = tokenizeSentenceForBuilder(sent, c.front);
+      if (tokens.length < 3 || tokens.length > 14) continue;
+      seenSentence.add(sent.toLowerCase());
+
+      let scrambled = shuffle(tokens, rng);
+      if (scrambled.join('|') === tokens.join('|') && tokens.length > 1) {
+        scrambled = tokens.slice().reverse();
+      }
+
+      const firstTok = tokens[0];
+      const lastTok = tokens[tokens.length - 1];
+      items.push({
+        id: `sb-${langCode}-${level || 'ALL'}-${c.id}`,
+        level: c.level || level || '',
+        targetNative: sent,
+        translationId: (c.example_id && String(c.example_id).trim())
+          ? c.example_id
+          : `Susun kalimat yang menggunakan "${c.front}" (${c.meaning_id})`,
+        tokens,
+        scrambled,
+        anchorFront: c.front,
+        anchorReading: c.romaji || '',
+        anchorMeaning: c.meaning_id || '',
+        patternHint: `Kalimat ini terdiri dari ${tokens.length} potongan. Diawali "${firstTok}" dan diakhiri "${lastTok}".`
+      });
+    }
+    return items;
+  }
+
   global.LingoContentEngine = {
     cleanModuleTitle,
     synthesizeModuleQuizzes,
@@ -1188,6 +1510,9 @@
     getAllReadingsForPack,
     synthesizeModuleNotes,
     getModuleCoverage,
+    buildRoleplayScenariosForLevel,
+    getWordOrderGuide,
+    buildSentenceBuilderSession,
     getLessonCardBatch,
     buildLevelSyllabus,
     buildGrammarDeepDive,

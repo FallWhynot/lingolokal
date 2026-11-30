@@ -42,6 +42,7 @@
     { id: 'writing', label: 'Tulis Aksara', group: 'start', title: 'Latihan Tulis Aksara' },
     { id: 'grammar', label: 'Tata Bahasa', group: 'start', title: 'Katalog Tata Bahasa' },
     { id: 'flashcards', label: 'Kartu Hafalan', group: 'practice', title: 'Kartu Hafalan Terjadwal' },
+    { id: 'sentence', label: 'Susun Kalimat', group: 'practice', title: 'Studio Susun Kalimat' },
     { id: 'quiz', label: 'Quiz Harian', group: 'practice', title: 'Quiz Interaktif Harian' },
     { id: 'conjugation', label: 'Perubahan Kata', group: 'practice', title: 'Latihan Perubahan Kata' },
     { id: 'sprint', label: 'Sprint 60 Detik', group: 'practice', title: 'Mode Sprint 60 Detik' },
@@ -58,7 +59,7 @@
   const HUB_NAV = [
     { id: 'hub-dashboard', label: 'Beranda', icon: 'dashboard', group: 'start', defaultView: 'dashboard', views: ['dashboard'] },
     { id: 'hub-learn', label: 'Belajar', icon: 'modules', group: 'start', defaultView: 'modules', views: ['modules', 'alphabet', 'writing', 'grammar'] },
-    { id: 'hub-practice', label: 'Latihan', icon: 'flashcards', group: 'start', defaultView: 'flashcards', views: ['flashcards', 'quiz', 'conjugation', 'sprint'] },
+    { id: 'hub-practice', label: 'Latihan', icon: 'flashcards', group: 'start', defaultView: 'flashcards', views: ['flashcards', 'sentence', 'quiz', 'conjugation', 'sprint'] },
     { id: 'hub-immerse', label: 'Imersi', icon: 'dialogs', group: 'start', defaultView: 'dialogs', views: ['dialogs', 'readings', 'dictionary'] },
     { id: 'hub-progress', label: 'Progres', icon: 'stats', group: 'secondary', defaultView: 'stats', views: ['stats', 'studyplan', 'exam'] },
     { id: 'hub-settings', label: 'Pengaturan', icon: 'settings', group: 'secondary', defaultView: 'settings', views: ['settings'] }
@@ -112,14 +113,29 @@
     quizFinished: false,
     quizDateKey: '',
     dialogId: null,
+    dialogLevel: null,
+    dialogScenarioIdx: 0,
+    dialogSeenIndices: [],
+    activeDialogObj: null,
     dialogRoleMode: 'all', // all | A | B
     dialogShowRomaji: true,
     dialogShowTrans: true,
     dialogRevealed: {},
+    sbLevel: null,
+    sbSeed: 0,
+    sbItems: [],
+    sbIdx: 0,
+    sbPlaced: [],
+    sbChecked: false,
+    sbCorrect: false,
+    sbScore: 0,
+    sbShowGuide: true,
+    sbHintsUsed: 0,
     readingId: null,
     readingMode: 'translation', // translation | romaji | reading | hide
     readingToken: null,
     readingCompAnswer: null,
+    grammarLevel: 'ALL',
     grammarQuery: '',
     dictLevel: 'ALL',
     dictModule: 'ALL',
@@ -1161,6 +1177,16 @@
     ui.dashTryInput = '';
     ui.lessonModId = null;
     ui.lessonStep = 1;
+    ui.dialogLevel = null;
+    ui.dialogScenarioIdx = 0;
+    ui.dialogSeenIndices = [];
+    ui.activeDialogObj = null;
+    ui.sbLevel = null;
+    ui.sbItems = [];
+    ui.sbIdx = 0;
+    ui.sbPlaced = [];
+    ui.sbChecked = false;
+    ui.grammarLevel = 'ALL';
     rebuildFlashcardQueue();
     rebuildQuizSession();
   }
@@ -3891,22 +3917,43 @@
   // ==========================================================================
   // VIEW 5: DIALOG ROLE-PLAY
   // ==========================================================================
+  function getDialogScenarios(pack) {
+    if (!pack) return { levels: [], activeLevel: '', scenarios: [] };
+    const levels = Array.from(new Set((pack.modules || []).slice().sort((a, b) => (a.order || 0) - (b.order || 0)).map((m) => m.level).filter(Boolean)));
+    const prof = Store.getProficiencyMeta(state, state.activeLang, pack.language && pack.language.roadmap_levels);
+    const defaultLevel = (prof && prof.allowedLevels && prof.allowedLevels.find((lv) => levels.includes(lv))) || levels[0] || 'A1';
+    if (!ui.dialogLevel || !levels.includes(ui.dialogLevel)) {
+      ui.dialogLevel = defaultLevel;
+      ui.dialogScenarioIdx = 0;
+      ui.dialogSeenIndices = [0];
+    }
+    const scenarios = (CE && typeof CE.buildRoleplayScenariosForLevel === 'function')
+      ? CE.buildRoleplayScenariosForLevel(pack, ui.dialogLevel, 20)
+      : (pack.dialogs || []);
+    return { levels, activeLevel: ui.dialogLevel, scenarios };
+  }
+
   function renderDialogs() {
     const pack = getActivePack();
     if (!pack) return renderMissingPackState('Dialog Role-Play');
 
-    if (!pack.dialogs.length) {
+    const { levels, activeLevel, scenarios } = getDialogScenarios(pack);
+    if (!scenarios.length) {
       return `<div class="empty-state"><h1>Belum ada dialog</h1><p>Tambahkan skrip dialog melalui Import JSON.</p></div>`;
     }
-    const activeDialog = pack.dialogs.find((d) => d.id === ui.dialogId) || pack.dialogs[0];
+    const safeIdx = Math.max(0, Math.min(ui.dialogScenarioIdx || 0, scenarios.length - 1));
+    ui.dialogScenarioIdx = safeIdx;
+    const activeDialog = scenarios[safeIdx];
     ui.dialogId = activeDialog.id;
+    ui.activeDialogObj = activeDialog;
+    const isRtl = state.activeLang === 'ar';
 
-    const selectOpts = pack.dialogs.map((d) =>
-      `<option value="${esc(d.id)}" ${d.id === activeDialog.id ? 'selected' : ''}>${esc(d.title)}</option>`
+    const levelOpts = levels.map((lv) =>
+      `<option value="${esc(lv)}" ${lv === activeLevel ? 'selected' : ''}>Level ${esc(lv)} (20+ skenario)</option>`
     ).join('');
 
-    const linesHtml = activeDialog.lines.map((line, idx) => {
-      const roleName = activeDialog.roles[line.role] || line.role;
+    const linesHtml = (activeDialog.lines || []).map((line, idx) => {
+      const roleName = (activeDialog.roles && activeDialog.roles[line.role]) || line.role;
       const isUserTurn = ui.dialogRoleMode !== 'all' && line.role === ui.dialogRoleMode;
       const key = `${activeDialog.id}-${idx}`;
       const isRevealed = !isUserTurn || Boolean(ui.dialogRevealed[key]);
@@ -3916,8 +3963,8 @@
           <div style="flex:1;min-width:0;">
             <div class="dialog-speaker">${esc(roleName)} (${esc(line.role)})</div>
             ${isRevealed ? `
-              <div class="dialog-native">${esc(line.native)}</div>
-              ${ui.dialogShowRomaji ? `<div class="dialog-romaji">${esc(line.romaji)}</div>` : ''}
+              <div class="dialog-native" ${isRtl ? 'dir="rtl"' : ''}>${esc(line.native)}</div>
+              ${(ui.dialogShowRomaji && line.romaji) ? `<div class="dialog-romaji">${esc(line.romaji)}</div>` : ''}
             ` : `
               <div style="padding:10px 12px;background:var(--accent-soft);border-radius:var(--radius-sm);margin:6px 0;">
                 <div style="font-size:0.84rem;font-weight:600;color:var(--accent-text);margin-bottom:4px;">Giliran Anda berbicara:</div>
@@ -3926,13 +3973,13 @@
               </div>
             `}
             ${(ui.dialogShowTrans && isRevealed) ? `<div class="dialog-trans">${esc(line.translation_id)}</div>` : ''}
-            ${line.notes ? `<div class="dialog-note">Catatan: ${esc(line.notes)}</div>` : ''}
+            ${line.notes ? `<div class="dialog-note">${esc(line.notes)}</div>` : ''}
           </div>
           <div class="dialog-line-actions">
             <button type="button" class="audio-btn" data-speak="${esc(line.native)}" aria-label="Dengarkan baris dialog ${idx + 1}">
               ${ICONS.speaker}
             </button>
-            <button type="button" class="btn-ghost btn-sm" data-action="mine-from-dialog" data-idx="${idx}" title="Tambang kalimat ini ke Kartu SRS">
+            <button type="button" class="btn-ghost btn-sm" data-action="mine-from-dialog" data-idx="${idx}" title="Tambang kalimat ini ke Kartu Hafalan">
               Tambang
             </button>
           </div>
@@ -3945,39 +3992,209 @@
       <div class="section-header">
         <div>
           <h1 class="page-title">Dialog Role-Play</h1>
-          <p class="page-sub">Latih percakapan nyata dengan memilih peran Anda agar teks asli disembunyikan sampai Anda siap mengeceknya.</p>
+          <p class="page-sub">Pilih levelmu dan latih berbagai skenario percakapan nyata. Klik Ganti Percakapan untuk mengacak dari ${scenarios.length} skenario.</p>
         </div>
-        <select id="dialog-select" class="lang-select" style="width:auto;min-width:230px;" aria-label="Pilih skrip dialog">${selectOpts}</select>
+        <div class="toolbar-group">
+          <select id="dialog-level-select" class="lang-select" style="width:auto;min-width:190px;" aria-label="Pilih level dialog">${levelOpts}</select>
+          <button type="button" class="btn-primary btn-sm" data-action="dialog-refresh" title="Acak percakapan baru di level ini">
+            ${ICONS.refresh}
+            <span>Ganti Percakapan</span>
+          </button>
+        </div>
       </div>
 
       <div class="card" style="margin-bottom:18px;">
-        <div class="toolbar-row" style="margin-bottom:10px;">
+        <div class="dialog-scenario-bar">
           <div>
             <div class="toolbar-group" style="margin-bottom:4px;">
-              <h2 style="font-size:1.1rem;font-weight:700;">${esc(activeDialog.title)}</h2>
-              <span class="tag ${activeDialog.register === 'polite' ? 'jade' : 'amber'}">${activeDialog.register === 'polite' ? 'Sopan' : 'Kasual'}</span>
+              <span class="tag accent">Level ${esc(activeLevel)} · Skenario ${safeIdx + 1}/${scenarios.length}</span>
+              ${activeDialog.register ? `<span class="tag jade">${activeDialog.register === 'polite' ? 'Sopan' : 'Kasual'}</span>` : ''}
             </div>
-            <p class="kpi-label">${esc(activeDialog.situation)}</p>
+            <h2 style="font-size:1.15rem;font-weight:700;margin:4px 0 2px;">${esc(activeDialog.title)}</h2>
+            ${activeDialog.situation ? `<p class="kpi-label">${esc(activeDialog.situation)}</p>` : `<p class="kpi-label">Peran: ${esc((activeDialog.roles && activeDialog.roles.A) || 'A')} &amp; ${esc((activeDialog.roles && activeDialog.roles.B) || 'B')}</p>`}
+          </div>
+          <div class="toolbar-group">
+            <button type="button" class="btn-secondary btn-sm" data-action="dialog-prev" aria-label="Skenario sebelumnya">&larr; Sebelumnya</button>
+            <button type="button" class="btn-secondary btn-sm" data-action="dialog-next" aria-label="Skenario berikutnya">Berikutnya &rarr;</button>
           </div>
         </div>
 
-        <div class="toolbar-row" style="margin-bottom:0;">
+        <div class="toolbar-row" style="margin-bottom:0;margin-top:12px;">
           <div class="segmented" role="group" aria-label="Mode peran dialog">
             <button type="button" class="seg-btn ${ui.dialogRoleMode === 'all' ? 'active' : ''}" data-action="dialog-role" data-val="all">Semua</button>
-            <button type="button" class="seg-btn ${ui.dialogRoleMode === 'A' ? 'active' : ''}" data-action="dialog-role" data-val="A">Saya Peran A (${esc(activeDialog.roles.A)})</button>
-            <button type="button" class="seg-btn ${ui.dialogRoleMode === 'B' ? 'active' : ''}" data-action="dialog-role" data-val="B">Saya Peran B (${esc(activeDialog.roles.B)})</button>
+            <button type="button" class="seg-btn ${ui.dialogRoleMode === 'A' ? 'active' : ''}" data-action="dialog-role" data-val="A">Peran A (${esc((activeDialog.roles && activeDialog.roles.A) || 'A')})</button>
+            <button type="button" class="seg-btn ${ui.dialogRoleMode === 'B' ? 'active' : ''}" data-action="dialog-role" data-val="B">Peran B (${esc((activeDialog.roles && activeDialog.roles.B) || 'B')})</button>
           </div>
 
           <div class="toolbar-group">
             ${renderAudioSpeedToggle()}
-            <button type="button" class="chip ${ui.dialogShowRomaji ? 'active' : ''}" data-action="dialog-toggle-romaji" aria-pressed="${ui.dialogShowRomaji}">Romaji</button>
+            <button type="button" class="chip ${ui.dialogShowRomaji ? 'active' : ''}" data-action="dialog-toggle-romaji" aria-pressed="${ui.dialogShowRomaji}">Cara Baca</button>
             <button type="button" class="chip ${ui.dialogShowTrans ? 'active' : ''}" data-action="dialog-toggle-trans" aria-pressed="${ui.dialogShowTrans}">Terjemahan</button>
           </div>
         </div>
       </div>
 
       <div class="dialog-stream">${linesHtml}</div>
-      ${renderNextStepBar('Latih pemahaman membaca teks pendek', 'Ketuk kata asing pada bacaan untuk langsung menyimpannya ke deck SRS.', 'Lanjut ke Bacaan Klik-Kata', 'readings')}
+      ${renderNextStepBar('Latih menyusun kalimat secara aktif', 'Coba Studio Susun Kalimat sesuai levelmu lengkap dengan panduan urutan kata.', 'Buka Susun Kalimat', 'sentence')}
+    `;
+  }
+
+  // ==========================================================================
+  // VIEW 5B: STUDIO SUSUN KALIMAT PER LEVEL + PANDUAN (GUIDE)
+  // ==========================================================================
+  function ensureSentenceBuilderSession(pack, forceRebuild) {
+    if (!pack) return { levels: [], activeLevel: '', items: [] };
+    const levels = Array.from(new Set((pack.modules || []).slice().sort((a, b) => (a.order || 0) - (b.order || 0)).map((m) => m.level).filter(Boolean)));
+    const prof = Store.getProficiencyMeta(state, state.activeLang, pack.language && pack.language.roadmap_levels);
+    const defaultLevel = (prof && prof.allowedLevels && prof.allowedLevels.find((lv) => levels.includes(lv))) || levels[0] || 'A1';
+    if (!ui.sbLevel || !levels.includes(ui.sbLevel)) {
+      ui.sbLevel = defaultLevel;
+      forceRebuild = true;
+    }
+    if (forceRebuild || !Array.isArray(ui.sbItems) || ui.sbItems.length === 0) {
+      ui.sbItems = (CE && typeof CE.buildSentenceBuilderSession === 'function')
+        ? CE.buildSentenceBuilderSession(pack, ui.sbLevel, ui.sbSeed || 0, 10)
+        : [];
+      ui.sbIdx = 0;
+      ui.sbPlaced = [];
+      ui.sbChecked = false;
+      ui.sbCorrect = false;
+      ui.sbScore = 0;
+      ui.sbHintsUsed = 0;
+    }
+    return { levels, activeLevel: ui.sbLevel, items: ui.sbItems };
+  }
+
+  function renderSentenceBuilder() {
+    const pack = getActivePack();
+    if (!pack) return renderMissingPackState('Susun Kalimat');
+
+    const { levels, activeLevel, items } = ensureSentenceBuilderSession(pack, false);
+    const meta = getCatalogMeta(state.activeLang);
+    const guide = (CE && typeof CE.getWordOrderGuide === 'function')
+      ? CE.getWordOrderGuide(state.activeLang)
+      : { formula: 'Subjek + Kata Kerja + Objek', tips: [] };
+    const isRtl = state.activeLang === 'ar';
+
+    const levelOpts = levels.map((lv) =>
+      `<option value="${esc(lv)}" ${lv === activeLevel ? 'selected' : ''}>Level ${esc(lv)}</option>`
+    ).join('');
+
+    if (!items.length) {
+      return `
+        ${renderStudyBreadcrumb('Susun Kalimat')}
+        <div class="empty-state">
+          <h1>Belum ada kalimat untuk level ini</h1>
+          <p>Pilih level lain atau klik Sesi Baru untuk memuat latihan susun kalimat.</p>
+        </div>
+      `;
+    }
+
+    const finished = ui.sbIdx >= items.length;
+    if (finished) {
+      const pct = Math.round((ui.sbScore / items.length) * 100);
+      return `
+        ${renderStudyBreadcrumb('Susun Kalimat')}
+        <article class="card lesson-summary-card">
+          <span class="tag jade" style="margin-bottom:8px;">Sesi Selesai · Level ${esc(activeLevel)}</span>
+          <h1 class="page-title" style="margin-bottom:6px;">Skor Susun Kalimat: ${ui.sbScore}/${items.length} (${pct}%)</h1>
+          <p class="page-sub" style="margin-bottom:18px;">Mantap! Kamu baru saja melatih menyusun ${items.length} kalimat utuh bahasa ${esc(meta.name_id)}.</p>
+          <div class="toolbar-group" style="justify-content:center;">
+            <button type="button" class="btn-primary" data-action="sb-refresh">${ICONS.refresh}<span>Mulai 10 Kalimat Baru</span></button>
+            <button type="button" class="btn-secondary" data-nav="dialogs">Coba Dialog Role-Play</button>
+          </div>
+        </article>
+      `;
+    }
+
+    const item = items[ui.sbIdx];
+    const placedIndices = ui.sbPlaced || [];
+    const placedSet = new Set(placedIndices);
+    const placedTokens = placedIndices.map((idx) => item.scrambled[idx]);
+    const canCheck = placedIndices.length === item.tokens.length && !ui.sbChecked;
+
+    return `
+      ${renderStudyBreadcrumb('Susun Kalimat')}
+      <div class="section-header">
+        <div>
+          <h1 class="page-title">Studio Susun Kalimat</h1>
+          <p class="page-sub">Susun potongan kata menjadi kalimat bahasa ${esc(meta.name_id)} yang tepat sesuai levelmu. Nyalakan Panduan kapan saja jika bingung.</p>
+        </div>
+        <div class="toolbar-group">
+          <select id="sb-level-select" class="lang-select" style="width:auto;min-width:130px;" aria-label="Pilih level susun kalimat">${levelOpts}</select>
+          <button type="button" class="chip ${ui.sbShowGuide ? 'active' : ''}" data-action="sb-toggle-guide" aria-pressed="${ui.sbShowGuide}">
+            Panduan: ${ui.sbShowGuide ? 'Aktif' : 'Mati'}
+          </button>
+          <button type="button" class="btn-secondary btn-sm" data-action="sb-refresh" title="Acak 10 kalimat baru">
+            ${ICONS.refresh}
+            <span>Sesi Baru</span>
+          </button>
+        </div>
+      </div>
+
+      ${ui.sbShowGuide ? `
+        <aside class="card sb-guide-box" aria-label="Panduan menyusun kalimat">
+          <div class="toolbar-row" style="margin-bottom:8px;">
+            <span class="tag accent">Panduan Pola Kalimat · ${esc(meta.name_id)}</span>
+            <button type="button" class="btn-secondary btn-sm" data-action="sb-hint-word" ${ui.sbChecked || placedIndices.length >= item.tokens.length ? 'disabled' : ''}>
+              Bantu 1 Kata
+            </button>
+          </div>
+          <div class="sb-guide-formula">${esc(guide.formula)}</div>
+          <ul class="sb-guide-tips">
+            ${(guide.tips || []).map((t) => `<li>${esc(t)}</li>`).join('')}
+            <li><strong>Kata kunci kalimat ini:</strong> <span ${isRtl ? 'dir="rtl"' : ''}>${esc(item.anchorFront)}</span>${item.anchorReading ? ` <em>(${esc(item.anchorReading)})</em>` : ''} = ${esc(item.anchorMeaning)}.</li>
+            <li><strong>Struktur:</strong> ${esc(item.patternHint)}</li>
+          </ul>
+        </aside>
+      ` : ''}
+
+      <article class="card sb-stage">
+        <div class="toolbar-row" style="margin-bottom:10px;">
+          <span class="tag">Kalimat ${ui.sbIdx + 1} / ${items.length} · Level ${esc(activeLevel)}</span>
+          <div class="toolbar-group">
+            ${renderAudioSpeedToggle()}
+            <button type="button" class="btn-secondary btn-sm" data-speak="${esc(item.targetNative)}">
+              ${ICONS.speaker}
+              <span>Dengar Kalimat</span>
+            </button>
+          </div>
+        </div>
+
+        <p class="kpi-label" style="margin-bottom:4px;">Susun terjemahan dari kalimat ini:</p>
+        <h2 class="sb-prompt">${esc(item.translationId)}</h2>
+
+        <div class="sb-answer-zone ${ui.sbChecked ? (ui.sbCorrect ? 'is-correct' : 'is-wrong') : ''}" ${isRtl ? 'dir="rtl"' : ''} aria-label="Susunan jawabanmu">
+          ${placedTokens.length ? placedIndices.map((tokIdx, pos) => `
+            <button type="button" class="sb-chip is-placed" data-action="sb-remove-token" data-pos="${pos}" ${ui.sbChecked ? 'disabled' : ''}>${esc(item.scrambled[tokIdx])}</button>
+          `).join('') : `<span class="sb-placeholder">Ketuk potongan kata di bawah sesuai urutan yang benar...</span>`}
+        </div>
+
+        <div class="sb-chip-bank" ${isRtl ? 'dir="rtl"' : ''} aria-label="Pilihan potongan kata">
+          ${item.scrambled.map((tok, idx) => `
+            <button type="button" class="sb-chip ${placedSet.has(idx) ? 'is-used' : ''}" data-action="sb-pick-token" data-idx="${idx}" ${placedSet.has(idx) || ui.sbChecked ? 'disabled' : ''}>${esc(tok)}</button>
+          `).join('')}
+        </div>
+
+        ${ui.sbChecked ? `
+          <div class="sb-feedback ${ui.sbCorrect ? 'is-correct' : 'is-wrong'}">
+            <strong>${ui.sbCorrect ? 'Tepat sekali! (+10 XP)' : 'Belum tepat, cek urutan aslinya:'}</strong>
+            <div class="sb-feedback-answer" ${isRtl ? 'dir="rtl"' : ''}>${esc(item.targetNative)}</div>
+          </div>
+        ` : ''}
+
+        <div class="toolbar-row" style="margin-top:16px;margin-bottom:0;">
+          <div class="toolbar-group">
+            <button type="button" class="btn-ghost btn-sm" data-action="sb-clear" ${ui.sbChecked || !placedIndices.length ? 'disabled' : ''}>Ulang Susunan</button>
+            ${!ui.sbShowGuide ? `<button type="button" class="btn-ghost btn-sm" data-action="sb-hint-word" ${ui.sbChecked || placedIndices.length >= item.tokens.length ? 'disabled' : ''}>Bantu 1 Kata</button>` : ''}
+          </div>
+          <div>
+            ${!ui.sbChecked
+              ? `<button type="button" class="btn-primary" data-action="sb-check" ${canCheck ? '' : 'disabled'}>Cek Jawaban</button>`
+              : `<button type="button" class="btn-primary" data-action="sb-next">${ui.sbIdx + 1 < items.length ? 'Kalimat Berikutnya &rarr;' : 'Lihat Hasil Sesi'}</button>`}
+          </div>
+        </div>
+      </article>
     `;
   }
 
@@ -4125,27 +4342,44 @@
     const pack = getActivePack();
     if (!pack) return renderMissingPackState('Katalog Tata Bahasa');
 
-    const q = ui.grammarQuery.trim().toLowerCase();
-    const list = pack.grammar.filter((g) => {
+    const allGrammar = Array.isArray(pack.grammar) ? pack.grammar : [];
+    const levels = Array.from(new Set(allGrammar.map((g) => g && g.level).filter(Boolean)));
+    if (ui.grammarLevel !== 'ALL' && !levels.includes(ui.grammarLevel)) {
+      ui.grammarLevel = 'ALL';
+    }
+    const levelOpts = [`<option value="ALL" ${ui.grammarLevel === 'ALL' ? 'selected' : ''}>Semua Level (${allGrammar.length})</option>`]
+      .concat(levels.map((lv) => {
+        const cnt = allGrammar.filter((g) => g && g.level === lv).length;
+        return `<option value="${esc(lv)}" ${ui.grammarLevel === lv ? 'selected' : ''}>Level ${esc(lv)} (${cnt})</option>`;
+      })).join('');
+
+    const q = (ui.grammarQuery || '').trim().toLowerCase();
+    const list = allGrammar.filter((g) => {
+      if (!g) return false;
+      if (ui.grammarLevel !== 'ALL' && g.level !== ui.grammarLevel) return false;
       if (!q) return true;
-      return g.pattern.toLowerCase().includes(q) ||
-        g.formula.toLowerCase().includes(q) ||
-        g.meaning_id.toLowerCase().includes(q);
+      return String(g.pattern || '').toLowerCase().includes(q) ||
+        String(g.formula || '').toLowerCase().includes(q) ||
+        String(g.meaning_id || '').toLowerCase().includes(q);
     });
 
-    const cardsHtml = list.length > 0 ? list.map((g) => `
+    const cardsHtml = list.length > 0 ? list.map((g) => {
+      const examples = Array.isArray(g.examples)
+        ? g.examples
+        : (g.example_native ? [{ native: g.example_native, romaji: g.example_romaji || '', translation_id: g.example_id || '' }] : []);
+      return `
       <article class="card">
         <div class="toolbar-row" style="margin-bottom:6px;">
           <div class="toolbar-group">
-            <span class="tag accent">${esc(g.level)}</span>
-            <h2 style="font-size:1.2rem;font-weight:700;">${esc(g.pattern)}</h2>
+            <span class="tag accent">${esc(g.level || 'Umum')}</span>
+            <h2 style="font-size:1.2rem;font-weight:700;">${esc(g.pattern || 'Pola Kalimat')}</h2>
           </div>
-          ${(g.related_quiz_ids && g.related_quiz_ids.length) ? `
+          ${(Array.isArray(g.related_quiz_ids) && g.related_quiz_ids.length) ? `
             <button type="button" class="btn-primary btn-sm" data-action="grammar-drill" data-ids="${esc(g.related_quiz_ids.join(','))}">Latih Pola Ini</button>
           ` : ''}
         </div>
-        <div class="grammar-formula">${esc(g.formula)}</div>
-        <p style="font-size:0.94rem;">${esc(g.meaning_id)}</p>
+        ${g.formula ? `<div class="grammar-formula">${esc(g.formula)}</div>` : ''}
+        <p style="font-size:0.94rem;">${esc(g.meaning_id || '')}</p>
 
         ${g.common_mistakes_id ? `
           <div class="pitfall-box">
@@ -4154,23 +4388,26 @@
           </div>
         ` : ''}
 
-        <div style="display:flex;flex-direction:column;gap:8px;margin-top:12px;">
-          ${g.examples.map((ex) => `
-            <div class="srs-example">
-              <div>
-                <div style="font-weight:600;">${esc(ex.native)}</div>
-                <div style="font-size:0.82rem;color:var(--ink-muted);font-style:italic;">${esc(ex.romaji)}</div>
-                <div style="font-size:0.86rem;color:var(--ink-muted);">${esc(ex.translation_id)}</div>
+        ${examples.length > 0 ? `
+          <div style="display:flex;flex-direction:column;gap:8px;margin-top:12px;">
+            ${examples.map((ex) => `
+              <div class="srs-example">
+                <div>
+                  <div style="font-weight:600;">${esc(ex.native || '')}</div>
+                  ${ex.romaji ? `<div style="font-size:0.82rem;color:var(--ink-muted);font-style:italic;">${esc(ex.romaji)}</div>` : ''}
+                  <div style="font-size:0.86rem;color:var(--ink-muted);">${esc(ex.translation_id || '')}</div>
+                </div>
+                ${ex.native ? `<button type="button" class="audio-btn" data-speak="${esc(ex.native)}" aria-label="Dengarkan contoh kalimat">${ICONS.speaker}</button>` : ''}
               </div>
-              <button type="button" class="audio-btn" data-speak="${esc(ex.native)}" aria-label="Dengarkan contoh kalimat">${ICONS.speaker}</button>
-            </div>
-          `).join('')}
-        </div>
+            `).join('')}
+          </div>
+        ` : ''}
       </article>
-    `).join('') : `
+    `;
+    }).join('') : `
       <div class="empty-state">
         <h2>Pola tidak ditemukan</h2>
-        <p>Tidak ada tata bahasa yang cocok dengan "${esc(ui.grammarQuery)}".</p>
+        <p>Tidak ada tata bahasa yang cocok dengan filter atau pencarian saat ini.</p>
       </div>
     `;
 
@@ -4179,15 +4416,18 @@
       <div class="section-header">
         <div>
           <h1 class="page-title">Katalog Tata Bahasa</h1>
-          <p class="page-sub">Pola inti lengkap dengan jebakan umum pelajar Indonesia dan tombol drill quiz langsung.</p>
+          <p class="page-sub">Pola inti lengkap dengan jebakan umum pelajar Indonesia dan tombol latihan langsung.</p>
         </div>
-        <div style="min-width:240px;flex:0 1 320px;">
-          <label for="grammar-search" class="sr-only">Cari pola tata bahasa</label>
-          <input id="grammar-search" type="search" class="phonetic-input" value="${esc(ui.grammarQuery)}" placeholder="Cari pola, rumus, atau arti...">
+        <div class="toolbar-group">
+          <select id="grammar-level-select" class="lang-select" style="width:auto;min-width:155px;" aria-label="Filter level tata bahasa">${levelOpts}</select>
+          <div style="min-width:200px;flex:0 1 260px;">
+            <label for="grammar-search" class="sr-only">Cari pola tata bahasa</label>
+            <input id="grammar-search" type="search" class="phonetic-input" value="${esc(ui.grammarQuery)}" placeholder="Cari pola, rumus, atau arti...">
+          </div>
         </div>
       </div>
       <div class="grammar-list">${cardsHtml}</div>
-      ${renderNextStepBar('Sudah menguasai materi modul ini?', 'Kembali ke Jalur Modul untuk menandai modul selesai dan membuka tahap berikutnya.', 'Buka Jalur Modul', 'modules')}
+      ${renderNextStepBar('Latih pola yang baru dipelajari', 'Praktikkan langsung urutan kata di Studio Susun Kalimat lengkap dengan panduan.', 'Buka Susun Kalimat', 'sentence')}
     `;
   }
 
@@ -6019,6 +6259,7 @@
         case 'alphabet': html = renderAlphabet(); break;
         case 'modules': html = renderModules(); break;
         case 'flashcards': html = renderFlashcards(); break;
+        case 'sentence': html = renderSentenceBuilder(); break;
         case 'conjugation': html = renderConjugation(); break;
         case 'quiz': html = renderQuiz(); break;
         case 'dialogs': html = renderDialogs(); break;
@@ -7041,9 +7282,139 @@
           }
           break;
         }
+        case 'dialog-refresh': {
+          const pack = getActivePack();
+          const { scenarios } = getDialogScenarios(pack);
+          if (scenarios.length > 1) {
+            let seen = Array.isArray(ui.dialogSeenIndices) ? ui.dialogSeenIndices.slice() : [ui.dialogScenarioIdx || 0];
+            let unseen = [];
+            for (let i = 0; i < scenarios.length; i++) {
+              if (!seen.includes(i)) unseen.push(i);
+            }
+            if (!unseen.length) {
+              seen = [ui.dialogScenarioIdx || 0];
+              for (let i = 0; i < scenarios.length; i++) {
+                if (i !== (ui.dialogScenarioIdx || 0)) unseen.push(i);
+              }
+            }
+            const nextIdx = unseen[Math.floor(Math.random() * unseen.length)];
+            seen.push(nextIdx);
+            ui.dialogSeenIndices = seen;
+            ui.dialogScenarioIdx = nextIdx;
+            ui.dialogRevealed = {};
+            renderView();
+          }
+          break;
+        }
+        case 'dialog-prev': {
+          const pack = getActivePack();
+          const { scenarios } = getDialogScenarios(pack);
+          if (scenarios.length > 1) {
+            ui.dialogScenarioIdx = (ui.dialogScenarioIdx - 1 + scenarios.length) % scenarios.length;
+            ui.dialogRevealed = {};
+            renderView();
+          }
+          break;
+        }
+        case 'dialog-next': {
+          const pack = getActivePack();
+          const { scenarios } = getDialogScenarios(pack);
+          if (scenarios.length > 1) {
+            ui.dialogScenarioIdx = (ui.dialogScenarioIdx + 1) % scenarios.length;
+            ui.dialogRevealed = {};
+            renderView();
+          }
+          break;
+        }
+        case 'sb-toggle-guide':
+          ui.sbShowGuide = !ui.sbShowGuide;
+          renderView();
+          break;
+        case 'sb-refresh': {
+          const pack = getActivePack();
+          ui.sbSeed = (ui.sbSeed || 0) + 1;
+          ensureSentenceBuilderSession(pack, true);
+          renderView();
+          break;
+        }
+        case 'sb-pick-token': {
+          if (ui.sbChecked) break;
+          const idx = Number(actEl.getAttribute('data-idx'));
+          if (!Number.isNaN(idx) && !(ui.sbPlaced || []).includes(idx)) {
+            ui.sbPlaced = (ui.sbPlaced || []).concat(idx);
+            renderView();
+          }
+          break;
+        }
+        case 'sb-remove-token': {
+          if (ui.sbChecked) break;
+          const pos = Number(actEl.getAttribute('data-pos'));
+          if (!Number.isNaN(pos) && Array.isArray(ui.sbPlaced)) {
+            ui.sbPlaced.splice(pos, 1);
+            renderView();
+          }
+          break;
+        }
+        case 'sb-clear':
+          if (!ui.sbChecked) {
+            ui.sbPlaced = [];
+            renderView();
+          }
+          break;
+        case 'sb-hint-word': {
+          if (ui.sbChecked) break;
+          const item = (ui.sbItems || [])[ui.sbIdx];
+          if (!item) break;
+          const placed = (ui.sbPlaced || []).slice();
+          // Fix any wrong prefix first, then place the next correct token
+          let validPrefix = 0;
+          while (validPrefix < placed.length && item.scrambled[placed[validPrefix]] === item.tokens[validPrefix]) {
+            validPrefix += 1;
+          }
+          const cleanPlaced = placed.slice(0, validPrefix);
+          const nextNeeded = item.tokens[validPrefix];
+          if (nextNeeded !== undefined) {
+            const usedSet = new Set(cleanPlaced);
+            const foundIdx = item.scrambled.findIndex((tok, i) => tok === nextNeeded && !usedSet.has(i));
+            if (foundIdx !== -1) {
+              cleanPlaced.push(foundIdx);
+              ui.sbPlaced = cleanPlaced;
+              ui.sbHintsUsed = (ui.sbHintsUsed || 0) + 1;
+              renderView();
+            }
+          }
+          break;
+        }
+        case 'sb-check': {
+          const item = (ui.sbItems || [])[ui.sbIdx];
+          if (!item || ui.sbChecked) break;
+          const built = (ui.sbPlaced || []).map((idx) => item.scrambled[idx]);
+          const ok = built.join('|') === item.tokens.join('|');
+          ui.sbChecked = true;
+          ui.sbCorrect = ok;
+          if (ok) {
+            ui.sbScore = (ui.sbScore || 0) + 1;
+            Store.addXP(state, state.activeLang, 10);
+            spawnFloatingXp(10);
+            const log = Store.ensureDayLog(state, Store.getTodayKey(0));
+            log.cards = (log.cards || 0) + 1;
+            await persistState();
+            renderChrome();
+          }
+          renderView();
+          break;
+        }
+        case 'sb-next':
+          ui.sbIdx = (ui.sbIdx || 0) + 1;
+          ui.sbPlaced = [];
+          ui.sbChecked = false;
+          ui.sbCorrect = false;
+          renderView();
+          global.scrollTo({ top: 0, behavior: 'auto' });
+          break;
         case 'mine-from-dialog': {
           const pack = getActivePack();
-          const activeDialog = pack && pack.dialogs.find((d) => d.id === ui.dialogId);
+          const activeDialog = ui.activeDialogObj || (pack && pack.dialogs.find((d) => d.id === ui.dialogId));
           const idx = Number(actEl.getAttribute('data-idx'));
           const line = activeDialog && activeDialog.lines[idx];
           if (line) {
@@ -7244,6 +7615,20 @@
         ui.quizModule = ev.target.value;
         ui.quizFilterIds = null;
         rebuildQuizSession();
+        renderView();
+      } else if (id === 'dialog-level-select') {
+        ui.dialogLevel = ev.target.value;
+        ui.dialogScenarioIdx = 0;
+        ui.dialogSeenIndices = [0];
+        ui.dialogRevealed = {};
+        renderView();
+      } else if (id === 'sb-level-select') {
+        ui.sbLevel = ev.target.value;
+        ui.sbSeed = 0;
+        ensureSentenceBuilderSession(getActivePack(), true);
+        renderView();
+      } else if (id === 'grammar-level-select') {
+        ui.grammarLevel = ev.target.value;
         renderView();
       } else if (id === 'dialog-select') {
         ui.dialogId = ev.target.value;
