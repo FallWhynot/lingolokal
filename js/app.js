@@ -1694,24 +1694,151 @@
     return out;
   }
 
-  function startGuidedLesson(modId) {
+  function startGuidedLesson(modId, unitIndexArg) {
     const pack = getActivePack();
     if (!pack) return;
     const mod = pack.modules.find((m) => m.id === modId);
     if (!mod) return;
     currentView = 'modules';
     ui.lessonModId = mod.id;
-    ui.lessonStep = 1;
-    ui.lessonCardIdx = 0;
-    ui.lessonCardFlipped = false;
-    ui.lessonCardFlipAnim = false;
-    ui.lessonQuizList = buildLessonQuizzes(pack, mod);
-    ui.lessonQuizIdx = 0;
-    ui.lessonQuizPicked = null;
-    ui.lessonQuizScore = 0;
+    const syllabus = CE && CE.buildLevelSyllabus ? CE.buildLevelSyllabus(pack, mod.id, 22) : [];
+    ui.courseSyllabus = syllabus;
+
+    // If caller passed a specific unitIndex (including '0'), jump straight into that Pertemuan.
+    // Otherwise open the Level Syllabus view so the learner sees all Pertemuan in this level.
+    if (unitIndexArg !== undefined && unitIndexArg !== null && unitIndexArg !== '') {
+      const idx = Math.max(0, Math.min(Number(unitIndexArg) || 0, Math.max(0, syllabus.length - 1)));
+      startCourseUnit(pack, mod, syllabus[idx] || null);
+      return;
+    }
+
+    ui.courseActiveUnitIdx = null;
+    ui.lessonStep = 0; // 0 = Level Syllabus view
     renderChrome();
     renderView(true);
     global.scrollTo({ top: 0, behavior: 'auto' });
+  }
+
+  function startCourseUnit(pack, mod, unit) {
+    if (!unit) return;
+    ui.lessonModId = mod.id;
+    ui.courseActiveUnitIdx = unit.unitIndex;
+    ui.courseUnit = unit;
+    ui.lessonStep = 1; // 1..6 stages, 7 = exam summary / mastery gate
+
+    // Stage 1: Grammar Deep-Dive + Concept Checks
+    ui.courseDeepDive = CE && CE.buildGrammarDeepDive ? CE.buildGrammarDeepDive(pack, unit) : { sections: [], conceptChecks: [] };
+    ui.courseConceptPicked = {};
+
+    // Stage 2: Categorized Vocab
+    ui.courseVocabGroups = CE && CE.buildCategorizedVocab ? CE.buildCategorizedVocab(unit) : [];
+
+    // Stage 3: Listening Check + Active Recall with Re-Queue
+    const lr = CE && CE.buildListeningAndRecallSet ? CE.buildListeningAndRecallSet(pack, unit) : { listening: [], recallQueueIds: [] };
+    ui.courseListening = lr.listening || [];
+    ui.courseListenIdx = 0;
+    ui.courseListenPicked = null;
+    ui.courseRecallQueue = (lr.recallQueueIds || []).slice();
+    ui.courseRecallDone = 0;
+    ui.courseRecallTotal = ui.courseRecallQueue.length;
+    ui.courseRecallSub = ui.courseListening.length > 0 ? 'listening' : 'recall';
+    ui.lessonCardFlipped = false;
+    ui.lessonCardFlipAnim = false;
+
+    // Stage 4: Context & Comprehension
+    ui.courseContext = CE && CE.buildContextComprehension ? CE.buildContextComprehension(pack, unit) : { title: '', isDialog: false, lines: [], questions: [] };
+    ui.courseCtxHideTrans = false;
+    ui.courseCtxPicked = {};
+
+    // Stage 5: Active Production (Sentence Builder + Cloze Typing)
+    ui.courseProdList = CE && CE.buildProductionExercises ? CE.buildProductionExercises(pack, unit) : [];
+    ui.courseProdIdx = 0;
+    ui.courseProdBuilt = [];
+    ui.courseProdTyped = '';
+    ui.courseProdHintChars = 0;
+    ui.courseProdResult = null;
+    ui.courseProdScore = 0;
+
+    // Stage 6: Mastery Exam (10-12 questions, >= 75% pass)
+    ui.courseExamList = CE && CE.buildLessonMasteryExam ? CE.buildLessonMasteryExam(pack, unit, 10) : [];
+    ui.courseExamIdx = 0;
+    ui.courseExamPicked = null;
+    ui.courseExamScore = 0;
+    ui.courseExamWrong = [];
+    ui.courseExamIsRemedial = false;
+
+    renderChrome();
+    renderView(true);
+    global.scrollTo({ top: 0, behavior: 'auto' });
+  }
+
+  function renderLevelSyllabus(pack, meta, mod) {
+    const syllabus = (CE && CE.buildLevelSyllabus) ? CE.buildLevelSyllabus(pack, mod.id, 22) : [];
+    ui.courseSyllabus = syllabus;
+    const lessonMap = (state.completedLessons && state.completedLessons[state.activeLang]) || {};
+    const passedCount = syllabus.filter((u) => lessonMap[u.id] && lessonMap[u.id].passed).length;
+    const pct = syllabus.length > 0 ? Math.round((passedCount / syllabus.length) * 100) : 0;
+    const totalCards = pack.flashcards.filter((c) => c.module_id === mod.id).length;
+    const title = cleanModuleTitle(mod);
+
+    return `
+      <div class="lesson-shell">
+        <div class="toolbar-row" style="margin-bottom:12px;">
+          <button type="button" class="btn-ghost btn-sm" data-action="lesson-exit">← Kembali ke Peta Belajar</button>
+          <span class="tag accent">${esc(meta.name_id)} · Level ${esc(mod.level)}</span>
+        </div>
+
+        <article class="card" style="margin-bottom:18px;">
+          <div class="toolbar-group" style="margin-bottom:6px;">
+            <span class="tag accent">Silabus Kursus · ${esc(mod.level)}</span>
+            <span class="tag">${syllabus.length} Pertemuan</span>
+            <span class="tag">${totalCards} Kosakata</span>
+            <span class="tag jade">Lulus ${passedCount}/${syllabus.length}</span>
+          </div>
+          <h1 class="page-title" style="margin-bottom:6px;">${esc(title)}</h1>
+          <p class="page-sub" style="margin-bottom:14px;">Setiap pertemuan dirancang menyerupai kelas kursus 6 tahap (Konsep & Tata Bahasa, Kosakata Mendalam 20-25 kata, Listening & Active Recall, Konteks, Produksi Kalimat, dan Ujian Kelulusan minimal 75%). Semua pertemuan bisa dibuka bebas.</p>
+          <div class="progress-track" style="height:8px;">
+            <div class="progress-fill jade" style="width:${pct}%"></div>
+          </div>
+        </article>
+
+        <div class="syllabus-grid">
+          ${syllabus.map((u) => {
+            const rec = lessonMap[u.id] || null;
+            const passed = Boolean(rec && rec.passed);
+            const best = rec && typeof rec.bestScore === 'number' ? rec.bestScore : null;
+            return `
+              <article class="syllabus-unit-card ${passed ? 'is-passed' : ''}">
+                <div class="toolbar-row" style="margin-bottom:6px;">
+                  <span class="tag accent">Pertemuan ${u.unitNumber}</span>
+                  ${passed
+                    ? `<span class="tag jade">${ICONS.check} Lulus (${best}%)</span>`
+                    : best !== null
+                      ? `<span class="tag">Skor terbaik: ${best}%</span>`
+                      : `<span class="tag">${u.estimatedMinutes} menit</span>`}
+                </div>
+                <h2 class="syllabus-unit-title">${esc(u.title)}</h2>
+                <div class="toolbar-group" style="margin:6px 0 10px;">
+                  <span class="kpi-label">${u.cards.length} kosakata</span>
+                  <span class="kpi-label">·</span>
+                  <span class="kpi-label">6 tahap kelas</span>
+                  <span class="kpi-label">·</span>
+                  <span class="kpi-label">Lulus >= 75%</span>
+                </div>
+                <ul class="objective-list" style="margin-bottom:14px;">
+                  ${u.canDo.slice(0, 2).map((o) => `<li>${esc(o)}</li>`).join('')}
+                </ul>
+                <div style="margin-top:auto;">
+                  <button type="button" class="${passed ? 'btn-secondary' : 'btn-primary'}" style="width:100%;" data-action="lesson-start" data-mod="${esc(mod.id)}" data-unit="${u.unitIndex}">
+                    ${passed ? 'Ulangi Pertemuan →' : 'Mulai Pertemuan →'}
+                  </button>
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      </div>
+    `;
   }
 
   function renderGuidedLesson(pack, meta) {
@@ -1720,232 +1847,569 @@
       ui.lessonModId = null;
       return renderModules();
     }
-    const title = cleanModuleTitle(mod);
-    const modCards = pack.flashcards.filter((c) => c.module_id === mod.id);
-    const modNotes = CE ? CE.synthesizeModuleNotes(pack, mod.id) : [];
-    const modDialog = (pack.dialogs || []).find((d) => d.module_id === mod.id) || null;
-    const modReading = CE ? CE.synthesizeModuleReading(pack, mod.id) : ((pack.readings || []).find((r) => r.module_id === mod.id) || null);
-    const hasContext = Boolean(modDialog || (modReading && modReading.sentences && modReading.sentences.length));
+    if (ui.lessonStep === 0 || ui.courseActiveUnitIdx === null || !ui.courseUnit) {
+      return renderLevelSyllabus(pack, meta, mod);
+    }
+
+    const unit = ui.courseUnit;
     const step = ui.lessonStep || 1;
+    const isRtl = state.activeLang === 'ar';
 
     const stepsMeta = [
-      { n: 1, label: 'Materi' },
-      { n: 2, label: 'Kartu' },
-      { n: 3, label: 'Konteks' },
-      { n: 4, label: 'Quiz' },
-      { n: 5, label: 'Selesai' }
+      { n: 1, label: 'Konsep' },
+      { n: 2, label: 'Kosakata' },
+      { n: 3, label: 'Recall' },
+      { n: 4, label: 'Konteks' },
+      { n: 5, label: 'Produksi' },
+      { n: 6, label: 'Ujian' }
     ];
     const stepperHtml = `
-      <div class="lesson-stepper" role="list" aria-label="Tahap pelajaran modul">
+      <div class="lesson-stepper lesson-stepper-6" role="list" aria-label="6 tahap kelas pertemuan">
         ${stepsMeta.map((s) => `
-          <div class="lesson-step-pill ${step === s.n ? 'active' : step > s.n ? 'done' : ''}" role="listitem">
+          <button type="button" class="lesson-step-pill ${step === s.n ? 'active' : step > s.n ? 'done' : ''}" role="listitem" data-action="lesson-step" data-step="${s.n}">
             <span class="mono">${step > s.n ? '✓' : s.n}</span>
             <span>${s.label}</span>
-          </div>
+          </button>
         `).join('')}
       </div>
     `;
 
     let bodyHtml = '';
+
+    // --- STAGE 1: KONSEP & BEDAH TATA BAHASA + CONCEPT CHECK ---
     if (step === 1) {
+      const dd = ui.courseDeepDive || { sections: [], conceptChecks: [] };
+      const pickedMap = ui.courseConceptPicked || {};
+      const checksDone = dd.conceptChecks.filter((q) => pickedMap[q.id] !== undefined).length;
       bodyHtml = `
         <article class="card lesson-card">
           <div class="toolbar-group" style="margin-bottom:6px;">
-            <span class="tag accent">${esc(mod.level)}</span>
-            <span class="tag">${modCards.length} kosakata inti</span>
-            <span class="tag">${ui.lessonQuizList.length} soal quiz</span>
+            <span class="tag accent">Pertemuan ${unit.unitNumber}/${unit.totalUnits} · ${esc(unit.level)}</span>
+            <span class="tag">${unit.cards.length} kosakata</span>
+            <span class="tag">${unit.estimatedMinutes} menit</span>
           </div>
-          <h1 class="page-title" style="margin-bottom:6px;">${esc(title)}</h1>
-          <ul class="objective-list" style="margin-bottom:16px;">
-            ${mod.objectives.map((o) => `<li>${esc(o)}</li>`).join('')}
+          <h1 class="page-title" style="margin-bottom:6px;">${esc(unit.title)}</h1>
+          <p class="page-sub" style="margin-bottom:12px;">Target penguasaan setelah menyelesaikan pertemuan ini:</p>
+          <ul class="objective-list" style="margin-bottom:18px;">
+            ${unit.canDo.map((o) => `<li>${esc(o)}</li>`).join('')}
           </ul>
 
-          <h2 class="lesson-subhead">1. Kosakata Kunci (Ketuk Audio untuk Mendengar)</h2>
-          <div class="lesson-vocab-list">
-            ${modCards.map((c) => {
-              const showRom = c.romaji && c.romaji.trim() !== c.front.trim();
-              return `
-                <div class="lesson-vocab-row">
-                  <div style="min-width:0;">
-                    <div class="lesson-vocab-native">${esc(c.front)}</div>
-                    ${showRom ? `<div class="lesson-vocab-romaji">${esc(c.romaji)}</div>` : ''}
-                    <div class="lesson-vocab-meaning">${esc(c.meaning_id)}</div>
+          <h2 class="lesson-subhead">Bedah Pola & Tata Bahasa</h2>
+          <div class="lesson-grammar-list">
+            ${dd.sections.map((sec) => `
+              <div class="grammar-deep-card">
+                <div class="grammar-deep-pattern">${esc(sec.pattern)}</div>
+                <div class="grammar-deep-meaning">${esc(sec.meaning_id)}</div>
+                ${sec.formula ? `<div class="grammar-deep-formula mono">${esc(sec.formula)}</div>` : ''}
+                <p class="grammar-deep-exp">${esc(sec.explanation_id)}</p>
+                ${sec.examples.length ? `
+                  <div class="grammar-ex-list">
+                    ${sec.examples.map((ex) => `
+                      <div class="grammar-ex-row">
+                        <div style="min-width:0;">
+                          <div class="lesson-vocab-native" style="font-size:1rem;" ${isRtl ? 'dir="rtl"' : ''}>${esc(ex.native)}</div>
+                          ${ex.romaji && ex.romaji !== ex.native ? `<div class="lesson-vocab-romaji">${esc(ex.romaji)}</div>` : ''}
+                          <div class="lesson-vocab-meaning">${esc(ex.id)}</div>
+                        </div>
+                        <button type="button" class="audio-btn" data-speak="${esc(ex.native)}" aria-label="Putar contoh kalimat">${ICONS.speaker}</button>
+                      </div>
+                    `).join('')}
                   </div>
-                  <button type="button" class="audio-btn" data-speak="${esc(c.front)}" aria-label="Putar pelafalan ${esc(c.front)}">${ICONS.speaker}</button>
-                </div>
-              `;
-            }).join('')}
+                ` : ''}
+                ${sec.common_mistakes_id ? `
+                  <div class="pitfall-box" style="margin-top:10px;">
+                    <div class="pitfall-title">Perhatian & Kesalahan Umum</div>
+                    <p style="font-size:0.85rem;">${esc(sec.common_mistakes_id)}</p>
+                  </div>
+                ` : ''}
+              </div>
+            `).join('')}
           </div>
 
-          ${modNotes.length ? `
-            <h2 class="lesson-subhead" style="margin-top:18px;">2. Pola & Catatan Inti</h2>
+          ${dd.conceptChecks.length ? `
+            <h2 class="lesson-subhead" style="margin-top:20px;">Cek Pemahaman Konsep (${checksDone}/${dd.conceptChecks.length})</h2>
             <div class="lesson-grammar-list">
-              ${modNotes.map((n) => `
-                <div class="pitfall-box" style="margin:0;">
-                  <div class="pitfall-title">${esc(n.title)}</div>
-                  ${n.formula ? `<div class="mono" style="font-size:0.8rem;margin:4px 0;">${esc(n.formula)}</div>` : ''}
-                  ${n.body ? `<p style="font-size:0.85rem;">${esc(n.body)}</p>` : ''}
-                </div>
-              `).join('')}
+              ${dd.conceptChecks.map((q, qIdx) => {
+                const picked = pickedMap[q.id];
+                const answered = picked !== undefined;
+                const isRight = answered && picked === q.answer;
+                return `
+                  <div class="grammar-deep-card">
+                    <div style="font-weight:700;margin-bottom:10px;">${qIdx + 1}. ${esc(q.prompt)}</div>
+                    <div class="quiz-options">
+                      ${q.options.map((opt) => {
+                        let cls = '';
+                        if (answered) {
+                          if (opt === q.answer) cls = 'correct';
+                          else if (opt === picked) cls = 'wrong';
+                        }
+                        return `<button type="button" class="quiz-opt-btn ${cls}" data-action="course-concept-pick" data-qid="${esc(q.id)}" data-opt="${esc(opt)}" ${answered ? 'disabled' : ''}><span>${esc(opt)}</span></button>`;
+                      }).join('')}
+                    </div>
+                    ${answered ? `
+                      <div class="feedback-box ${isRight ? 'correct' : 'wrong'}" role="status" style="margin-top:10px;">
+                        <div class="feedback-title">${isRight ? 'Paham!' : 'Periksa kembali:'}</div>
+                        <p>${esc(q.explanation)}</p>
+                      </div>
+                    ` : ''}
+                  </div>
+                `;
+              }).join('')}
             </div>
           ` : ''}
 
           <div class="lesson-footer-bar">
-            <button type="button" class="btn-primary" style="width:100%;" data-action="lesson-step" data-step="${modCards.length ? 2 : hasContext ? 3 : 4}">
-              ${modCards.length ? `Lanjut ke Latih Kartu (${modCards.length}) →` : hasContext ? 'Lanjut ke Konteks Kalimat →' : 'Lanjut ke Mini Quiz →'}
+            <button type="button" class="btn-primary" style="width:100%;" data-action="lesson-step" data-step="2">
+              Lanjut ke Kosakata Mendalam (${unit.cards.length} Kata) →
             </button>
           </div>
         </article>
       `;
-    } else if (step === 2) {
-      const card = modCards[ui.lessonCardIdx] || modCards[0];
-      const flipAnimCls = ui.lessonCardFlipAnim ? 'is-flip-entering' : '';
-      ui.lessonCardFlipAnim = false;
-      const showRead = card && card.reading && card.reading.trim() !== card.front.trim();
-      bodyHtml = card ? `
-        <div class="srs-desk">
-          <div class="toolbar-row" style="margin-bottom:8px;">
-            <span class="kpi-label">Kartu Modul <strong class="mono">${ui.lessonCardIdx + 1} / ${modCards.length}</strong></span>
-            <button type="button" class="btn-ghost btn-sm" data-action="lesson-step" data-step="${hasContext ? 3 : 4}">${hasContext ? 'Lewati ke Konteks →' : 'Lewati ke Quiz →'}</button>
-          </div>
-          <div class="srs-card-stage">
-            <div class="srs-card ${!ui.lessonCardFlipped ? 'can-flip' : ''} ${flipAnimCls}" ${!ui.lessonCardFlipped ? 'data-action="lesson-card-flip"' : ''}>
-              <div class="srs-card-top">
-                <span class="tag accent">${esc(mod.level)} · ${esc(title)}</span>
-                <button type="button" class="audio-btn" data-speak="${esc(card.front)}" aria-label="Putar audio ${esc(card.front)}">${ICONS.speaker}</button>
-              </div>
-              ${!ui.lessonCardFlipped ? `
-                <div class="srs-front-main">
-                  <div class="srs-native-lg">${esc(card.front)}</div>
-                  <p class="kpi-label">Ingat artinya dalam bahasa Indonesia, lalu balik kartu.</p>
-                </div>
-                <div style="text-align:center;">
-                  <button type="button" class="btn-primary" data-action="lesson-card-flip" style="min-width:200px;">Balik Kartu</button>
-                </div>
-              ` : `
-                <div class="srs-back-main">
-                  <div class="srs-back-head">
-                    <div class="srs-back-front">${esc(card.front)}</div>
-                    <div class="srs-reading-line">${showRead ? `${esc(card.reading)} · ` : ''}<em>${esc(card.romaji)}</em></div>
-                  </div>
-                  <div class="srs-meaning">${esc(card.meaning_id)}</div>
-                  ${card.mnemonic ? `<div class="srs-mnemonic"><strong>Catatan:</strong> ${esc(card.mnemonic)}</div>` : ''}
-                  <div class="lesson-footer-bar">
-                    <button type="button" class="btn-primary" style="width:100%;" data-action="lesson-card-next">
-                      ${ui.lessonCardIdx + 1 < modCards.length ? 'Sudah Ingat (+5 XP) · Kartu Berikutnya →' : hasContext ? 'Sudah Ingat (+5 XP) · Lanjut ke Konteks →' : 'Sudah Ingat (+5 XP) · Lanjut ke Quiz →'}
-                    </button>
-                  </div>
-                </div>
-              `}
-            </div>
-          </div>
-        </div>
-      ` : '';
-    } else if (step === 3) {
-      const isRtl = state.activeLang === 'ar';
-      const contextTitle = modDialog ? modDialog.title : (modReading ? modReading.title : `Latihan Kalimat: ${title}`);
-      const contextLines = modDialog
-        ? modDialog.lines.map((ln) => ({
-            speaker: (modDialog.roles && modDialog.roles[ln.role]) || ln.role,
-            native: ln.native,
-            romaji: ln.romaji,
-            trans: ln.translation_id
-          }))
-        : (modReading ? modReading.sentences.map((s) => ({
-            speaker: '',
-            native: s.native,
-            romaji: s.romaji,
-            trans: s.translation_id
-          })) : []);
+    }
+
+    // --- STAGE 2: KOSAKATA MENDALAM BERKELOMPOK ---
+    else if (step === 2) {
+      const groups = ui.courseVocabGroups || [];
       bodyHtml = `
         <article class="card lesson-card">
           <div class="toolbar-row" style="margin-bottom:8px;">
-            <span class="tag accent">${modDialog ? 'Dialog Konteks' : 'Konteks Kalimat'}</span>
-            <button type="button" class="btn-ghost btn-sm" data-action="lesson-step" data-step="4">Lanjut ke Quiz →</button>
+            <span class="tag accent">Tahap 2 · Kosakata Mendalam</span>
+            <span class="tag">${unit.cards.length} kata dalam ${groups.length} kelompok</span>
           </div>
-          <h2 class="page-title" style="font-size:1.3rem;margin-bottom:6px;">${esc(contextTitle)}</h2>
-          <p class="page-sub" style="margin-bottom:14px;">Dengarkan cara kata-kata modul ini dipakai dalam kalimat nyata sebelum mulai Mini Quiz.</p>
+          <h1 class="page-title" style="font-size:1.45rem;margin-bottom:6px;">Eksplorasi Kosakata Kontekstual</h1>
+          <p class="page-sub" style="margin-bottom:16px;">Dengarkan pelafalan setiap kata dan perhatikan contoh pemakaiannya di kalimat nyata sebelum masuk ke uji dengar & active recall.</p>
+
+          ${groups.map((grp) => `
+            <div class="vocab-group-block">
+              <h2 class="vocab-group-head">${esc(grp.label)} <span class="mono" style="font-size:0.78rem;opacity:0.75;">(${grp.items.length})</span></h2>
+              <div class="lesson-vocab-list">
+                ${grp.items.map((c) => {
+                  const showRom = c.romaji && c.romaji.trim() !== c.front.trim();
+                  return `
+                    <div class="vocab-deep-card">
+                      <div class="lesson-vocab-row" style="border:none;padding:0;background:transparent;">
+                        <div style="min-width:0;">
+                          <div class="lesson-vocab-native" ${isRtl ? 'dir="rtl"' : ''}>${esc(c.front)}</div>
+                          ${showRom ? `<div class="lesson-vocab-romaji">${esc(c.romaji)}</div>` : ''}
+                          <div class="lesson-vocab-meaning">${esc(c.meaning_id)}</div>
+                        </div>
+                        <button type="button" class="audio-btn" data-speak="${esc(c.front)}" aria-label="Putar audio ${esc(c.front)}">${ICONS.speaker}</button>
+                      </div>
+                      ${c.example_native ? `
+                        <div class="vocab-deep-ex">
+                          <div style="min-width:0;">
+                            <div style="font-weight:600;font-size:0.9rem;" ${isRtl ? 'dir="rtl"' : ''}>${esc(c.example_native)}</div>
+                            ${c.example_id ? `<div style="font-size:0.82rem;color:var(--ink-muted);">${esc(c.example_id)}</div>` : ''}
+                          </div>
+                          <button type="button" class="audio-btn" data-speak="${esc(c.example_native)}" aria-label="Putar contoh kalimat">${ICONS.speaker}</button>
+                        </div>
+                      ` : ''}
+                      ${c.mnemonic ? `<div class="vocab-deep-note"><strong>Catatan:</strong> ${esc(c.mnemonic)}</div>` : ''}
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          `).join('')}
+
+          <div class="lesson-footer-bar">
+            <button type="button" class="btn-primary" style="width:100%;" data-action="lesson-step" data-step="3">
+              Lanjut ke Listening & Active Recall →
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    // --- STAGE 3: LISTENING CHECK + ACTIVE RECALL WITH AUTO RE-QUEUE ---
+    else if (step === 3) {
+      if (ui.courseRecallSub === 'listening' && ui.courseListening.length > 0) {
+        const lq = ui.courseListening[ui.courseListenIdx];
+        const answered = ui.courseListenPicked !== null;
+        const isRight = answered && ui.courseListenPicked === lq.answer;
+        bodyHtml = `
+          <article class="card quiz-card">
+            <div class="toolbar-row" style="margin-bottom:8px;">
+              <span class="tag accent">Tahap 3A · Uji Dengar (Listening)</span>
+              <span class="mono" style="font-size:0.84rem;font-weight:700;">Audio ${ui.courseListenIdx + 1} / ${ui.courseListening.length}</span>
+            </div>
+            <p class="page-sub" style="margin-bottom:14px;">Putar audio di bawah tanpa melihat teks, lalu pilih arti yang tepat.</p>
+            <div class="listening-stage-box">
+              <button type="button" class="btn-primary" data-speak="${esc(lq.speakText)}" style="min-width:200px;">
+                ${ICONS.speaker} Putar Audio Soal
+              </button>
+              ${lq.exampleSpeak ? `<button type="button" class="btn-secondary btn-sm" data-speak="${esc(lq.exampleSpeak)}">Dengar dalam Kalimat</button>` : ''}
+            </div>
+            <div class="quiz-options" style="margin-top:16px;">
+              ${lq.options.map((opt) => {
+                let cls = '';
+                if (answered) {
+                  if (opt === lq.answer) cls = 'correct';
+                  else if (opt === ui.courseListenPicked) cls = 'wrong';
+                }
+                return `<button type="button" class="quiz-opt-btn ${cls}" data-action="course-listen-pick" data-opt="${esc(opt)}" ${answered ? 'disabled' : ''}><span>${esc(opt)}</span></button>`;
+              }).join('')}
+            </div>
+            ${answered ? `
+              <div class="feedback-box ${isRight ? 'correct' : 'wrong'}" role="status" style="margin-top:14px;">
+                <div class="feedback-title">${isRight ? 'Telingamu tajam!' : 'Belum tepat.'}</div>
+                <p>${esc(lq.explanation)}</p>
+                <div style="margin-top:12px;display:flex;justify-content:flex-end;">
+                  <button type="button" class="btn-primary" data-action="course-listen-next">
+                    ${ui.courseListenIdx + 1 < ui.courseListening.length ? 'Audio Berikutnya →' : 'Lanjut ke Active Recall →'}
+                  </button>
+                </div>
+              </div>
+            ` : ''}
+          </article>
+        `;
+      } else {
+        const curId = ui.courseRecallQueue[0];
+        const card = curId ? unit.cards.find((c) => c.id === curId) : null;
+        const flipAnimCls = ui.lessonCardFlipAnim ? 'is-flip-entering' : '';
+        ui.lessonCardFlipAnim = false;
+        bodyHtml = card ? `
+          <div class="srs-desk">
+            <div class="toolbar-row" style="margin-bottom:8px;">
+              <span class="kpi-label">Tahap 3B · Active Recall · Sisa antrean: <strong class="mono">${ui.courseRecallQueue.length}</strong> kartu</span>
+              <button type="button" class="btn-ghost btn-sm" data-action="lesson-step" data-step="4">Lanjut ke Konteks →</button>
+            </div>
+            <div class="srs-card-stage">
+              <div class="srs-card ${!ui.lessonCardFlipped ? 'can-flip' : ''} ${flipAnimCls}" ${!ui.lessonCardFlipped ? 'data-action="lesson-card-flip"' : ''}>
+                <div class="srs-card-top">
+                  <span class="tag accent">${esc(unit.level)} · Pertemuan ${unit.unitNumber}</span>
+                  <button type="button" class="audio-btn" data-speak="${esc(card.front)}" aria-label="Putar audio ${esc(card.front)}">${ICONS.speaker}</button>
+                </div>
+                ${!ui.lessonCardFlipped ? `
+                  <div class="srs-front-main">
+                    <div class="srs-native-lg" ${isRtl ? 'dir="rtl"' : ''}>${esc(card.front)}</div>
+                    <p class="kpi-label">Ucapkan artinya dengan lantang di kepalamu, lalu balik kartu dan nilai jujur.</p>
+                  </div>
+                  <div style="text-align:center;">
+                    <button type="button" class="btn-primary" data-action="lesson-card-flip" style="min-width:200px;">Balik Kartu</button>
+                  </div>
+                ` : `
+                  <div class="srs-back-main">
+                    <div class="srs-back-head">
+                      <div class="srs-back-front" ${isRtl ? 'dir="rtl"' : ''}>${esc(card.front)}</div>
+                      ${card.romaji && card.romaji !== card.front ? `<div class="srs-reading-line"><em>${esc(card.romaji)}</em></div>` : ''}
+                    </div>
+                    <div class="srs-meaning">${esc(card.meaning_id)}</div>
+                    ${card.example_native ? `<div class="srs-mnemonic"><strong>Contoh:</strong> ${esc(card.example_native)}${card.example_id ? ` (${esc(card.example_id)})` : ''}</div>` : ''}
+                  </div>
+                `}
+              </div>
+            </div>
+            ${ui.lessonCardFlipped ? `
+              <div class="sm2-grid" role="group" aria-label="Nilai ingatan active recall">
+                <button type="button" class="sm2-btn q1" data-action="course-recall-rate" data-q="1">
+                  <span class="sm2-title">Lupa</span>
+                  <span class="sm2-interval">Ulang di akhir sesi</span>
+                </button>
+                <button type="button" class="sm2-btn q3" data-action="course-recall-rate" data-q="3">
+                  <span class="sm2-title">Sulit</span>
+                  <span class="sm2-interval">+3 XP</span>
+                </button>
+                <button type="button" class="sm2-btn q4" data-action="course-recall-rate" data-q="4">
+                  <span class="sm2-title">Ingat</span>
+                  <span class="sm2-interval">+4 XP</span>
+                </button>
+                <button type="button" class="sm2-btn q5" data-action="course-recall-rate" data-q="5">
+                  <span class="sm2-title">Mudah</span>
+                  <span class="sm2-interval">+5 XP</span>
+                </button>
+              </div>
+            ` : ''}
+          </div>
+        ` : `
+          <article class="card lesson-summary-card">
+            <span class="tag jade" style="margin-bottom:8px;">${ICONS.check} Active Recall Selesai</span>
+            <h2 class="page-title" style="font-size:1.4rem;margin-bottom:8px;">Semua kartu pertemuan sudah kamu uji!</h2>
+            <p class="page-sub" style="margin-bottom:16px;">Sekarang lihat bagaimana kata-kata ini dipakai di percakapan dan bacaan nyata.</p>
+            <button type="button" class="btn-primary" data-action="lesson-step" data-step="4">Lanjut ke Konteks & Pemahaman →</button>
+          </article>
+        `;
+      }
+    }
+
+    // --- STAGE 4: KONTEKS (DIALOG / BACAAN) + SOAL PEMAHAMAN ---
+    else if (step === 4) {
+      const ctx = ui.courseContext || { title: '', isDialog: false, lines: [], questions: [] };
+      const pickedMap = ui.courseCtxPicked || {};
+      const answeredCount = ctx.questions.filter((q) => pickedMap[q.id] !== undefined).length;
+      bodyHtml = `
+        <article class="card lesson-card">
+          <div class="toolbar-row" style="margin-bottom:8px;">
+            <span class="tag accent">Tahap 4 · ${ctx.isDialog ? 'Dialog Konteks' : 'Bacaan Kontekstual'}</span>
+            <button type="button" class="btn-secondary btn-sm" data-action="course-ctx-toggle-trans">
+              ${ui.courseCtxHideTrans ? 'Tampilkan Terjemahan' : 'Sembunyikan Terjemahan'}
+            </button>
+          </div>
+          <h1 class="page-title" style="font-size:1.35rem;margin-bottom:6px;">${esc(ctx.title)}</h1>
+          <p class="page-sub" style="margin-bottom:14px;">Coba sembunyikan terjemahan dulu, dengarkan audionya, lalu jawab soal pemahaman di bawah.</p>
+
           <div class="lesson-vocab-list">
-            ${contextLines.map((ln) => `
+            ${ctx.lines.map((ln) => `
               <div class="lesson-vocab-row">
                 <div style="min-width:0;">
                   ${ln.speaker ? `<div class="kpi-label" style="font-weight:700;margin-bottom:2px;">${esc(ln.speaker)}</div>` : ''}
                   <div class="lesson-vocab-native" style="font-size:1.05rem;" ${isRtl ? 'dir="rtl"' : ''}>${esc(ln.native)}</div>
                   ${ln.romaji && ln.romaji !== ln.native ? `<div class="lesson-vocab-romaji">${esc(ln.romaji)}</div>` : ''}
-                  <div class="lesson-vocab-meaning">${esc(ln.trans)}</div>
+                  ${!ui.courseCtxHideTrans ? `<div class="lesson-vocab-meaning">${esc(ln.trans)}</div>` : ''}
                 </div>
                 <button type="button" class="audio-btn" data-speak="${esc(ln.native)}" aria-label="Putar audio kalimat">${ICONS.speaker}</button>
               </div>
             `).join('')}
           </div>
+
+          ${ctx.questions.length ? `
+            <h2 class="lesson-subhead" style="margin-top:20px;">Cek Pemahaman Konteks (${answeredCount}/${ctx.questions.length})</h2>
+            <div class="lesson-grammar-list">
+              ${ctx.questions.map((q, qIdx) => {
+                const picked = pickedMap[q.id];
+                const answered = picked !== undefined;
+                const isRight = answered && picked === q.answer;
+                return `
+                  <div class="grammar-deep-card">
+                    <div style="font-weight:700;margin-bottom:10px;">${qIdx + 1}. ${esc(q.prompt)}</div>
+                    <div class="quiz-options">
+                      ${q.options.map((opt) => {
+                        let cls = '';
+                        if (answered) {
+                          if (opt === q.answer) cls = 'correct';
+                          else if (opt === picked) cls = 'wrong';
+                        }
+                        return `<button type="button" class="quiz-opt-btn ${cls}" data-action="course-ctx-pick" data-qid="${esc(q.id)}" data-opt="${esc(opt)}" ${answered ? 'disabled' : ''}><span>${esc(opt)}</span></button>`;
+                      }).join('')}
+                    </div>
+                    ${answered ? `
+                      <div class="feedback-box ${isRight ? 'correct' : 'wrong'}" role="status" style="margin-top:10px;">
+                        <div class="feedback-title">${isRight ? 'Tepat!' : 'Belum tepat.'}</div>
+                        <p>${esc(q.explanation)}</p>
+                      </div>
+                    ` : ''}
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          ` : ''}
+
           <div class="lesson-footer-bar">
-            <button type="button" class="btn-primary" style="width:100%;" data-action="lesson-step" data-step="4">
-              Lanjut ke Mini Quiz (${ui.lessonQuizList.length} Soal) →
+            <button type="button" class="btn-primary" style="width:100%;" data-action="lesson-step" data-step="5">
+              Lanjut ke Produksi Aktif (${ui.courseProdList.length} Latihan) →
             </button>
           </div>
         </article>
       `;
-    } else if (step === 4) {
-      const q = ui.lessonQuizList[ui.lessonQuizIdx];
-      const answered = ui.lessonQuizPicked !== null;
-      const isRight = answered && ui.lessonQuizPicked === q.answer;
+    }
+
+    // --- STAGE 5: PRODUKSI AKTIF (SENTENCE BUILDER + CLOZE TYPING) ---
+    else if (step === 5) {
+      const task = ui.courseProdList[ui.courseProdIdx];
+      if (!task) {
+        bodyHtml = `
+          <article class="card lesson-summary-card">
+            <span class="tag jade" style="margin-bottom:8px;">${ICONS.check} Produksi Aktif Selesai</span>
+            <h2 class="page-title" style="font-size:1.4rem;margin-bottom:8px;">Siap untuk Ujian Pertemuan!</h2>
+            <p class="page-sub" style="margin-bottom:16px;">Skor produksi aktifmu: ${ui.courseProdScore}/${ui.courseProdList.length}. Sekarang buktikan penguasaanmu di Ujian Kelulusan (minimal 75%).</p>
+            <button type="button" class="btn-primary" data-action="lesson-step" data-step="6">Mulai Ujian Pertemuan (${ui.courseExamList.length} Soal) →</button>
+          </article>
+        `;
+      } else {
+        const res = ui.courseProdResult;
+        const pct = Math.round(((ui.courseProdIdx + (res ? 1 : 0)) / Math.max(1, ui.courseProdList.length)) * 100);
+        if (task.kind === 'builder') {
+          const pickedIndices = ui.courseProdBuilt || [];
+          const builtTokens = pickedIndices.map((idx) => task.scrambledTokens[idx]);
+          bodyHtml = `
+            <article class="card quiz-card">
+              <div class="toolbar-row" style="margin-bottom:8px;">
+                <span class="tag accent">Tahap 5 · Susun Kalimat Aktif</span>
+                <span class="mono" style="font-size:0.84rem;font-weight:700;">Latihan ${ui.courseProdIdx + 1} / ${ui.courseProdList.length}</span>
+              </div>
+              <div class="progress-track" style="height:6px;margin-bottom:14px;">
+                <div class="progress-fill jade" style="width:${pct}%"></div>
+              </div>
+              <h2 class="quiz-question" style="margin-bottom:6px;">${esc(task.prompt)}</h2>
+              <p class="page-sub" style="margin-bottom:14px;font-weight:600;color:var(--ink);">"${esc(task.translation_id)}"</p>
+
+              <div class="builder-tray" aria-label="Susunan kalimat kamu" ${isRtl ? 'dir="rtl"' : ''}>
+                ${builtTokens.length
+                  ? pickedIndices.map((sIdx, pos) => `<button type="button" class="builder-chip in-tray" data-action="prod-remove-chip" data-pos="${pos}" ${res ? 'disabled' : ''}>${esc(task.scrambledTokens[sIdx])}</button>`).join('')
+                  : '<span class="kpi-label">Ketuk potongan kata di bawah untuk menyusun kalimat...</span>'}
+              </div>
+
+              <div class="builder-bank" ${isRtl ? 'dir="rtl"' : ''}>
+                ${task.scrambledTokens.map((tok, idx) => {
+                  const used = pickedIndices.includes(idx);
+                  return `<button type="button" class="builder-chip ${used ? 'is-used' : ''}" data-action="prod-pick-chip" data-idx="${idx}" ${used || res ? 'disabled' : ''}>${esc(tok)}</button>`;
+                }).join('')}
+              </div>
+
+              ${!res ? `
+                <div class="toolbar-row" style="margin-top:16px;">
+                  <button type="button" class="btn-secondary btn-sm" data-action="prod-reset-builder">Reset Susunan</button>
+                  <button type="button" class="btn-primary" data-action="prod-check-builder" ${builtTokens.length === 0 ? 'disabled' : ''}>Periksa Kalimat</button>
+                </div>
+              ` : `
+                <div class="feedback-box ${res.ok ? 'correct' : 'wrong'}" role="status" style="margin-top:14px;">
+                  <div class="toolbar-row">
+                    <div class="feedback-title">${res.ok ? 'Susunan tepat!' : 'Belum tepat.'}</div>
+                    <button type="button" class="audio-btn" data-speak="${esc(task.speakText)}" aria-label="Dengar kalimat benar">${ICONS.speaker}</button>
+                  </div>
+                  <p>${esc(task.explanation)}</p>
+                  <div style="margin-top:12px;display:flex;justify-content:flex-end;">
+                    <button type="button" class="btn-primary" data-action="prod-next">
+                      ${ui.courseProdIdx + 1 < ui.courseProdList.length ? 'Latihan Berikutnya →' : 'Lanjut ke Ujian Pertemuan →'}
+                    </button>
+                  </div>
+                </div>
+              `}
+            </article>
+          `;
+        } else {
+          const hintPrefix = ui.courseProdHintChars > 0 ? task.answer.slice(0, ui.courseProdHintChars) : '';
+          bodyHtml = `
+            <article class="card quiz-card">
+              <div class="toolbar-row" style="margin-bottom:8px;">
+                <span class="tag accent">Tahap 5 · Ketik Jawaban Aktif</span>
+                <span class="mono" style="font-size:0.84rem;font-weight:700;">Latihan ${ui.courseProdIdx + 1} / ${ui.courseProdList.length}</span>
+              </div>
+              <div class="progress-track" style="height:6px;margin-bottom:14px;">
+                <div class="progress-fill jade" style="width:${pct}%"></div>
+              </div>
+              <h2 class="quiz-question" style="margin-bottom:8px;">${esc(task.prompt)}</h2>
+              ${task.sentenceBlank ? `<div class="grammar-deep-formula" style="font-size:1.05rem;margin-bottom:10px;" ${isRtl ? 'dir="rtl"' : ''}>${esc(task.sentenceBlank)}</div>` : ''}
+              <p class="page-sub" style="margin-bottom:12px;">Arti: <strong>"${esc(task.translation_id)}"</strong>${task.hintMeaning && task.sentenceBlank ? ` · Kata kunci: <em>${esc(task.hintMeaning)}</em>` : ''}</p>
+              ${hintPrefix ? `<div class="kpi-label" style="margin-bottom:8px;">Petunjuk awal: <strong class="mono">${esc(hintPrefix)}...</strong></div>` : ''}
+
+              <form id="form-course-prod-type" class="cloze-input-row">
+                <label for="prod-type-input" class="sr-only">Ketik jawabanmu</label>
+                <input id="prod-type-input" type="text" class="phonetic-input" value="${esc(ui.courseProdTyped || '')}" placeholder="Ketik kata jawaban di sini..." autocomplete="off" ${res ? 'disabled' : ''}>
+                ${!res ? `
+                  <button type="button" class="btn-secondary" data-action="prod-hint">Petunjuk</button>
+                  <button type="submit" class="btn-primary">Periksa</button>
+                ` : ''}
+              </form>
+
+              ${res ? `
+                <div class="feedback-box ${res.ok ? 'correct' : 'wrong'}" role="status" style="margin-top:14px;">
+                  <div class="toolbar-row">
+                    <div class="feedback-title">${res.ok ? 'Tepat sekali!' : 'Belum tepat.'}</div>
+                    <button type="button" class="audio-btn" data-speak="${esc(task.speakText)}" aria-label="Dengar pelafalan">${ICONS.speaker}</button>
+                  </div>
+                  <p>${esc(task.explanation)}</p>
+                  <div style="margin-top:12px;display:flex;justify-content:flex-end;">
+                    <button type="button" class="btn-primary" data-action="prod-next">
+                      ${ui.courseProdIdx + 1 < ui.courseProdList.length ? 'Latihan Berikutnya →' : 'Lanjut ke Ujian Pertemuan →'}
+                    </button>
+                  </div>
+                </div>
+              ` : ''}
+            </article>
+          `;
+        }
+      }
+    }
+
+    // --- STAGE 6: UJIAN PERTEMUAN (10-12 SOAL, MASTERY GATE >= 75%) ---
+    else if (step === 6) {
+      const q = ui.courseExamList[ui.courseExamIdx];
+      const answered = ui.courseExamPicked !== null;
+      const isRight = answered && ui.courseExamPicked === q.answer;
+      const pct = Math.round(((ui.courseExamIdx + (answered ? 1 : 0)) / Math.max(1, ui.courseExamList.length)) * 100);
       bodyHtml = q ? `
         <article class="card quiz-card">
           <div class="toolbar-row" style="margin-bottom:8px;">
-            <span class="tag accent">Mini Quiz Modul</span>
-            <span class="mono" style="font-size:0.84rem;font-weight:700;">Soal ${ui.lessonQuizIdx + 1} / ${ui.lessonQuizList.length}</span>
+            <span class="tag accent">${ui.courseExamIsRemedial ? 'Remedial Ujian Pertemuan' : `Ujian Kelulusan Pertemuan ${unit.unitNumber}`}</span>
+            <span class="mono" style="font-size:0.84rem;font-weight:700;">Soal ${ui.courseExamIdx + 1} / ${ui.courseExamList.length}</span>
           </div>
           <div class="progress-track" style="height:6px;margin-bottom:14px;">
-            <div class="progress-fill jade" style="width:${Math.round(((ui.lessonQuizIdx + (answered ? 1 : 0)) / ui.lessonQuizList.length) * 100)}%"></div>
+            <div class="progress-fill jade" style="width:${pct}%"></div>
           </div>
           <h2 class="quiz-question">${esc(q.prompt)}</h2>
+          ${q.kind === 'listening' && q.speakText ? `
+            <div class="listening-stage-box" style="margin-bottom:14px;">
+              <button type="button" class="btn-primary" data-speak="${esc(q.speakText)}">${ICONS.speaker} Putar Audio Soal</button>
+            </div>
+          ` : ''}
           <div class="quiz-options">
             ${q.options.map((opt) => {
               let cls = '';
               if (answered) {
                 if (opt === q.answer) cls = 'correct';
-                else if (opt === ui.lessonQuizPicked) cls = 'wrong';
+                else if (opt === ui.courseExamPicked) cls = 'wrong';
               }
-              return `<button type="button" class="quiz-opt-btn ${cls}" data-action="lesson-quiz-pick" data-opt="${esc(opt)}" ${answered ? 'disabled' : ''}><span>${esc(opt)}</span></button>`;
+              return `<button type="button" class="quiz-opt-btn ${cls}" data-action="course-exam-pick" data-opt="${esc(opt)}" ${answered ? 'disabled' : ''}><span>${esc(opt)}</span></button>`;
             }).join('')}
           </div>
           ${answered ? `
             <div class="feedback-box ${isRight ? 'correct' : 'wrong'}" role="status" style="margin-top:14px;">
-              <div class="feedback-title">${isRight ? 'Tepat!' : 'Belum tepat.'}</div>
-              <p>${esc(q.explanation)}</p>
+              <div class="feedback-title">${isRight ? 'Benar!' : 'Belum tepat.'}</div>
+              <p>${esc(q.explanation || q.explanation_id || '')}</p>
               <div style="margin-top:12px;display:flex;justify-content:flex-end;">
-                <button type="button" class="btn-primary" data-action="lesson-quiz-next">
-                  ${ui.lessonQuizIdx + 1 < ui.lessonQuizList.length ? 'Soal Berikutnya →' : 'Selesaikan Modul →'}
+                <button type="button" class="btn-primary" data-action="course-exam-next">
+                  ${ui.courseExamIdx + 1 < ui.courseExamList.length ? 'Soal Berikutnya →' : 'Lihat Hasil Ujian →'}
                 </button>
               </div>
             </div>
           ` : ''}
         </article>
       ` : '';
-    } else {
-      const ordered = pack.modules.slice().sort((a, b) => (a.order || 0) - (b.order || 0));
-      const curPos = ordered.findIndex((m) => m.id === mod.id);
-      const nextMod = curPos >= 0 && curPos + 1 < ordered.length ? ordered[curPos + 1] : null;
-      const qTotal = ui.lessonQuizList.length;
-      const qPct = qTotal > 0 ? Math.round((ui.lessonQuizScore / qTotal) * 100) : 100;
+    }
+
+    // --- STAGE 7: HASIL UJIAN & MASTERY GATE (>= 75% PASS vs REMEDIAL) ---
+    else {
+      const qTotal = ui.courseExamList.length;
+      const qPct = qTotal > 0 ? Math.round((ui.courseExamScore / qTotal) * 100) : 100;
+      const passed = qPct >= 75;
+      const syllabus = ui.courseSyllabus || [];
+      const nextUnit = unit.unitIndex + 1 < syllabus.length ? syllabus[unit.unitIndex + 1] : null;
+      const wrongList = ui.courseExamWrong || [];
+
       bodyHtml = `
-        <article class="card lesson-summary-card">
-          <span class="tag jade" style="margin-bottom:8px;">${ICONS.check} Modul Selesai · +25 XP</span>
-          <h1 class="page-title" style="margin-bottom:6px;">${esc(title)} Tuntas!</h1>
-          <p class="page-sub" style="margin-bottom:18px;">Kamu telah mempelajari materi inti, melatih ${modCards.length} kosakata, dan menyelesaikan Mini Quiz modul ${esc(meta.name_id)}.</p>
+        <article class="card lesson-summary-card mastery-gate-banner ${passed ? 'passed' : 'remedial'}">
+          <span class="tag ${passed ? 'jade' : 'accent'}" style="margin-bottom:8px;">
+            ${passed ? `${ICONS.check} Lulus Pertemuan ${unit.unitNumber} · +40 XP` : `Belum Lulus · Syarat Minimal 75%`}
+          </span>
+          <h1 class="page-title" style="margin-bottom:6px;">
+            ${passed ? `${esc(unit.title)} Dikuasai!` : `Skormu ${qPct}% · Yuk Perkuat Bagian yang Salah`}
+          </h1>
+          <p class="page-sub" style="margin-bottom:18px;">
+            ${passed
+              ? `Kamu lulus Ujian Pertemuan ${unit.unitNumber} Level ${esc(unit.level)} dengan skor ${qPct}% (${ui.courseExamScore}/${qTotal}). Progres silabusmu sudah tercatat.`
+              : `Untuk lulus standar kursus, kamu butuh minimal 75% jawaban benar. Tinjau ${wrongList.length} soal yang meleset di bawah lalu coba remedial atau ulangi ujian.`}
+          </p>
           <div class="mini-metrics-row" style="margin-bottom:18px;">
             <div class="mini-metric">
-              <div class="kpi-label">Kosakata Modul</div>
-              <div class="kpi-val">${modCards.length}</div>
+              <div class="kpi-label">Skor Ujian</div>
+              <div class="kpi-val">${ui.courseExamScore}/${qTotal} (${qPct}%)</div>
             </div>
             <div class="mini-metric">
-              <div class="kpi-label">Skor Mini Quiz</div>
-              <div class="kpi-val">${ui.lessonQuizScore}/${qTotal} (${qPct}%)</div>
+              <div class="kpi-label">Kosakata Pertemuan</div>
+              <div class="kpi-val">${unit.cards.length} kata</div>
             </div>
           </div>
-          <div class="toolbar-group" style="justify-content:center;">
-            ${nextMod ? `<button type="button" class="btn-primary" data-action="lesson-start" data-mod="${esc(nextMod.id)}">Lanjut: ${esc(cleanModuleTitle(nextMod))} →</button>` : ''}
-            <button type="button" class="btn-secondary" data-action="lesson-exit">Kembali ke Peta Belajar</button>
+
+          ${!passed && wrongList.length ? `
+            <div style="text-align:left;margin-bottom:18px;">
+              <h2 class="lesson-subhead">Ringkasan Soal yang Perlu Diperbaiki</h2>
+              <div class="lesson-vocab-list">
+                ${wrongList.map((w) => `
+                  <div class="pitfall-box" style="margin:0;">
+                    <div class="pitfall-title">${esc(w.prompt)}</div>
+                    <p style="font-size:0.85rem;">Jawaban benar: <strong>${esc(w.answer)}</strong></p>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+          ` : ''}
+
+          <div class="toolbar-group" style="justify-content:center;flex-wrap:wrap;">
+            ${!passed && wrongList.length ? `<button type="button" class="btn-primary" data-action="course-exam-remedial">Latih Ulang Soal Salah (${wrongList.length}) →</button>` : ''}
+            ${!passed ? `<button type="button" class="btn-secondary" data-action="course-exam-retry">Ulangi Ujian Penuh</button>` : ''}
+            ${passed && nextUnit ? `<button type="button" class="btn-primary" data-action="lesson-start" data-mod="${esc(mod.id)}" data-unit="${nextUnit.unitIndex}">Lanjut: Pertemuan ${nextUnit.unitNumber} →</button>` : ''}
+            <button type="button" class="btn-secondary" data-action="course-back-syllabus">Kembali ke Silabus Level</button>
           </div>
         </article>
       `;
@@ -1954,10 +2418,10 @@
     return `
       <div class="lesson-shell">
         <div class="toolbar-row" style="margin-bottom:10px;">
-          <button type="button" class="btn-ghost btn-sm" data-action="lesson-exit">← Kembali ke Peta Belajar</button>
+          <button type="button" class="btn-ghost btn-sm" data-action="course-back-syllabus">← Silabus ${esc(mod.level)}</button>
           <div class="toolbar-group">
-            ${(step === 1 || step === 2) ? renderAudioSpeedToggle() : ''}
-            <span class="tag">${esc(meta.name_id)} · ${esc(mod.level)}</span>
+            ${(step >= 1 && step <= 4) ? renderAudioSpeedToggle() : ''}
+            <span class="tag">${esc(meta.name_id)} · ${esc(mod.level)} · P${unit.unitNumber}/${unit.totalUnits}</span>
           </div>
         </div>
         ${stepperHtml}
@@ -2017,7 +2481,8 @@
           <div>
             <div class="module-meta-row">
               <span class="tag accent">${esc(m.level)}</span>
-              <span class="tag">${m.estimated_minutes || 15} menit</span>
+              <span class="tag">${fcCount} kartu</span>
+              ${Array.isArray(m.topics) && m.topics.length > 1 ? `<span class="tag">${m.topics.length} topik terpadu</span>` : ''}
               ${isDone ? '<span class="tag jade">Selesai</span>' : ''}
             </div>
             <h2 class="module-title">${esc(cleanModuleTitle(m))}</h2>
@@ -2262,7 +2727,8 @@
     }
     const sel = document.getElementById('fc-input-module');
     if (sel) {
-      sel.innerHTML = pack.modules.map((m) => `<option value="${esc(m.id)}">${esc(m.level)} · ${esc(m.title)}</option>`).join('');
+      sel.innerHTML = pack.modules.slice().sort((a, b) => (a.order || 0) - (b.order || 0))
+        .map((m) => `<option value="${esc(m.id)}">${esc(m.level)} · ${esc(cleanModuleTitle(m))}</option>`).join('');
     }
     const dlg = document.getElementById('modal-add-card');
     if (dlg) dlg.showModal();
@@ -2328,10 +2794,10 @@
     const pack = getActivePack();
     if (!pack) return renderMissingPackState('Flashcard SRS');
 
-    const modOpts = `<option value="ALL" ${ui.fcModule === 'ALL' ? 'selected' : ''}>Semua Modul (${pack.flashcards.length})</option>` +
-      pack.modules.map((m) => {
+    const modOpts = `<option value="ALL" ${ui.fcModule === 'ALL' ? 'selected' : ''}>Semua Level (${pack.flashcards.length})</option>` +
+      pack.modules.slice().sort((a, b) => (a.order || 0) - (b.order || 0)).map((m) => {
         const cnt = pack.flashcards.filter((c) => c.module_id === m.id).length;
-        return `<option value="${esc(m.id)}" ${ui.fcModule === m.id ? 'selected' : ''}>${esc(m.level)} · ${esc(m.title)} (${cnt})</option>`;
+        return `<option value="${esc(m.id)}" ${ui.fcModule === m.id ? 'selected' : ''}>${esc(m.level)} · ${esc(cleanModuleTitle(m))} (${cnt})</option>`;
       }).join('');
 
     const currentId = ui.fcQueue[ui.fcIndex];
@@ -2722,8 +3188,8 @@
     }).join('');
 
     const modOpts = `<option value="ALL" ${ui.quizModule === 'ALL' ? 'selected' : ''}>Set Harian · ${esc(prof.fullLabel)} (8 soal)</option>` +
-      pack.modules.map((m) => {
-        return `<option value="${esc(m.id)}" ${ui.quizModule === m.id ? 'selected' : ''}>${esc(m.level)} · ${esc(cleanModuleTitle(m))} (6+ soal)</option>`;
+      pack.modules.slice().sort((a, b) => (a.order || 0) - (b.order || 0)).map((m) => {
+        return `<option value="${esc(m.id)}" ${ui.quizModule === m.id ? 'selected' : ''}>${esc(m.level)} · ${esc(cleanModuleTitle(m))} (8 soal)</option>`;
       }).join('');
 
     const quizLevelBarHtml = `
@@ -3446,8 +3912,11 @@
         <div class="toolbar-group" style="flex:1;justify-content:flex-end;">
           <label for="dict-mod-select" class="sr-only">Filter modul kamus</label>
           <select id="dict-mod-select" class="lang-select" style="width:auto;min-width:190px;">
-            <option value="ALL" ${ui.dictModule === 'ALL' ? 'selected' : ''}>Semua Modul (${pack.modules.length})</option>
-            ${pack.modules.map((m) => `<option value="${esc(m.id)}" ${ui.dictModule === m.id ? 'selected' : ''}>${esc(m.level)} · ${esc(cleanModuleTitle(m))}</option>`).join('')}
+            <option value="ALL" ${ui.dictModule === 'ALL' ? 'selected' : ''}>Semua Level (${pack.flashcards.length} kata)</option>
+            ${pack.modules.slice().sort((a, b) => (a.order || 0) - (b.order || 0)).map((m) => {
+              const cnt = pack.flashcards.filter((c) => c.module_id === m.id).length;
+              return `<option value="${esc(m.id)}" ${ui.dictModule === m.id ? 'selected' : ''}>${esc(m.level)} · ${esc(cleanModuleTitle(m))} (${cnt})</option>`;
+            }).join('')}
           </select>
           <div style="min-width:180px;flex:0 1 240px;">
             <label for="dict-search" class="sr-only">Cari kata di kamus</label>
@@ -3604,8 +4073,11 @@
       const sprintSelVal = ui.sprintModule === 'ALL' && ui.sprintScope === 'level' ? 'LEVEL' : ui.sprintModule;
       const sprintOpts = `
         <option value="LEVEL" ${sprintSelVal === 'LEVEL' ? 'selected' : ''}>Sesuai Levelmu · ${esc(prof.fullLabel)}</option>
-        <option value="ALL" ${sprintSelVal === 'ALL' ? 'selected' : ''}>Semua Modul (${pack.flashcards.length} kartu)</option>
-        ${pack.modules.map((m) => `<option value="${esc(m.id)}" ${sprintSelVal === m.id ? 'selected' : ''}>${esc(m.level)} · ${esc(cleanModuleTitle(m))}</option>`).join('')}
+        <option value="ALL" ${sprintSelVal === 'ALL' ? 'selected' : ''}>Semua Level (${pack.flashcards.length} kartu)</option>
+        ${pack.modules.slice().sort((a, b) => (a.order || 0) - (b.order || 0)).map((m) => {
+          const cnt = pack.flashcards.filter((c) => c.module_id === m.id).length;
+          return `<option value="${esc(m.id)}" ${sprintSelVal === m.id ? 'selected' : ''}>${esc(m.level)} · ${esc(cleanModuleTitle(m))} (${cnt})</option>`;
+        }).join('')}
       `;
       bodyHtml = `
         <div class="card" style="text-align:center;padding:34px 24px;">
@@ -3765,8 +4237,11 @@
         <div class="toolbar-group">
           <label for="write-mod-select" class="sr-only">Filter modul latihan tulis</label>
           <select id="write-mod-select" class="lang-select" style="width:auto;min-width:210px;">
-            <option value="ALL" ${ui.writeModule === 'ALL' ? 'selected' : ''}>Semua Modul (${pack.flashcards.length} kata)</option>
-            ${pack.modules.map((m) => `<option value="${esc(m.id)}" ${ui.writeModule === m.id ? 'selected' : ''}>${esc(m.level)} · ${esc(cleanModuleTitle(m))}</option>`).join('')}
+            <option value="ALL" ${ui.writeModule === 'ALL' ? 'selected' : ''}>Semua Level (${pack.flashcards.length} kata)</option>
+            ${pack.modules.slice().sort((a, b) => (a.order || 0) - (b.order || 0)).map((m) => {
+              const cnt = pack.flashcards.filter((c) => c.module_id === m.id).length;
+              return `<option value="${esc(m.id)}" ${ui.writeModule === m.id ? 'selected' : ''}>${esc(m.level)} · ${esc(cleanModuleTitle(m))} (${cnt})</option>`;
+            }).join('')}
           </select>
         </div>
       </div>
@@ -5694,13 +6169,20 @@
             renderView();
           }
           break;
-        // --- Guided Module Lesson Flow ---
+        // --- Course Syllabus & 6-Stage Deep Class Flow ---
         case 'lesson-start':
-          startGuidedLesson(actEl.getAttribute('data-mod'));
+          startGuidedLesson(actEl.getAttribute('data-mod'), actEl.getAttribute('data-unit'));
           break;
         case 'lesson-exit':
           ui.lessonModId = null;
+          ui.courseActiveUnitIdx = null;
           renderView(true);
+          break;
+        case 'course-back-syllabus':
+          ui.courseActiveUnitIdx = null;
+          ui.lessonStep = 0;
+          renderView(true);
+          global.scrollTo({ top: 0, behavior: 'auto' });
           break;
         case 'lesson-step':
           ui.lessonStep = Number(actEl.getAttribute('data-step')) || 1;
@@ -5708,71 +6190,233 @@
           renderView();
           global.scrollTo({ top: 0, behavior: 'auto' });
           break;
-        case 'lesson-card-flip':
-          ui.lessonCardFlipped = true;
-          ui.lessonCardFlipAnim = true;
-          renderView();
+        case 'course-concept-pick': {
+          const qid = actEl.getAttribute('data-qid');
+          const opt = actEl.getAttribute('data-opt');
+          ui.courseConceptPicked = ui.courseConceptPicked || {};
+          if (qid && ui.courseConceptPicked[qid] === undefined) {
+            ui.courseConceptPicked[qid] = opt;
+            renderView();
+          }
           break;
-        case 'lesson-card-next': {
-          const pack = getActivePack();
-          const modCards = pack ? pack.flashcards.filter((c) => c.module_id === ui.lessonModId) : [];
-          const card = modCards[ui.lessonCardIdx];
-          if (card) {
-            card.srs = Store.previewSM2(card.srs, 4);
-            const log = Store.ensureDayLog(state, Store.getTodayKey(0));
-            log.cards = (log.cards || 0) + 1;
+        }
+        case 'course-listen-pick': {
+          const lq = ui.courseListening && ui.courseListening[ui.courseListenIdx];
+          if (!lq || ui.courseListenPicked !== null) break;
+          ui.courseListenPicked = actEl.getAttribute('data-opt');
+          if (ui.courseListenPicked === lq.answer) {
             Store.addXP(state, state.activeLang, 5);
             spawnFloatingXp(5);
             await persistState();
             renderChrome();
           }
-          ui.lessonCardFlipped = false;
-          if (ui.lessonCardIdx + 1 < modCards.length) {
-            ui.lessonCardIdx++;
+          renderView();
+          break;
+        }
+        case 'course-listen-next':
+          ui.courseListenPicked = null;
+          if (ui.courseListenIdx + 1 < (ui.courseListening || []).length) {
+            ui.courseListenIdx++;
           } else {
-            ui.lessonStep = 3;
+            ui.courseRecallSub = 'recall';
+          }
+          renderView();
+          break;
+        case 'lesson-card-flip':
+          ui.lessonCardFlipped = true;
+          ui.lessonCardFlipAnim = true;
+          renderView();
+          break;
+        case 'course-recall-rate': {
+          const qVal = Number(actEl.getAttribute('data-q')) || 4;
+          const pack = getActivePack();
+          const curId = ui.courseRecallQueue && ui.courseRecallQueue.shift();
+          const card = curId && pack ? pack.flashcards.find((c) => c.id === curId) : null;
+          if (card) {
+            card.srs = Store.previewSM2(card.srs, qVal);
+            const log = Store.ensureDayLog(state, Store.getTodayKey(0));
+            log.cards = (log.cards || 0) + 1;
+            if (qVal === 1) {
+              ui.courseRecallQueue.push(curId);
+              showToast('Kartu ditambahkan ulang ke akhir sesi supaya makin nempel.', 'info');
+            } else {
+              const xpGain = qVal === 5 ? 5 : qVal === 4 ? 4 : 3;
+              Store.addXP(state, state.activeLang, xpGain);
+              spawnFloatingXp(xpGain);
+            }
+            await persistState();
+            renderChrome();
+          }
+          ui.lessonCardFlipped = false;
+          renderView();
+          break;
+        }
+        case 'course-ctx-toggle-trans':
+          ui.courseCtxHideTrans = !ui.courseCtxHideTrans;
+          renderView();
+          break;
+        case 'course-ctx-pick': {
+          const qid = actEl.getAttribute('data-qid');
+          const opt = actEl.getAttribute('data-opt');
+          ui.courseCtxPicked = ui.courseCtxPicked || {};
+          if (qid && ui.courseCtxPicked[qid] === undefined) {
+            ui.courseCtxPicked[qid] = opt;
+            renderView();
+          }
+          break;
+        }
+        case 'prod-pick-chip': {
+          const idx = Number(actEl.getAttribute('data-idx'));
+          ui.courseProdBuilt = ui.courseProdBuilt || [];
+          if (!Number.isNaN(idx) && !ui.courseProdBuilt.includes(idx)) {
+            ui.courseProdBuilt.push(idx);
+            renderView();
+          }
+          break;
+        }
+        case 'prod-remove-chip': {
+          const pos = Number(actEl.getAttribute('data-pos'));
+          if (Array.isArray(ui.courseProdBuilt) && !Number.isNaN(pos)) {
+            ui.courseProdBuilt.splice(pos, 1);
+            renderView();
+          }
+          break;
+        }
+        case 'prod-reset-builder':
+          ui.courseProdBuilt = [];
+          renderView();
+          break;
+        case 'prod-check-builder': {
+          const task = ui.courseProdList && ui.courseProdList[ui.courseProdIdx];
+          if (!task || ui.courseProdResult) break;
+          const built = (ui.courseProdBuilt || []).map((i) => task.scrambledTokens[i]);
+          const norm = (arr) => arr.join(' ').replace(/\s+/g, ' ').trim().toLowerCase();
+          const ok = norm(built) === norm(task.correctTokens);
+          ui.courseProdResult = { ok };
+          if (ok) {
+            ui.courseProdScore = (ui.courseProdScore || 0) + 1;
+            Store.addXP(state, state.activeLang, 6);
+            spawnFloatingXp(6);
+            await persistState();
+            renderChrome();
           }
           renderView();
           break;
         }
-        case 'lesson-quiz-pick': {
-          const q = ui.lessonQuizList[ui.lessonQuizIdx];
-          if (!q || ui.lessonQuizPicked !== null) break;
+        case 'prod-hint': {
+          const task = ui.courseProdList && ui.courseProdList[ui.courseProdIdx];
+          if (task && task.answer) {
+            ui.courseProdHintChars = Math.min(task.answer.length, (ui.courseProdHintChars || 0) + 1);
+            const inp = document.getElementById('prod-type-input');
+            if (inp) ui.courseProdTyped = inp.value;
+            renderView();
+          }
+          break;
+        }
+        case 'prod-next':
+          ui.courseProdIdx++;
+          ui.courseProdBuilt = [];
+          ui.courseProdTyped = '';
+          ui.courseProdHintChars = 0;
+          ui.courseProdResult = null;
+          renderView();
+          break;
+        case 'course-exam-pick': {
+          const q = ui.courseExamList && ui.courseExamList[ui.courseExamIdx];
+          if (!q || ui.courseExamPicked !== null) break;
           const opt = actEl.getAttribute('data-opt');
-          ui.lessonQuizPicked = opt;
+          ui.courseExamPicked = opt;
           const log = Store.ensureDayLog(state, Store.getTodayKey(0));
           log.quizTotal = (log.quizTotal || 0) + 1;
           if (opt === q.answer) {
-            ui.lessonQuizScore++;
+            ui.courseExamScore++;
             log.quizCorrect = (log.quizCorrect || 0) + 1;
-            Store.addXP(state, state.activeLang, 8);
-            spawnFloatingXp(8);
+            Store.addXP(state, state.activeLang, 6);
+            spawnFloatingXp(6);
+          } else {
+            ui.courseExamWrong = ui.courseExamWrong || [];
+            ui.courseExamWrong.push(q);
           }
           await persistState();
           renderChrome();
           renderView();
           break;
         }
-        case 'lesson-quiz-next': {
-          if (ui.lessonQuizIdx + 1 < ui.lessonQuizList.length) {
-            ui.lessonQuizIdx++;
-            ui.lessonQuizPicked = null;
+        case 'course-exam-next': {
+          if (ui.courseExamIdx + 1 < (ui.courseExamList || []).length) {
+            ui.courseExamIdx++;
+            ui.courseExamPicked = null;
           } else {
-            ui.lessonStep = 5;
-            state.completedModules[state.activeLang] = state.completedModules[state.activeLang] || {};
-            if (ui.lessonModId && !state.completedModules[state.activeLang][ui.lessonModId]) {
-              state.completedModules[state.activeLang][ui.lessonModId] = true;
-              const log = Store.ensureDayLog(state, Store.getTodayKey(0));
-              log.modules = (log.modules || 0) + 1;
-              Store.addXP(state, state.activeLang, 25);
-              spawnFloatingXp(25);
+            ui.lessonStep = 7;
+            const total = (ui.courseExamList || []).length;
+            const pct = total > 0 ? Math.round((ui.courseExamScore / total) * 100) : 100;
+            const passed = pct >= 75;
+            const unit = ui.courseUnit;
+            if (unit) {
+              state.completedLessons = state.completedLessons || {};
+              state.completedLessons[state.activeLang] = state.completedLessons[state.activeLang] || {};
+              const prev = state.completedLessons[state.activeLang][unit.id] || { passed: false, bestScore: 0, attempts: 0 };
+              const wasPassed = Boolean(prev.passed);
+              state.completedLessons[state.activeLang][unit.id] = {
+                passed: wasPassed || passed,
+                bestScore: Math.max(prev.bestScore || 0, pct),
+                attempts: (prev.attempts || 0) + 1,
+                passedAt: passed ? Store.getTodayKey(0) : (prev.passedAt || null)
+              };
+              if (passed) {
+                const log = Store.ensureDayLog(state, Store.getTodayKey(0));
+                if (!wasPassed) {
+                  log.modules = (log.modules || 0) + 1;
+                  Store.addXP(state, state.activeLang, 40);
+                  spawnFloatingXp(40);
+                } else {
+                  Store.addXP(state, state.activeLang, 15);
+                  spawnFloatingXp(15);
+                }
+                const syllabus = ui.courseSyllabus || [];
+                const allPassed = syllabus.length > 0 && syllabus.every((u) => state.completedLessons[state.activeLang][u.id] && state.completedLessons[state.activeLang][u.id].passed);
+                if (allPassed && ui.lessonModId) {
+                  state.completedModules[state.activeLang] = state.completedModules[state.activeLang] || {};
+                  state.completedModules[state.activeLang][ui.lessonModId] = true;
+                }
+                launchMiniConfetti();
+              }
+              await persistState();
+              renderChrome();
             }
-            launchMiniConfetti();
-            await persistState();
-            renderChrome();
           }
           renderView();
           global.scrollTo({ top: 0, behavior: 'auto' });
+          break;
+        }
+        case 'course-exam-remedial': {
+          const wrong = (ui.courseExamWrong || []).slice();
+          if (wrong.length) {
+            ui.courseExamList = wrong;
+            ui.courseExamIdx = 0;
+            ui.courseExamPicked = null;
+            ui.courseExamScore = 0;
+            ui.courseExamWrong = [];
+            ui.courseExamIsRemedial = true;
+            ui.lessonStep = 6;
+            renderView();
+            global.scrollTo({ top: 0, behavior: 'auto' });
+          }
+          break;
+        }
+        case 'course-exam-retry': {
+          const pack = getActivePack();
+          if (pack && ui.courseUnit) {
+            ui.courseExamList = CE && CE.buildLessonMasteryExam ? CE.buildLessonMasteryExam(pack, ui.courseUnit, 10) : ui.courseExamList;
+            ui.courseExamIdx = 0;
+            ui.courseExamPicked = null;
+            ui.courseExamScore = 0;
+            ui.courseExamWrong = [];
+            ui.courseExamIsRemedial = false;
+            ui.lessonStep = 6;
+            renderView();
+            global.scrollTo({ top: 0, behavior: 'auto' });
+          }
           break;
         }
         // --- Skill Tree ---
@@ -6114,6 +6758,29 @@
         await persistState();
         showToast(`Rencana belajar ${totalDays} hari berhasil disusun.`, 'success');
         renderView(true);
+      } else if (ev.target.id === 'form-course-prod-type') {
+        ev.preventDefault();
+        const task = ui.courseProdList && ui.courseProdList[ui.courseProdIdx];
+        if (!task || ui.courseProdResult) return;
+        const inp = document.getElementById('prod-type-input');
+        const rawVal = inp ? inp.value : (ui.courseProdTyped || '');
+        ui.courseProdTyped = rawVal;
+        const cleanVal = String(rawVal || '').replace(/[?!.,。？！…]+$/g, '').trim().toLowerCase();
+        if (!cleanVal) {
+          showToast('Ketik jawabanmu terlebih dahulu.', 'error');
+          return;
+        }
+        const accepted = (task.acceptedAnswers || [task.answer]).map((a) => String(a || '').replace(/[?!.,。？！…]+$/g, '').trim().toLowerCase());
+        const ok = accepted.includes(cleanVal);
+        ui.courseProdResult = { ok };
+        if (ok) {
+          ui.courseProdScore = (ui.courseProdScore || 0) + 1;
+          Store.addXP(state, state.activeLang, 6);
+          spawnFloatingXp(6);
+          await persistState();
+          renderChrome();
+        }
+        renderView();
       } else if (ev.target.id === 'form-conj-type') {
         ev.preventDefault();
         const list = getFilteredConjugations();

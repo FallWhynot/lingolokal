@@ -6798,3 +6798,243 @@ body {
     animation: none !important;
   }
 }
+
+
+/* ==========================================================================
+   v17: Course Methodology Engine (Syllabus + 6-Stage Deep Learning Class)
+   ========================================================================== */
+.lesson-stepper-6 {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+.lesson-stepper-6 .lesson-step-pill {
+  cursor: pointer;
+  font-family: inherit;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.lesson-stepper-6 .lesson-step-pill:hover {
+  transform: translateY(-1px);
+}
+
+.syllabus-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 16px;
+}
+
+.syllabus-unit-card {
+  background: var(--surface);
+  border: 2px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.syllabus-unit-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.syllabus-unit-card.is-passed {
+  background: var(--jade-soft);
+}
+
+.syllabus-unit-title {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink);
+  margin: 2px 0 4px;
+}
+
+.grammar-deep-card {
+  background: var(--surface-subtle);
+  border: 2px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.grammar-deep-pattern {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.grammar-deep-meaning {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.grammar-deep-formula {
+  background: var(--surface);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.grammar-deep-exp {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.grammar-ex-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.grammar-ex-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.vocab-group-block {
+  margin-bottom: 18px;
+}
+
+.vocab-group-head {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--border-strong);
+}
+
+.vocab-deep-card {
+  background: var(--surface-subtle);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.vocab-deep-ex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.vocab-deep-note {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+.listening-stage-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px 16px;
+  background: var(--surface-subtle);
+  border: 2px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+}
+
+.builder-tray {
+  min-height: 62px;
+  padding: 12px;
+  background: var(--surface-subtle);
+  border: 2px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.builder-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.builder-chip {
+  min-height: 40px;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 2px 2px 0 var(--border-strong);
+  transition: transform 0.1s ease, opacity 0.12s ease;
+}
+
+.builder-chip:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+}
+
+.builder-chip.in-tray {
+  background: var(--accent-soft);
+}
+
+.builder-chip.is-used {
+  opacity: 0.32;
+  box-shadow: none;
+  cursor: default;
+}
+
+.cloze-input-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: stretch;
+}
+
+.cloze-input-row .phonetic-input {
+  flex: 1 1 200px;
+  min-height: 44px;
+}
+
+.mastery-gate-banner.passed {
+  border-color: var(--border-strong);
+}
+
+.mastery-gate-banner.remedial {
+  border-color: var(--border-strong);
+}
+
+@media (max-width: 639px) {
+  .lesson-stepper-6 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .syllabus-grid {
+    grid-template-columns: 1fr;
+  }
+}

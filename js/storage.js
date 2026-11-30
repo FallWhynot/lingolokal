@@ -33,16 +33,270 @@
     return JSON.parse(JSON.stringify(obj));
   }
 
+  const CANONICAL_LEVEL_TITLES = {
+    A0: 'Fondasi & Sapaan Inti',
+    A1: 'Dasar & Aktivitas Harian',
+    A2: 'Pra-Menengah & Percakapan',
+    B1: 'Menengah & Diskusi Aktif',
+    B2: 'Menengah Atas & Profesional',
+    C1: 'Mahir & Argumen Akademik',
+    C2: 'Penguasaan & Nuansa Native',
+    N5: 'Dasar JLPT N5',
+    N4: 'Pra-Menengah JLPT N4',
+    N3: 'Menengah JLPT N3',
+    N2: 'Menengah Atas JLPT N2',
+    N1: 'Mahir JLPT N1',
+    HSK1: 'Dasar HSK 1',
+    HSK2: 'Pra-Menengah HSK 2',
+    HSK3: 'Menengah HSK 3',
+    HSK4: 'Menengah Atas HSK 4',
+    HSK5: 'Lanjut HSK 5',
+    HSK6: 'Mahir HSK 6'
+  };
+
+  function stripLevelPrefix(title, level) {
+    const raw = String(title || '').trim();
+    if (!raw) return '';
+    const lvl = String(level || '').trim();
+    let out = raw;
+    if (lvl) {
+      const escLvl = lvl.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      out = out.replace(new RegExp(`^${escLvl}\\s*[:·\\-]\\s*`, 'i'), '').trim();
+    }
+    out = out.replace(/\s*\(\d+\s*kata\)\s*$/i, '').trim();
+    return out || raw;
+  }
+
+  function normalizeLevelCode(rawLevel, roadmapLevels) {
+    const lvls = Array.isArray(roadmapLevels) && roadmapLevels.length
+      ? roadmapLevels
+      : ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+    const raw = String(rawLevel || '').trim();
+    if (!raw) return lvls[0];
+    const upper = raw.toUpperCase();
+    const direct = lvls.find((l) => String(l).toUpperCase() === upper);
+    if (direct) return direct;
+    // Handle ranges like "B1-B2" or "B1–B2"
+    const firstToken = upper.split(/[\s\-–\/]+/)[0];
+    const byToken = lvls.find((l) => String(l).toUpperCase() === firstToken);
+    if (byToken) return byToken;
+    return raw;
+  }
+
+  function makeCanonicalModuleId(langCode, level) {
+    const cleanCode = String(langCode || 'lang').toLowerCase().replace(/[^a-z0-9]+/g, '');
+    const cleanLvl = String(level || 'a0').toLowerCase().replace(/[^a-z0-9]+/g, '');
+    return `${cleanCode}-lvl-${cleanLvl}`;
+  }
+
+  function srsProgressScore(srs) {
+    if (!srs) return 0;
+    return (srs.repetitions || 0) * 100 + (srs.interval_days || 0) * 10 + (srs.due_date ? 1 : 0);
+  }
+
+  function consolidatePackByLevel(pack, langCode, state) {
+    if (!pack || !pack.language) return pack;
+    const code = String(langCode || pack.language.code || 'lang').toLowerCase();
+    const baseRoadmap = Array.isArray(pack.language.roadmap_levels) && pack.language.roadmap_levels.length
+      ? pack.language.roadmap_levels.slice()
+      : ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+
+    const modules = Array.isArray(pack.modules) ? pack.modules : [];
+    const flashcards = Array.isArray(pack.flashcards) ? pack.flashcards : [];
+    const quizzes = Array.isArray(pack.quizzes) ? pack.quizzes : [];
+    const dialogs = Array.isArray(pack.dialogs) ? pack.dialogs : [];
+    const readings = Array.isArray(pack.readings) ? pack.readings : [];
+    const grammar = Array.isArray(pack.grammar) ? pack.grammar : [];
+
+    // Discover all levels present in modules or items
+    const levelOrder = baseRoadmap.slice();
+    const ensureLevel = (lvl) => {
+      const norm = normalizeLevelCode(lvl, levelOrder);
+      if (!levelOrder.includes(norm)) levelOrder.push(norm);
+      return norm;
+    };
+
+    const oldModToLevel = new Map();
+    const oldModToTitle = new Map();
+    const modsByLevel = new Map();
+
+    modules.forEach((m) => {
+      if (!m || !m.id) return;
+      const lvl = ensureLevel(m.level);
+      oldModToLevel.set(m.id, lvl);
+      const cleanT = stripLevelPrefix(m.title, lvl);
+      oldModToTitle.set(m.id, cleanT);
+      if (!modsByLevel.has(lvl)) modsByLevel.set(lvl, []);
+      modsByLevel.get(lvl).push(m);
+    });
+
+    const resolveItemLevel = (item) => {
+      if (item && item.module_id && oldModToLevel.has(item.module_id)) {
+        return oldModToLevel.get(item.module_id);
+      }
+      return ensureLevel(item && item.level ? item.level : levelOrder[0]);
+    };
+
+    // Ensure levels referenced only by items also get a canonical module
+    [flashcards, quizzes, dialogs, readings, grammar].forEach((arr) => {
+      arr.forEach((item) => {
+        if (!item) return;
+        const lvl = resolveItemLevel(item);
+        if (!modsByLevel.has(lvl)) modsByLevel.set(lvl, []);
+      });
+    });
+
+    const canonicalMods = [];
+    const oldModToCanonicalId = new Map();
+
+    levelOrder.forEach((lvl, idx) => {
+      const group = modsByLevel.get(lvl);
+      if (!group) return;
+      const canonId = makeCanonicalModuleId(code, lvl);
+      const topicsSet = new Set();
+      const objectivesSet = new Set();
+
+      group.forEach((m) => {
+        oldModToCanonicalId.set(m.id, canonId);
+        if (Array.isArray(m.topics) && m.topics.length) {
+          m.topics.forEach((t) => {
+            const ct = String(t || '').trim();
+            if (ct) topicsSet.add(ct);
+          });
+        } else if (m.id !== canonId) {
+          const ct = stripLevelPrefix(m.title, lvl);
+          if (ct) topicsSet.add(ct);
+        }
+        if (Array.isArray(m.objectives)) {
+          m.objectives.forEach((o) => {
+            const co = String(o || '').trim();
+            if (co) objectivesSet.add(co);
+          });
+        }
+      });
+
+      const topics = Array.from(topicsSet);
+      const objectives = Array.from(objectivesSet).slice(0, 4);
+      const defaultTitle = CANONICAL_LEVEL_TITLES[lvl] || `Materi Level ${lvl}`;
+      const existingCanon = group.find((m) => m.id === canonId);
+      const title = existingCanon && existingCanon.title
+        ? stripLevelPrefix(existingCanon.title, lvl)
+        : (group.length === 1 && topics.length === 1 && !CANONICAL_LEVEL_TITLES[lvl] ? topics[0] : defaultTitle);
+
+      if (!objectives.length) {
+        objectives.push(`Menguasai kosakata inti dan pola kalimat level ${lvl}`);
+      }
+
+      canonicalMods.push({
+        id: canonId,
+        level: lvl,
+        title,
+        order: idx + 1,
+        estimated_minutes: 15,
+        objectives,
+        topics
+      });
+    });
+
+    // Remap & deduplicate flashcards (preserving richest data & highest SRS progress)
+    const fcByKey = new Map();
+    const dedupedFlashcards = [];
+    flashcards.forEach((c) => {
+      if (!c || !c.front) return;
+      const lvl = resolveItemLevel(c);
+      const canonId = makeCanonicalModuleId(code, lvl);
+      const origTopic = c.topic || (c.module_id && oldModToTitle.get(c.module_id)) || '';
+      const mapped = {
+        ...c,
+        level: lvl,
+        module_id: canonId,
+        topic: origTopic,
+        srs: c.srs || { ease_factor: 2.5, interval_days: 0, repetitions: 0, due_date: null }
+      };
+      const key = `${lvl}::${String(c.front).trim().toLowerCase()}`;
+      if (!fcByKey.has(key)) {
+        fcByKey.set(key, dedupedFlashcards.length);
+        dedupedFlashcards.push(mapped);
+      } else {
+        const idx = fcByKey.get(key);
+        const prev = dedupedFlashcards[idx];
+        const keepNewSrs = srsProgressScore(mapped.srs) > srsProgressScore(prev.srs);
+        dedupedFlashcards[idx] = {
+          ...prev,
+          reading: prev.reading || mapped.reading,
+          romaji: prev.romaji || mapped.romaji,
+          meaning_id: prev.meaning_id || mapped.meaning_id,
+          mnemonic: prev.mnemonic || mapped.mnemonic,
+          example_native: prev.example_native || mapped.example_native,
+          example_romaji: prev.example_romaji || mapped.example_romaji,
+          example_id: prev.example_id || mapped.example_id,
+          category: prev.category || mapped.category,
+          topic: prev.topic || mapped.topic,
+          srs: keepNewSrs ? mapped.srs : prev.srs
+        };
+      }
+    });
+
+    // Remap & deduplicate quizzes by level + prompt
+    const qzSeen = new Set();
+    const dedupedQuizzes = [];
+    quizzes.forEach((q) => {
+      if (!q) return;
+      const lvl = resolveItemLevel(q);
+      const canonId = makeCanonicalModuleId(code, lvl);
+      const key = `${lvl}::${String(q.prompt || q.id || '').trim().toLowerCase()}`;
+      if (qzSeen.has(key)) return;
+      qzSeen.add(key);
+      dedupedQuizzes.push({ ...q, level: lvl, module_id: canonId });
+    });
+
+    const remapSimple = (arr) => arr.filter(Boolean).map((item) => {
+      const lvl = resolveItemLevel(item);
+      const canonId = makeCanonicalModuleId(code, lvl);
+      const origTopic = item.topic || (item.module_id && oldModToTitle.get(item.module_id)) || '';
+      return { ...item, level: lvl, module_id: canonId, topic: origTopic };
+    });
+
+    pack.language.roadmap_levels = levelOrder;
+    pack.modules = canonicalMods;
+    pack.flashcards = dedupedFlashcards;
+    pack.quizzes = dedupedQuizzes;
+    pack.dialogs = remapSimple(dialogs);
+    pack.readings = remapSimple(readings);
+    pack.grammar = remapSimple(grammar);
+
+    // Safely migrate state.completedModules[code]
+    if (state && state.completedModules && state.completedModules[code]) {
+      const oldMap = state.completedModules[code];
+      const nextMap = {};
+      const validIds = new Set(canonicalMods.map((m) => m.id));
+      Object.keys(oldMap).forEach((oldId) => {
+        if (!oldMap[oldId]) return;
+        if (validIds.has(oldId)) {
+          nextMap[oldId] = true;
+        } else if (oldModToCanonicalId.has(oldId)) {
+          nextMap[oldModToCanonicalId.get(oldId)] = true;
+        }
+      });
+      state.completedModules[code] = nextMap;
+    }
+
+    return pack;
+  }
+
   function applyBuiltInPacks(targetState) {
     const extras = (global.LingoData && Array.isArray(global.LingoData.EXTRA_PACKS))
       ? global.LingoData.EXTRA_PACKS
       : [];
     extras.forEach((pack) => {
       try {
-        mergePack(targetState, deepClone(pack));
+        mergePack(targetState, deepClone(pack), true);
       } catch (_err) {
         // Ignore malformed pack
       }
+    });
+    Object.keys(targetState.packs || {}).forEach((code) => {
+      consolidatePackByLevel(targetState.packs[code], code, targetState);
     });
     return targetState;
   }
@@ -60,6 +314,7 @@
       onboardingDone: false,
       // Clean user history: 0 minutes, 0 streak, 0 completed modules
       completedModules: {}, // { [langCode]: { [moduleId]: true } }
+      completedLessons: {}, // { [langCode]: { [lessonId]: { passed: true, bestScore: 85, attempts: 1, passedAt: 'YYYY-MM-DD' } } }
       readDictionaryIds: {}, // { [langCode]: { [cardId]: true } }
       xpByLang: {},          // { [langCode]: number }
       sprintBestByLang: {},  // { [langCode]: { bestScore: 0, rounds: 0 } }
@@ -180,6 +435,7 @@
       ...loaded,
       settings: { ...base.settings, ...(loaded.settings || {}) },
       completedModules: loaded.completedModules || {},
+      completedLessons: loaded.completedLessons || {},
       readDictionaryIds: loaded.readDictionaryIds || {},
       xpByLang: loaded.xpByLang || {},
       sprintBestByLang: loaded.sprintBestByLang || {},
@@ -624,7 +880,7 @@
   }
 
   // --- Merge JSON Pack (schema_version: "1.0") without overwriting existing SRS ---
-  function mergePack(state, incoming) {
+  function mergePack(state, incoming, skipConsolidate) {
     if (!incoming || incoming.schema_version !== '1.0' || !incoming.language || !incoming.language.code) {
       throw new Error('Format JSON tidak valid. Pastikan schema_version "1.0" dan language.code tersedia.');
     }
@@ -645,6 +901,9 @@
         readings: Array.isArray(incoming.readings) ? incoming.readings : [],
         grammar: Array.isArray(incoming.grammar) ? incoming.grammar : []
       };
+      if (!skipConsolidate) {
+        consolidatePackByLevel(state.packs[code], code, state);
+      }
       return {
         code,
         isNewLanguage: true,
@@ -691,6 +950,10 @@
     mergeArrayById(existing.dialogs, incoming.dialogs, 'dialogs', false);
     mergeArrayById(existing.readings, incoming.readings, 'readings', false);
     mergeArrayById(existing.grammar, incoming.grammar, 'grammar', false);
+
+    if (!skipConsolidate) {
+      consolidatePackByLevel(existing, code, state);
+    }
 
     return { code, isNewLanguage: false, added };
   }
@@ -751,6 +1014,7 @@
     computeAchievements,
     detectNewlyUnlockedAchievements,
     computeBadges,
-    mergePack
+    mergePack,
+    consolidatePackByLevel
   };
 })(window);
