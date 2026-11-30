@@ -29669,6 +29669,11927 @@
         "common_mistakes_id": "Jangan memakai \"do so\" untuk kata kerja keadaan (stative verbs) seperti know atau believe; gunakan untuk kata kerja aksi."
       }
     ]
+  },
+  {
+    "schema_version": "1.0",
+    "language": {
+      "code": "ja",
+      "name_id": "Jepang",
+      "name_native": "日本語",
+      "tts_lang": "ja-JP",
+      "roadmap_levels": [
+        "A0",
+        "N5",
+        "N4",
+        "N3",
+        "N2",
+        "N1"
+      ]
+    },
+    "modules": [
+      {
+        "id": "ja-k10-m01",
+        "level": "N5",
+        "title": "Dasar & Sapaan",
+        "order": 60,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Dasar & Sapaan\" pada level N5",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jepang"
+        ]
+      },
+      {
+        "id": "ja-k10-m02",
+        "level": "N5",
+        "title": "Waktu & Rutinitas",
+        "order": 61,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Waktu & Rutinitas\" pada level N5",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jepang"
+        ]
+      },
+      {
+        "id": "ja-k10-m03",
+        "level": "N5",
+        "title": "Aktivitas Inti",
+        "order": 62,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Aktivitas Inti\" pada level N5",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jepang"
+        ]
+      },
+      {
+        "id": "ja-k10-m04",
+        "level": "N5",
+        "title": "Travel & Tempat",
+        "order": 63,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Travel & Tempat\" pada level N5",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jepang"
+        ]
+      },
+      {
+        "id": "ja-k10-m05",
+        "level": "N4",
+        "title": "Kehidupan Harian N4",
+        "order": 64,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Kehidupan Harian N4\" pada level N4",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jepang"
+        ]
+      },
+      {
+        "id": "ja-k10-m06",
+        "level": "N3",
+        "title": "Opini & Media N3",
+        "order": 65,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Opini & Media N3\" pada level N3",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jepang"
+        ]
+      },
+      {
+        "id": "ja-k10-m07",
+        "level": "N2",
+        "title": "Bisnis & Formal N2-N1",
+        "order": 66,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Bisnis & Formal N2-N1\" pada level N2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jepang"
+        ]
+      },
+      {
+        "id": "ja-k10-m08",
+        "level": "N1",
+        "title": "Bisnis & Formal N2-N1",
+        "order": 67,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Bisnis & Formal N2-N1\" pada level N1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jepang"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "id": "ja-k10-c001",
+        "module_id": "ja-k10-m01",
+        "level": "N5",
+        "category": "frasa",
+        "front": "私",
+        "reading": "watashi",
+        "romaji": "watashi",
+        "meaning_id": "saya",
+        "example_native": "私は学生です。",
+        "example_romaji": "watashi",
+        "example_id": "Saya adalah mahasiswa.",
+        "mnemonic": "Topik: Dasar & Sapaan (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c002",
+        "module_id": "ja-k10-m01",
+        "level": "N5",
+        "category": "frasa",
+        "front": "人",
+        "reading": "hito",
+        "romaji": "hito",
+        "meaning_id": "orang",
+        "example_native": "あの人は親切です。",
+        "example_romaji": "hito",
+        "example_id": "Orang itu sangat ramah.",
+        "mnemonic": "Topik: Dasar & Sapaan (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c003",
+        "module_id": "ja-k10-m01",
+        "level": "N5",
+        "category": "frasa",
+        "front": "友達",
+        "reading": "tomodachi",
+        "romaji": "tomodachi",
+        "meaning_id": "teman",
+        "example_native": "友達と映画を見ます。",
+        "example_romaji": "tomodachi",
+        "example_id": "Saya menonton film bersama teman.",
+        "mnemonic": "Topik: Dasar & Sapaan (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c004",
+        "module_id": "ja-k10-m01",
+        "level": "N5",
+        "category": "frasa",
+        "front": "家族",
+        "reading": "kazoku",
+        "romaji": "kazoku",
+        "meaning_id": "keluarga",
+        "example_native": "家族は四人です。",
+        "example_romaji": "kazoku",
+        "example_id": "Keluarga saya terdiri dari empat orang.",
+        "mnemonic": "Topik: Dasar & Sapaan (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c005",
+        "module_id": "ja-k10-m01",
+        "level": "N5",
+        "category": "frasa",
+        "front": "名前",
+        "reading": "namae",
+        "romaji": "namae",
+        "meaning_id": "nama",
+        "example_native": "お名前は何ですか。",
+        "example_romaji": "namae",
+        "example_id": "Siapa nama Anda?",
+        "mnemonic": "Topik: Dasar & Sapaan (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c006",
+        "module_id": "ja-k10-m02",
+        "level": "N5",
+        "category": "waktu",
+        "front": "今日",
+        "reading": "kyou",
+        "romaji": "kyou",
+        "meaning_id": "hari ini",
+        "example_native": "今日はいい天気ですね。",
+        "example_romaji": "kyou",
+        "example_id": "Hari ini cuacanya bagus, ya.",
+        "mnemonic": "Topik: Waktu & Rutinitas (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c007",
+        "module_id": "ja-k10-m02",
+        "level": "N5",
+        "category": "waktu",
+        "front": "明日",
+        "reading": "ashita",
+        "romaji": "ashita",
+        "meaning_id": "besok",
+        "example_native": "明日七時に起きます。",
+        "example_romaji": "ashita",
+        "example_id": "Besok saya bangun pukul tujuh.",
+        "mnemonic": "Topik: Waktu & Rutinitas (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c008",
+        "module_id": "ja-k10-m02",
+        "level": "N5",
+        "category": "waktu",
+        "front": "昨日",
+        "reading": "kinou",
+        "romaji": "kinou",
+        "meaning_id": "kemarin",
+        "example_native": "昨日ラーメンを食べました。",
+        "example_romaji": "kinou",
+        "example_id": "Kemarin saya makan ramen.",
+        "mnemonic": "Topik: Waktu & Rutinitas (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c009",
+        "module_id": "ja-k10-m02",
+        "level": "N5",
+        "category": "waktu",
+        "front": "時間",
+        "reading": "jikan",
+        "romaji": "jikan",
+        "meaning_id": "waktu",
+        "example_native": "時間がありません。",
+        "example_romaji": "jikan",
+        "example_id": "Saya tidak punya waktu.",
+        "mnemonic": "Topik: Waktu & Rutinitas (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c010",
+        "module_id": "ja-k10-m02",
+        "level": "N5",
+        "category": "waktu",
+        "front": "毎日",
+        "reading": "mainichi",
+        "romaji": "mainichi",
+        "meaning_id": "setiap hari",
+        "example_native": "毎日二十分勉強します。",
+        "example_romaji": "mainichi",
+        "example_id": "Setiap hari saya belajar dua puluh menit.",
+        "mnemonic": "Topik: Waktu & Rutinitas (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c011",
+        "module_id": "ja-k10-m03",
+        "level": "N5",
+        "category": "kerja",
+        "front": "食べる",
+        "reading": "taberu",
+        "romaji": "taberu",
+        "meaning_id": "makan",
+        "example_native": "朝ごはんを食べます。",
+        "example_romaji": "taberu",
+        "example_id": "Saya makan sarapan.",
+        "mnemonic": "Topik: Aktivitas Inti (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c012",
+        "module_id": "ja-k10-m03",
+        "level": "N5",
+        "category": "kerja",
+        "front": "飲む",
+        "reading": "nomu",
+        "romaji": "nomu",
+        "meaning_id": "minum",
+        "example_native": "冷たいお茶を飲みます。",
+        "example_romaji": "nomu",
+        "example_id": "Saya minum teh dingin.",
+        "mnemonic": "Topik: Aktivitas Inti (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c013",
+        "module_id": "ja-k10-m03",
+        "level": "N5",
+        "category": "kerja",
+        "front": "行く",
+        "reading": "iku",
+        "romaji": "iku",
+        "meaning_id": "pergi",
+        "example_native": "週末に京都へ行きます。",
+        "example_romaji": "iku",
+        "example_id": "Akhir pekan ini saya pergi ke Kyoto.",
+        "mnemonic": "Topik: Aktivitas Inti (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c014",
+        "module_id": "ja-k10-m03",
+        "level": "N5",
+        "category": "kerja",
+        "front": "見る",
+        "reading": "miru",
+        "romaji": "miru",
+        "meaning_id": "melihat / menonton",
+        "example_native": "アニメを見るのが好きです。",
+        "example_romaji": "miru",
+        "example_id": "Saya suka menonton anime.",
+        "mnemonic": "Topik: Aktivitas Inti (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c015",
+        "module_id": "ja-k10-m03",
+        "level": "N5",
+        "category": "kerja",
+        "front": "買う",
+        "reading": "kau",
+        "romaji": "kau",
+        "meaning_id": "membeli",
+        "example_native": "駅でお土産を買いました。",
+        "example_romaji": "kau",
+        "example_id": "Saya membeli oleh-oleh di stasiun.",
+        "mnemonic": "Topik: Aktivitas Inti (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c016",
+        "module_id": "ja-k10-m04",
+        "level": "N5",
+        "category": "travel",
+        "front": "駅",
+        "reading": "eki",
+        "romaji": "eki",
+        "meaning_id": "stasiun",
+        "example_native": "駅はここから近いです。",
+        "example_romaji": "eki",
+        "example_id": "Stasiun dekat dari sini.",
+        "mnemonic": "Topik: Travel & Tempat (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c017",
+        "module_id": "ja-k10-m04",
+        "level": "N5",
+        "category": "travel",
+        "front": "電車",
+        "reading": "densha",
+        "romaji": "densha",
+        "meaning_id": "kereta listrik",
+        "example_native": "電車で会社へ行きます。",
+        "example_romaji": "densha",
+        "example_id": "Saya pergi ke kantor naik kereta listrik.",
+        "mnemonic": "Topik: Travel & Tempat (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c018",
+        "module_id": "ja-k10-m04",
+        "level": "N5",
+        "category": "travel",
+        "front": "水",
+        "reading": "mizu",
+        "romaji": "mizu",
+        "meaning_id": "air",
+        "example_native": "お水をください。",
+        "example_romaji": "mizu",
+        "example_id": "Tolong beri saya air putih.",
+        "mnemonic": "Topik: Travel & Tempat (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c019",
+        "module_id": "ja-k10-m04",
+        "level": "N5",
+        "category": "travel",
+        "front": "店",
+        "reading": "mise",
+        "romaji": "mise",
+        "meaning_id": "toko / kedai",
+        "example_native": "この店は安くておいしいです。",
+        "example_romaji": "mise",
+        "example_id": "Kedai ini murah dan enak.",
+        "mnemonic": "Topik: Travel & Tempat (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c020",
+        "module_id": "ja-k10-m04",
+        "level": "N5",
+        "category": "travel",
+        "front": "道",
+        "reading": "michi",
+        "romaji": "michi",
+        "meaning_id": "jalan",
+        "example_native": "この道をまっすぐ行ってください。",
+        "example_romaji": "michi",
+        "example_id": "Silakan jalan lurus menyusuri jalan ini.",
+        "mnemonic": "Topik: Travel & Tempat (N5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c021",
+        "module_id": "ja-k10-m05",
+        "level": "N4",
+        "category": "kosakata",
+        "front": "準備",
+        "reading": "junbi",
+        "romaji": "junbi",
+        "meaning_id": "persiapan",
+        "example_native": "旅行の準備ができました。",
+        "example_romaji": "junbi",
+        "example_id": "Persiapan perjalanan sudah selesai.",
+        "mnemonic": "Topik: Kehidupan Harian N4 (N4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c022",
+        "module_id": "ja-k10-m05",
+        "level": "N4",
+        "category": "kosakata",
+        "front": "約束",
+        "reading": "yakusoku",
+        "romaji": "yakusoku",
+        "meaning_id": "janji",
+        "example_native": "友達との約束を守ります。",
+        "example_romaji": "yakusoku",
+        "example_id": "Saya menepati janji dengan teman.",
+        "mnemonic": "Topik: Kehidupan Harian N4 (N4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c023",
+        "module_id": "ja-k10-m05",
+        "level": "N4",
+        "category": "kosakata",
+        "front": "連絡",
+        "reading": "renraku",
+        "romaji": "renraku",
+        "meaning_id": "kontak / menghubungi",
+        "example_native": "着いたら連絡してください。",
+        "example_romaji": "renraku",
+        "example_id": "Tolong hubungi saya begitu sampai.",
+        "mnemonic": "Topik: Kehidupan Harian N4 (N4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c024",
+        "module_id": "ja-k10-m05",
+        "level": "N4",
+        "category": "kosakata",
+        "front": "説明",
+        "reading": "setsumei",
+        "romaji": "setsumei",
+        "meaning_id": "penjelasan",
+        "example_native": "分かりやすい説明ありがとう。",
+        "example_romaji": "setsumei",
+        "example_id": "Terima kasih atas penjelasan yang mudah dipahami.",
+        "mnemonic": "Topik: Kehidupan Harian N4 (N4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c025",
+        "module_id": "ja-k10-m05",
+        "level": "N4",
+        "category": "kosakata",
+        "front": "経験",
+        "reading": "keiken",
+        "romaji": "keiken",
+        "meaning_id": "pengalaman",
+        "example_native": "いい経験になりました。",
+        "example_romaji": "keiken",
+        "example_id": "Itu menjadi pengalaman yang baik.",
+        "mnemonic": "Topik: Kehidupan Harian N4 (N4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c026",
+        "module_id": "ja-k10-m05",
+        "level": "N4",
+        "category": "kosakata",
+        "front": "習慣",
+        "reading": "shuukan",
+        "romaji": "shuukan",
+        "meaning_id": "kebiasaan",
+        "example_native": "早起きの習慣をつけたい。",
+        "example_romaji": "shuukan",
+        "example_id": "Saya ingin membangun kebiasaan bangun pagi.",
+        "mnemonic": "Topik: Kehidupan Harian N4 (N4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c027",
+        "module_id": "ja-k10-m05",
+        "level": "N4",
+        "category": "kosakata",
+        "front": "予約",
+        "reading": "yoyaku",
+        "romaji": "yoyaku",
+        "meaning_id": "reservasi",
+        "example_native": "ホテルを予約しておきました。",
+        "example_romaji": "yoyaku",
+        "example_id": "Saya sudah memesan hotel sebelumnya.",
+        "mnemonic": "Topik: Kehidupan Harian N4 (N4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c028",
+        "module_id": "ja-k10-m05",
+        "level": "N4",
+        "category": "kosakata",
+        "front": "間に合う",
+        "reading": "maniau",
+        "romaji": "maniau",
+        "meaning_id": "sempat / tepat waktu",
+        "example_native": "急げばバスに間に合います。",
+        "example_romaji": "maniau",
+        "example_id": "Kalau bergegas, kita sempat mengejar bus.",
+        "mnemonic": "Topik: Kehidupan Harian N4 (N4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c029",
+        "module_id": "ja-k10-m05",
+        "level": "N4",
+        "category": "kosakata",
+        "front": "安心",
+        "reading": "anshin",
+        "romaji": "anshin",
+        "meaning_id": "lega / tenang",
+        "example_native": "無事に着いて安心しました。",
+        "example_romaji": "anshin",
+        "example_id": "Saya lega karena tiba dengan selamat.",
+        "mnemonic": "Topik: Kehidupan Harian N4 (N4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c030",
+        "module_id": "ja-k10-m05",
+        "level": "N4",
+        "category": "kosakata",
+        "front": "特別",
+        "reading": "tokubetsu",
+        "romaji": "tokubetsu",
+        "meaning_id": "spesial / khusus",
+        "example_native": "今日は特別な日です。",
+        "example_romaji": "tokubetsu",
+        "example_id": "Hari ini adalah hari yang spesial.",
+        "mnemonic": "Topik: Kehidupan Harian N4 (N4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c031",
+        "module_id": "ja-k10-m06",
+        "level": "N3",
+        "category": "opini",
+        "front": "影響",
+        "reading": "eikyou",
+        "romaji": "eikyou",
+        "meaning_id": "pengaruh / dampak",
+        "example_native": "音楽は気分に影響を与えます。",
+        "example_romaji": "eikyou",
+        "example_id": "Musik memberi pengaruh pada suasana hati.",
+        "mnemonic": "Topik: Opini & Media N3 (N3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c032",
+        "module_id": "ja-k10-m06",
+        "level": "N3",
+        "category": "opini",
+        "front": "誤解",
+        "reading": "gokai",
+        "romaji": "gokai",
+        "meaning_id": "salah paham",
+        "example_native": "誤解を解くために話しましょう。",
+        "example_romaji": "gokai",
+        "example_id": "Mari bicara untuk meluruskan salah paham.",
+        "mnemonic": "Topik: Opini & Media N3 (N3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c033",
+        "module_id": "ja-k10-m06",
+        "level": "N3",
+        "category": "opini",
+        "front": "余裕",
+        "reading": "yoyuu",
+        "romaji": "yoyuu",
+        "meaning_id": "kelonggaran / santai",
+        "example_native": "時間に余裕を持って出発します。",
+        "example_romaji": "yoyuu",
+        "example_id": "Saya berangkat dengan waktu yang longgar.",
+        "mnemonic": "Topik: Opini & Media N3 (N3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c034",
+        "module_id": "ja-k10-m06",
+        "level": "N3",
+        "category": "opini",
+        "front": "きっかけ",
+        "reading": "kikkake",
+        "romaji": "kikkake",
+        "meaning_id": "pemicu / awal mula",
+        "example_native": "旅行が勉強のきっかけでした。",
+        "example_romaji": "kikkake",
+        "example_id": "Wisata adalah awal mula saya belajar bahasa.",
+        "mnemonic": "Topik: Opini & Media N3 (N3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c035",
+        "module_id": "ja-k10-m06",
+        "level": "N3",
+        "category": "opini",
+        "front": "表現",
+        "reading": "hyougen",
+        "romaji": "hyougen",
+        "meaning_id": "ekspresi / ungkapan",
+        "example_native": "自然な表現を覚えたいです。",
+        "example_romaji": "hyougen",
+        "example_id": "Saya ingin menghafal ungkapan yang natural.",
+        "mnemonic": "Topik: Opini & Media N3 (N3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c036",
+        "module_id": "ja-k10-m06",
+        "level": "N3",
+        "category": "opini",
+        "front": "目的",
+        "reading": "mokuteki",
+        "romaji": "mokuteki",
+        "meaning_id": "tujuan",
+        "example_native": "学習の目的をはっきりさせる。",
+        "example_romaji": "mokuteki",
+        "example_id": "Memperjelas tujuan belajar sangat penting.",
+        "mnemonic": "Topik: Opini & Media N3 (N3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c037",
+        "module_id": "ja-k10-m06",
+        "level": "N3",
+        "category": "opini",
+        "front": "確認",
+        "reading": "kakunin",
+        "romaji": "kakunin",
+        "meaning_id": "konfirmasi / pengecekan",
+        "example_native": "メールの内容を確認しました。",
+        "example_romaji": "kakunin",
+        "example_id": "Saya sudah mengecek isi surelnya.",
+        "mnemonic": "Topik: Opini & Media N3 (N3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c038",
+        "module_id": "ja-k10-m06",
+        "level": "N3",
+        "category": "opini",
+        "front": "解決",
+        "reading": "kaiketsu",
+        "romaji": "kaiketsu",
+        "meaning_id": "penyelesaian masalah",
+        "example_native": "問題が無事に解決しました。",
+        "example_romaji": "kaiketsu",
+        "example_id": "Masalahnya berhasil diselesaikan dengan lancar.",
+        "mnemonic": "Topik: Opini & Media N3 (N3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c039",
+        "module_id": "ja-k10-m06",
+        "level": "N3",
+        "category": "opini",
+        "front": "印象",
+        "reading": "inshou",
+        "romaji": "inshou",
+        "meaning_id": "kesan",
+        "example_native": "第一印象はとても良かったです。",
+        "example_romaji": "inshou",
+        "example_id": "Kesan pertamanya sangat baik.",
+        "mnemonic": "Topik: Opini & Media N3 (N3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c040",
+        "module_id": "ja-k10-m06",
+        "level": "N3",
+        "category": "opini",
+        "front": "結果",
+        "reading": "kekka",
+        "romaji": "kekka",
+        "meaning_id": "hasil",
+        "example_native": "努力の結果が出ました。",
+        "example_romaji": "kekka",
+        "example_id": "Hasil dari kerja keras telah terlihat.",
+        "mnemonic": "Topik: Opini & Media N3 (N3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c041",
+        "module_id": "ja-k10-m07",
+        "level": "N2",
+        "category": "akademik",
+        "front": "改善",
+        "reading": "kaizen",
+        "romaji": "kaizen",
+        "meaning_id": "perbaikan berkelanjutan",
+        "example_native": "作業効率を改善します。",
+        "example_romaji": "kaizen",
+        "example_id": "Kami meningkatkan efisiensi kerja secara berkelanjutan.",
+        "mnemonic": "Topik: Bisnis & Formal N2-N1 (N2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c042",
+        "module_id": "ja-k10-m07",
+        "level": "N2",
+        "category": "akademik",
+        "front": "検討",
+        "reading": "kentou",
+        "romaji": "kentou",
+        "meaning_id": "peninjauan / pertimbangan",
+        "example_native": "社内で検討いたします。",
+        "example_romaji": "kentou",
+        "example_id": "Kami akan meninjaunya di internal perusahaan.",
+        "mnemonic": "Topik: Bisnis & Formal N2-N1 (N2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c043",
+        "module_id": "ja-k10-m07",
+        "level": "N2",
+        "category": "akademik",
+        "front": "把握",
+        "reading": "haaku",
+        "romaji": "haaku",
+        "meaning_id": "memahami menyeluruh",
+        "example_native": "現状を正確に把握する。",
+        "example_romaji": "haaku",
+        "example_id": "Memahami situasi saat ini secara akurat.",
+        "mnemonic": "Topik: Bisnis & Formal N2-N1 (N2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c044",
+        "module_id": "ja-k10-m07",
+        "level": "N2",
+        "category": "akademik",
+        "front": "傾向",
+        "reading": "keikou",
+        "romaji": "keikou",
+        "meaning_id": "kecenderungan / tren",
+        "example_native": "最近その傾向が強まっている。",
+        "example_romaji": "keikou",
+        "example_id": "Akhir-akhir ini kecenderungan tersebut semakin menguat.",
+        "mnemonic": "Topik: Bisnis & Formal N2-N1 (N2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c045",
+        "module_id": "ja-k10-m07",
+        "level": "N2",
+        "category": "akademik",
+        "front": "維持",
+        "reading": "iji",
+        "romaji": "iji",
+        "meaning_id": "mempertahankan",
+        "example_native": "毎日の連続記録を維持する。",
+        "example_romaji": "iji",
+        "example_id": "Mempertahankan catatan belajar harian secara beruntun.",
+        "mnemonic": "Topik: Bisnis & Formal N2-N1 (N2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c046",
+        "module_id": "ja-k10-m08",
+        "level": "N1",
+        "category": "akademik",
+        "front": "不可欠",
+        "reading": "fukaketsu",
+        "romaji": "fukaketsu",
+        "meaning_id": "mutlak diperlukan",
+        "example_native": "基礎練習は不可欠だ。",
+        "example_romaji": "fukaketsu",
+        "example_id": "Latihan dasar adalah hal yang mutlak diperlukan.",
+        "mnemonic": "Topik: Bisnis & Formal N2-N1 (N1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c047",
+        "module_id": "ja-k10-m08",
+        "level": "N1",
+        "category": "akademik",
+        "front": "顕著",
+        "reading": "kencho",
+        "romaji": "kencho",
+        "meaning_id": "mencolok / nyata",
+        "example_native": "顕著な成長が見られる。",
+        "example_romaji": "kencho",
+        "example_id": "Pertumbuhan yang mencolok dapat terlihat.",
+        "mnemonic": "Topik: Bisnis & Formal N2-N1 (N1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c048",
+        "module_id": "ja-k10-m08",
+        "level": "N1",
+        "category": "akademik",
+        "front": "示唆",
+        "reading": "shisa",
+        "romaji": "shisa",
+        "meaning_id": "isyarat / implikasi",
+        "example_native": "重要な点を示唆している。",
+        "example_romaji": "shisa",
+        "example_id": "Hal ini menyiratkan poin yang penting.",
+        "mnemonic": "Topik: Bisnis & Formal N2-N1 (N1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c049",
+        "module_id": "ja-k10-m08",
+        "level": "N1",
+        "category": "akademik",
+        "front": "網羅",
+        "reading": "moura",
+        "romaji": "moura",
+        "meaning_id": "mencakup menyeluruh",
+        "example_native": "基本文法を網羅した教材。",
+        "example_romaji": "moura",
+        "example_id": "Bahan ajar yang mencakup tata bahasa dasar secara menyeluruh.",
+        "mnemonic": "Topik: Bisnis & Formal N2-N1 (N1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ja-k10-c050",
+        "module_id": "ja-k10-m08",
+        "level": "N1",
+        "category": "akademik",
+        "front": "齟齬",
+        "reading": "sogo",
+        "romaji": "sogo",
+        "meaning_id": "ketidaksesuaian / miskomunikasi",
+        "example_native": "認識の齟齬を防ぐ。",
+        "example_romaji": "sogo",
+        "example_id": "Mencegah ketidaksesuaian pemahaman.",
+        "mnemonic": "Topik: Bisnis & Formal N2-N1 (N1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "ja-k10-q1",
+        "module_id": "ja-k10-m01",
+        "level": "N5",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"私\" (watashi)?",
+        "options": [
+          "hari ini",
+          "keluarga",
+          "orang",
+          "saya"
+        ],
+        "answer": "saya",
+        "explanation_id": "\"私\" (watashi) berarti \"saya\". Contoh: 私は学生です。 (Saya adalah mahasiswa.)"
+      },
+      {
+        "id": "ja-k10-q2",
+        "module_id": "ja-k10-m03",
+        "level": "N5",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"食べる\" (taberu)?",
+        "options": [
+          "makan",
+          "melihat / menonton",
+          "minum",
+          "stasiun"
+        ],
+        "answer": "makan",
+        "explanation_id": "\"食べる\" (taberu) berarti \"makan\". Contoh: 朝ごはんを食べます。 (Saya makan sarapan.)"
+      },
+      {
+        "id": "ja-k10-q3",
+        "module_id": "ja-k10-m05",
+        "level": "N4",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"準備\" (junbi)?",
+        "options": [
+          "janji",
+          "kebiasaan",
+          "penjelasan",
+          "persiapan"
+        ],
+        "answer": "persiapan",
+        "explanation_id": "\"準備\" (junbi) berarti \"persiapan\". Contoh: 旅行の準備ができました。 (Persiapan perjalanan sudah selesai.)"
+      },
+      {
+        "id": "ja-k10-q4",
+        "module_id": "ja-k10-m06",
+        "level": "N3",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"影響\" (eikyou)?",
+        "options": [
+          "pemicu / awal mula",
+          "pengaruh / dampak",
+          "salah paham",
+          "tujuan"
+        ],
+        "answer": "pengaruh / dampak",
+        "explanation_id": "\"影響\" (eikyou) berarti \"pengaruh / dampak\". Contoh: 音楽は気分に影響を与えます。 (Musik memberi pengaruh pada suasana hati.)"
+      },
+      {
+        "id": "ja-k10-q5",
+        "module_id": "ja-k10-m07",
+        "level": "N2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"改善\" (kaizen)?",
+        "options": [
+          "kecenderungan / tren",
+          "mutlak diperlukan",
+          "peninjauan / pertimbangan",
+          "perbaikan berkelanjutan"
+        ],
+        "answer": "perbaikan berkelanjutan",
+        "explanation_id": "\"改善\" (kaizen) berarti \"perbaikan berkelanjutan\". Contoh: 作業効率を改善します。 (Kami meningkatkan efisiensi kerja secara berkelanjutan.)"
+      }
+    ],
+    "dialogs": [],
+    "readings": [],
+    "grammar": []
+  },
+  {
+    "schema_version": "1.0",
+    "language": {
+      "code": "ko",
+      "name_id": "Korea",
+      "name_native": "한국어",
+      "tts_lang": "ko-KR",
+      "roadmap_levels": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    },
+    "modules": [
+      {
+        "id": "ko-k10-m01",
+        "level": "A1",
+        "title": "Dasar & Sapaan",
+        "order": 60,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Dasar & Sapaan\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Korea"
+        ]
+      },
+      {
+        "id": "ko-k10-m02",
+        "level": "A1",
+        "title": "Waktu & Rutinitas",
+        "order": 61,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Waktu & Rutinitas\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Korea"
+        ]
+      },
+      {
+        "id": "ko-k10-m03",
+        "level": "A1",
+        "title": "Aktivitas Inti",
+        "order": 62,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Aktivitas Inti\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Korea"
+        ]
+      },
+      {
+        "id": "ko-k10-m04",
+        "level": "A1",
+        "title": "Travel & Tempat",
+        "order": 63,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Travel & Tempat\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Korea"
+        ]
+      },
+      {
+        "id": "ko-k10-m05",
+        "level": "A2",
+        "title": "Kehidupan Harian A2",
+        "order": 64,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Kehidupan Harian A2\" pada level A2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Korea"
+        ]
+      },
+      {
+        "id": "ko-k10-m06",
+        "level": "B1",
+        "title": "Opini & K-Drama B1",
+        "order": 65,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Opini & K-Drama B1\" pada level B1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Korea"
+        ]
+      },
+      {
+        "id": "ko-k10-m07",
+        "level": "B2",
+        "title": "Formal & TOPIK II",
+        "order": 66,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Formal & TOPIK II\" pada level B2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Korea"
+        ]
+      },
+      {
+        "id": "ko-k10-m08",
+        "level": "C1",
+        "title": "Formal & TOPIK II",
+        "order": 67,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Formal & TOPIK II\" pada level C1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Korea"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "id": "ko-k10-c001",
+        "module_id": "ko-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "저",
+        "reading": "jeo",
+        "romaji": "jeo",
+        "meaning_id": "saya (sopan)",
+        "example_native": "저는 학생이에요.",
+        "example_romaji": "jeo",
+        "example_id": "Saya adalah mahasiswa.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c002",
+        "module_id": "ko-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "사람",
+        "reading": "saram",
+        "romaji": "saram",
+        "meaning_id": "orang",
+        "example_native": "좋은 사람을 만났어요.",
+        "example_romaji": "saram",
+        "example_id": "Saya bertemu orang yang baik.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c003",
+        "module_id": "ko-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "친구",
+        "reading": "chingu",
+        "romaji": "chingu",
+        "meaning_id": "teman",
+        "example_native": "친구랑 카페에 가요.",
+        "example_romaji": "chingu",
+        "example_id": "Saya pergi ke kafe bersama teman.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c004",
+        "module_id": "ko-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "가족",
+        "reading": "gajok",
+        "romaji": "gajok",
+        "meaning_id": "keluarga",
+        "example_native": "가족과 저녁을 먹어요.",
+        "example_romaji": "gajok",
+        "example_id": "Saya makan malam bersama keluarga.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c005",
+        "module_id": "ko-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "이름",
+        "reading": "ireum",
+        "romaji": "ireum",
+        "meaning_id": "nama",
+        "example_native": "이름이 뭐예요?",
+        "example_romaji": "ireum",
+        "example_id": "Siapa nama Anda?",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c006",
+        "module_id": "ko-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "오늘",
+        "reading": "oneul",
+        "romaji": "oneul",
+        "meaning_id": "hari ini",
+        "example_native": "오늘 날씨가 좋아요.",
+        "example_romaji": "oneul",
+        "example_id": "Hari ini cuacanya bagus.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c007",
+        "module_id": "ko-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "내일",
+        "reading": "naeil",
+        "romaji": "naeil",
+        "meaning_id": "besok",
+        "example_native": "내일 아침에 만나요.",
+        "example_romaji": "naeil",
+        "example_id": "Sampai ketemu besok pagi.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c008",
+        "module_id": "ko-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "어제",
+        "reading": "eoje",
+        "romaji": "eoje",
+        "meaning_id": "kemarin",
+        "example_native": "어제 영화를 봤어요.",
+        "example_romaji": "eoje",
+        "example_id": "Kemarin saya menonton film.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c009",
+        "module_id": "ko-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "시간",
+        "reading": "sigan",
+        "romaji": "sigan",
+        "meaning_id": "waktu",
+        "example_native": "주말에 시간 있어요?",
+        "example_romaji": "sigan",
+        "example_id": "Apakah kamu ada waktu akhir pekan ini?",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c010",
+        "module_id": "ko-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "매일",
+        "reading": "maeil",
+        "romaji": "maeil",
+        "meaning_id": "setiap hari",
+        "example_native": "매일 한국어를 공부해요.",
+        "example_romaji": "maeil",
+        "example_id": "Setiap hari saya belajar bahasa Korea.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c011",
+        "module_id": "ko-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "먹다",
+        "reading": "meokda",
+        "romaji": "meokda",
+        "meaning_id": "makan",
+        "example_native": "점심을 맛있게 먹었어요.",
+        "example_romaji": "meokda",
+        "example_id": "Saya makan siang dengan nikmat.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c012",
+        "module_id": "ko-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "마시다",
+        "reading": "masida",
+        "romaji": "masida",
+        "meaning_id": "minum",
+        "example_native": "아이스 커피를 마셔요.",
+        "example_romaji": "masida",
+        "example_id": "Saya minum es kopi.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c013",
+        "module_id": "ko-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "가다",
+        "reading": "gada",
+        "romaji": "gada",
+        "meaning_id": "pergi",
+        "example_native": "서울에 여행 가고 싶어요.",
+        "example_romaji": "gada",
+        "example_id": "Saya ingin pergi berwisata ke Seoul.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c014",
+        "module_id": "ko-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "보다",
+        "reading": "boda",
+        "romaji": "boda",
+        "meaning_id": "melihat / menonton",
+        "example_native": "한국 드라마를 자주 봐요.",
+        "example_romaji": "boda",
+        "example_id": "Saya sering menonton drama Korea.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c015",
+        "module_id": "ko-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "사다",
+        "reading": "sada",
+        "romaji": "sada",
+        "meaning_id": "membeli",
+        "example_native": "시장에서 과일을 샀어요.",
+        "example_romaji": "sada",
+        "example_id": "Saya membeli buah di pasar.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c016",
+        "module_id": "ko-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "지하철",
+        "reading": "jihacheol",
+        "romaji": "jihacheol",
+        "meaning_id": "kereta bawah tanah",
+        "example_native": "지하철이 제일 빨라요.",
+        "example_romaji": "jihacheol",
+        "example_id": "Kereta bawah tanah paling cepat.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c017",
+        "module_id": "ko-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "식당",
+        "reading": "sikdang",
+        "romaji": "sikdang",
+        "meaning_id": "restoran",
+        "example_native": "근처에 맛있는 식당이 있어요.",
+        "example_romaji": "sikdang",
+        "example_id": "Ada restoran enak di dekat sini.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c018",
+        "module_id": "ko-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "물",
+        "reading": "mul",
+        "romaji": "mul",
+        "meaning_id": "air",
+        "example_native": "물 좀 주세요.",
+        "example_romaji": "mul",
+        "example_id": "Tolong beri saya air.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c019",
+        "module_id": "ko-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "가격",
+        "reading": "gagyeok",
+        "romaji": "gagyeok",
+        "meaning_id": "harga",
+        "example_native": "가격이 아주 합리적이에요.",
+        "example_romaji": "gagyeok",
+        "example_id": "Harganya sangat masuk akal.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c020",
+        "module_id": "ko-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "길",
+        "reading": "gil",
+        "romaji": "gil",
+        "meaning_id": "jalan",
+        "example_native": "이 길로 쭉 가세요.",
+        "example_romaji": "gil",
+        "example_id": "Silakan jalan lurus menyusuri jalan ini.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c021",
+        "module_id": "ko-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "준비",
+        "reading": "junbi",
+        "romaji": "junbi",
+        "meaning_id": "persiapan",
+        "example_native": "시험 준비를 시작했어요.",
+        "example_romaji": "junbi",
+        "example_id": "Saya sudah mulai persiapan ujian.",
+        "mnemonic": "Topik: Kehidupan Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c022",
+        "module_id": "ko-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "약속",
+        "reading": "yaksok",
+        "romaji": "yaksok",
+        "meaning_id": "janji",
+        "example_native": "저녁에 친구랑 약속이 있어요.",
+        "example_romaji": "yaksok",
+        "example_id": "Malam ini saya ada janji dengan teman.",
+        "mnemonic": "Topik: Kehidupan Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c023",
+        "module_id": "ko-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "연락",
+        "reading": "yeollak",
+        "romaji": "yeollak",
+        "meaning_id": "kontak / menghubungi",
+        "example_native": "도착하면 연락해 주세요.",
+        "example_romaji": "yeollak",
+        "example_id": "Tolong hubungi saya jika sudah tiba.",
+        "mnemonic": "Topik: Kehidupan Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c024",
+        "module_id": "ko-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "설명",
+        "reading": "seolmyeong",
+        "romaji": "seolmyeong",
+        "meaning_id": "penjelasan",
+        "example_native": "자세한 설명 감사합니다.",
+        "example_romaji": "seolmyeong",
+        "example_id": "Terima kasih atas penjelasan detailnya.",
+        "mnemonic": "Topik: Kehidupan Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c025",
+        "module_id": "ko-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "경험",
+        "reading": "gyeongheom",
+        "romaji": "gyeongheom",
+        "meaning_id": "pengalaman",
+        "example_native": "잊지 못할 경험이었어요.",
+        "example_romaji": "gyeongheom",
+        "example_id": "Itu pengalaman yang tak terlupakan.",
+        "mnemonic": "Topik: Kehidupan Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c026",
+        "module_id": "ko-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "습관",
+        "reading": "seupgwan",
+        "romaji": "seupgwan",
+        "meaning_id": "kebiasaan",
+        "example_native": "좋은 습관을 만들고 싶어요.",
+        "example_romaji": "seupgwan",
+        "example_id": "Saya ingin membangun kebiasaan baik.",
+        "mnemonic": "Topik: Kehidupan Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c027",
+        "module_id": "ko-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "예약",
+        "reading": "yeyak",
+        "romaji": "yeyak",
+        "meaning_id": "reservasi",
+        "example_native": "미리 예약해야 해요.",
+        "example_romaji": "yeyak",
+        "example_id": "Kita harus melakukan reservasi lebih awal.",
+        "mnemonic": "Topik: Kehidupan Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c028",
+        "module_id": "ko-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "어울리다",
+        "reading": "eoullida",
+        "romaji": "eoullida",
+        "meaning_id": "cocok / serasi",
+        "example_native": "그 색깔이 잘 어울려요.",
+        "example_romaji": "eoullida",
+        "example_id": "Warna itu sangat cocok untukmu.",
+        "mnemonic": "Topik: Kehidupan Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c029",
+        "module_id": "ko-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "안심하다",
+        "reading": "ansimhada",
+        "romaji": "ansimhada",
+        "meaning_id": "merasa lega",
+        "example_native": "소식을 듣고 안심했어요.",
+        "example_romaji": "ansimhada",
+        "example_id": "Saya merasa lega setelah mendengar kabarnya.",
+        "mnemonic": "Topik: Kehidupan Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c030",
+        "module_id": "ko-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "특별하다",
+        "reading": "teukbyeolhada",
+        "romaji": "teukbyeolhada",
+        "meaning_id": "spesial / khusus",
+        "example_native": "오늘은 특별한 날이에요.",
+        "example_romaji": "teukbyeolhada",
+        "example_id": "Hari ini adalah hari yang spesial.",
+        "mnemonic": "Topik: Kehidupan Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c031",
+        "module_id": "ko-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "영향",
+        "reading": "yeonghyang",
+        "romaji": "yeonghyang",
+        "meaning_id": "pengaruh / dampak",
+        "example_native": "음악이 기분에 영향을 줘요.",
+        "example_romaji": "yeonghyang",
+        "example_id": "Musik memberi pengaruh pada suasana hati.",
+        "mnemonic": "Topik: Opini & K-Drama B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c032",
+        "module_id": "ko-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "오해",
+        "reading": "ohae",
+        "romaji": "ohae",
+        "meaning_id": "salah paham",
+        "example_native": "오해를 풀고 싶어요.",
+        "example_romaji": "ohae",
+        "example_id": "Saya ingin meluruskan salah paham ini.",
+        "mnemonic": "Topik: Opini & K-Drama B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c033",
+        "module_id": "ko-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "분위기",
+        "reading": "bunwigi",
+        "romaji": "bunwigi",
+        "meaning_id": "suasana / vibes",
+        "example_native": "카페 분위기가 조용해요.",
+        "example_romaji": "bunwigi",
+        "example_id": "Suasana kafenya tenang.",
+        "mnemonic": "Topik: Opini & K-Drama B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c034",
+        "module_id": "ko-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "솔직히",
+        "reading": "soljikhi",
+        "romaji": "soljikhi",
+        "meaning_id": "jujur saja",
+        "example_native": "솔직히 조금 긴장돼요.",
+        "example_romaji": "soljikhi",
+        "example_id": "Jujur saja saya agak gugup.",
+        "mnemonic": "Topik: Opini & K-Drama B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c035",
+        "module_id": "ko-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "표현",
+        "reading": "pyohyeon",
+        "romaji": "pyohyeon",
+        "meaning_id": "ekspresi / ungkapan",
+        "example_native": "자연스러운 표현을 배웠어요.",
+        "example_romaji": "pyohyeon",
+        "example_id": "Saya belajar ungkapan yang natural.",
+        "mnemonic": "Topik: Opini & K-Drama B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c036",
+        "module_id": "ko-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "목적",
+        "reading": "mokjeok",
+        "romaji": "mokjeok",
+        "meaning_id": "tujuan",
+        "example_native": "방문 목적이 무엇인가요?",
+        "example_romaji": "mokjeok",
+        "example_id": "Apa tujuan kunjungan Anda?",
+        "mnemonic": "Topik: Opini & K-Drama B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c037",
+        "module_id": "ko-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "확인",
+        "reading": "hwagin",
+        "romaji": "hwagin",
+        "meaning_id": "konfirmasi / cek",
+        "example_native": "메일을 바로 확인했습니다.",
+        "example_romaji": "hwagin",
+        "example_id": "Saya langsung mengecek surel tersebut.",
+        "mnemonic": "Topik: Opini & K-Drama B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c038",
+        "module_id": "ko-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "해결",
+        "reading": "haegyeol",
+        "romaji": "haegyeol",
+        "meaning_id": "penyelesaian masalah",
+        "example_native": "문제가 깔끔하게 해결됐어요.",
+        "example_romaji": "haegyeol",
+        "example_id": "Masalahnya terselesaikan dengan tuntas.",
+        "mnemonic": "Topik: Opini & K-Drama B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c039",
+        "module_id": "ko-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "인상",
+        "reading": "insang",
+        "romaji": "insang",
+        "meaning_id": "kesan",
+        "example_native": "첫인상이 정말 좋았어요.",
+        "example_romaji": "insang",
+        "example_id": "Kesan pertamanya sungguh baik.",
+        "mnemonic": "Topik: Opini & K-Drama B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c040",
+        "module_id": "ko-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "결과",
+        "reading": "gyeolgwa",
+        "romaji": "gyeolgwa",
+        "meaning_id": "hasil",
+        "example_native": "노력한 결과가 나왔어요.",
+        "example_romaji": "gyeolgwa",
+        "example_id": "Hasil dari usaha keras sudah keluar.",
+        "mnemonic": "Topik: Opini & K-Drama B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c041",
+        "module_id": "ko-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "검토",
+        "reading": "geomto",
+        "romaji": "geomto",
+        "meaning_id": "peninjauan",
+        "example_native": "제안서를 검토하겠습니다.",
+        "example_romaji": "geomto",
+        "example_id": "Saya akan meninjau proposalnya.",
+        "mnemonic": "Topik: Formal & TOPIK II (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c042",
+        "module_id": "ko-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "소통",
+        "reading": "sotong",
+        "romaji": "sotong",
+        "meaning_id": "komunikasi",
+        "example_native": "원활한 소통이 중요합니다.",
+        "example_romaji": "sotong",
+        "example_id": "Komunikasi yang lancar itu penting.",
+        "mnemonic": "Topik: Formal & TOPIK II (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c043",
+        "module_id": "ko-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "눈치",
+        "reading": "nunchi",
+        "romaji": "nunchi",
+        "meaning_id": "kepekaan membaca situasi",
+        "example_native": "눈치가 빨라서 적응이 빨라요.",
+        "example_romaji": "nunchi",
+        "example_id": "Karena peka membaca situasi, adaptasinya cepat.",
+        "mnemonic": "Topik: Formal & TOPIK II (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c044",
+        "module_id": "ko-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "증가",
+        "reading": "jeungga",
+        "romaji": "jeungga",
+        "meaning_id": "peningkatan",
+        "example_native": "온라인 이용자가 증가했다.",
+        "example_romaji": "jeungga",
+        "example_id": "Pengguna daring mengalami peningkatan.",
+        "mnemonic": "Topik: Formal & TOPIK II (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c045",
+        "module_id": "ko-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "유지",
+        "reading": "yuji",
+        "romaji": "yuji",
+        "meaning_id": "mempertahankan",
+        "example_native": "학습 습관을 유지해야 한다.",
+        "example_romaji": "yuji",
+        "example_id": "Kita harus mempertahankan kebiasaan belajar.",
+        "mnemonic": "Topik: Formal & TOPIK II (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c046",
+        "module_id": "ko-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "필수적",
+        "reading": "pilsujeok",
+        "romaji": "pilsujeok",
+        "meaning_id": "mutlak diperlukan",
+        "example_native": "꾸준한 복습이 필수적이다.",
+        "example_romaji": "pilsujeok",
+        "example_id": "Pengulangan konsisten mutlak diperlukan.",
+        "mnemonic": "Topik: Formal & TOPIK II (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c047",
+        "module_id": "ko-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "불가피하다",
+        "reading": "bulgapihada",
+        "romaji": "bulgapihada",
+        "meaning_id": "tidak terhindarkan",
+        "example_native": "일정 변경이 불가피하다.",
+        "example_romaji": "bulgapihada",
+        "example_id": "Perubahan jadwal tidak terhindarkan.",
+        "mnemonic": "Topik: Formal & TOPIK II (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c048",
+        "module_id": "ko-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "모순",
+        "reading": "mosun",
+        "romaji": "mosun",
+        "meaning_id": "kontradiksi",
+        "example_native": "논리적 모순을 발견했다.",
+        "example_romaji": "mosun",
+        "example_id": "Saya menemukan kontradiksi logis.",
+        "mnemonic": "Topik: Formal & TOPIK II (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c049",
+        "module_id": "ko-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "심층적",
+        "reading": "simcheungjeok",
+        "romaji": "simcheungjeok",
+        "meaning_id": "mendalam / komprehensif",
+        "example_native": "심층적인 분석이 필요하다.",
+        "example_romaji": "simcheungjeok",
+        "example_id": "Analisis yang mendalam sangat dibutuhkan.",
+        "mnemonic": "Topik: Formal & TOPIK II (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ko-k10-c050",
+        "module_id": "ko-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "반면",
+        "reading": "banmyeon",
+        "romaji": "banmyeon",
+        "meaning_id": "sebaliknya / di sisi lain",
+        "example_native": "장점이 큰 반면 단점도 있다.",
+        "example_romaji": "banmyeon",
+        "example_id": "Di samping kelebihannya yang besar, ada juga kekurangannya.",
+        "mnemonic": "Topik: Formal & TOPIK II (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "ko-k10-q1",
+        "module_id": "ko-k10-m01",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"저\" (jeo)?",
+        "options": [
+          "hari ini",
+          "keluarga",
+          "orang",
+          "saya (sopan)"
+        ],
+        "answer": "saya (sopan)",
+        "explanation_id": "\"저\" (jeo) berarti \"saya (sopan)\". Contoh: 저는 학생이에요. (Saya adalah mahasiswa.)"
+      },
+      {
+        "id": "ko-k10-q2",
+        "module_id": "ko-k10-m03",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"먹다\" (meokda)?",
+        "options": [
+          "kereta bawah tanah",
+          "makan",
+          "melihat / menonton",
+          "minum"
+        ],
+        "answer": "makan",
+        "explanation_id": "\"먹다\" (meokda) berarti \"makan\". Contoh: 점심을 맛있게 먹었어요. (Saya makan siang dengan nikmat.)"
+      },
+      {
+        "id": "ko-k10-q3",
+        "module_id": "ko-k10-m05",
+        "level": "A2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"준비\" (junbi)?",
+        "options": [
+          "janji",
+          "kebiasaan",
+          "penjelasan",
+          "persiapan"
+        ],
+        "answer": "persiapan",
+        "explanation_id": "\"준비\" (junbi) berarti \"persiapan\". Contoh: 시험 준비를 시작했어요. (Saya sudah mulai persiapan ujian.)"
+      },
+      {
+        "id": "ko-k10-q4",
+        "module_id": "ko-k10-m06",
+        "level": "B1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"영향\" (yeonghyang)?",
+        "options": [
+          "jujur saja",
+          "pengaruh / dampak",
+          "salah paham",
+          "tujuan"
+        ],
+        "answer": "pengaruh / dampak",
+        "explanation_id": "\"영향\" (yeonghyang) berarti \"pengaruh / dampak\". Contoh: 음악이 기분에 영향을 줘요. (Musik memberi pengaruh pada suasana hati.)"
+      },
+      {
+        "id": "ko-k10-q5",
+        "module_id": "ko-k10-m07",
+        "level": "B2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"검토\" (geomto)?",
+        "options": [
+          "komunikasi",
+          "mutlak diperlukan",
+          "peningkatan",
+          "peninjauan"
+        ],
+        "answer": "peninjauan",
+        "explanation_id": "\"검토\" (geomto) berarti \"peninjauan\". Contoh: 제안서를 검토하겠습니다. (Saya akan meninjau proposalnya.)"
+      }
+    ],
+    "dialogs": [],
+    "readings": [],
+    "grammar": []
+  },
+  {
+    "schema_version": "1.0",
+    "language": {
+      "code": "zh",
+      "name_id": "Mandarin",
+      "name_native": "中文",
+      "tts_lang": "zh-CN",
+      "roadmap_levels": [
+        "A0",
+        "HSK1",
+        "HSK2",
+        "HSK3",
+        "HSK4",
+        "HSK5",
+        "HSK6"
+      ]
+    },
+    "modules": [
+      {
+        "id": "zh-k10-m01",
+        "level": "HSK1",
+        "title": "Dasar & Sapaan",
+        "order": 60,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Dasar & Sapaan\" pada level HSK1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Mandarin"
+        ]
+      },
+      {
+        "id": "zh-k10-m02",
+        "level": "HSK1",
+        "title": "Waktu & Rutinitas",
+        "order": 61,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Waktu & Rutinitas\" pada level HSK1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Mandarin"
+        ]
+      },
+      {
+        "id": "zh-k10-m03",
+        "level": "HSK1",
+        "title": "Aktivitas Inti",
+        "order": 62,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Aktivitas Inti\" pada level HSK1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Mandarin"
+        ]
+      },
+      {
+        "id": "zh-k10-m04",
+        "level": "HSK1",
+        "title": "Travel & Tempat",
+        "order": 63,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Travel & Tempat\" pada level HSK1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Mandarin"
+        ]
+      },
+      {
+        "id": "zh-k10-m05",
+        "level": "HSK2",
+        "title": "Travel & Tempat",
+        "order": 64,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Travel & Tempat\" pada level HSK2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Mandarin"
+        ]
+      },
+      {
+        "id": "zh-k10-m06",
+        "level": "HSK2",
+        "title": "Harian HSK2-3",
+        "order": 65,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Harian HSK2-3\" pada level HSK2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Mandarin"
+        ]
+      },
+      {
+        "id": "zh-k10-m07",
+        "level": "HSK3",
+        "title": "Harian HSK2-3",
+        "order": 66,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Harian HSK2-3\" pada level HSK3",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Mandarin"
+        ]
+      },
+      {
+        "id": "zh-k10-m08",
+        "level": "HSK4",
+        "title": "Kerja & Opini HSK4",
+        "order": 67,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Kerja & Opini HSK4\" pada level HSK4",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Mandarin"
+        ]
+      },
+      {
+        "id": "zh-k10-m09",
+        "level": "HSK5",
+        "title": "Berita & Lanjutan HSK5-6",
+        "order": 68,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Berita & Lanjutan HSK5-6\" pada level HSK5",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Mandarin"
+        ]
+      },
+      {
+        "id": "zh-k10-m10",
+        "level": "HSK6",
+        "title": "Berita & Lanjutan HSK5-6",
+        "order": 69,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Berita & Lanjutan HSK5-6\" pada level HSK6",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Mandarin"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "id": "zh-k10-c001",
+        "module_id": "zh-k10-m01",
+        "level": "HSK1",
+        "category": "frasa",
+        "front": "我",
+        "reading": "wǒ",
+        "romaji": "wǒ",
+        "meaning_id": "saya",
+        "example_native": "我是印度尼西亚人。",
+        "example_romaji": "wǒ",
+        "example_id": "Saya adalah orang Indonesia.",
+        "mnemonic": "Topik: Dasar & Sapaan (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c002",
+        "module_id": "zh-k10-m01",
+        "level": "HSK1",
+        "category": "frasa",
+        "front": "人",
+        "reading": "rén",
+        "romaji": "rén",
+        "meaning_id": "orang",
+        "example_native": "这里的人很友好。",
+        "example_romaji": "rén",
+        "example_id": "Orang-orang di sini sangat ramah.",
+        "mnemonic": "Topik: Dasar & Sapaan (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c003",
+        "module_id": "zh-k10-m01",
+        "level": "HSK1",
+        "category": "frasa",
+        "front": "朋友",
+        "reading": "péngyou",
+        "romaji": "péngyou",
+        "meaning_id": "teman",
+        "example_native": "我和朋友一起去喝茶。",
+        "example_romaji": "péngyou",
+        "example_id": "Saya pergi minum teh bersama teman.",
+        "mnemonic": "Topik: Dasar & Sapaan (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c004",
+        "module_id": "zh-k10-m01",
+        "level": "HSK1",
+        "category": "frasa",
+        "front": "家人",
+        "reading": "jiārén",
+        "romaji": "jiārén",
+        "meaning_id": "keluarga",
+        "example_native": "我爱我的家人。",
+        "example_romaji": "jiārén",
+        "example_id": "Saya menyayangi keluarga saya.",
+        "mnemonic": "Topik: Dasar & Sapaan (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c005",
+        "module_id": "zh-k10-m01",
+        "level": "HSK1",
+        "category": "frasa",
+        "front": "名字",
+        "reading": "míngzi",
+        "romaji": "míngzi",
+        "meaning_id": "nama",
+        "example_native": "请问你叫什么名字？",
+        "example_romaji": "míngzi",
+        "example_id": "Permisi, siapa nama Anda?",
+        "mnemonic": "Topik: Dasar & Sapaan (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c006",
+        "module_id": "zh-k10-m02",
+        "level": "HSK1",
+        "category": "waktu",
+        "front": "今天",
+        "reading": "jīntiān",
+        "romaji": "jīntiān",
+        "meaning_id": "hari ini",
+        "example_native": "今天天气真好。",
+        "example_romaji": "jīntiān",
+        "example_id": "Hari ini cuacanya sungguh cerah.",
+        "mnemonic": "Topik: Waktu & Rutinitas (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c007",
+        "module_id": "zh-k10-m02",
+        "level": "HSK1",
+        "category": "waktu",
+        "front": "明天",
+        "reading": "míngtiān",
+        "romaji": "míngtiān",
+        "meaning_id": "besok",
+        "example_native": "明天见！",
+        "example_romaji": "míngtiān",
+        "example_id": "Sampai jumpa besok!",
+        "mnemonic": "Topik: Waktu & Rutinitas (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c008",
+        "module_id": "zh-k10-m02",
+        "level": "HSK1",
+        "category": "waktu",
+        "front": "昨天",
+        "reading": "zuótiān",
+        "romaji": "zuótiān",
+        "meaning_id": "kemarin",
+        "example_native": "昨天我学习了中文。",
+        "example_romaji": "zuótiān",
+        "example_id": "Kemarin saya belajar bahasa Mandarin.",
+        "mnemonic": "Topik: Waktu & Rutinitas (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c009",
+        "module_id": "zh-k10-m02",
+        "level": "HSK1",
+        "category": "waktu",
+        "front": "时间",
+        "reading": "shíjiān",
+        "romaji": "shíjiān",
+        "meaning_id": "waktu",
+        "example_native": "你什么时候有时间？",
+        "example_romaji": "shíjiān",
+        "example_id": "Kapan kamu punya waktu?",
+        "mnemonic": "Topik: Waktu & Rutinitas (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c010",
+        "module_id": "zh-k10-m02",
+        "level": "HSK1",
+        "category": "waktu",
+        "front": "每天",
+        "reading": "měitiān",
+        "romaji": "měitiān",
+        "meaning_id": "setiap hari",
+        "example_native": "我每天复习二十个词。",
+        "example_romaji": "měitiān",
+        "example_id": "Setiap hari saya mengulas dua puluh kata.",
+        "mnemonic": "Topik: Waktu & Rutinitas (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c011",
+        "module_id": "zh-k10-m03",
+        "level": "HSK1",
+        "category": "kerja",
+        "front": "吃",
+        "reading": "chī",
+        "romaji": "chī",
+        "meaning_id": "makan",
+        "example_native": "你吃晚饭了吗？",
+        "example_romaji": "chī",
+        "example_id": "Apakah kamu sudah makan malam?",
+        "mnemonic": "Topik: Aktivitas Inti (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c012",
+        "module_id": "zh-k10-m03",
+        "level": "HSK1",
+        "category": "kerja",
+        "front": "喝",
+        "reading": "hē",
+        "romaji": "hē",
+        "meaning_id": "minum",
+        "example_native": "我想喝一杯热茶。",
+        "example_romaji": "hē",
+        "example_id": "Saya ingin minum secangkir teh hangat.",
+        "mnemonic": "Topik: Aktivitas Inti (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c013",
+        "module_id": "zh-k10-m03",
+        "level": "HSK1",
+        "category": "kerja",
+        "front": "去",
+        "reading": "qù",
+        "romaji": "qù",
+        "meaning_id": "pergi",
+        "example_native": "周末我们去公园吧。",
+        "example_romaji": "qù",
+        "example_id": "Akhir pekan ini ayo kita pergi ke taman.",
+        "mnemonic": "Topik: Aktivitas Inti (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c014",
+        "module_id": "zh-k10-m03",
+        "level": "HSK1",
+        "category": "kerja",
+        "front": "看",
+        "reading": "kàn",
+        "romaji": "kàn",
+        "meaning_id": "melihat / membaca / menonton",
+        "example_native": "我喜欢看中国电影。",
+        "example_romaji": "kàn",
+        "example_id": "Saya suka menonton film Tiongkok.",
+        "mnemonic": "Topik: Aktivitas Inti (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c015",
+        "module_id": "zh-k10-m03",
+        "level": "HSK1",
+        "category": "kerja",
+        "front": "买",
+        "reading": "mǎi",
+        "romaji": "mǎi",
+        "meaning_id": "membeli",
+        "example_native": "我去超市买水果。",
+        "example_romaji": "mǎi",
+        "example_id": "Saya pergi ke supermarket membeli buah.",
+        "mnemonic": "Topik: Aktivitas Inti (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c016",
+        "module_id": "zh-k10-m04",
+        "level": "HSK1",
+        "category": "travel",
+        "front": "地铁",
+        "reading": "dìtiě",
+        "romaji": "dìtiě",
+        "meaning_id": "kereta bawah tanah",
+        "example_native": "坐地铁去机场很方便。",
+        "example_romaji": "dìtiě",
+        "example_id": "Naik kereta bawah tanah ke bandara sangat praktis.",
+        "mnemonic": "Topik: Travel & Tempat (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c017",
+        "module_id": "zh-k10-m04",
+        "level": "HSK1",
+        "category": "travel",
+        "front": "饭店",
+        "reading": "fàndiàn",
+        "romaji": "fàndiàn",
+        "meaning_id": "restoran / hotel",
+        "example_native": "这家饭店的菜很好吃。",
+        "example_romaji": "fàndiàn",
+        "example_id": "Masakan restoran ini sangat enak.",
+        "mnemonic": "Topik: Travel & Tempat (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c018",
+        "module_id": "zh-k10-m04",
+        "level": "HSK1",
+        "category": "travel",
+        "front": "水",
+        "reading": "shuǐ",
+        "romaji": "shuǐ",
+        "meaning_id": "air",
+        "example_native": "请给我一杯温水。",
+        "example_romaji": "shuǐ",
+        "example_id": "Tolong beri saya segelas air hangat.",
+        "mnemonic": "Topik: Travel & Tempat (HSK1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c019",
+        "module_id": "zh-k10-m05",
+        "level": "HSK2",
+        "category": "travel",
+        "front": "价格",
+        "reading": "jiàgé",
+        "romaji": "jiàgé",
+        "meaning_id": "harga",
+        "example_native": "这个价格很合理。",
+        "example_romaji": "jiàgé",
+        "example_id": "Harga ini sangat masuk akal.",
+        "mnemonic": "Topik: Travel & Tempat (HSK2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c020",
+        "module_id": "zh-k10-m05",
+        "level": "HSK2",
+        "category": "travel",
+        "front": "路",
+        "reading": "lù",
+        "romaji": "lù",
+        "meaning_id": "jalan",
+        "example_native": "请问去车站怎么走？",
+        "example_romaji": "lù",
+        "example_id": "Permisi, bagaimana jalan menuju stasiun?",
+        "mnemonic": "Topik: Travel & Tempat (HSK2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c021",
+        "module_id": "zh-k10-m06",
+        "level": "HSK2",
+        "category": "kosakata",
+        "front": "准备",
+        "reading": "zhǔnbèi",
+        "romaji": "zhǔnbèi",
+        "meaning_id": "persiapan / siap",
+        "example_native": "我已经准备好了。",
+        "example_romaji": "zhǔnbèi",
+        "example_id": "Saya sudah siap sepenuhnya.",
+        "mnemonic": "Topik: Harian HSK2-3 (HSK2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c022",
+        "module_id": "zh-k10-m06",
+        "level": "HSK2",
+        "category": "kosakata",
+        "front": "旅游",
+        "reading": "lǚyóu",
+        "romaji": "lǚyóu",
+        "meaning_id": "berwisata",
+        "example_native": "我打算去上海旅游。",
+        "example_romaji": "lǚyóu",
+        "example_id": "Saya berencana berwisata ke Shanghai.",
+        "mnemonic": "Topik: Harian HSK2-3 (HSK2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c023",
+        "module_id": "zh-k10-m06",
+        "level": "HSK2",
+        "category": "kosakata",
+        "front": "帮助",
+        "reading": "bāngzhù",
+        "romaji": "bāngzhù",
+        "meaning_id": "membantu / bantuan",
+        "example_native": "谢谢你的帮助。",
+        "example_romaji": "bāngzhù",
+        "example_id": "Terima kasih atas bantuanmu.",
+        "mnemonic": "Topik: Harian HSK2-3 (HSK2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c024",
+        "module_id": "zh-k10-m06",
+        "level": "HSK2",
+        "category": "kosakata",
+        "front": "问题",
+        "reading": "wèntí",
+        "romaji": "wèntí",
+        "meaning_id": "masalah / pertanyaan",
+        "example_native": "没问题，交给我吧。",
+        "example_romaji": "wèntí",
+        "example_id": "Tidak masalah, serahkan padaku.",
+        "mnemonic": "Topik: Harian HSK2-3 (HSK2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c025",
+        "module_id": "zh-k10-m06",
+        "level": "HSK2",
+        "category": "kosakata",
+        "front": "希望",
+        "reading": "xīwàng",
+        "romaji": "xīwàng",
+        "meaning_id": "berharap / harapan",
+        "example_native": "希望一切顺利。",
+        "example_romaji": "xīwàng",
+        "example_id": "Semoga semuanya berjalan lancar.",
+        "mnemonic": "Topik: Harian HSK2-3 (HSK2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c026",
+        "module_id": "zh-k10-m07",
+        "level": "HSK3",
+        "category": "kosakata",
+        "front": "习惯",
+        "reading": "xíguàn",
+        "romaji": "xíguàn",
+        "meaning_id": "kebiasaan / terbiasa",
+        "example_native": "每天阅读是个好习惯。",
+        "example_romaji": "xíguàn",
+        "example_id": "Membaca setiap hari adalah kebiasaan baik.",
+        "mnemonic": "Topik: Harian HSK2-3 (HSK3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c027",
+        "module_id": "zh-k10-m07",
+        "level": "HSK3",
+        "category": "kosakata",
+        "front": "决定",
+        "reading": "juédìng",
+        "romaji": "juédìng",
+        "meaning_id": "memutuskan / keputusan",
+        "example_native": "我决定坚持学中文。",
+        "example_romaji": "juédìng",
+        "example_id": "Saya memutuskan konsisten belajar Mandarin.",
+        "mnemonic": "Topik: Harian HSK2-3 (HSK3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c028",
+        "module_id": "zh-k10-m07",
+        "level": "HSK3",
+        "category": "kosakata",
+        "front": "影响",
+        "reading": "yǐngxiǎng",
+        "romaji": "yǐngxiǎng",
+        "meaning_id": "pengaruh / memengaruhi",
+        "example_native": "睡眠对记忆有很大影响。",
+        "example_romaji": "yǐngxiǎng",
+        "example_id": "Tidur memberi pengaruh besar pada daya ingat.",
+        "mnemonic": "Topik: Harian HSK2-3 (HSK3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c029",
+        "module_id": "zh-k10-m07",
+        "level": "HSK3",
+        "category": "kosakata",
+        "front": "方便",
+        "reading": "fāngbiàn",
+        "romaji": "fāngbiàn",
+        "meaning_id": "praktis / nyaman",
+        "example_native": "手机支付非常方便。",
+        "example_romaji": "fāngbiàn",
+        "example_id": "Pembayaran lewat ponsel sangat praktis.",
+        "mnemonic": "Topik: Harian HSK2-3 (HSK3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c030",
+        "module_id": "zh-k10-m07",
+        "level": "HSK3",
+        "category": "kosakata",
+        "front": "重要",
+        "reading": "zhòngyào",
+        "romaji": "zhòngyào",
+        "meaning_id": "penting",
+        "example_native": "练习听力非常重要。",
+        "example_romaji": "zhòngyào",
+        "example_id": "Berlatih mendengar sangatlah penting.",
+        "mnemonic": "Topik: Harian HSK2-3 (HSK3).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c031",
+        "module_id": "zh-k10-m08",
+        "level": "HSK4",
+        "category": "opini",
+        "front": "经验",
+        "reading": "jīngyàn",
+        "romaji": "jīngyàn",
+        "meaning_id": "pengalaman",
+        "example_native": "他有很多教学经验。",
+        "example_romaji": "jīngyàn",
+        "example_id": "Dia punya banyak pengalaman mengajar.",
+        "mnemonic": "Topik: Kerja & Opini HSK4 (HSK4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c032",
+        "module_id": "zh-k10-m08",
+        "level": "HSK4",
+        "category": "opini",
+        "front": "误会",
+        "reading": "wùhuì",
+        "romaji": "wùhuì",
+        "meaning_id": "salah paham",
+        "example_native": "别误会，我只是开玩笑。",
+        "example_romaji": "wùhuì",
+        "example_id": "Jangan salah paham, saya hanya bercanda.",
+        "mnemonic": "Topik: Kerja & Opini HSK4 (HSK4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c033",
+        "module_id": "zh-k10-m08",
+        "level": "HSK4",
+        "category": "opini",
+        "front": "效率",
+        "reading": "xiàolǜ",
+        "romaji": "xiàolǜ",
+        "meaning_id": "efisiensi",
+        "example_native": "这个方法提高了效率。",
+        "example_romaji": "xiàolǜ",
+        "example_id": "Metode ini meningkatkan efisiensi.",
+        "mnemonic": "Topik: Kerja & Opini HSK4 (HSK4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c034",
+        "module_id": "zh-k10-m08",
+        "level": "HSK4",
+        "category": "opini",
+        "front": "目的",
+        "reading": "mùdì",
+        "romaji": "mùdì",
+        "meaning_id": "tujuan",
+        "example_native": "明确学习目的很关键。",
+        "example_romaji": "mùdì",
+        "example_id": "Menetapkan tujuan belajar dengan jelas adalah kunci.",
+        "mnemonic": "Topik: Kerja & Opini HSK4 (HSK4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c035",
+        "module_id": "zh-k10-m08",
+        "level": "HSK4",
+        "category": "opini",
+        "front": "解决",
+        "reading": "jiějué",
+        "romaji": "jiějué",
+        "meaning_id": "menyelesaikan masalah",
+        "example_native": "我们很快解决了问题。",
+        "example_romaji": "jiějué",
+        "example_id": "Kami segera menyelesaikan masalah itu.",
+        "mnemonic": "Topik: Kerja & Opini HSK4 (HSK4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c036",
+        "module_id": "zh-k10-m08",
+        "level": "HSK4",
+        "category": "opini",
+        "front": "解释",
+        "reading": "jiěshì",
+        "romaji": "jiěshì",
+        "meaning_id": "menjelaskan",
+        "example_native": "请你再解释一遍。",
+        "example_romaji": "jiěshì",
+        "example_id": "Tolong jelaskan sekali lagi.",
+        "mnemonic": "Topik: Kerja & Opini HSK4 (HSK4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c037",
+        "module_id": "zh-k10-m08",
+        "level": "HSK4",
+        "category": "opini",
+        "front": "支持",
+        "reading": "zhīchí",
+        "romaji": "zhīchí",
+        "meaning_id": "mendukung",
+        "example_native": "非常感谢大家的支持。",
+        "example_romaji": "zhīchí",
+        "example_id": "Terima kasih banyak atas dukungan semua orang.",
+        "mnemonic": "Topik: Kerja & Opini HSK4 (HSK4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c038",
+        "module_id": "zh-k10-m08",
+        "level": "HSK4",
+        "category": "opini",
+        "front": "坚持",
+        "reading": "jiānchí",
+        "romaji": "jiānchí",
+        "meaning_id": "konsisten / gigih",
+        "example_native": "只要坚持就一定能进步。",
+        "example_romaji": "jiānchí",
+        "example_id": "Asal konsisten, pasti akan ada kemajuan.",
+        "mnemonic": "Topik: Kerja & Opini HSK4 (HSK4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c039",
+        "module_id": "zh-k10-m08",
+        "level": "HSK4",
+        "category": "opini",
+        "front": "印象",
+        "reading": "yìnxiàng",
+        "romaji": "yìnxiàng",
+        "meaning_id": "kesan",
+        "example_native": "北京给我留下了深刻印象。",
+        "example_romaji": "yìnxiàng",
+        "example_id": "Beijing meninggalkan kesan mendalam bagi saya.",
+        "mnemonic": "Topik: Kerja & Opini HSK4 (HSK4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c040",
+        "module_id": "zh-k10-m08",
+        "level": "HSK4",
+        "category": "opini",
+        "front": "结果",
+        "reading": "jiéguǒ",
+        "romaji": "jiéguǒ",
+        "meaning_id": "hasil",
+        "example_native": "结果比预想的还要好。",
+        "example_romaji": "jiéguǒ",
+        "example_id": "Hasilnya bahkan lebih baik daripada perkiraan.",
+        "mnemonic": "Topik: Kerja & Opini HSK4 (HSK4).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c041",
+        "module_id": "zh-k10-m09",
+        "level": "HSK5",
+        "category": "akademik",
+        "front": "趋势",
+        "reading": "qūshì",
+        "romaji": "qūshì",
+        "meaning_id": "tren",
+        "example_native": "自学外语是一种趋势。",
+        "example_romaji": "qūshì",
+        "example_id": "Belajar bahasa asing secara mandiri adalah sebuah tren.",
+        "mnemonic": "Topik: Berita & Lanjutan HSK5-6 (HSK5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c042",
+        "module_id": "zh-k10-m09",
+        "level": "HSK5",
+        "category": "akademik",
+        "front": "沟通",
+        "reading": "gōutōng",
+        "romaji": "gōutōng",
+        "meaning_id": "komunikasi",
+        "example_native": "良好的沟通减少矛盾。",
+        "example_romaji": "gōutōng",
+        "example_id": "Komunikasi yang baik mengurangi konflik.",
+        "mnemonic": "Topik: Berita & Lanjutan HSK5-6 (HSK5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c043",
+        "module_id": "zh-k10-m09",
+        "level": "HSK5",
+        "category": "akademik",
+        "front": "明显",
+        "reading": "míngxiǎn",
+        "romaji": "míngxiǎn",
+        "meaning_id": "jelas terlihat",
+        "example_native": "他的口语进步很明显。",
+        "example_romaji": "míngxiǎn",
+        "example_id": "Kemajuan berbicaranya terlihat sangat jelas.",
+        "mnemonic": "Topik: Berita & Lanjutan HSK5-6 (HSK5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c044",
+        "module_id": "zh-k10-m09",
+        "level": "HSK5",
+        "category": "akademik",
+        "front": "挑战",
+        "reading": "tiǎozhàn",
+        "romaji": "tiǎozhàn",
+        "meaning_id": "tantangan",
+        "example_native": "这是一个全新的挑战。",
+        "example_romaji": "tiǎozhàn",
+        "example_id": "Ini adalah tantangan yang benar-benar baru.",
+        "mnemonic": "Topik: Berita & Lanjutan HSK5-6 (HSK5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c045",
+        "module_id": "zh-k10-m09",
+        "level": "HSK5",
+        "category": "akademik",
+        "front": "优势",
+        "reading": "yōushì",
+        "romaji": "yōushì",
+        "meaning_id": "keunggulan",
+        "example_native": "本地运行是它的优势。",
+        "example_romaji": "yōushì",
+        "example_id": "Berjalan lokal secara offline adalah keunggulannya.",
+        "mnemonic": "Topik: Berita & Lanjutan HSK5-6 (HSK5).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c046",
+        "module_id": "zh-k10-m10",
+        "level": "HSK6",
+        "category": "akademik",
+        "front": "不可避免",
+        "reading": "bùkě-bìmiǎn",
+        "romaji": "bùkě-bìmiǎn",
+        "meaning_id": "tidak terhindarkan",
+        "example_native": "犯错是学习中不可避免的。",
+        "example_romaji": "bùkě-bìmiǎn",
+        "example_id": "Membuat kesalahan tidak terhindarkan dalam belajar.",
+        "mnemonic": "Topik: Berita & Lanjutan HSK5-6 (HSK6).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c047",
+        "module_id": "zh-k10-m10",
+        "level": "HSK6",
+        "category": "akademik",
+        "front": "一举两得",
+        "reading": "yījǔ-liǎngdé",
+        "romaji": "yījǔ-liǎngdé",
+        "meaning_id": "sekali dayung dua hasil",
+        "example_native": "看剧学中文一举两得。",
+        "example_romaji": "yījǔ-liǎngdé",
+        "example_id": "Menonton drama sambil belajar Mandarin: sekali dayung dua hasil.",
+        "mnemonic": "Topik: Berita & Lanjutan HSK5-6 (HSK6).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c048",
+        "module_id": "zh-k10-m10",
+        "level": "HSK6",
+        "category": "akademik",
+        "front": "半途而废",
+        "reading": "bàntú-érfèi",
+        "romaji": "bàntú-érfèi",
+        "meaning_id": "berhenti di tengah jalan",
+        "example_native": "做事切忌半途而废。",
+        "example_romaji": "bàntú-érfèi",
+        "example_id": "Dalam mengerjakan sesuatu, pantang berhenti di tengah jalan.",
+        "mnemonic": "Topik: Berita & Lanjutan HSK5-6 (HSK6).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c049",
+        "module_id": "zh-k10-m10",
+        "level": "HSK6",
+        "category": "akademik",
+        "front": "言外之意",
+        "reading": "yánwài-zhīyì",
+        "romaji": "yánwài-zhīyì",
+        "meaning_id": "makna tersirat",
+        "example_native": "你听懂他的言外之意了吗？",
+        "example_romaji": "yánwài-zhīyì",
+        "example_id": "Apakah kamu menangkap makna tersirat ucapannya?",
+        "mnemonic": "Topik: Berita & Lanjutan HSK5-6 (HSK6).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "zh-k10-c050",
+        "module_id": "zh-k10-m10",
+        "level": "HSK6",
+        "category": "akademik",
+        "front": "循序渐进",
+        "reading": "xúnxù-jiànjìn",
+        "romaji": "xúnxù-jiànjìn",
+        "meaning_id": "bertahap secara teratur",
+        "example_native": "学习语言要循序渐进。",
+        "example_romaji": "xúnxù-jiànjìn",
+        "example_id": "Belajar bahasa harus bertahap secara teratur.",
+        "mnemonic": "Topik: Berita & Lanjutan HSK5-6 (HSK6).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "zh-k10-q1",
+        "module_id": "zh-k10-m01",
+        "level": "HSK1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"我\" (wǒ)?",
+        "options": [
+          "hari ini",
+          "keluarga",
+          "orang",
+          "saya"
+        ],
+        "answer": "saya",
+        "explanation_id": "\"我\" (wǒ) berarti \"saya\". Contoh: 我是印度尼西亚人。 (Saya adalah orang Indonesia.)"
+      },
+      {
+        "id": "zh-k10-q2",
+        "module_id": "zh-k10-m03",
+        "level": "HSK1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"吃\" (chī)?",
+        "options": [
+          "kereta bawah tanah",
+          "makan",
+          "melihat / membaca / menonton",
+          "minum"
+        ],
+        "answer": "makan",
+        "explanation_id": "\"吃\" (chī) berarti \"makan\". Contoh: 你吃晚饭了吗？ (Apakah kamu sudah makan malam?)"
+      },
+      {
+        "id": "zh-k10-q3",
+        "module_id": "zh-k10-m06",
+        "level": "HSK2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"准备\" (zhǔnbèi)?",
+        "options": [
+          "berwisata",
+          "kebiasaan / terbiasa",
+          "masalah / pertanyaan",
+          "persiapan / siap"
+        ],
+        "answer": "persiapan / siap",
+        "explanation_id": "\"准备\" (zhǔnbèi) berarti \"persiapan / siap\". Contoh: 我已经准备好了。 (Saya sudah siap sepenuhnya.)"
+      },
+      {
+        "id": "zh-k10-q4",
+        "module_id": "zh-k10-m08",
+        "level": "HSK4",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"经验\" (jīngyàn)?",
+        "options": [
+          "menjelaskan",
+          "pengalaman",
+          "salah paham",
+          "tujuan"
+        ],
+        "answer": "pengalaman",
+        "explanation_id": "\"经验\" (jīngyàn) berarti \"pengalaman\". Contoh: 他有很多教学经验。 (Dia punya banyak pengalaman mengajar.)"
+      },
+      {
+        "id": "zh-k10-q5",
+        "module_id": "zh-k10-m09",
+        "level": "HSK5",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"趋势\" (qūshì)?",
+        "options": [
+          "komunikasi",
+          "tantangan",
+          "tidak terhindarkan",
+          "tren"
+        ],
+        "answer": "tren",
+        "explanation_id": "\"趋势\" (qūshì) berarti \"tren\". Contoh: 自学外语是一种趋势。 (Belajar bahasa asing secara mandiri adalah sebuah tren.)"
+      }
+    ],
+    "dialogs": [],
+    "readings": [],
+    "grammar": []
+  },
+  {
+    "schema_version": "1.0",
+    "language": {
+      "code": "de",
+      "name_id": "Jerman",
+      "name_native": "Deutsch",
+      "tts_lang": "de-DE",
+      "roadmap_levels": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    },
+    "modules": [
+      {
+        "id": "de-k10-m01",
+        "level": "A1",
+        "title": "Dasar & Sapaan",
+        "order": 60,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Dasar & Sapaan\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jerman"
+        ]
+      },
+      {
+        "id": "de-k10-m02",
+        "level": "A1",
+        "title": "Waktu & Rutinitas",
+        "order": 61,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Waktu & Rutinitas\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jerman"
+        ]
+      },
+      {
+        "id": "de-k10-m03",
+        "level": "A1",
+        "title": "Aktivitas Inti",
+        "order": 62,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Aktivitas Inti\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jerman"
+        ]
+      },
+      {
+        "id": "de-k10-m04",
+        "level": "A1",
+        "title": "Travel & Tempat",
+        "order": 63,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Travel & Tempat\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jerman"
+        ]
+      },
+      {
+        "id": "de-k10-m05",
+        "level": "A2",
+        "title": "Harian A2",
+        "order": 64,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Harian A2\" pada level A2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jerman"
+        ]
+      },
+      {
+        "id": "de-k10-m06",
+        "level": "B1",
+        "title": "Kerja & Opini B1",
+        "order": 65,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Kerja & Opini B1\" pada level B1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jerman"
+        ]
+      },
+      {
+        "id": "de-k10-m07",
+        "level": "B2",
+        "title": "Formal & Lanjutan B2-C1",
+        "order": 66,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Formal & Lanjutan B2-C1\" pada level B2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jerman"
+        ]
+      },
+      {
+        "id": "de-k10-m08",
+        "level": "C1",
+        "title": "Formal & Lanjutan B2-C1",
+        "order": 67,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Formal & Lanjutan B2-C1\" pada level C1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Jerman"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "id": "de-k10-c001",
+        "module_id": "de-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "der Mensch",
+        "reading": "/deːɐ̯ mɛnʃ/",
+        "romaji": "/deːɐ̯ mɛnʃ/",
+        "meaning_id": "manusia / orang",
+        "example_native": "Jeder Mensch lernt anders.",
+        "example_romaji": "/deːɐ̯ mɛnʃ/",
+        "example_id": "Setiap orang belajar dengan ritmenya sendiri.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c002",
+        "module_id": "de-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "der Freund",
+        "reading": "/deːɐ̯ fʁɔɪ̯nt/",
+        "romaji": "/deːɐ̯ fʁɔɪ̯nt/",
+        "meaning_id": "teman",
+        "example_native": "Mein Freund wohnt in Berlin.",
+        "example_romaji": "/deːɐ̯ fʁɔɪ̯nt/",
+        "example_id": "Teman saya tinggal di Berlin.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c003",
+        "module_id": "de-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "die Familie",
+        "reading": "/diː faˈmiːli̯ə/",
+        "romaji": "/diː faˈmiːli̯ə/",
+        "meaning_id": "keluarga",
+        "example_native": "Meine Familie ist groß.",
+        "example_romaji": "/diː faˈmiːli̯ə/",
+        "example_id": "Keluarga saya besar.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c004",
+        "module_id": "de-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "der Name",
+        "reading": "/deːɐ̯ ˈnaːmə/",
+        "romaji": "/deːɐ̯ ˈnaːmə/",
+        "meaning_id": "nama",
+        "example_native": "Wie ist Ihr Name?",
+        "example_romaji": "/deːɐ̯ ˈnaːmə/",
+        "example_id": "Siapa nama Anda?",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c005",
+        "module_id": "de-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "heute",
+        "reading": "/ˈhɔɪ̯tə/",
+        "romaji": "/ˈhɔɪ̯tə/",
+        "meaning_id": "hari ini",
+        "example_native": "Heute habe ich Zeit.",
+        "example_romaji": "/ˈhɔɪ̯tə/",
+        "example_id": "Hari ini saya punya waktu.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c006",
+        "module_id": "de-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "morgen",
+        "reading": "/ˈmɔʁɡn̩/",
+        "romaji": "/ˈmɔʁɡn̩/",
+        "meaning_id": "besok",
+        "example_native": "Bis morgen früh!",
+        "example_romaji": "/ˈmɔʁɡn̩/",
+        "example_id": "Sampai besok pagi!",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c007",
+        "module_id": "de-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "gestern",
+        "reading": "/ˈɡɛstɐn/",
+        "romaji": "/ˈɡɛstɐn/",
+        "meaning_id": "kemarin",
+        "example_native": "Gestern habe ich gekocht.",
+        "example_romaji": "/ˈɡɛstɐn/",
+        "example_id": "Kemarin saya memasak.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c008",
+        "module_id": "de-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "die Zeit",
+        "reading": "/diː t͡saɪ̯t/",
+        "romaji": "/diː t͡saɪ̯t/",
+        "meaning_id": "waktu",
+        "example_native": "Ich habe keine Zeit.",
+        "example_romaji": "/diː t͡saɪ̯t/",
+        "example_id": "Saya tidak punya waktu.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c009",
+        "module_id": "de-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "täglich",
+        "reading": "/ˈtɛːklɪç/",
+        "romaji": "/ˈtɛːklɪç/",
+        "meaning_id": "setiap hari",
+        "example_native": "Ich übe täglich zwanzig Minuten.",
+        "example_romaji": "/ˈtɛːklɪç/",
+        "example_id": "Saya berlatih dua puluh menit setiap hari.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c010",
+        "module_id": "de-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "essen",
+        "reading": "/ˈɛsn̩/",
+        "romaji": "/ˈɛsn̩/",
+        "meaning_id": "makan",
+        "example_native": "Wir essen um zwölf Uhr.",
+        "example_romaji": "/ˈɛsn̩/",
+        "example_id": "Kami makan pukul dua belas.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c011",
+        "module_id": "de-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "trinken",
+        "reading": "/ˈtʁɪŋkn̩/",
+        "romaji": "/ˈtʁɪŋkn̩/",
+        "meaning_id": "minum",
+        "example_native": "Ich trinke gern grünen Tee.",
+        "example_romaji": "/ˈtʁɪŋkn̩/",
+        "example_id": "Saya suka minum teh hijau.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c012",
+        "module_id": "de-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "gehen",
+        "reading": "/ˈɡeːən/",
+        "romaji": "/ˈɡeːən/",
+        "meaning_id": "pergi / berjalan",
+        "example_native": "Ich gehe heute ins Kino.",
+        "example_romaji": "/ˈɡeːən/",
+        "example_id": "Hari ini saya pergi ke bioskop.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c013",
+        "module_id": "de-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "kaufen",
+        "reading": "/ˈkaʊ̯fn̩/",
+        "romaji": "/ˈkaʊ̯fn̩/",
+        "meaning_id": "membeli",
+        "example_native": "Ich kaufe frisches Brot.",
+        "example_romaji": "/ˈkaʊ̯fn̩/",
+        "example_id": "Saya membeli roti segar.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c014",
+        "module_id": "de-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "lernen",
+        "reading": "/ˈlɛʁnən/",
+        "romaji": "/ˈlɛʁnən/",
+        "meaning_id": "belajar",
+        "example_native": "Deutsch lernen macht Spaß.",
+        "example_romaji": "/ˈlɛʁnən/",
+        "example_id": "Belajar bahasa Jerman itu menyenangkan.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c015",
+        "module_id": "de-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "der Bahnhof",
+        "reading": "/deːɐ̯ ˈbaːnhoːf/",
+        "romaji": "/deːɐ̯ ˈbaːnhoːf/",
+        "meaning_id": "stasiun kereta",
+        "example_native": "Wo ist der Hauptbahnhof?",
+        "example_romaji": "/deːɐ̯ ˈbaːnhoːf/",
+        "example_id": "Di mana stasiun utama?",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c016",
+        "module_id": "de-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "der Zug",
+        "reading": "/deːɐ̯ t͡suːk/",
+        "romaji": "/deːɐ̯ t͡suːk/",
+        "meaning_id": "kereta api",
+        "example_native": "Der Zug fährt pünktlich ab.",
+        "example_romaji": "/deːɐ̯ t͡suːk/",
+        "example_id": "Kereta berangkat tepat waktu.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c017",
+        "module_id": "de-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "das Wasser",
+        "reading": "/das ˈvasɐ/",
+        "romaji": "/das ˈvasɐ/",
+        "meaning_id": "air",
+        "example_native": "Ein Glas Wasser, bitte.",
+        "example_romaji": "/das ˈvasɐ/",
+        "example_id": "Tolong segelas air.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c018",
+        "module_id": "de-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "der Preis",
+        "reading": "/deːɐ̯ pʁaɪ̯s/",
+        "romaji": "/deːɐ̯ pʁaɪ̯s/",
+        "meaning_id": "harga",
+        "example_native": "Der Preis ist sehr fair.",
+        "example_romaji": "/deːɐ̯ pʁaɪ̯s/",
+        "example_id": "Harganya sangat wajar.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c019",
+        "module_id": "de-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "die Straße",
+        "reading": "/diː ˈʃtʁaːsə/",
+        "romaji": "/diː ˈʃtʁaːsə/",
+        "meaning_id": "jalan",
+        "example_native": "Diese Straße führt zum Markt.",
+        "example_romaji": "/diː ˈʃtʁaːsə/",
+        "example_id": "Jalan ini mengarah ke pasar.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c020",
+        "module_id": "de-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "pünktlich",
+        "reading": "/ˈpʏŋktlɪç/",
+        "romaji": "/ˈpʏŋktlɪç/",
+        "meaning_id": "tepat waktu",
+        "example_native": "Pünktlichkeit ist in Deutschland wichtig.",
+        "example_romaji": "/ˈpʏŋktlɪç/",
+        "example_id": "Ketepatan waktu sangat penting di Jerman.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c021",
+        "module_id": "de-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "die Erfahrung",
+        "reading": "/diː ɛɐ̯ˈfaːʁʊŋ/",
+        "romaji": "/diː ɛɐ̯ˈfaːʁʊŋ/",
+        "meaning_id": "pengalaman",
+        "example_native": "Das war eine tolle Erfahrung.",
+        "example_romaji": "/diː ɛɐ̯ˈfaːʁʊŋ/",
+        "example_id": "Itu pengalaman yang luar biasa.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c022",
+        "module_id": "de-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "der Termin",
+        "reading": "/deːɐ̯ tɛʁˈmiːn/",
+        "romaji": "/deːɐ̯ tɛʁˈmiːn/",
+        "meaning_id": "janji temu",
+        "example_native": "Ich habe morgen einen Arzttermin.",
+        "example_romaji": "/deːɐ̯ tɛʁˈmiːn/",
+        "example_id": "Besok saya ada janji dengan dokter.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c023",
+        "module_id": "de-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "erklären",
+        "reading": "/ɛɐ̯ˈklɛːʁən/",
+        "romaji": "/ɛɐ̯ˈklɛːʁən/",
+        "meaning_id": "menjelaskan",
+        "example_native": "Können Sie das nochmal erklären?",
+        "example_romaji": "/ɛɐ̯ˈklɛːʁən/",
+        "example_id": "Bisakah Anda menjelaskannya sekali lagi?",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c024",
+        "module_id": "de-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "vorbereiten",
+        "reading": "/ˈfoːɐ̯bəʁaɪ̯tn̩/",
+        "romaji": "/ˈfoːɐ̯bəʁaɪ̯tn̩/",
+        "meaning_id": "mempersiapkan",
+        "example_native": "Ich bereite mich auf die Prüfung vor.",
+        "example_romaji": "/ˈfoːɐ̯bəʁaɪ̯tn̩/",
+        "example_id": "Saya sedang mempersiapkan diri untuk ujian.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c025",
+        "module_id": "de-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "die Gewohnheit",
+        "reading": "/diː ɡəˈvoːnhaɪ̯t/",
+        "romaji": "/diː ɡəˈvoːnhaɪ̯t/",
+        "meaning_id": "kebiasaan",
+        "example_native": "Lesen ist eine gute Gewohnheit.",
+        "example_romaji": "/diː ɡəˈvoːnhaɪ̯t/",
+        "example_id": "Membaca adalah kebiasaan yang baik.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c026",
+        "module_id": "de-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "einkaufen",
+        "reading": "/ˈaɪ̯nkaʊ̯fn̩/",
+        "romaji": "/ˈaɪ̯nkaʊ̯fn̩/",
+        "meaning_id": "berbelanja",
+        "example_native": "Wir kaufen am Samstag ein.",
+        "example_romaji": "/ˈaɪ̯nkaʊ̯fn̩/",
+        "example_id": "Kami berbelanja pada hari Sabtu.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c027",
+        "module_id": "de-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "besonders",
+        "reading": "/bəˈzɔndɐs/",
+        "romaji": "/bəˈzɔndɐs/",
+        "meaning_id": "khususnya / sangat",
+        "example_native": "Der Kuchen ist besonders lecker.",
+        "example_romaji": "/bəˈzɔndɐs/",
+        "example_id": "Kue ini sangat lezat.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c028",
+        "module_id": "de-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "erreichen",
+        "reading": "/ɛɐ̯ˈʁaɪ̯çn̩/",
+        "romaji": "/ɛɐ̯ˈʁaɪ̯çn̩/",
+        "meaning_id": "mencapai / menghubungi",
+        "example_native": "Ich möchte mein Ziel erreichen.",
+        "example_romaji": "/ɛɐ̯ˈʁaɪ̯çn̩/",
+        "example_id": "Saya ingin mencapai tujuan saya.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c029",
+        "module_id": "de-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "das Ziel",
+        "reading": "/das t͡siːl/",
+        "romaji": "/das t͡siːl/",
+        "meaning_id": "tujuan / target",
+        "example_native": "Mein Ziel ist Niveau B2.",
+        "example_romaji": "/das t͡siːl/",
+        "example_id": "Target saya adalah level B2.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c030",
+        "module_id": "de-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "helfen",
+        "reading": "/ˈhɛlfn̩/",
+        "romaji": "/ˈhɛlfn̩/",
+        "meaning_id": "membantu",
+        "example_native": "Kann ich Ihnen helfen?",
+        "example_romaji": "/ˈhɛlfn̩/",
+        "example_id": "Ada yang bisa saya bantu?",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c031",
+        "module_id": "de-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "die Bewerbung",
+        "reading": "/diː bəˈvɛʁbʊŋ/",
+        "romaji": "/diː bəˈvɛʁbʊŋ/",
+        "meaning_id": "lamaran kerja",
+        "example_native": "Meine Bewerbung ist fertig.",
+        "example_romaji": "/diː bəˈvɛʁbʊŋ/",
+        "example_id": "Lamaran kerja saya sudah siap.",
+        "mnemonic": "Topik: Kerja & Opini B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c032",
+        "module_id": "de-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "der Einfluss",
+        "reading": "/deːɐ̯ ˈaɪ̯nflʊs/",
+        "romaji": "/deːɐ̯ ˈaɪ̯nflʊs/",
+        "meaning_id": "pengaruh",
+        "example_native": "Musik hat großen Einfluss auf mich.",
+        "example_romaji": "/deːɐ̯ ˈaɪ̯nflʊs/",
+        "example_id": "Musik punya pengaruh besar bagi saya.",
+        "mnemonic": "Topik: Kerja & Opini B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c033",
+        "module_id": "de-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "das Missverständnis",
+        "reading": "/das ˈmɪsfɛɐ̯ʃtɛntnɪs/",
+        "romaji": "/das ˈmɪsfɛɐ̯ʃtɛntnɪs/",
+        "meaning_id": "salah paham",
+        "example_native": "Es war nur ein Missverständnis.",
+        "example_romaji": "/das ˈmɪsfɛɐ̯ʃtɛntnɪs/",
+        "example_id": "Itu hanyalah sebuah salah paham.",
+        "mnemonic": "Topik: Kerja & Opini B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c034",
+        "module_id": "de-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "entscheiden",
+        "reading": "/ɛntˈʃaɪ̯dn̩/",
+        "romaji": "/ɛntˈʃaɪ̯dn̩/",
+        "meaning_id": "memutuskan",
+        "example_native": "Wir müssen uns heute entscheiden.",
+        "example_romaji": "/ɛntˈʃaɪ̯dn̩/",
+        "example_id": "Kita harus memutuskan hari ini.",
+        "mnemonic": "Topik: Kerja & Opini B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c035",
+        "module_id": "de-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "die Lösung",
+        "reading": "/diː ˈløːzʊŋ/",
+        "romaji": "/diː ˈløːzʊŋ/",
+        "meaning_id": "solusi",
+        "example_native": "Das ist eine praktische Lösung.",
+        "example_romaji": "/diː ˈløːzʊŋ/",
+        "example_id": "Itu adalah solusi yang praktis.",
+        "mnemonic": "Topik: Kerja & Opini B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c036",
+        "module_id": "de-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "vergleichen",
+        "reading": "/fɛɐ̯ˈɡlaɪ̯çn̩/",
+        "romaji": "/fɛɐ̯ˈɡlaɪ̯çn̩/",
+        "meaning_id": "membandingkan",
+        "example_native": "Man sollte Preise vergleichen.",
+        "example_romaji": "/fɛɐ̯ˈɡlaɪ̯çn̩/",
+        "example_id": "Kita sebaiknya membandingkan harga.",
+        "mnemonic": "Topik: Kerja & Opini B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c037",
+        "module_id": "de-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "bestätigen",
+        "reading": "/bəˈʃtɛːtɪɡn̩/",
+        "romaji": "/bəˈʃtɛːtɪɡn̩/",
+        "meaning_id": "mengonfirmasi",
+        "example_native": "Bitte bestätigen Sie den Termin.",
+        "example_romaji": "/bəˈʃtɛːtɪɡn̩/",
+        "example_id": "Harap konfirmasi janji temunya.",
+        "mnemonic": "Topik: Kerja & Opini B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c038",
+        "module_id": "de-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "der Eindruck",
+        "reading": "/deːɐ̯ ˈaɪ̯ndʁʊk/",
+        "romaji": "/deːɐ̯ ˈaɪ̯ndʁʊk/",
+        "meaning_id": "kesan",
+        "example_native": "Der erste Eindruck zählt.",
+        "example_romaji": "/deːɐ̯ ˈaɪ̯ndʁʊk/",
+        "example_id": "Kesan pertama sangat menentukan.",
+        "mnemonic": "Topik: Kerja & Opini B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c039",
+        "module_id": "de-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "das Ergebnis",
+        "reading": "/das ɛɐ̯ˈɡeːpnɪs/",
+        "romaji": "/das ɛɐ̯ˈɡeːpnɪs/",
+        "meaning_id": "hasil",
+        "example_native": "Das Ergebnis ist überzeugend.",
+        "example_romaji": "/das ɛɐ̯ˈɡeːpnɪs/",
+        "example_id": "Hasilnya sangat meyakinkan.",
+        "mnemonic": "Topik: Kerja & Opini B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c040",
+        "module_id": "de-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "obwohl",
+        "reading": "/ɔpˈvoːl/",
+        "romaji": "/ɔpˈvoːl/",
+        "meaning_id": "meskipun",
+        "example_native": "Obwohl es regnet, gehen wir raus.",
+        "example_romaji": "/ɔpˈvoːl/",
+        "example_id": "Meskipun hujan, kami tetap keluar.",
+        "mnemonic": "Topik: Kerja & Opini B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c041",
+        "module_id": "de-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "die Herausforderung",
+        "reading": "/diː hɛˈʁaʊ̯sfɔʁdəʁʊŋ/",
+        "romaji": "/diː hɛˈʁaʊ̯sfɔʁdəʁʊŋ/",
+        "meaning_id": "tantangan",
+        "example_native": "Das ist eine spannende Herausforderung.",
+        "example_romaji": "/diː hɛˈʁaʊ̯sfɔʁdəʁʊŋ/",
+        "example_id": "Ini tantangan yang seru.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c042",
+        "module_id": "de-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "nachhaltig",
+        "reading": "/ˈnaːxhaltɪç/",
+        "romaji": "/ˈnaːxhaltɪç/",
+        "meaning_id": "berkelanjutan",
+        "example_native": "Wir brauchen nachhaltige Lösungen.",
+        "example_romaji": "/ˈnaːxhaltɪç/",
+        "example_id": "Kita membutuhkan solusi berkelanjutan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c043",
+        "module_id": "de-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "verbessern",
+        "reading": "/fɛɐ̯ˈbɛsɐn/",
+        "romaji": "/fɛɐ̯ˈbɛsɐn/",
+        "meaning_id": "meningkatkan / memperbaiki",
+        "example_native": "Übung verbessert die Aussprache.",
+        "example_romaji": "/fɛɐ̯ˈbɛsɐn/",
+        "example_id": "Latihan memperbaiki pelafalan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c044",
+        "module_id": "de-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "trotzdem",
+        "reading": "/ˈtʁɔt͡sdeːm/",
+        "romaji": "/ˈtʁɔt͡sdeːm/",
+        "meaning_id": "meskipun begitu",
+        "example_native": "Es ist schwer, trotzdem mache ich weiter.",
+        "example_romaji": "/ˈtʁɔt͡sdeːm/",
+        "example_id": "Ini sulit, namun saya tetap melanjutkan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c045",
+        "module_id": "de-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "der Vorteil",
+        "reading": "/deːɐ̯ ˈfoːɐ̯taɪ̯l/",
+        "romaji": "/deːɐ̯ ˈfoːɐ̯taɪ̯l/",
+        "meaning_id": "keunggulan",
+        "example_native": "Offline-Apps bieten viele Vorteile.",
+        "example_romaji": "/deːɐ̯ ˈfoːɐ̯taɪ̯l/",
+        "example_id": "Aplikasi offline menawarkan banyak keunggulan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c046",
+        "module_id": "de-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "unvermeidlich",
+        "reading": "/ʊnfɛɐ̯ˈmaɪ̯tlɪç/",
+        "romaji": "/ʊnfɛɐ̯ˈmaɪ̯tlɪç/",
+        "meaning_id": "tidak terhindarkan",
+        "example_native": "Fehler sind beim Lernen unvermeidlich.",
+        "example_romaji": "/ʊnfɛɐ̯ˈmaɪ̯tlɪç/",
+        "example_id": "Kesalahan tidak terhindarkan saat belajar.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c047",
+        "module_id": "de-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "der Widerspruch",
+        "reading": "/deːɐ̯ ˈviːdɐʃpʁʊx/",
+        "romaji": "/deːɐ̯ ˈviːdɐʃpʁʊx/",
+        "meaning_id": "kontradiksi",
+        "example_native": "Hier gibt es einen Widerspruch.",
+        "example_romaji": "/deːɐ̯ ˈviːdɐʃpʁʊx/",
+        "example_id": "Ada kontradiksi di sini.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c048",
+        "module_id": "de-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "unverzichtbar",
+        "reading": "/ʊnfɛɐ̯ˈt͡sɪçtbaːɐ̯/",
+        "romaji": "/ʊnfɛɐ̯ˈt͡sɪçtbaːɐ̯/",
+        "meaning_id": "tak tergantikan",
+        "example_native": "Konsequenz ist unverzichtbar.",
+        "example_romaji": "/ʊnfɛɐ̯ˈt͡sɪçtbaːɐ̯/",
+        "example_id": "Konsistensi adalah hal tak tergantikan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c049",
+        "module_id": "de-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "allerdings",
+        "reading": "/ˈalɐdɪŋs/",
+        "romaji": "/ˈalɐdɪŋs/",
+        "meaning_id": "namun demikian",
+        "example_native": "Das stimmt, allerdings fehlt ein Detail.",
+        "example_romaji": "/ˈalɐdɪŋs/",
+        "example_id": "Itu benar, namun masih kurang satu detail.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "de-k10-c050",
+        "module_id": "de-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "auf den Punkt bringen",
+        "reading": "/aʊ̯f deːn pʊŋkt ˈbʁɪŋən/",
+        "romaji": "/aʊ̯f deːn pʊŋkt ˈbʁɪŋən/",
+        "meaning_id": "langsung ke inti",
+        "example_native": "Sie brachte das Thema auf den Punkt.",
+        "example_romaji": "/aʊ̯f deːn pʊŋkt ˈbʁɪŋən/",
+        "example_id": "Dia langsung membawa topik ke intinya.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "de-k10-q1",
+        "module_id": "de-k10-m01",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"der Mensch\" (/deːɐ̯ mɛnʃ/)?",
+        "options": [
+          "besok",
+          "manusia / orang",
+          "nama",
+          "teman"
+        ],
+        "answer": "manusia / orang",
+        "explanation_id": "\"der Mensch\" (/deːɐ̯ mɛnʃ/) berarti \"manusia / orang\". Contoh: Jeder Mensch lernt anders. (Setiap orang belajar dengan ritmenya sendiri.)"
+      },
+      {
+        "id": "de-k10-q2",
+        "module_id": "de-k10-m03",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"trinken\" (/ˈtʁɪŋkn̩/)?",
+        "options": [
+          "belajar",
+          "kereta api",
+          "minum",
+          "pergi / berjalan"
+        ],
+        "answer": "minum",
+        "explanation_id": "\"trinken\" (/ˈtʁɪŋkn̩/) berarti \"minum\". Contoh: Ich trinke gern grünen Tee. (Saya suka minum teh hijau.)"
+      },
+      {
+        "id": "de-k10-q3",
+        "module_id": "de-k10-m05",
+        "level": "A2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"die Erfahrung\" (/diː ɛɐ̯ˈfaːʁʊŋ/)?",
+        "options": [
+          "berbelanja",
+          "janji temu",
+          "mempersiapkan",
+          "pengalaman"
+        ],
+        "answer": "pengalaman",
+        "explanation_id": "\"die Erfahrung\" (/diː ɛɐ̯ˈfaːʁʊŋ/) berarti \"pengalaman\". Contoh: Das war eine tolle Erfahrung. (Itu pengalaman yang luar biasa.)"
+      },
+      {
+        "id": "de-k10-q4",
+        "module_id": "de-k10-m06",
+        "level": "B1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"die Bewerbung\" (/diː bəˈvɛʁbʊŋ/)?",
+        "options": [
+          "lamaran kerja",
+          "membandingkan",
+          "memutuskan",
+          "pengaruh"
+        ],
+        "answer": "lamaran kerja",
+        "explanation_id": "\"die Bewerbung\" (/diː bəˈvɛʁbʊŋ/) berarti \"lamaran kerja\". Contoh: Meine Bewerbung ist fertig. (Lamaran kerja saya sudah siap.)"
+      },
+      {
+        "id": "de-k10-q5",
+        "module_id": "de-k10-m07",
+        "level": "B2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"die Herausforderung\" (/diː hɛˈʁaʊ̯sfɔʁdəʁʊŋ/)?",
+        "options": [
+          "berkelanjutan",
+          "meskipun begitu",
+          "tantangan",
+          "tidak terhindarkan"
+        ],
+        "answer": "tantangan",
+        "explanation_id": "\"die Herausforderung\" (/diː hɛˈʁaʊ̯sfɔʁdəʁʊŋ/) berarti \"tantangan\". Contoh: Das ist eine spannende Herausforderung. (Ini tantangan yang seru.)"
+      }
+    ],
+    "dialogs": [],
+    "readings": [],
+    "grammar": []
+  },
+  {
+    "schema_version": "1.0",
+    "language": {
+      "code": "ar",
+      "name_id": "Arab",
+      "name_native": "العربية",
+      "tts_lang": "ar-SA",
+      "roadmap_levels": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    },
+    "modules": [
+      {
+        "id": "ar-k10-m01",
+        "level": "A1",
+        "title": "Dasar & Sapaan",
+        "order": 60,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Dasar & Sapaan\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Arab"
+        ]
+      },
+      {
+        "id": "ar-k10-m02",
+        "level": "A1",
+        "title": "Waktu & Rutinitas",
+        "order": 61,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Waktu & Rutinitas\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Arab"
+        ]
+      },
+      {
+        "id": "ar-k10-m03",
+        "level": "A1",
+        "title": "Aktivitas Inti",
+        "order": 62,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Aktivitas Inti\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Arab"
+        ]
+      },
+      {
+        "id": "ar-k10-m04",
+        "level": "A1",
+        "title": "Travel & Tempat",
+        "order": 63,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Travel & Tempat\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Arab"
+        ]
+      },
+      {
+        "id": "ar-k10-m05",
+        "level": "A2",
+        "title": "Harian A2",
+        "order": 64,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Harian A2\" pada level A2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Arab"
+        ]
+      },
+      {
+        "id": "ar-k10-m06",
+        "level": "B1",
+        "title": "Opini & Media B1",
+        "order": 65,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Opini & Media B1\" pada level B1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Arab"
+        ]
+      },
+      {
+        "id": "ar-k10-m07",
+        "level": "B2",
+        "title": "Berita & Formal B2-C1",
+        "order": 66,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Berita & Formal B2-C1\" pada level B2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Arab"
+        ]
+      },
+      {
+        "id": "ar-k10-m08",
+        "level": "C1",
+        "title": "Berita & Formal B2-C1",
+        "order": 67,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Berita & Formal B2-C1\" pada level C1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Arab"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "id": "ar-k10-c001",
+        "module_id": "ar-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "أَنَا",
+        "reading": "ana",
+        "romaji": "ana",
+        "meaning_id": "saya",
+        "example_native": "أَنَا مِنْ إِنْدُونِيسِيَا.",
+        "example_romaji": "ana",
+        "example_id": "Saya berasal dari Indonesia.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c002",
+        "module_id": "ar-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "صَدِيق",
+        "reading": "shadiq",
+        "romaji": "shadiq",
+        "meaning_id": "teman",
+        "example_native": "هٰذَا صَدِيقِي الْعَزِيزُ.",
+        "example_romaji": "shadiq",
+        "example_id": "Ini sahabat akrab saya.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c003",
+        "module_id": "ar-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "عَائِلَة",
+        "reading": "'a'ilah",
+        "romaji": "'a'ilah",
+        "meaning_id": "keluarga",
+        "example_native": "أُحِبُّ عَائِلَتِي كَثِيرًا.",
+        "example_romaji": "'a'ilah",
+        "example_id": "Saya sangat menyayangi keluarga saya.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c004",
+        "module_id": "ar-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "اِسْم",
+        "reading": "ism",
+        "romaji": "ism",
+        "meaning_id": "nama",
+        "example_native": "مَا اسْمُكَ؟",
+        "example_romaji": "ism",
+        "example_id": "Siapa namamu?",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c005",
+        "module_id": "ar-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "الْيَوْم",
+        "reading": "al-yawm",
+        "romaji": "al-yawm",
+        "meaning_id": "hari ini",
+        "example_native": "الطَّقْسُ جَمِيلٌ الْيَوْمَ.",
+        "example_romaji": "al-yawm",
+        "example_id": "Cuaca hari ini sangat indah.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c006",
+        "module_id": "ar-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "غَدًا",
+        "reading": "ghadan",
+        "romaji": "ghadan",
+        "meaning_id": "besok",
+        "example_native": "أَرَاكَ غَدًا إِنْ شَاءَ اللّٰهُ.",
+        "example_romaji": "ghadan",
+        "example_id": "Sampai jumpa besok, insya Allah.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c007",
+        "module_id": "ar-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "أَمْس",
+        "reading": "ams",
+        "romaji": "ams",
+        "meaning_id": "kemarin",
+        "example_native": "دَرَسْتُ الْعَرَبِيَّةَ أَمْسِ.",
+        "example_romaji": "ams",
+        "example_id": "Saya belajar bahasa Arab kemarin.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c008",
+        "module_id": "ar-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "وَقْت",
+        "reading": "waqt",
+        "romaji": "waqt",
+        "meaning_id": "waktu",
+        "example_native": "الْوَقْتُ ثَمِينٌ جِدًّا.",
+        "example_romaji": "waqt",
+        "example_id": "Waktu sangatlah berharga.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c009",
+        "module_id": "ar-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "كُلَّ يَوْم",
+        "reading": "kulla yawm",
+        "romaji": "kulla yawm",
+        "meaning_id": "setiap hari",
+        "example_native": "أَقْرَأُ كُلَّ يَوْمٍ.",
+        "example_romaji": "kulla yawm",
+        "example_id": "Saya membaca setiap hari.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c010",
+        "module_id": "ar-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "أَكَلَ",
+        "reading": "akala",
+        "romaji": "akala",
+        "meaning_id": "makan",
+        "example_native": "أَكَلْتُ طَعَامًا لَذِيذًا.",
+        "example_romaji": "akala",
+        "example_id": "Saya makan makanan yang lezat.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c011",
+        "module_id": "ar-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "شَرِبَ",
+        "reading": "syariba",
+        "romaji": "syariba",
+        "meaning_id": "minum",
+        "example_native": "أَشْرَبُ الْقَهْوَةَ صَبَاحًا.",
+        "example_romaji": "syariba",
+        "example_id": "Saya minum kopi di pagi hari.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c012",
+        "module_id": "ar-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "ذَهَبَ",
+        "reading": "dzahaba",
+        "romaji": "dzahaba",
+        "meaning_id": "pergi",
+        "example_native": "أَذْهَبُ إِلَى الْمَكْتَبَةِ.",
+        "example_romaji": "dzahaba",
+        "example_id": "Saya pergi ke perpustakaan.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c013",
+        "module_id": "ar-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "قَرَأَ",
+        "reading": "qara'a",
+        "romaji": "qara'a",
+        "meaning_id": "membaca",
+        "example_native": "أَقْرَأُ كِتَابًا جَدِيدًا.",
+        "example_romaji": "qara'a",
+        "example_id": "Saya membaca buku baru.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c014",
+        "module_id": "ar-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "اِشْتَرَى",
+        "reading": "isytara",
+        "romaji": "isytara",
+        "meaning_id": "membeli",
+        "example_native": "اِشْتَرَيْتُ تَذْكِرَةَ السَّفَرِ.",
+        "example_romaji": "isytara",
+        "example_id": "Saya membeli tiket perjalanan.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c015",
+        "module_id": "ar-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "مَطَار",
+        "reading": "mathar",
+        "romaji": "mathar",
+        "meaning_id": "bandara",
+        "example_native": "الْمَطَارُ قَرِيبٌ مِنَ الْفُنْدُقِ.",
+        "example_romaji": "mathar",
+        "example_id": "Bandara dekat dari hotel.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c016",
+        "module_id": "ar-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "فُنْدُق",
+        "reading": "funduq",
+        "romaji": "funduq",
+        "meaning_id": "hotel",
+        "example_native": "حَجَزْتُ غُرْفَةً فِي الْفُنْدُقِ.",
+        "example_romaji": "funduq",
+        "example_id": "Saya memesan kamar di hotel.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c017",
+        "module_id": "ar-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "مَاء",
+        "reading": "ma'",
+        "romaji": "ma'",
+        "meaning_id": "air",
+        "example_native": "أُرِيدُ مَاءً بَارِدًا.",
+        "example_romaji": "ma'",
+        "example_id": "Saya ingin air dingin.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c018",
+        "module_id": "ar-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "سِعْر",
+        "reading": "si'r",
+        "romaji": "si'r",
+        "meaning_id": "harga",
+        "example_native": "السِّعْرُ مُنَاسِبٌ جِدًّا.",
+        "example_romaji": "si'r",
+        "example_id": "Harganya sangat sesuai.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c019",
+        "module_id": "ar-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "طَرِيق",
+        "reading": "thariq",
+        "romaji": "thariq",
+        "meaning_id": "jalan",
+        "example_native": "هٰذَا الطَّرِيقُ إِلَى الْمَسْجِدِ.",
+        "example_romaji": "thariq",
+        "example_id": "Ini jalan menuju masjid.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c020",
+        "module_id": "ar-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "مَطْعَم",
+        "reading": "math'am",
+        "romaji": "math'am",
+        "meaning_id": "restoran",
+        "example_native": "الْمَطْعَمُ مَفْتُوحٌ الْآنَ.",
+        "example_romaji": "math'am",
+        "example_id": "Restoran itu buka sekarang.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c021",
+        "module_id": "ar-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "تَجْرِبَة",
+        "reading": "tajribah",
+        "romaji": "tajribah",
+        "meaning_id": "pengalaman",
+        "example_native": "كَانَتْ تَجْرِبَةً مُفِيدَةً.",
+        "example_romaji": "tajribah",
+        "example_id": "Itu adalah pengalaman yang bermanfaat.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c022",
+        "module_id": "ar-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "مَوْعِد",
+        "reading": "maw'id",
+        "romaji": "maw'id",
+        "meaning_id": "janji temu / jadwal",
+        "example_native": "لَدَيَّ مَوْعِدٌ فِي السَّاعَةِ الثَّالِثَةِ.",
+        "example_romaji": "maw'id",
+        "example_id": "Saya ada janji temu pada pukul tiga.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c023",
+        "module_id": "ar-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "شَرْح",
+        "reading": "syarh",
+        "romaji": "syarh",
+        "meaning_id": "penjelasan",
+        "example_native": "شُكْرًا عَلَى الشَّرْحِ الْوَاضِحِ.",
+        "example_romaji": "syarh",
+        "example_id": "Terima kasih atas penjelasan yang jelas.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c024",
+        "module_id": "ar-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "تَحْضِير",
+        "reading": "tahdhir",
+        "romaji": "tahdhir",
+        "meaning_id": "persiapan",
+        "example_native": "التَّحْضِيرُ الْمُبَكِّرُ مُهِمٌّ.",
+        "example_romaji": "tahdhir",
+        "example_id": "Persiapan sejak awal itu penting.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c025",
+        "module_id": "ar-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "عَادَة",
+        "reading": "'adah",
+        "romaji": "'adah",
+        "meaning_id": "kebiasaan",
+        "example_native": "الْقِرَاءَةُ عَادَةٌ رَائِعَةٌ.",
+        "example_romaji": "'adah",
+        "example_id": "Membaca adalah kebiasaan yang luar biasa.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c026",
+        "module_id": "ar-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "سَفَر",
+        "reading": "safar",
+        "romaji": "safar",
+        "meaning_id": "perjalanan / travel",
+        "example_native": "أُحِبُّ السَّفَرَ وَالتَّعَلُّمَ.",
+        "example_romaji": "safar",
+        "example_id": "Saya suka bepergian dan belajar.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c027",
+        "module_id": "ar-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "حَجْز",
+        "reading": "hajz",
+        "romaji": "hajz",
+        "meaning_id": "reservasi",
+        "example_native": "أُرِيدُ تَأْكِيدَ الْحَجْزِ.",
+        "example_romaji": "hajz",
+        "example_id": "Saya ingin mengonfirmasi reservasi.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c028",
+        "module_id": "ar-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "هَدَف",
+        "reading": "hadaf",
+        "romaji": "hadaf",
+        "meaning_id": "tujuan / target",
+        "example_native": "هَدَفِي إِتْقَانُ اللُّغَةِ.",
+        "example_romaji": "hadaf",
+        "example_id": "Target saya adalah menguasai bahasa ini.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c029",
+        "module_id": "ar-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "مُسَاعَدَة",
+        "reading": "musa'adah",
+        "romaji": "musa'adah",
+        "meaning_id": "bantuan",
+        "example_native": "شُكْرًا عَلَى الْمُسَاعَدَةِ.",
+        "example_romaji": "musa'adah",
+        "example_id": "Terima kasih atas bantuannya.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c030",
+        "module_id": "ar-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "خَاصّ",
+        "reading": "khashsh",
+        "romaji": "khashsh",
+        "meaning_id": "khusus / spesial",
+        "example_native": "هٰذَا يَوْمٌ خَاصٌّ.",
+        "example_romaji": "khashsh",
+        "example_id": "Hari ini adalah hari yang spesial.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c031",
+        "module_id": "ar-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "تَأْثِير",
+        "reading": "ta'tsir",
+        "romaji": "ta'tsir",
+        "meaning_id": "pengaruh / dampak",
+        "example_native": "لِلتَّعَلُّمِ تَأْثِيرٌ كَبِيرٌ.",
+        "example_romaji": "ta'tsir",
+        "example_id": "Belajar memiliki pengaruh yang besar.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c032",
+        "module_id": "ar-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "سُوءُ فَهْم",
+        "reading": "su'u fahm",
+        "romaji": "su'u fahm",
+        "meaning_id": "salah paham",
+        "example_native": "حَدَثَ سُوءُ فَهْمٍ بَسِيطٍ.",
+        "example_romaji": "su'u fahm",
+        "example_id": "Terjadi salah paham kecil.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c033",
+        "module_id": "ar-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "رَأْي",
+        "reading": "ra'y",
+        "romaji": "ra'y",
+        "meaning_id": "pendapat",
+        "example_native": "فِي رَأْيِي هٰذَا صَحِيحٌ.",
+        "example_romaji": "ra'y",
+        "example_id": "Menurut pendapat saya, ini benar.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c034",
+        "module_id": "ar-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "قَرَار",
+        "reading": "qarar",
+        "romaji": "qarar",
+        "meaning_id": "keputusan",
+        "example_native": "اِتَّخَذْتُ قَرَارًا مُهِمًّا.",
+        "example_romaji": "qarar",
+        "example_id": "Saya telah mengambil keputusan penting.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c035",
+        "module_id": "ar-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "حَلّ",
+        "reading": "hall",
+        "romaji": "hall",
+        "meaning_id": "solusi",
+        "example_native": "وَجَدْنَا حَلًّا عَمَلِيًّا.",
+        "example_romaji": "hall",
+        "example_id": "Kami menemukan solusi yang praktis.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c036",
+        "module_id": "ar-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "مُقَارَنَة",
+        "reading": "muqaranah",
+        "romaji": "muqaranah",
+        "meaning_id": "perbandingan",
+        "example_native": "بِالْمُقَارَنَةِ مَعَ الْعَامِ الْمَاضِي.",
+        "example_romaji": "muqaranah",
+        "example_id": "Dibandingkan dengan tahun lalu.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c037",
+        "module_id": "ar-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "تَأْكِيد",
+        "reading": "ta'kid",
+        "romaji": "ta'kid",
+        "meaning_id": "konfirmasi",
+        "example_native": "أَرْجُو تَأْكِيدَ الْمَوْعِدِ.",
+        "example_romaji": "ta'kid",
+        "example_id": "Mohon konfirmasi jadwal pertemuannya.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c038",
+        "module_id": "ar-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "اِنْطِبَاع",
+        "reading": "inthiba'",
+        "romaji": "inthiba'",
+        "meaning_id": "kesan",
+        "example_native": "الِانْطِبَاعُ الْأَوَّلُ إِيجَابِيٌّ.",
+        "example_romaji": "inthiba'",
+        "example_id": "Kesan pertamanya sangat positif.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c039",
+        "module_id": "ar-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "نَتِيجَة",
+        "reading": "natijah",
+        "romaji": "natijah",
+        "meaning_id": "hasil",
+        "example_native": "النَّتِيجَةُ مُمْتَازَةٌ جِدًّا.",
+        "example_romaji": "natijah",
+        "example_id": "Hasilnya sangat memuaskan.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c040",
+        "module_id": "ar-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "اِسْتِمْرَار",
+        "reading": "istimrar",
+        "romaji": "istimrar",
+        "meaning_id": "konsistensi / keberlanjutan",
+        "example_native": "الِاسْتِمْرَارُ سِرُّ النَّجَاحِ.",
+        "example_romaji": "istimrar",
+        "example_id": "Konsistensi adalah rahasia kesuksesan.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c041",
+        "module_id": "ar-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "تَحَدٍّ",
+        "reading": "tahaddi",
+        "romaji": "tahaddi",
+        "meaning_id": "tantangan",
+        "example_native": "نُوَاجِهُ تَحَدِّيَاتٍ جَدِيدَةً.",
+        "example_romaji": "tahaddi",
+        "example_id": "Kita menghadapi tantangan-tantangan baru.",
+        "mnemonic": "Topik: Berita & Formal B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c042",
+        "module_id": "ar-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "تَوَاصُل",
+        "reading": "tawasul",
+        "romaji": "tawasul",
+        "meaning_id": "komunikasi",
+        "example_native": "التَّوَاصُلُ الْوَاضِحُ ضَرُورِيٌّ.",
+        "example_romaji": "tawasul",
+        "example_id": "Komunikasi yang jelas sangat dibutuhkan.",
+        "mnemonic": "Topik: Berita & Formal B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c043",
+        "module_id": "ar-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "تَحْسِين",
+        "reading": "tahsin",
+        "romaji": "tahsin",
+        "meaning_id": "perbaikan / peningkatan",
+        "example_native": "نَسْعَى إِلَى تَحْسِينِ الْجَوْدَةِ.",
+        "example_romaji": "tahsin",
+        "example_id": "Kami berupaya meningkatkan kualitas.",
+        "mnemonic": "Topik: Berita & Formal B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c044",
+        "module_id": "ar-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "مِيزَة",
+        "reading": "mizah",
+        "romaji": "mizah",
+        "meaning_id": "keunggulan",
+        "example_native": "مِنْ أَهَمِّ مِيزَاتِ التَّطْبِيقِ.",
+        "example_romaji": "mizah",
+        "example_id": "Salah satu keunggulan terpenting aplikasi ini.",
+        "mnemonic": "Topik: Berita & Formal B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c045",
+        "module_id": "ar-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "اِتِّجَاه",
+        "reading": "ittijah",
+        "romaji": "ittijah",
+        "meaning_id": "tren / arah",
+        "example_native": "هٰذَا اتِّجَاهٌ عَالَمِيٌّ.",
+        "example_romaji": "ittijah",
+        "example_id": "Ini adalah tren global.",
+        "mnemonic": "Topik: Berita & Formal B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c046",
+        "module_id": "ar-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "لَا مَفَرَّ مِنْهُ",
+        "reading": "la mafarra minhu",
+        "romaji": "la mafarra minhu",
+        "meaning_id": "tidak terhindarkan",
+        "example_native": "التَّطَوُّرُ أَمْرٌ لَا مَفَرَّ مِنْهُ.",
+        "example_romaji": "la mafarra minhu",
+        "example_id": "Perkembangan adalah hal yang tidak terhindarkan.",
+        "mnemonic": "Topik: Berita & Formal B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c047",
+        "module_id": "ar-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "تَنَاقُض",
+        "reading": "tanaqudh",
+        "romaji": "tanaqudh",
+        "meaning_id": "kontradiksi",
+        "example_native": "لَا يُوجَدُ تَنَاقُضٌ فِي الْكَلَامِ.",
+        "example_romaji": "tanaqudh",
+        "example_id": "Tidak ada kontradiksi dalam pernyataan ini.",
+        "mnemonic": "Topik: Berita & Formal B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c048",
+        "module_id": "ar-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "شَامِل",
+        "reading": "syamil",
+        "romaji": "syamil",
+        "meaning_id": "menyeluruh / komprehensif",
+        "example_native": "أَعْدَدْنَا خُطَّةً شَامِلَةً.",
+        "example_romaji": "syamil",
+        "example_id": "Kami menyusun rencana yang menyeluruh.",
+        "mnemonic": "Topik: Berita & Formal B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c049",
+        "module_id": "ar-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "جَوْهَرِيّ",
+        "reading": "jawhari",
+        "romaji": "jawhari",
+        "meaning_id": "fundamental / esensial",
+        "example_native": "هٰذَا فَرْقٌ جَوْهَرِيٌّ.",
+        "example_romaji": "jawhari",
+        "example_id": "Ini adalah perbedaan yang fundamental.",
+        "mnemonic": "Topik: Berita & Formal B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ar-k10-c050",
+        "module_id": "ar-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "بَيْنَ السُّطُور",
+        "reading": "baynas-suthur",
+        "romaji": "baynas-suthur",
+        "meaning_id": "makna tersirat",
+        "example_native": "اِقْرَأْ مَا بَيْنَ السُّطُورِ.",
+        "example_romaji": "baynas-suthur",
+        "example_id": "Bacalah makna tersirat di balik kata-kata.",
+        "mnemonic": "Topik: Berita & Formal B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "ar-k10-q1",
+        "module_id": "ar-k10-m01",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"أَنَا\" (ana)?",
+        "options": [
+          "besok",
+          "nama",
+          "saya",
+          "teman"
+        ],
+        "answer": "saya",
+        "explanation_id": "\"أَنَا\" (ana) berarti \"saya\". Contoh: أَنَا مِنْ إِنْدُونِيسِيَا. (Saya berasal dari Indonesia.)"
+      },
+      {
+        "id": "ar-k10-q2",
+        "module_id": "ar-k10-m03",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"شَرِبَ\" (syariba)?",
+        "options": [
+          "hotel",
+          "membeli",
+          "minum",
+          "pergi"
+        ],
+        "answer": "minum",
+        "explanation_id": "\"شَرِبَ\" (syariba) berarti \"minum\". Contoh: أَشْرَبُ الْقَهْوَةَ صَبَاحًا. (Saya minum kopi di pagi hari.)"
+      },
+      {
+        "id": "ar-k10-q3",
+        "module_id": "ar-k10-m05",
+        "level": "A2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"تَجْرِبَة\" (tajribah)?",
+        "options": [
+          "janji temu / jadwal",
+          "pengalaman",
+          "perjalanan / travel",
+          "persiapan"
+        ],
+        "answer": "pengalaman",
+        "explanation_id": "\"تَجْرِبَة\" (tajribah) berarti \"pengalaman\". Contoh: كَانَتْ تَجْرِبَةً مُفِيدَةً. (Itu adalah pengalaman yang bermanfaat.)"
+      },
+      {
+        "id": "ar-k10-q4",
+        "module_id": "ar-k10-m06",
+        "level": "B1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"تَأْثِير\" (ta'tsir)?",
+        "options": [
+          "keputusan",
+          "pengaruh / dampak",
+          "perbandingan",
+          "salah paham"
+        ],
+        "answer": "pengaruh / dampak",
+        "explanation_id": "\"تَأْثِير\" (ta'tsir) berarti \"pengaruh / dampak\". Contoh: لِلتَّعَلُّمِ تَأْثِيرٌ كَبِيرٌ. (Belajar memiliki pengaruh yang besar.)"
+      },
+      {
+        "id": "ar-k10-q5",
+        "module_id": "ar-k10-m07",
+        "level": "B2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"تَحَدٍّ\" (tahaddi)?",
+        "options": [
+          "keunggulan",
+          "komunikasi",
+          "tantangan",
+          "tidak terhindarkan"
+        ],
+        "answer": "tantangan",
+        "explanation_id": "\"تَحَدٍّ\" (tahaddi) berarti \"tantangan\". Contoh: نُوَاجِهُ تَحَدِّيَاتٍ جَدِيدَةً. (Kita menghadapi tantangan-tantangan baru.)"
+      }
+    ],
+    "dialogs": [],
+    "readings": [],
+    "grammar": []
+  },
+  {
+    "schema_version": "1.0",
+    "language": {
+      "code": "es",
+      "name_id": "Spanyol",
+      "name_native": "Español",
+      "tts_lang": "es-ES",
+      "roadmap_levels": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    },
+    "modules": [
+      {
+        "id": "es-k10-m01",
+        "level": "A1",
+        "title": "Dasar & Sapaan",
+        "order": 60,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Dasar & Sapaan\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Spanyol"
+        ]
+      },
+      {
+        "id": "es-k10-m02",
+        "level": "A1",
+        "title": "Waktu & Rutinitas",
+        "order": 61,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Waktu & Rutinitas\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Spanyol"
+        ]
+      },
+      {
+        "id": "es-k10-m03",
+        "level": "A1",
+        "title": "Aktivitas Inti",
+        "order": 62,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Aktivitas Inti\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Spanyol"
+        ]
+      },
+      {
+        "id": "es-k10-m04",
+        "level": "A1",
+        "title": "Travel & Tempat",
+        "order": 63,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Travel & Tempat\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Spanyol"
+        ]
+      },
+      {
+        "id": "es-k10-m05",
+        "level": "A2",
+        "title": "Harian A2",
+        "order": 64,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Harian A2\" pada level A2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Spanyol"
+        ]
+      },
+      {
+        "id": "es-k10-m06",
+        "level": "B1",
+        "title": "Opini & Media B1",
+        "order": 65,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Opini & Media B1\" pada level B1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Spanyol"
+        ]
+      },
+      {
+        "id": "es-k10-m07",
+        "level": "B2",
+        "title": "Formal & Lanjutan B2-C1",
+        "order": 66,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Formal & Lanjutan B2-C1\" pada level B2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Spanyol"
+        ]
+      },
+      {
+        "id": "es-k10-m08",
+        "level": "C1",
+        "title": "Formal & Lanjutan B2-C1",
+        "order": 67,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Formal & Lanjutan B2-C1\" pada level C1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Spanyol"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "id": "es-k10-c001",
+        "module_id": "es-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "persona",
+        "reading": "/peɾˈsona/",
+        "romaji": "/peɾˈsona/",
+        "meaning_id": "orang",
+        "example_native": "Es una persona muy amable.",
+        "example_romaji": "/peɾˈsona/",
+        "example_id": "Dia adalah orang yang sangat ramah.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c002",
+        "module_id": "es-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "amigo",
+        "reading": "/aˈmiɣo/",
+        "romaji": "/aˈmiɣo/",
+        "meaning_id": "teman",
+        "example_native": "Voy al cine con mi amigo.",
+        "example_romaji": "/aˈmiɣo/",
+        "example_id": "Saya pergi ke bioskop bersama teman saya.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c003",
+        "module_id": "es-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "familia",
+        "reading": "/faˈmilja/",
+        "romaji": "/faˈmilja/",
+        "meaning_id": "keluarga",
+        "example_native": "Mi familia vive en Yakarta.",
+        "example_romaji": "/faˈmilja/",
+        "example_id": "Keluarga saya tinggal di Jakarta.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c004",
+        "module_id": "es-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "nombre",
+        "reading": "/ˈnombɾe/",
+        "romaji": "/ˈnombɾe/",
+        "meaning_id": "nama",
+        "example_native": "¿Cuál es tu nombre?",
+        "example_romaji": "/ˈnombɾe/",
+        "example_id": "Siapa namamu?",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c005",
+        "module_id": "es-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "hoy",
+        "reading": "/oj/",
+        "romaji": "/oj/",
+        "meaning_id": "hari ini",
+        "example_native": "Hoy hace muy buen tiempo.",
+        "example_romaji": "/oj/",
+        "example_id": "Hari ini cuacanya sangat cerah.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c006",
+        "module_id": "es-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "mañana",
+        "reading": "/maˈɲana/",
+        "romaji": "/maˈɲana/",
+        "meaning_id": "besok / pagi",
+        "example_native": "Nos vemos mañana.",
+        "example_romaji": "/maˈɲana/",
+        "example_id": "Sampai jumpa besok.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c007",
+        "module_id": "es-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "ayer",
+        "reading": "/aˈʝeɾ/",
+        "romaji": "/aˈʝeɾ/",
+        "meaning_id": "kemarin",
+        "example_native": "Ayer estudié español.",
+        "example_romaji": "/aˈʝeɾ/",
+        "example_id": "Kemarin saya belajar bahasa Spanyol.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c008",
+        "module_id": "es-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "tiempo",
+        "reading": "/ˈtjempo/",
+        "romaji": "/ˈtjempo/",
+        "meaning_id": "waktu / cuaca",
+        "example_native": "No tengo mucho tiempo hoy.",
+        "example_romaji": "/ˈtjempo/",
+        "example_id": "Hari ini saya tidak punya banyak waktu.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c009",
+        "module_id": "es-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "siempre",
+        "reading": "/ˈsjempɾe/",
+        "romaji": "/ˈsjempɾe/",
+        "meaning_id": "selalu",
+        "example_native": "Siempre repaso mis tarjetas.",
+        "example_romaji": "/ˈsjempɾe/",
+        "example_id": "Saya selalu mengulas kartu hafalan saya.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c010",
+        "module_id": "es-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "comer",
+        "reading": "/koˈmeɾ/",
+        "romaji": "/koˈmeɾ/",
+        "meaning_id": "makan",
+        "example_native": "Vamos a comer tapas.",
+        "example_romaji": "/koˈmeɾ/",
+        "example_id": "Ayo kita makan tapas.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c011",
+        "module_id": "es-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "beber",
+        "reading": "/beˈβeɾ/",
+        "romaji": "/beˈβeɾ/",
+        "meaning_id": "minum",
+        "example_native": "Quiero beber agua fría.",
+        "example_romaji": "/beˈβeɾ/",
+        "example_id": "Saya ingin minum air dingin.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c012",
+        "module_id": "es-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "ir",
+        "reading": "/iɾ/",
+        "romaji": "/iɾ/",
+        "meaning_id": "pergi",
+        "example_native": "Voy a la estación ahora.",
+        "example_romaji": "/iɾ/",
+        "example_id": "Saya pergi ke stasiun sekarang.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c013",
+        "module_id": "es-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "ver",
+        "reading": "/beɾ/",
+        "romaji": "/beɾ/",
+        "meaning_id": "melihat / menonton",
+        "example_native": "Me gusta ver series en español.",
+        "example_romaji": "/beɾ/",
+        "example_id": "Saya suka menonton serial berbahasa Spanyol.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c014",
+        "module_id": "es-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "comprar",
+        "reading": "/komˈpɾaɾ/",
+        "romaji": "/komˈpɾaɾ/",
+        "meaning_id": "membeli",
+        "example_native": "Necesito comprar un billete.",
+        "example_romaji": "/komˈpɾaɾ/",
+        "example_id": "Saya perlu membeli tiket.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c015",
+        "module_id": "es-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "estación",
+        "reading": "/estaˈθjon/",
+        "romaji": "/estaˈθjon/",
+        "meaning_id": "stasiun",
+        "example_native": "La estación está cerca.",
+        "example_romaji": "/estaˈθjon/",
+        "example_id": "Stasiunnya dekat.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c016",
+        "module_id": "es-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "tren",
+        "reading": "/tɾen/",
+        "romaji": "/tɾen/",
+        "meaning_id": "kereta api",
+        "example_native": "El tren llega a las ocho.",
+        "example_romaji": "/tɾen/",
+        "example_id": "Kereta tiba pukul delapan.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c017",
+        "module_id": "es-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "agua",
+        "reading": "/ˈaɣwa/",
+        "romaji": "/ˈaɣwa/",
+        "meaning_id": "air",
+        "example_native": "Un vaso de agua, por favor.",
+        "example_romaji": "/ˈaɣwa/",
+        "example_id": "Tolong segelas air.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c018",
+        "module_id": "es-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "precio",
+        "reading": "/ˈpɾeθjo/",
+        "romaji": "/ˈpɾeθjo/",
+        "meaning_id": "harga",
+        "example_native": "El precio es muy razonable.",
+        "example_romaji": "/ˈpɾeθjo/",
+        "example_id": "Harganya sangat masuk akal.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c019",
+        "module_id": "es-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "calle",
+        "reading": "/ˈkaʝe/",
+        "romaji": "/ˈkaʝe/",
+        "meaning_id": "jalan",
+        "example_native": "Sigue todo recto por esta calle.",
+        "example_romaji": "/ˈkaʝe/",
+        "example_id": "Jalan lurus terus menyusuri jalan ini.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c020",
+        "module_id": "es-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "tienda",
+        "reading": "/ˈtjenda/",
+        "romaji": "/ˈtjenda/",
+        "meaning_id": "toko",
+        "example_native": "La tienda abre a las nueve.",
+        "example_romaji": "/ˈtjenda/",
+        "example_id": "Toko buka pukul sembilan.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c021",
+        "module_id": "es-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "experiencia",
+        "reading": "/ekspeˈɾjenθja/",
+        "romaji": "/ekspeˈɾjenθja/",
+        "meaning_id": "pengalaman",
+        "example_native": "Fue una experiencia genial.",
+        "example_romaji": "/ekspeˈɾjenθja/",
+        "example_id": "Itu pengalaman yang luar biasa.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c022",
+        "module_id": "es-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "cita",
+        "reading": "/ˈθita/",
+        "romaji": "/ˈθita/",
+        "meaning_id": "janji temu",
+        "example_native": "Tengo una cita con el médico.",
+        "example_romaji": "/ˈθita/",
+        "example_id": "Saya ada janji temu dengan dokter.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c023",
+        "module_id": "es-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "explicar",
+        "reading": "/ekspliˈkaɾ/",
+        "romaji": "/ekspliˈkaɾ/",
+        "meaning_id": "menjelaskan",
+        "example_native": "¿Puedes explicar esto otra vez?",
+        "example_romaji": "/ekspliˈkaɾ/",
+        "example_id": "Bisakah kamu menjelaskan ini sekali lagi?",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c024",
+        "module_id": "es-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "preparar",
+        "reading": "/pɾepaˈɾaɾ/",
+        "romaji": "/pɾepaˈɾaɾ/",
+        "meaning_id": "mempersiapkan",
+        "example_native": "Preparo mi viaje a Madrid.",
+        "example_romaji": "/pɾepaˈɾaɾ/",
+        "example_id": "Saya sedang menyiapkan perjalanan ke Madrid.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c025",
+        "module_id": "es-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "hábito",
+        "reading": "/ˈaβito/",
+        "romaji": "/ˈaβito/",
+        "meaning_id": "kebiasaan",
+        "example_native": "Leer cada día es un gran hábito.",
+        "example_romaji": "/ˈaβito/",
+        "example_id": "Membaca setiap hari adalah kebiasaan hebat.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c026",
+        "module_id": "es-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "viajar",
+        "reading": "/bjaˈxaɾ/",
+        "romaji": "/bjaˈxaɾ/",
+        "meaning_id": "bepergian / traveling",
+        "example_native": "Me encanta viajar solo.",
+        "example_romaji": "/bjaˈxaɾ/",
+        "example_id": "Saya sangat suka bepergian sendiri.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c027",
+        "module_id": "es-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "reserva",
+        "reading": "/reˈseɾβa/",
+        "romaji": "/reˈseɾβa/",
+        "meaning_id": "reservasi",
+        "example_native": "Tengo una reserva a nombre de Raka.",
+        "example_romaji": "/reˈseɾβa/",
+        "example_id": "Saya punya reservasi atas nama Raka.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c028",
+        "module_id": "es-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "meta",
+        "reading": "/ˈmeta/",
+        "romaji": "/ˈmeta/",
+        "meaning_id": "target / tujuan",
+        "example_native": "Mi meta es hablar con fluidez.",
+        "example_romaji": "/ˈmeta/",
+        "example_id": "Target saya adalah berbicara dengan lancar.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c029",
+        "module_id": "es-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "ayuda",
+        "reading": "/aˈʝuða/",
+        "romaji": "/aˈʝuða/",
+        "meaning_id": "bantuan",
+        "example_native": "Muchas gracias por tu ayuda.",
+        "example_romaji": "/aˈʝuða/",
+        "example_id": "Terima kasih banyak atas bantuanmu.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c030",
+        "module_id": "es-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "especial",
+        "reading": "/espeˈθjal/",
+        "romaji": "/espeˈθjal/",
+        "meaning_id": "spesial / khusus",
+        "example_native": "Hoy es un día especial.",
+        "example_romaji": "/espeˈθjal/",
+        "example_id": "Hari ini adalah hari yang spesial.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c031",
+        "module_id": "es-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "influencia",
+        "reading": "/iɱˈflwenθja/",
+        "romaji": "/iɱˈflwenθja/",
+        "meaning_id": "pengaruh",
+        "example_native": "La música tiene mucha influencia.",
+        "example_romaji": "/iɱˈflwenθja/",
+        "example_id": "Musik memiliki banyak pengaruh.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c032",
+        "module_id": "es-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "malentendido",
+        "reading": "/malentenˈdiðo/",
+        "romaji": "/malentenˈdiðo/",
+        "meaning_id": "salah paham",
+        "example_native": "Fue solo un malentendido.",
+        "example_romaji": "/malentenˈdiðo/",
+        "example_id": "Itu hanyalah salah paham.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c033",
+        "module_id": "es-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "aprovechar",
+        "reading": "/apɾoβeˈtʃaɾ/",
+        "romaji": "/apɾoβeˈtʃaɾ/",
+        "meaning_id": "memanfaatkan kesempatan",
+        "example_native": "Aprovecha el tiempo libre.",
+        "example_romaji": "/apɾoβeˈtʃaɾ/",
+        "example_id": "Manfaatkan waktu luangmu.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c034",
+        "module_id": "es-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "decidir",
+        "reading": "/deθiˈðiɾ/",
+        "romaji": "/deθiˈðiɾ/",
+        "meaning_id": "memutuskan",
+        "example_native": "Decidí estudiar veinte minutos al día.",
+        "example_romaji": "/deθiˈðiɾ/",
+        "example_id": "Saya memutuskan belajar dua puluh menit sehari.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c035",
+        "module_id": "es-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "solución",
+        "reading": "/soluˈθjon/",
+        "romaji": "/soluˈθjon/",
+        "meaning_id": "solusi",
+        "example_native": "Buscamos una solución práctica.",
+        "example_romaji": "/soluˈθjon/",
+        "example_id": "Kami mencari solusi yang praktis.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c036",
+        "module_id": "es-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "comparar",
+        "reading": "/kompaˈɾaɾ/",
+        "romaji": "/kompaˈɾaɾ/",
+        "meaning_id": "membandingkan",
+        "example_native": "Es útil comparar ambos métodos.",
+        "example_romaji": "/kompaˈɾaɾ/",
+        "example_id": "Berguna untuk membandingkan kedua metode.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c037",
+        "module_id": "es-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "confirmar",
+        "reading": "/komfiɾˈmaɾ/",
+        "romaji": "/komfiɾˈmaɾ/",
+        "meaning_id": "mengonfirmasi",
+        "example_native": "Por favor, confirma tu asistencia.",
+        "example_romaji": "/komfiɾˈmaɾ/",
+        "example_id": "Tolong konfirmasi kehadiranmu.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c038",
+        "module_id": "es-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "impresión",
+        "reading": "/impɾeˈsjon/",
+        "romaji": "/impɾeˈsjon/",
+        "meaning_id": "kesan",
+        "example_native": "Me dio una muy buena impresión.",
+        "example_romaji": "/impɾeˈsjon/",
+        "example_id": "Itu memberi saya kesan yang sangat baik.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c039",
+        "module_id": "es-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "resultado",
+        "reading": "/resulˈtaðo/",
+        "romaji": "/resulˈtaðo/",
+        "meaning_id": "hasil",
+        "example_native": "El resultado superó mis expectativas.",
+        "example_romaji": "/resulˈtaðo/",
+        "example_id": "Hasilnya melampaui harapan saya.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c040",
+        "module_id": "es-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "constancia",
+        "reading": "/konsˈtanθja/",
+        "romaji": "/konsˈtanθja/",
+        "meaning_id": "konsistensi",
+        "example_native": "La constancia es la clave.",
+        "example_romaji": "/konsˈtanθja/",
+        "example_id": "Konsistensi adalah kuncinya.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c041",
+        "module_id": "es-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "desafío",
+        "reading": "/desaˈfio/",
+        "romaji": "/desaˈfio/",
+        "meaning_id": "tantangan",
+        "example_native": "Aprender idiomas es un buen desafío.",
+        "example_romaji": "/desaˈfio/",
+        "example_id": "Belajar bahasa adalah tantangan yang baik.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c042",
+        "module_id": "es-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "sin embargo",
+        "reading": "/sin emˈbaɾɣo/",
+        "romaji": "/sin emˈbaɾɣo/",
+        "meaning_id": "namun demikian",
+        "example_native": "Es difícil; sin embargo, vale la pena.",
+        "example_romaji": "/sin emˈbaɾɣo/",
+        "example_id": "Ini sulit; namun demikian, sangat sepadan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c043",
+        "module_id": "es-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "mejorar",
+        "reading": "/mexoˈɾaɾ/",
+        "romaji": "/mexoˈɾaɾ/",
+        "meaning_id": "meningkatkan",
+        "example_native": "Quiero mejorar mi pronunciación.",
+        "example_romaji": "/mexoˈɾaɾ/",
+        "example_id": "Saya ingin meningkatkan pelafalan saya.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c044",
+        "module_id": "es-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "ventaja",
+        "reading": "/benˈtaxa/",
+        "romaji": "/benˈtaxa/",
+        "meaning_id": "keunggulan",
+        "example_native": "Estudiar offline tiene muchas ventajas.",
+        "example_romaji": "/benˈtaxa/",
+        "example_id": "Belajar offline punya banyak keunggulan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c045",
+        "module_id": "es-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "tendencia",
+        "reading": "/tenˈdenθja/",
+        "romaji": "/tenˈdenθja/",
+        "meaning_id": "tren",
+        "example_native": "Es una tendencia cada vez más fuerte.",
+        "example_romaji": "/tenˈdenθja/",
+        "example_id": "Itu adalah tren yang semakin kuat.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c046",
+        "module_id": "es-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "imprescindible",
+        "reading": "/impɾesθinˈdiβle/",
+        "romaji": "/impɾesθinˈdiβle/",
+        "meaning_id": "mutlak penting",
+        "example_native": "La práctica diaria es imprescindible.",
+        "example_romaji": "/impɾesθinˈdiβle/",
+        "example_id": "Latihan harian mutlak penting.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c047",
+        "module_id": "es-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "inevitable",
+        "reading": "/ineβiˈtaβle/",
+        "romaji": "/ineβiˈtaβle/",
+        "meaning_id": "tidak terhindarkan",
+        "example_native": "El cambio es inevitable.",
+        "example_romaji": "/ineβiˈtaβle/",
+        "example_id": "Perubahan tidak terhindarkan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c048",
+        "module_id": "es-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "contradicción",
+        "reading": "/kontɾaðikˈθjon/",
+        "romaji": "/kontɾaðikˈθjon/",
+        "meaning_id": "kontradiksi",
+        "example_native": "Hay una clara contradicción.",
+        "example_romaji": "/kontɾaðikˈθjon/",
+        "example_id": "Ada kontradiksi yang jelas.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c049",
+        "module_id": "es-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "matizar",
+        "reading": "/matiˈθaɾ/",
+        "romaji": "/matiˈθaɾ/",
+        "meaning_id": "memberi nuansa halus",
+        "example_native": "Conviene matizar esa idea.",
+        "example_romaji": "/matiˈθaɾ/",
+        "example_id": "Sebaiknya beri nuansa halus pada gagasan itu.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "es-k10-c050",
+        "module_id": "es-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "valer la pena",
+        "reading": "/baˈleɾ la ˈpena/",
+        "romaji": "/baˈleɾ la ˈpena/",
+        "meaning_id": "sepadan / layak",
+        "example_native": "El esfuerzo vale totalmente la pena.",
+        "example_romaji": "/baˈleɾ la ˈpena/",
+        "example_id": "Usahanya benar-benar sepadan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "es-k10-q1",
+        "module_id": "es-k10-m01",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"persona\" (/peɾˈsona/)?",
+        "options": [
+          "besok / pagi",
+          "nama",
+          "orang",
+          "teman"
+        ],
+        "answer": "orang",
+        "explanation_id": "\"persona\" (/peɾˈsona/) berarti \"orang\". Contoh: Es una persona muy amable. (Dia adalah orang yang sangat ramah.)"
+      },
+      {
+        "id": "es-k10-q2",
+        "module_id": "es-k10-m03",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"beber\" (/beˈβeɾ/)?",
+        "options": [
+          "kereta api",
+          "membeli",
+          "minum",
+          "pergi"
+        ],
+        "answer": "minum",
+        "explanation_id": "\"beber\" (/beˈβeɾ/) berarti \"minum\". Contoh: Quiero beber agua fría. (Saya ingin minum air dingin.)"
+      },
+      {
+        "id": "es-k10-q3",
+        "module_id": "es-k10-m05",
+        "level": "A2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"experiencia\" (/ekspeˈɾjenθja/)?",
+        "options": [
+          "bepergian / traveling",
+          "janji temu",
+          "mempersiapkan",
+          "pengalaman"
+        ],
+        "answer": "pengalaman",
+        "explanation_id": "\"experiencia\" (/ekspeˈɾjenθja/) berarti \"pengalaman\". Contoh: Fue una experiencia genial. (Itu pengalaman yang luar biasa.)"
+      },
+      {
+        "id": "es-k10-q4",
+        "module_id": "es-k10-m06",
+        "level": "B1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"influencia\" (/iɱˈflwenθja/)?",
+        "options": [
+          "membandingkan",
+          "memutuskan",
+          "pengaruh",
+          "salah paham"
+        ],
+        "answer": "pengaruh",
+        "explanation_id": "\"influencia\" (/iɱˈflwenθja/) berarti \"pengaruh\". Contoh: La música tiene mucha influencia. (Musik memiliki banyak pengaruh.)"
+      },
+      {
+        "id": "es-k10-q5",
+        "module_id": "es-k10-m07",
+        "level": "B2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"desafío\" (/desaˈfio/)?",
+        "options": [
+          "keunggulan",
+          "mutlak penting",
+          "namun demikian",
+          "tantangan"
+        ],
+        "answer": "tantangan",
+        "explanation_id": "\"desafío\" (/desaˈfio/) berarti \"tantangan\". Contoh: Aprender idiomas es un buen desafío. (Belajar bahasa adalah tantangan yang baik.)"
+      }
+    ],
+    "dialogs": [],
+    "readings": [],
+    "grammar": []
+  },
+  {
+    "schema_version": "1.0",
+    "language": {
+      "code": "fr",
+      "name_id": "Prancis",
+      "name_native": "Français",
+      "tts_lang": "fr-FR",
+      "roadmap_levels": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    },
+    "modules": [
+      {
+        "id": "fr-k10-m01",
+        "level": "A1",
+        "title": "Dasar & Sapaan",
+        "order": 60,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Dasar & Sapaan\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Prancis"
+        ]
+      },
+      {
+        "id": "fr-k10-m02",
+        "level": "A1",
+        "title": "Waktu & Rutinitas",
+        "order": 61,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Waktu & Rutinitas\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Prancis"
+        ]
+      },
+      {
+        "id": "fr-k10-m03",
+        "level": "A1",
+        "title": "Aktivitas Inti",
+        "order": 62,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Aktivitas Inti\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Prancis"
+        ]
+      },
+      {
+        "id": "fr-k10-m04",
+        "level": "A1",
+        "title": "Travel & Tempat",
+        "order": 63,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Travel & Tempat\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Prancis"
+        ]
+      },
+      {
+        "id": "fr-k10-m05",
+        "level": "A2",
+        "title": "Harian A2",
+        "order": 64,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Harian A2\" pada level A2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Prancis"
+        ]
+      },
+      {
+        "id": "fr-k10-m06",
+        "level": "B1",
+        "title": "Opini & Media B1",
+        "order": 65,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Opini & Media B1\" pada level B1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Prancis"
+        ]
+      },
+      {
+        "id": "fr-k10-m07",
+        "level": "B2",
+        "title": "Formal & Lanjutan B2-C1",
+        "order": 66,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Formal & Lanjutan B2-C1\" pada level B2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Prancis"
+        ]
+      },
+      {
+        "id": "fr-k10-m08",
+        "level": "C1",
+        "title": "Formal & Lanjutan B2-C1",
+        "order": 67,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Formal & Lanjutan B2-C1\" pada level C1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Prancis"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "id": "fr-k10-c001",
+        "module_id": "fr-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "personne",
+        "reading": "/pɛʁ.sɔn/",
+        "romaji": "/pɛʁ.sɔn/",
+        "meaning_id": "orang",
+        "example_native": "C'est une personne très gentille.",
+        "example_romaji": "/pɛʁ.sɔn/",
+        "example_id": "Dia adalah orang yang sangat baik hati.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c002",
+        "module_id": "fr-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "ami",
+        "reading": "/a.mi/",
+        "romaji": "/a.mi/",
+        "meaning_id": "teman",
+        "example_native": "Je dîne avec mon ami ce soir.",
+        "example_romaji": "/a.mi/",
+        "example_id": "Saya makan malam bersama teman saya malam ini.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c003",
+        "module_id": "fr-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "famille",
+        "reading": "/fa.mij/",
+        "romaji": "/fa.mij/",
+        "meaning_id": "keluarga",
+        "example_native": "Ma famille habite loin d'ici.",
+        "example_romaji": "/fa.mij/",
+        "example_id": "Keluarga saya tinggal jauh dari sini.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c004",
+        "module_id": "fr-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "nom",
+        "reading": "/nɔ̃/",
+        "romaji": "/nɔ̃/",
+        "meaning_id": "nama",
+        "example_native": "Quel est votre nom ?",
+        "example_romaji": "/nɔ̃/",
+        "example_id": "Siapa nama Anda?",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c005",
+        "module_id": "fr-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "aujourd'hui",
+        "reading": "/o.ʒuʁ.dɥi/",
+        "romaji": "/o.ʒuʁ.dɥi/",
+        "meaning_id": "hari ini",
+        "example_native": "Aujourd'hui il fait beau.",
+        "example_romaji": "/o.ʒuʁ.dɥi/",
+        "example_id": "Hari ini cuacanya cerah.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c006",
+        "module_id": "fr-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "demain",
+        "reading": "/də.mɛ̃/",
+        "romaji": "/də.mɛ̃/",
+        "meaning_id": "besok",
+        "example_native": "À demain matin !",
+        "example_romaji": "/də.mɛ̃/",
+        "example_id": "Sampai besok pagi!",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c007",
+        "module_id": "fr-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "hier",
+        "reading": "/jɛʁ/",
+        "romaji": "/jɛʁ/",
+        "meaning_id": "kemarin",
+        "example_native": "Hier, j'ai regardé un film français.",
+        "example_romaji": "/jɛʁ/",
+        "example_id": "Kemarin saya menonton film Prancis.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c008",
+        "module_id": "fr-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "temps",
+        "reading": "/tɑ̃/",
+        "romaji": "/tɑ̃/",
+        "meaning_id": "waktu / cuaca",
+        "example_native": "Je n'ai pas beaucoup de temps.",
+        "example_romaji": "/tɑ̃/",
+        "example_id": "Saya tidak punya banyak waktu.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c009",
+        "module_id": "fr-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "toujours",
+        "reading": "/tu.ʒuʁ/",
+        "romaji": "/tu.ʒuʁ/",
+        "meaning_id": "selalu",
+        "example_native": "Je révise toujours mes cartes.",
+        "example_romaji": "/tu.ʒuʁ/",
+        "example_id": "Saya selalu mengulas kartu hafalan saya.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c010",
+        "module_id": "fr-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "manger",
+        "reading": "/mɑ̃.ʒe/",
+        "romaji": "/mɑ̃.ʒe/",
+        "meaning_id": "makan",
+        "example_native": "On va manger au bistro ?",
+        "example_romaji": "/mɑ̃.ʒe/",
+        "example_id": "Kita makan di bistro, yuk?",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c011",
+        "module_id": "fr-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "boire",
+        "reading": "/bwaʁ/",
+        "romaji": "/bwaʁ/",
+        "meaning_id": "minum",
+        "example_native": "Je voudrais boire un café.",
+        "example_romaji": "/bwaʁ/",
+        "example_id": "Saya ingin minum kopi.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c012",
+        "module_id": "fr-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "aller",
+        "reading": "/a.le/",
+        "romaji": "/a.le/",
+        "meaning_id": "pergi",
+        "example_native": "Je vais à la gare maintenant.",
+        "example_romaji": "/a.le/",
+        "example_id": "Saya pergi ke stasiun sekarang.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c013",
+        "module_id": "fr-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "voir",
+        "reading": "/vwaʁ/",
+        "romaji": "/vwaʁ/",
+        "meaning_id": "melihat",
+        "example_native": "Je veux voir la tour Eiffel.",
+        "example_romaji": "/vwaʁ/",
+        "example_id": "Saya ingin melihat Menara Eiffel.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c014",
+        "module_id": "fr-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "acheter",
+        "reading": "/aʃ.te/",
+        "romaji": "/aʃ.te/",
+        "meaning_id": "membeli",
+        "example_native": "J'achète une baguette fraîche.",
+        "example_romaji": "/aʃ.te/",
+        "example_id": "Saya membeli roti baguette segar.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c015",
+        "module_id": "fr-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "gare",
+        "reading": "/ɡaʁ/",
+        "romaji": "/ɡaʁ/",
+        "meaning_id": "stasiun kereta",
+        "example_native": "La gare est à cinq minutes.",
+        "example_romaji": "/ɡaʁ/",
+        "example_id": "Stasiun berjarak lima menit.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c016",
+        "module_id": "fr-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "métro",
+        "reading": "/me.tʁo/",
+        "romaji": "/me.tʁo/",
+        "meaning_id": "kereta bawah tanah",
+        "example_native": "Je prends le métro ligne 4.",
+        "example_romaji": "/me.tʁo/",
+        "example_id": "Saya naik metro jalur 4.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c017",
+        "module_id": "fr-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "eau",
+        "reading": "/o/",
+        "romaji": "/o/",
+        "meaning_id": "air",
+        "example_native": "Une carafe d'eau, s'il vous plaît.",
+        "example_romaji": "/o/",
+        "example_id": "Tolong satu teko air putih.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c018",
+        "module_id": "fr-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "prix",
+        "reading": "/pʁi/",
+        "romaji": "/pʁi/",
+        "meaning_id": "harga",
+        "example_native": "Quel est le prix de ce billet ?",
+        "example_romaji": "/pʁi/",
+        "example_id": "Berapa harga tiket ini?",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c019",
+        "module_id": "fr-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "rue",
+        "reading": "/ʁy/",
+        "romaji": "/ʁy/",
+        "meaning_id": "jalan",
+        "example_native": "Continuez tout droit dans cette rue.",
+        "example_romaji": "/ʁy/",
+        "example_id": "Teruskan lurus di jalan ini.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c020",
+        "module_id": "fr-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "boulangerie",
+        "reading": "/bu.lɑ̃ʒ.ʁi/",
+        "romaji": "/bu.lɑ̃ʒ.ʁi/",
+        "meaning_id": "toko roti",
+        "example_native": "La boulangerie ouvre à sept heures.",
+        "example_romaji": "/bu.lɑ̃ʒ.ʁi/",
+        "example_id": "Toko roti buka pukul tujuh.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c021",
+        "module_id": "fr-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "expérience",
+        "reading": "/ɛk.spe.ʁjɑ̃s/",
+        "romaji": "/ɛk.spe.ʁjɑ̃s/",
+        "meaning_id": "pengalaman",
+        "example_native": "C'était une belle expérience.",
+        "example_romaji": "/ɛk.spe.ʁjɑ̃s/",
+        "example_id": "Itu adalah pengalaman yang indah.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c022",
+        "module_id": "fr-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "rendez-vous",
+        "reading": "/ʁɑ̃.de.vu/",
+        "romaji": "/ʁɑ̃.de.vu/",
+        "meaning_id": "janji temu",
+        "example_native": "J'ai un rendez-vous à midi.",
+        "example_romaji": "/ʁɑ̃.de.vu/",
+        "example_id": "Saya ada janji temu tengah hari.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c023",
+        "module_id": "fr-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "expliquer",
+        "reading": "/ɛk.spli.ke/",
+        "romaji": "/ɛk.spli.ke/",
+        "meaning_id": "menjelaskan",
+        "example_native": "Pouvez-vous expliquer cette règle ?",
+        "example_romaji": "/ɛk.spli.ke/",
+        "example_id": "Bisakah Anda menjelaskan aturan ini?",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c024",
+        "module_id": "fr-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "préparer",
+        "reading": "/pʁe.pa.ʁe/",
+        "romaji": "/pʁe.pa.ʁe/",
+        "meaning_id": "mempersiapkan",
+        "example_native": "Je prépare mon voyage en France.",
+        "example_romaji": "/pʁe.pa.ʁe/",
+        "example_id": "Saya sedang mempersiapkan perjalanan ke Prancis.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c025",
+        "module_id": "fr-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "habitude",
+        "reading": "/a.bi.tyd/",
+        "romaji": "/a.bi.tyd/",
+        "meaning_id": "kebiasaan",
+        "example_native": "Lire chaque jour est une bonne habitude.",
+        "example_romaji": "/a.bi.tyd/",
+        "example_id": "Membaca setiap hari adalah kebiasaan baik.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c026",
+        "module_id": "fr-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "voyager",
+        "reading": "/vwa.ja.ʒe/",
+        "romaji": "/vwa.ja.ʒe/",
+        "meaning_id": "bepergian / traveling",
+        "example_native": "J'adore voyager en train.",
+        "example_romaji": "/vwa.ja.ʒe/",
+        "example_id": "Saya suka sekali bepergian naik kereta.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c027",
+        "module_id": "fr-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "réservation",
+        "reading": "/ʁe.zɛʁ.va.sjɔ̃/",
+        "romaji": "/ʁe.zɛʁ.va.sjɔ̃/",
+        "meaning_id": "reservasi",
+        "example_native": "J'ai une réservation pour deux nuits.",
+        "example_romaji": "/ʁe.zɛʁ.va.sjɔ̃/",
+        "example_id": "Saya punya reservasi untuk dua malam.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c028",
+        "module_id": "fr-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "objectif",
+        "reading": "/ɔb.ʒɛk.tif/",
+        "romaji": "/ɔb.ʒɛk.tif/",
+        "meaning_id": "target / tujuan",
+        "example_native": "Mon objectif est le niveau B2.",
+        "example_romaji": "/ɔb.ʒɛk.tif/",
+        "example_id": "Target saya adalah level B2.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c029",
+        "module_id": "fr-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "aide",
+        "reading": "/ɛd/",
+        "romaji": "/ɛd/",
+        "meaning_id": "bantuan",
+        "example_native": "Merci infiniment pour votre aide.",
+        "example_romaji": "/ɛd/",
+        "example_id": "Terima kasih banyak atas bantuan Anda.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c030",
+        "module_id": "fr-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "spécial",
+        "reading": "/spe.sjal/",
+        "romaji": "/spe.sjal/",
+        "meaning_id": "spesial / khusus",
+        "example_native": "C'est une occasion spéciale.",
+        "example_romaji": "/spe.sjal/",
+        "example_id": "Ini adalah kesempatan yang spesial.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c031",
+        "module_id": "fr-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "influence",
+        "reading": "/ɛ̃.fly.ɑ̃s/",
+        "romaji": "/ɛ̃.fly.ɑ̃s/",
+        "meaning_id": "pengaruh",
+        "example_native": "Le cinéma a une grande influence.",
+        "example_romaji": "/ɛ̃.fly.ɑ̃s/",
+        "example_id": "Sinema punya pengaruh yang besar.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c032",
+        "module_id": "fr-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "malentendu",
+        "reading": "/ma.lɑ̃.tɑ̃.dy/",
+        "romaji": "/ma.lɑ̃.tɑ̃.dy/",
+        "meaning_id": "salah paham",
+        "example_native": "C'est un simple malentendu.",
+        "example_romaji": "/ma.lɑ̃.tɑ̃.dy/",
+        "example_id": "Itu hanyalah salah paham sederhana.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c033",
+        "module_id": "fr-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "avis",
+        "reading": "/a.vi/",
+        "romaji": "/a.vi/",
+        "meaning_id": "pendapat",
+        "example_native": "À mon avis, c'est très utile.",
+        "example_romaji": "/a.vi/",
+        "example_id": "Menurut pendapat saya, ini sangat berguna.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c034",
+        "module_id": "fr-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "décider",
+        "reading": "/de.si.de/",
+        "romaji": "/de.si.de/",
+        "meaning_id": "memutuskan",
+        "example_native": "J'ai décidé de pratiquer chaque matin.",
+        "example_romaji": "/de.si.de/",
+        "example_id": "Saya memutuskan berlatih setiap pagi.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c035",
+        "module_id": "fr-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "solution",
+        "reading": "/sɔ.ly.sjɔ̃/",
+        "romaji": "/sɔ.ly.sjɔ̃/",
+        "meaning_id": "solusi",
+        "example_native": "Nous avons trouvé une bonne solution.",
+        "example_romaji": "/sɔ.ly.sjɔ̃/",
+        "example_id": "Kami telah menemukan solusi yang baik.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c036",
+        "module_id": "fr-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "comparer",
+        "reading": "/kɔ̃.pa.ʁe/",
+        "romaji": "/kɔ̃.pa.ʁe/",
+        "meaning_id": "membandingkan",
+        "example_native": "Comparons ces deux options.",
+        "example_romaji": "/kɔ̃.pa.ʁe/",
+        "example_id": "Mari kita bandingkan kedua opsi ini.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c037",
+        "module_id": "fr-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "confirmer",
+        "reading": "/kɔ̃.fiʁ.me/",
+        "romaji": "/kɔ̃.fiʁ.me/",
+        "meaning_id": "mengonfirmasi",
+        "example_native": "Je vous confirme ma présence.",
+        "example_romaji": "/kɔ̃.fiʁ.me/",
+        "example_id": "Saya mengonfirmasi kehadiran saya.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c038",
+        "module_id": "fr-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "impression",
+        "reading": "/ɛ̃.pʁɛ.sjɔ̃/",
+        "romaji": "/ɛ̃.pʁɛ.sjɔ̃/",
+        "meaning_id": "kesan",
+        "example_native": "J'ai eu une excellente impression.",
+        "example_romaji": "/ɛ̃.pʁɛ.sjɔ̃/",
+        "example_id": "Saya mendapat kesan yang sangat baik.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c039",
+        "module_id": "fr-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "résultat",
+        "reading": "/ʁe.zyl.ta/",
+        "romaji": "/ʁe.zyl.ta/",
+        "meaning_id": "hasil",
+        "example_native": "Les résultats sont très encourageants.",
+        "example_romaji": "/ʁe.zyl.ta/",
+        "example_id": "Hasilnya sangat menggembirakan.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c040",
+        "module_id": "fr-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "régularité",
+        "reading": "/ʁe.ɡy.la.ʁi.te/",
+        "romaji": "/ʁe.ɡy.la.ʁi.te/",
+        "meaning_id": "konsistensi",
+        "example_native": "La régularité fait toute la différence.",
+        "example_romaji": "/ʁe.ɡy.la.ʁi.te/",
+        "example_id": "Konsistensi membuat seluruh perbedaan.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c041",
+        "module_id": "fr-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "défi",
+        "reading": "/de.fi/",
+        "romaji": "/de.fi/",
+        "meaning_id": "tantangan",
+        "example_native": "C'est un défi passionnant.",
+        "example_romaji": "/de.fi/",
+        "example_id": "Ini tantangan yang menarik.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c042",
+        "module_id": "fr-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "cependant",
+        "reading": "/sə.pɑ̃.dɑ̃/",
+        "romaji": "/sə.pɑ̃.dɑ̃/",
+        "meaning_id": "namun demikian",
+        "example_native": "C'est court ; cependant, c'est efficace.",
+        "example_romaji": "/sə.pɑ̃.dɑ̃/",
+        "example_id": "Ini singkat; namun demikian, sangat efektif.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c043",
+        "module_id": "fr-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "améliorer",
+        "reading": "/a.me.ljɔ.ʁe/",
+        "romaji": "/a.me.ljɔ.ʁe/",
+        "meaning_id": "meningkatkan",
+        "example_native": "Cette méthode améliore la mémoire.",
+        "example_romaji": "/a.me.ljɔ.ʁe/",
+        "example_id": "Metode ini meningkatkan daya ingat.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c044",
+        "module_id": "fr-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "avantage",
+        "reading": "/a.vɑ̃.taʒ/",
+        "romaji": "/a.vɑ̃.taʒ/",
+        "meaning_id": "keunggulan",
+        "example_native": "Le principal avantage est la gratuité.",
+        "example_romaji": "/a.vɑ̃.taʒ/",
+        "example_id": "Keunggulan utamanya adalah gratis.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c045",
+        "module_id": "fr-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "en revanche",
+        "reading": "/ɑ̃ ʁə.vɑ̃ʃ/",
+        "romaji": "/ɑ̃ ʁə.vɑ̃ʃ/",
+        "meaning_id": "sebaliknya / di sisi lain",
+        "example_native": "Il pleut ; en revanche, il fait doux.",
+        "example_romaji": "/ɑ̃ ʁə.vɑ̃ʃ/",
+        "example_id": "Sedang hujan; sebaliknya, udaranya hangat.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c046",
+        "module_id": "fr-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "incontournable",
+        "reading": "/ɛ̃.kɔ̃.tuʁ.nabl/",
+        "romaji": "/ɛ̃.kɔ̃.tuʁ.nabl/",
+        "meaning_id": "wajib / esensial",
+        "example_native": "Ce livre est incontournable.",
+        "example_romaji": "/ɛ̃.kɔ̃.tuʁ.nabl/",
+        "example_id": "Buku ini wajib dibaca.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c047",
+        "module_id": "fr-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "néanmoins",
+        "reading": "/ne.ɑ̃.mwɛ̃/",
+        "romaji": "/ne.ɑ̃.mwɛ̃/",
+        "meaning_id": "kendati demikian",
+        "example_native": "L'idée reste néanmoins pertinente.",
+        "example_romaji": "/ne.ɑ̃.mwɛ̃/",
+        "example_id": "Gagasan itu kendati demikian tetap relevan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c048",
+        "module_id": "fr-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "inévitable",
+        "reading": "/i.ne.vi.tabl/",
+        "romaji": "/i.ne.vi.tabl/",
+        "meaning_id": "tidak terhindarkan",
+        "example_native": "Cette évolution semble inévitable.",
+        "example_romaji": "/i.ne.vi.tabl/",
+        "example_id": "Perkembangan ini tampak tidak terhindarkan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c049",
+        "module_id": "fr-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "nuancer",
+        "reading": "/ny.ɑ̃.se/",
+        "romaji": "/ny.ɑ̃.se/",
+        "meaning_id": "memberi nuansa halus",
+        "example_native": "Il faut nuancer ce point de vue.",
+        "example_romaji": "/ny.ɑ̃.se/",
+        "example_id": "Kita perlu memberi nuansa halus pada sudut pandang ini.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "fr-k10-c050",
+        "module_id": "fr-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "pertinent",
+        "reading": "/pɛʁ.ti.nɑ̃/",
+        "romaji": "/pɛʁ.ti.nɑ̃/",
+        "meaning_id": "relevan / tepat sasaran",
+        "example_native": "Votre remarque est très pertinente.",
+        "example_romaji": "/pɛʁ.ti.nɑ̃/",
+        "example_id": "Catatan Anda sangat tepat sasaran.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "fr-k10-q1",
+        "module_id": "fr-k10-m01",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"personne\" (/pɛʁ.sɔn/)?",
+        "options": [
+          "besok",
+          "nama",
+          "orang",
+          "teman"
+        ],
+        "answer": "orang",
+        "explanation_id": "\"personne\" (/pɛʁ.sɔn/) berarti \"orang\". Contoh: C'est une personne très gentille. (Dia adalah orang yang sangat baik hati.)"
+      },
+      {
+        "id": "fr-k10-q2",
+        "module_id": "fr-k10-m03",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"boire\" (/bwaʁ/)?",
+        "options": [
+          "kereta bawah tanah",
+          "membeli",
+          "minum",
+          "pergi"
+        ],
+        "answer": "minum",
+        "explanation_id": "\"boire\" (/bwaʁ/) berarti \"minum\". Contoh: Je voudrais boire un café. (Saya ingin minum kopi.)"
+      },
+      {
+        "id": "fr-k10-q3",
+        "module_id": "fr-k10-m05",
+        "level": "A2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"expérience\" (/ɛk.spe.ʁjɑ̃s/)?",
+        "options": [
+          "bepergian / traveling",
+          "janji temu",
+          "mempersiapkan",
+          "pengalaman"
+        ],
+        "answer": "pengalaman",
+        "explanation_id": "\"expérience\" (/ɛk.spe.ʁjɑ̃s/) berarti \"pengalaman\". Contoh: C'était une belle expérience. (Itu adalah pengalaman yang indah.)"
+      },
+      {
+        "id": "fr-k10-q4",
+        "module_id": "fr-k10-m06",
+        "level": "B1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"influence\" (/ɛ̃.fly.ɑ̃s/)?",
+        "options": [
+          "membandingkan",
+          "memutuskan",
+          "pengaruh",
+          "salah paham"
+        ],
+        "answer": "pengaruh",
+        "explanation_id": "\"influence\" (/ɛ̃.fly.ɑ̃s/) berarti \"pengaruh\". Contoh: Le cinéma a une grande influence. (Sinema punya pengaruh yang besar.)"
+      },
+      {
+        "id": "fr-k10-q5",
+        "module_id": "fr-k10-m07",
+        "level": "B2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"défi\" (/de.fi/)?",
+        "options": [
+          "keunggulan",
+          "namun demikian",
+          "tantangan",
+          "wajib / esensial"
+        ],
+        "answer": "tantangan",
+        "explanation_id": "\"défi\" (/de.fi/) berarti \"tantangan\". Contoh: C'est un défi passionnant. (Ini tantangan yang menarik.)"
+      }
+    ],
+    "dialogs": [],
+    "readings": [],
+    "grammar": []
+  },
+  {
+    "schema_version": "1.0",
+    "language": {
+      "code": "nl",
+      "name_id": "Belanda",
+      "name_native": "Nederlands",
+      "tts_lang": "nl-NL",
+      "roadmap_levels": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    },
+    "modules": [
+      {
+        "id": "nl-k10-m01",
+        "level": "A1",
+        "title": "Dasar & Sapaan",
+        "order": 60,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Dasar & Sapaan\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Belanda"
+        ]
+      },
+      {
+        "id": "nl-k10-m02",
+        "level": "A1",
+        "title": "Waktu & Rutinitas",
+        "order": 61,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Waktu & Rutinitas\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Belanda"
+        ]
+      },
+      {
+        "id": "nl-k10-m03",
+        "level": "A1",
+        "title": "Aktivitas Inti",
+        "order": 62,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Aktivitas Inti\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Belanda"
+        ]
+      },
+      {
+        "id": "nl-k10-m04",
+        "level": "A1",
+        "title": "Travel & Tempat",
+        "order": 63,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Travel & Tempat\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Belanda"
+        ]
+      },
+      {
+        "id": "nl-k10-m05",
+        "level": "A2",
+        "title": "Harian A2",
+        "order": 64,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Harian A2\" pada level A2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Belanda"
+        ]
+      },
+      {
+        "id": "nl-k10-m06",
+        "level": "B1",
+        "title": "Opini & NT2 B1",
+        "order": 65,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Opini & NT2 B1\" pada level B1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Belanda"
+        ]
+      },
+      {
+        "id": "nl-k10-m07",
+        "level": "B2",
+        "title": "Formal & Lanjutan B2-C1",
+        "order": 66,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Formal & Lanjutan B2-C1\" pada level B2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Belanda"
+        ]
+      },
+      {
+        "id": "nl-k10-m08",
+        "level": "C1",
+        "title": "Formal & Lanjutan B2-C1",
+        "order": 67,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Formal & Lanjutan B2-C1\" pada level C1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Belanda"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "id": "nl-k10-c001",
+        "module_id": "nl-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "de mens",
+        "reading": "/də mɛns/",
+        "romaji": "/də mɛns/",
+        "meaning_id": "manusia / orang",
+        "example_native": "Elk mens leert op zijn eigen tempo.",
+        "example_romaji": "/də mɛns/",
+        "example_id": "Setiap orang belajar dengan ritmenya sendiri.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c002",
+        "module_id": "nl-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "de vriend",
+        "reading": "/də vrint/",
+        "romaji": "/də vrint/",
+        "meaning_id": "teman",
+        "example_native": "Mijn vriend woont in Utrecht.",
+        "example_romaji": "/də vrint/",
+        "example_id": "Teman saya tinggal di Utrecht.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c003",
+        "module_id": "nl-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "de familie",
+        "reading": "/də faˈmili/",
+        "romaji": "/də faˈmili/",
+        "meaning_id": "keluarga",
+        "example_native": "Ik bezoek mijn familie in het weekend.",
+        "example_romaji": "/də faˈmili/",
+        "example_id": "Saya mengunjungi keluarga saya di akhir pekan.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c004",
+        "module_id": "nl-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "de naam",
+        "reading": "/də naːm/",
+        "romaji": "/də naːm/",
+        "meaning_id": "nama",
+        "example_native": "Wat is jouw naam?",
+        "example_romaji": "/də naːm/",
+        "example_id": "Siapa namamu?",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c005",
+        "module_id": "nl-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "vandaag",
+        "reading": "/vɑnˈdaːx/",
+        "romaji": "/vɑnˈdaːx/",
+        "meaning_id": "hari ini",
+        "example_native": "Vandaag is het mooi weer.",
+        "example_romaji": "/vɑnˈdaːx/",
+        "example_id": "Hari ini cuacanya cerah.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c006",
+        "module_id": "nl-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "morgen",
+        "reading": "/ˈmɔrɣə/",
+        "romaji": "/ˈmɔrɣə/",
+        "meaning_id": "besok",
+        "example_native": "Tot morgen!",
+        "example_romaji": "/ˈmɔrɣə/",
+        "example_id": "Sampai besok!",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c007",
+        "module_id": "nl-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "gisteren",
+        "reading": "/ˈɣɪstərə/",
+        "romaji": "/ˈɣɪstərə/",
+        "meaning_id": "kemarin",
+        "example_native": "Gisteren heb ik Nederlands geoefend.",
+        "example_romaji": "/ˈɣɪstərə/",
+        "example_id": "Kemarin saya berlatih bahasa Belanda.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c008",
+        "module_id": "nl-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "de tijd",
+        "reading": "/də tɛit/",
+        "romaji": "/də tɛit/",
+        "meaning_id": "waktu",
+        "example_native": "Heb je even tijd?",
+        "example_romaji": "/də tɛit/",
+        "example_id": "Apakah kamu ada waktu sebentar?",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c009",
+        "module_id": "nl-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "elke dag",
+        "reading": "/ˈɛlkə dɑx/",
+        "romaji": "/ˈɛlkə dɑx/",
+        "meaning_id": "setiap hari",
+        "example_native": "Ik lees elke dag twintig minuten.",
+        "example_romaji": "/ˈɛlkə dɑx/",
+        "example_id": "Saya membaca dua puluh menit setiap hari.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c010",
+        "module_id": "nl-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "eten",
+        "reading": "/ˈeːtə/",
+        "romaji": "/ˈeːtə/",
+        "meaning_id": "makan",
+        "example_native": "Wat eten we vanavond?",
+        "example_romaji": "/ˈeːtə/",
+        "example_id": "Kita makan apa malam ini?",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c011",
+        "module_id": "nl-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "drinken",
+        "reading": "/ˈdrɪŋkə/",
+        "romaji": "/ˈdrɪŋkə/",
+        "meaning_id": "minum",
+        "example_native": "Ik drink graag een kopje koffie.",
+        "example_romaji": "/ˈdrɪŋkə/",
+        "example_id": "Saya suka minum secangkir kopi.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c012",
+        "module_id": "nl-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "gaan",
+        "reading": "/ɣaːn/",
+        "romaji": "/ɣaːn/",
+        "meaning_id": "pergi",
+        "example_native": "Ik ga met de fiets naar kantoor.",
+        "example_romaji": "/ɣaːn/",
+        "example_id": "Saya pergi ke kantor naik sepeda.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c013",
+        "module_id": "nl-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "kijken",
+        "reading": "/ˈkɛikə/",
+        "romaji": "/ˈkɛikə/",
+        "meaning_id": "melihat / menonton",
+        "example_native": "Ik kijk graag naar Nederlandse series.",
+        "example_romaji": "/ˈkɛikə/",
+        "example_id": "Saya suka menonton serial Belanda.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c014",
+        "module_id": "nl-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "kopen",
+        "reading": "/ˈkoːpə/",
+        "romaji": "/ˈkoːpə/",
+        "meaning_id": "membeli",
+        "example_native": "Ik koop verse bloemen op de markt.",
+        "example_romaji": "/ˈkoːpə/",
+        "example_id": "Saya membeli bunga segar di pasar.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c015",
+        "module_id": "nl-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "het station",
+        "reading": "/hɛt staːˈtsjɔn/",
+        "romaji": "/hɛt staːˈtsjɔn/",
+        "meaning_id": "stasiun",
+        "example_native": "Het station is om de hoek.",
+        "example_romaji": "/hɛt staːˈtsjɔn/",
+        "example_id": "Stasiun berada tepat di tikungan.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c016",
+        "module_id": "nl-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "de fiets",
+        "reading": "/də fits/",
+        "romaji": "/də fits/",
+        "meaning_id": "sepeda",
+        "example_native": "In Nederland heeft iedereen een fiets.",
+        "example_romaji": "/də fits/",
+        "example_id": "Di Belanda semua orang punya sepeda.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c017",
+        "module_id": "nl-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "het water",
+        "reading": "/hɛt ˈʋaːtər/",
+        "romaji": "/hɛt ˈʋaːtər/",
+        "meaning_id": "air",
+        "example_native": "Mag ik een glas water?",
+        "example_romaji": "/hɛt ˈʋaːtər/",
+        "example_id": "Boleh saya minta segelas air?",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c018",
+        "module_id": "nl-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "de prijs",
+        "reading": "/də prɛis/",
+        "romaji": "/də prɛis/",
+        "meaning_id": "harga",
+        "example_native": "De prijs is inclusief btw.",
+        "example_romaji": "/də prɛis/",
+        "example_id": "Harganya sudah termasuk pajak PPN.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c019",
+        "module_id": "nl-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "de straat",
+        "reading": "/də straːt/",
+        "romaji": "/də straːt/",
+        "meaning_id": "jalan",
+        "example_native": "Loop rechtdoor in deze straat.",
+        "example_romaji": "/də straːt/",
+        "example_id": "Jalan lurus menyusuri jalan ini.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c020",
+        "module_id": "nl-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "gratis",
+        "reading": "/ˈɣraːtɪs/",
+        "romaji": "/ˈɣraːtɪs/",
+        "meaning_id": "gratis (serapan sama!)",
+        "example_native": "De toegang tot het park is gratis.",
+        "example_romaji": "/ˈɣraːtɪs/",
+        "example_id": "Masuk ke taman ini gratis.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c021",
+        "module_id": "nl-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "de ervaring",
+        "reading": "/də ɛrˈvaːrɪŋ/",
+        "romaji": "/də ɛrˈvaːrɪŋ/",
+        "meaning_id": "pengalaman",
+        "example_native": "Dat was een leuke ervaring.",
+        "example_romaji": "/də ɛrˈvaːrɪŋ/",
+        "example_id": "Itu pengalaman yang menyenangkan.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c022",
+        "module_id": "nl-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "de afspraak",
+        "reading": "/də ˈɑfspraːk/",
+        "romaji": "/də ˈɑfspraːk/",
+        "meaning_id": "janji temu",
+        "example_native": "Ik wil graag een afspraak maken.",
+        "example_romaji": "/də ˈɑfspraːk/",
+        "example_id": "Saya ingin membuat janji temu.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c023",
+        "module_id": "nl-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "uitleggen",
+        "reading": "/ˈœytˌlɛɣə/",
+        "romaji": "/ˈœytˌlɛɣə/",
+        "meaning_id": "menjelaskan",
+        "example_native": "Kun je dat nog een keer uitleggen?",
+        "example_romaji": "/ˈœytˌlɛɣə/",
+        "example_id": "Bisakah kamu menjelaskan itu sekali lagi?",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c024",
+        "module_id": "nl-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "voorbereiden",
+        "reading": "/ˈvoːrbəˌrɛidə/",
+        "romaji": "/ˈvoːrbəˌrɛidə/",
+        "meaning_id": "mempersiapkan",
+        "example_native": "Ik bereid me voor op het examen.",
+        "example_romaji": "/ˈvoːrbəˌrɛidə/",
+        "example_id": "Saya sedang mempersiapkan diri untuk ujian.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c025",
+        "module_id": "nl-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "de gewoonte",
+        "reading": "/də ɣəˈʋoːntə/",
+        "romaji": "/də ɣəˈʋoːntə/",
+        "meaning_id": "kebiasaan",
+        "example_native": "Herhalen is een slimme gewoonte.",
+        "example_romaji": "/də ɣəˈʋoːntə/",
+        "example_id": "Mengulang adalah kebiasaan yang cerdas.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c026",
+        "module_id": "nl-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "reizen",
+        "reading": "/ˈrɛizə/",
+        "romaji": "/ˈrɛizə/",
+        "meaning_id": "bepergian / traveling",
+        "example_native": "Ik reis graag met de trein.",
+        "example_romaji": "/ˈrɛizə/",
+        "example_id": "Saya suka bepergian naik kereta.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c027",
+        "module_id": "nl-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "reserveren",
+        "reading": "/ˌreːzərˈveːrə/",
+        "romaji": "/ˌreːzərˈveːrə/",
+        "meaning_id": "memesan / reservasi",
+        "example_native": "We hebben een tafel gereserveerd.",
+        "example_romaji": "/ˌreːzərˈveːrə/",
+        "example_id": "Kami sudah memesan meja.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c028",
+        "module_id": "nl-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "het doel",
+        "reading": "/hɛt dul/",
+        "romaji": "/hɛt dul/",
+        "meaning_id": "tujuan / target",
+        "example_native": "Mijn doel is vloeiend spreken.",
+        "example_romaji": "/hɛt dul/",
+        "example_id": "Target saya adalah berbicara lancar.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c029",
+        "module_id": "nl-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "de hulp",
+        "reading": "/də hʏlp/",
+        "romaji": "/də hʏlp/",
+        "meaning_id": "bantuan",
+        "example_native": "Bedankt voor je snelle hulp!",
+        "example_romaji": "/də hʏlp/",
+        "example_id": "Terima kasih atas bantuan cepatmu!",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c030",
+        "module_id": "nl-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "gezellig",
+        "reading": "/ɣəˈzɛləx/",
+        "romaji": "/ɣəˈzɛləx/",
+        "meaning_id": "hangat / seru bersama",
+        "example_native": "Het was heel gezellig gisteren.",
+        "example_romaji": "/ɣəˈzɛləx/",
+        "example_id": "Kemarin suasananya sangat hangat dan seru.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c031",
+        "module_id": "nl-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "de invloed",
+        "reading": "/də ˈɪnflut/",
+        "romaji": "/də ˈɪnflut/",
+        "meaning_id": "pengaruh",
+        "example_native": "Taal heeft invloed op hoe we denken.",
+        "example_romaji": "/də ˈɪnflut/",
+        "example_id": "Bahasa memengaruhi cara kita berpikir.",
+        "mnemonic": "Topik: Opini & NT2 B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c032",
+        "module_id": "nl-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "het misverstand",
+        "reading": "/hɛt ˈmɪsfərstɑnt/",
+        "romaji": "/hɛt ˈmɪsfərstɑnt/",
+        "meaning_id": "salah paham",
+        "example_native": "Dat was een klein misverstand.",
+        "example_romaji": "/hɛt ˈmɪsfərstɑnt/",
+        "example_id": "Itu hanya salah paham kecil.",
+        "mnemonic": "Topik: Opini & NT2 B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c033",
+        "module_id": "nl-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "volgens mij",
+        "reading": "/ˈvɔlɣəns mɛi/",
+        "romaji": "/ˈvɔlɣəns mɛi/",
+        "meaning_id": "menurut saya",
+        "example_native": "Volgens mij werkt dit prima.",
+        "example_romaji": "/ˈvɔlɣəns mɛi/",
+        "example_id": "Menurut saya, ini bekerja dengan sangat baik.",
+        "mnemonic": "Topik: Opini & NT2 B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c034",
+        "module_id": "nl-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "besluiten",
+        "reading": "/bəˈslœytə/",
+        "romaji": "/bəˈslœytə/",
+        "meaning_id": "memutuskan",
+        "example_native": "Ik heb besloten elke dag te oefenen.",
+        "example_romaji": "/bəˈslœytə/",
+        "example_id": "Saya memutuskan berlatih setiap hari.",
+        "mnemonic": "Topik: Opini & NT2 B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c035",
+        "module_id": "nl-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "de oplossing",
+        "reading": "/də ˈɔplɔsɪŋ/",
+        "romaji": "/də ˈɔplɔsɪŋ/",
+        "meaning_id": "solusi",
+        "example_native": "Dat is een handige oplossing.",
+        "example_romaji": "/də ˈɔplɔsɪŋ/",
+        "example_id": "Itu solusi yang praktis.",
+        "mnemonic": "Topik: Opini & NT2 B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c036",
+        "module_id": "nl-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "vergelijken",
+        "reading": "/vərˈɣəlɛikə/",
+        "romaji": "/vərˈɣəlɛikə/",
+        "meaning_id": "membandingkan",
+        "example_native": "Laten we beide opties vergelijken.",
+        "example_romaji": "/vərˈɣəlɛikə/",
+        "example_id": "Mari kita bandingkan kedua pilihan.",
+        "mnemonic": "Topik: Opini & NT2 B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c037",
+        "module_id": "nl-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "bevestigen",
+        "reading": "/bəˈvɛstɪɣə/",
+        "romaji": "/bəˈvɛstɪɣə/",
+        "meaning_id": "mengonfirmasi",
+        "example_native": "Kunt u de datum bevestigen?",
+        "example_romaji": "/bəˈvɛstɪɣə/",
+        "example_id": "Bisakah Anda mengonfirmasi tanggalnya?",
+        "mnemonic": "Topik: Opini & NT2 B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c038",
+        "module_id": "nl-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "de indruk",
+        "reading": "/də ˈɪndrʏk/",
+        "romaji": "/də ˈɪndrʏk/",
+        "meaning_id": "kesan",
+        "example_native": "Mijn eerste indruk was goed.",
+        "example_romaji": "/də ˈɪndrʏk/",
+        "example_id": "Kesan pertama saya sangat baik.",
+        "mnemonic": "Topik: Opini & NT2 B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c039",
+        "module_id": "nl-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "het resultaat",
+        "reading": "/hɛt reːzʏlˈtaːt/",
+        "romaji": "/hɛt reːzʏlˈtaːt/",
+        "meaning_id": "hasil",
+        "example_native": "Het resultaat is duidelijk zichtbaar.",
+        "example_romaji": "/hɛt reːzʏlˈtaːt/",
+        "example_id": "Hasilnya terlihat jelas.",
+        "mnemonic": "Topik: Opini & NT2 B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c040",
+        "module_id": "nl-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "meenemen",
+        "reading": "/ˈmeːˌneːmə/",
+        "romaji": "/ˈmeːˌneːmə/",
+        "meaning_id": "membawa ikut",
+        "example_native": "Neem je jas mee, het wordt koud.",
+        "example_romaji": "/ˈmeːˌneːmə/",
+        "example_id": "Bawa jaketmu, udara akan dingin.",
+        "mnemonic": "Topik: Opini & NT2 B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c041",
+        "module_id": "nl-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "de uitdaging",
+        "reading": "/də ˈœytˌdaːɣɪŋ/",
+        "romaji": "/də ˈœytˌdaːɣɪŋ/",
+        "meaning_id": "tantangan",
+        "example_native": "Ik hou van een goede uitdaging.",
+        "example_romaji": "/də ˈœytˌdaːɣɪŋ/",
+        "example_id": "Saya suka tantangan yang baik.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c042",
+        "module_id": "nl-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "duurzaam",
+        "reading": "/ˈdyːrzaːm/",
+        "romaji": "/ˈdyːrzaːm/",
+        "meaning_id": "berkelanjutan",
+        "example_native": "Duurzaam leven wordt de norm.",
+        "example_romaji": "/ˈdyːrzaːm/",
+        "example_id": "Hidup berkelanjutan menjadi norma baru.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c043",
+        "module_id": "nl-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "verbeteren",
+        "reading": "/vərˈbeːtərə/",
+        "romaji": "/vərˈbeːtərə/",
+        "meaning_id": "meningkatkan",
+        "example_native": "Luisteren verbetert je uitspraak.",
+        "example_romaji": "/vərˈbeːtərə/",
+        "example_id": "Mendengarkan meningkatkan pelafalanmu.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c044",
+        "module_id": "nl-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "het voordeel",
+        "reading": "/hɛt ˈvoːrdeːl/",
+        "romaji": "/hɛt ˈvoːrdeːl/",
+        "meaning_id": "keunggulan",
+        "example_native": "Het grote voordeel is de snelheid.",
+        "example_romaji": "/hɛt ˈvoːrdeːl/",
+        "example_id": "Keunggulan besarnya adalah kecepatannya.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c045",
+        "module_id": "nl-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "hoewel",
+        "reading": "/huˈʋɛl/",
+        "romaji": "/huˈʋɛl/",
+        "meaning_id": "meskipun",
+        "example_native": "Hoewel het druk is, blijf ik oefenen.",
+        "example_romaji": "/huˈʋɛl/",
+        "example_id": "Meskipun sibuk, saya tetap berlatih.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c046",
+        "module_id": "nl-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "echter",
+        "reading": "/ˈɛxtər/",
+        "romaji": "/ˈɛxtər/",
+        "meaning_id": "namun demikian",
+        "example_native": "Het idee is simpel; het werkt echter goed.",
+        "example_romaji": "/ˈɛxtər/",
+        "example_id": "Idenya sederhana; namun demikian, bekerja dengan baik.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c047",
+        "module_id": "nl-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "onvermijdelijk",
+        "reading": "/ˌɔnfərˈmɛidələk/",
+        "romaji": "/ˌɔnfərˈmɛidələk/",
+        "meaning_id": "tidak terhindarkan",
+        "example_native": "Fouten maken is onvermijdelijk.",
+        "example_romaji": "/ˌɔnfərˈmɛidələk/",
+        "example_id": "Membuat kesalahan tidak terhindarkan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c048",
+        "module_id": "nl-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "onmisbaar",
+        "reading": "/ɔnˈmɪsbaːr/",
+        "romaji": "/ɔnˈmɪsbaːr/",
+        "meaning_id": "tak tergantikan",
+        "example_native": "Regelmaat is onmisbaar bij taalstudie.",
+        "example_romaji": "/ɔnˈmɪsbaːr/",
+        "example_id": "Keteraturan tak tergantikan dalam belajar bahasa.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c049",
+        "module_id": "nl-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "nuanceren",
+        "reading": "/nyɑnˈseːrə/",
+        "romaji": "/nyɑnˈseːrə/",
+        "meaning_id": "memberi nuansa halus",
+        "example_native": "We moeten dat beeld nuanceren.",
+        "example_romaji": "/nyɑnˈseːrə/",
+        "example_id": "Kita perlu memberi nuansa halus pada gambaran itu.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "nl-k10-c050",
+        "module_id": "nl-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "relevant",
+        "reading": "/reːləˈvɑnt/",
+        "romaji": "/reːləˈvɑnt/",
+        "meaning_id": "relevan",
+        "example_native": "Dat is een zeer relevante vraag.",
+        "example_romaji": "/reːləˈvɑnt/",
+        "example_id": "Itu pertanyaan yang sangat relevan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "nl-k10-q1",
+        "module_id": "nl-k10-m01",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"de mens\" (/də mɛns/)?",
+        "options": [
+          "besok",
+          "manusia / orang",
+          "nama",
+          "teman"
+        ],
+        "answer": "manusia / orang",
+        "explanation_id": "\"de mens\" (/də mɛns/) berarti \"manusia / orang\". Contoh: Elk mens leert op zijn eigen tempo. (Setiap orang belajar dengan ritmenya sendiri.)"
+      },
+      {
+        "id": "nl-k10-q2",
+        "module_id": "nl-k10-m03",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"drinken\" (/ˈdrɪŋkə/)?",
+        "options": [
+          "membeli",
+          "minum",
+          "pergi",
+          "sepeda"
+        ],
+        "answer": "minum",
+        "explanation_id": "\"drinken\" (/ˈdrɪŋkə/) berarti \"minum\". Contoh: Ik drink graag een kopje koffie. (Saya suka minum secangkir kopi.)"
+      },
+      {
+        "id": "nl-k10-q3",
+        "module_id": "nl-k10-m05",
+        "level": "A2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"de ervaring\" (/də ɛrˈvaːrɪŋ/)?",
+        "options": [
+          "bepergian / traveling",
+          "janji temu",
+          "mempersiapkan",
+          "pengalaman"
+        ],
+        "answer": "pengalaman",
+        "explanation_id": "\"de ervaring\" (/də ɛrˈvaːrɪŋ/) berarti \"pengalaman\". Contoh: Dat was een leuke ervaring. (Itu pengalaman yang menyenangkan.)"
+      },
+      {
+        "id": "nl-k10-q4",
+        "module_id": "nl-k10-m06",
+        "level": "B1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"de invloed\" (/də ˈɪnflut/)?",
+        "options": [
+          "membandingkan",
+          "memutuskan",
+          "pengaruh",
+          "salah paham"
+        ],
+        "answer": "pengaruh",
+        "explanation_id": "\"de invloed\" (/də ˈɪnflut/) berarti \"pengaruh\". Contoh: Taal heeft invloed op hoe we denken. (Bahasa memengaruhi cara kita berpikir.)"
+      },
+      {
+        "id": "nl-k10-q5",
+        "module_id": "nl-k10-m07",
+        "level": "B2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"de uitdaging\" (/də ˈœytˌdaːɣɪŋ/)?",
+        "options": [
+          "berkelanjutan",
+          "keunggulan",
+          "namun demikian",
+          "tantangan"
+        ],
+        "answer": "tantangan",
+        "explanation_id": "\"de uitdaging\" (/də ˈœytˌdaːɣɪŋ/) berarti \"tantangan\". Contoh: Ik hou van een goede uitdaging. (Saya suka tantangan yang baik.)"
+      }
+    ],
+    "dialogs": [],
+    "readings": [],
+    "grammar": []
+  },
+  {
+    "schema_version": "1.0",
+    "language": {
+      "code": "ru",
+      "name_id": "Rusia",
+      "name_native": "Русский",
+      "tts_lang": "ru-RU",
+      "roadmap_levels": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    },
+    "modules": [
+      {
+        "id": "ru-k10-m01",
+        "level": "A1",
+        "title": "Dasar & Sapaan",
+        "order": 60,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Dasar & Sapaan\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Rusia"
+        ]
+      },
+      {
+        "id": "ru-k10-m02",
+        "level": "A1",
+        "title": "Waktu & Rutinitas",
+        "order": 61,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Waktu & Rutinitas\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Rusia"
+        ]
+      },
+      {
+        "id": "ru-k10-m03",
+        "level": "A1",
+        "title": "Aktivitas Inti",
+        "order": 62,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Aktivitas Inti\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Rusia"
+        ]
+      },
+      {
+        "id": "ru-k10-m04",
+        "level": "A1",
+        "title": "Travel & Tempat",
+        "order": 63,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Travel & Tempat\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Rusia"
+        ]
+      },
+      {
+        "id": "ru-k10-m05",
+        "level": "A2",
+        "title": "Harian A2",
+        "order": 64,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Harian A2\" pada level A2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Rusia"
+        ]
+      },
+      {
+        "id": "ru-k10-m06",
+        "level": "B1",
+        "title": "Opini & Media B1",
+        "order": 65,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Opini & Media B1\" pada level B1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Rusia"
+        ]
+      },
+      {
+        "id": "ru-k10-m07",
+        "level": "B2",
+        "title": "Formal & Lanjutan B2-C1",
+        "order": 66,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Formal & Lanjutan B2-C1\" pada level B2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Rusia"
+        ]
+      },
+      {
+        "id": "ru-k10-m08",
+        "level": "C1",
+        "title": "Formal & Lanjutan B2-C1",
+        "order": 67,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Formal & Lanjutan B2-C1\" pada level C1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Rusia"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "id": "ru-k10-c001",
+        "module_id": "ru-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "человек",
+        "reading": "chelovek",
+        "romaji": "chelovek",
+        "meaning_id": "orang / manusia",
+        "example_native": "Он очень добрый человек.",
+        "example_romaji": "chelovek",
+        "example_id": "Dia adalah orang yang sangat baik hati.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c002",
+        "module_id": "ru-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "друг",
+        "reading": "drug",
+        "romaji": "drug",
+        "meaning_id": "teman",
+        "example_native": "Мой друг живёт в Москве.",
+        "example_romaji": "drug",
+        "example_id": "Teman saya tinggal di Moskow.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c003",
+        "module_id": "ru-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "семья",
+        "reading": "semya",
+        "romaji": "semya",
+        "meaning_id": "keluarga",
+        "example_native": "У меня большая семья.",
+        "example_romaji": "semya",
+        "example_id": "Saya punya keluarga besar.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c004",
+        "module_id": "ru-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "имя",
+        "reading": "imya",
+        "romaji": "imya",
+        "meaning_id": "nama",
+        "example_native": "Как вас зовут?",
+        "example_romaji": "imya",
+        "example_id": "Siapa nama Anda?",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c005",
+        "module_id": "ru-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "сегодня",
+        "reading": "segodnya",
+        "romaji": "segodnya",
+        "meaning_id": "hari ini",
+        "example_native": "Сегодня отличная погода.",
+        "example_romaji": "segodnya",
+        "example_id": "Hari ini cuacanya luar biasa bagus.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c006",
+        "module_id": "ru-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "завтра",
+        "reading": "zavtra",
+        "romaji": "zavtra",
+        "meaning_id": "besok",
+        "example_native": "До встречи завтра!",
+        "example_romaji": "zavtra",
+        "example_id": "Sampai bertemu besok!",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c007",
+        "module_id": "ru-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "вчера",
+        "reading": "vchera",
+        "romaji": "vchera",
+        "meaning_id": "kemarin",
+        "example_native": "Вчера я учил новые слова.",
+        "example_romaji": "vchera",
+        "example_id": "Kemarin saya belajar kosakata baru.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c008",
+        "module_id": "ru-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "время",
+        "reading": "vremya",
+        "romaji": "vremya",
+        "meaning_id": "waktu",
+        "example_native": "У тебя есть время вечером?",
+        "example_romaji": "vremya",
+        "example_id": "Apakah kamu punya waktu malam ini?",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c009",
+        "module_id": "ru-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "каждый день",
+        "reading": "kazhdyy den",
+        "romaji": "kazhdyy den",
+        "meaning_id": "setiap hari",
+        "example_native": "Я занимаюсь каждый день.",
+        "example_romaji": "kazhdyy den",
+        "example_id": "Saya berlatih setiap hari.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c010",
+        "module_id": "ru-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "есть",
+        "reading": "yest",
+        "romaji": "yest",
+        "meaning_id": "makan / ada",
+        "example_native": "Что ты хочешь есть?",
+        "example_romaji": "yest",
+        "example_id": "Kamu ingin makan apa?",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c011",
+        "module_id": "ru-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "пить",
+        "reading": "pit",
+        "romaji": "pit",
+        "meaning_id": "minum",
+        "example_native": "Я люблю пить чёрный чай.",
+        "example_romaji": "pit",
+        "example_id": "Saya suka minum teh hitam.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c012",
+        "module_id": "ru-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "идти",
+        "reading": "idti",
+        "romaji": "idti",
+        "meaning_id": "pergi (jalan kaki)",
+        "example_native": "Я иду в кафе.",
+        "example_romaji": "idti",
+        "example_id": "Saya sedang berjalan kaki ke kafe.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c013",
+        "module_id": "ru-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "смотреть",
+        "reading": "smotret",
+        "romaji": "smotret",
+        "meaning_id": "menonton / melihat",
+        "example_native": "Я смотрю фильм с субтитрами.",
+        "example_romaji": "smotret",
+        "example_id": "Saya menonton film dengan takarir.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c014",
+        "module_id": "ru-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "купить",
+        "reading": "kupit",
+        "romaji": "kupit",
+        "meaning_id": "membeli",
+        "example_native": "Нужно купить билет на поезд.",
+        "example_romaji": "kupit",
+        "example_id": "Saya perlu membeli tiket kereta.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c015",
+        "module_id": "ru-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "метро",
+        "reading": "metro",
+        "romaji": "metro",
+        "meaning_id": "kereta bawah tanah",
+        "example_native": "Метро находится рядом.",
+        "example_romaji": "metro",
+        "example_id": "Metro berada di dekat sini.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c016",
+        "module_id": "ru-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "поезд",
+        "reading": "poyezd",
+        "romaji": "poyezd",
+        "meaning_id": "kereta api",
+        "example_native": "Поезд отправляется в восемь.",
+        "example_romaji": "poyezd",
+        "example_id": "Kereta berangkat pukul delapan.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c017",
+        "module_id": "ru-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "вода",
+        "reading": "voda",
+        "romaji": "voda",
+        "meaning_id": "air",
+        "example_native": "Дайте, пожалуйста, стакан воды.",
+        "example_romaji": "voda",
+        "example_id": "Tolong beri saya segelas air.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c018",
+        "module_id": "ru-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "цена",
+        "reading": "tsena",
+        "romaji": "tsena",
+        "meaning_id": "harga",
+        "example_native": "Какая цена у этой книги?",
+        "example_romaji": "tsena",
+        "example_id": "Berapa harga buku ini?",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c019",
+        "module_id": "ru-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "улица",
+        "reading": "ulitsa",
+        "romaji": "ulitsa",
+        "meaning_id": "jalan",
+        "example_native": "Это очень красивая улица.",
+        "example_romaji": "ulitsa",
+        "example_id": "Ini jalan yang sangat indah.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c020",
+        "module_id": "ru-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "магазин",
+        "reading": "magazin",
+        "romaji": "magazin",
+        "meaning_id": "toko",
+        "example_native": "Магазин открыт до десяти.",
+        "example_romaji": "magazin",
+        "example_id": "Toko buka sampai pukul sepuluh.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c021",
+        "module_id": "ru-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "опыт",
+        "reading": "opyt",
+        "romaji": "opyt",
+        "meaning_id": "pengalaman",
+        "example_native": "Это был полезный опыт.",
+        "example_romaji": "opyt",
+        "example_id": "Itu adalah pengalaman yang berguna.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c022",
+        "module_id": "ru-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "встреча",
+        "reading": "vstrecha",
+        "romaji": "vstrecha",
+        "meaning_id": "pertemuan / janji",
+        "example_native": "У нас встреча в три часа.",
+        "example_romaji": "vstrecha",
+        "example_id": "Kita ada pertemuan pukul tiga.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c023",
+        "module_id": "ru-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "объяснить",
+        "reading": "obyasnit",
+        "romaji": "obyasnit",
+        "meaning_id": "menjelaskan",
+        "example_native": "Можете объяснить ещё раз?",
+        "example_romaji": "obyasnit",
+        "example_id": "Bisakah Anda menjelaskan sekali lagi?",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c024",
+        "module_id": "ru-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "подготовка",
+        "reading": "podgotovka",
+        "romaji": "podgotovka",
+        "meaning_id": "persiapan",
+        "example_native": "Подготовка к экзамену идёт хорошо.",
+        "example_romaji": "podgotovka",
+        "example_id": "Persiapan ujian berjalan dengan baik.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c025",
+        "module_id": "ru-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "привычка",
+        "reading": "privychka",
+        "romaji": "privychka",
+        "meaning_id": "kebiasaan",
+        "example_native": "Чтение — отличная привычка.",
+        "example_romaji": "privychka",
+        "example_id": "Membaca adalah kebiasaan yang luar biasa.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c026",
+        "module_id": "ru-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "путешествовать",
+        "reading": "puteshestvovat",
+        "romaji": "puteshestvovat",
+        "meaning_id": "bepergian / traveling",
+        "example_native": "Я мечтаю путешествовать по миру.",
+        "example_romaji": "puteshestvovat",
+        "example_id": "Saya bermimpi berkeliling dunia.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c027",
+        "module_id": "ru-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "бронь",
+        "reading": "bron",
+        "romaji": "bron",
+        "meaning_id": "reservasi",
+        "example_native": "У меня есть бронь в отеле.",
+        "example_romaji": "bron",
+        "example_id": "Saya punya reservasi di hotel.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c028",
+        "module_id": "ru-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "цель",
+        "reading": "tsel",
+        "romaji": "tsel",
+        "meaning_id": "tujuan / target",
+        "example_native": "Моя цель — говорить свободно.",
+        "example_romaji": "tsel",
+        "example_id": "Target saya adalah berbicara dengan lancar.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c029",
+        "module_id": "ru-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "помощь",
+        "reading": "pomoshch",
+        "romaji": "pomoshch",
+        "meaning_id": "bantuan",
+        "example_native": "Большое спасибо за помощь!",
+        "example_romaji": "pomoshch",
+        "example_id": "Terima kasih banyak atas bantuannya!",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c030",
+        "module_id": "ru-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "особенный",
+        "reading": "osobennyy",
+        "romaji": "osobennyy",
+        "meaning_id": "spesial / khusus",
+        "example_native": "Сегодня особенный день.",
+        "example_romaji": "osobennyy",
+        "example_id": "Hari ini adalah hari yang spesial.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c031",
+        "module_id": "ru-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "влияние",
+        "reading": "vliyaniye",
+        "romaji": "vliyaniye",
+        "meaning_id": "pengaruh",
+        "example_native": "Практика оказывает сильное влияние.",
+        "example_romaji": "vliyaniye",
+        "example_id": "Latihan memberikan pengaruh yang kuat.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c032",
+        "module_id": "ru-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "недоразумение",
+        "reading": "nedorazumeniye",
+        "romaji": "nedorazumeniye",
+        "meaning_id": "salah paham",
+        "example_native": "Это было просто недоразумение.",
+        "example_romaji": "nedorazumeniye",
+        "example_id": "Itu hanyalah salah paham belaka.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c033",
+        "module_id": "ru-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "мнение",
+        "reading": "mneniye",
+        "romaji": "mneniye",
+        "meaning_id": "pendapat",
+        "example_native": "По моему мнению, это удобно.",
+        "example_romaji": "mneniye",
+        "example_id": "Menurut pendapat saya, ini praktis.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c034",
+        "module_id": "ru-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "решить",
+        "reading": "reshit",
+        "romaji": "reshit",
+        "meaning_id": "memutuskan / memecahkan",
+        "example_native": "Я решил учить русский каждый день.",
+        "example_romaji": "reshit",
+        "example_id": "Saya memutuskan belajar bahasa Rusia setiap hari.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c035",
+        "module_id": "ru-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "решение",
+        "reading": "resheniye",
+        "romaji": "resheniye",
+        "meaning_id": "solusi / keputusan",
+        "example_native": "Мы нашли простое решение.",
+        "example_romaji": "resheniye",
+        "example_id": "Kami menemukan solusi sederhana.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c036",
+        "module_id": "ru-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "сравнить",
+        "reading": "sravnit",
+        "romaji": "sravnit",
+        "meaning_id": "membandingkan",
+        "example_native": "Давайте сравним два варианта.",
+        "example_romaji": "sravnit",
+        "example_id": "Mari kita bandingkan dua pilihan.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c037",
+        "module_id": "ru-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "подтвердить",
+        "reading": "podtverdit",
+        "romaji": "podtverdit",
+        "meaning_id": "mengonfirmasi",
+        "example_native": "Пожалуйста, подтвердите время.",
+        "example_romaji": "podtverdit",
+        "example_id": "Tolong konfirmasi waktunya.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c038",
+        "module_id": "ru-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "впечатление",
+        "reading": "vpechatleniye",
+        "romaji": "vpechatleniye",
+        "meaning_id": "kesan",
+        "example_native": "Город произвёл сильное впечатление.",
+        "example_romaji": "vpechatleniye",
+        "example_id": "Kota itu meninggalkan kesan yang kuat.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c039",
+        "module_id": "ru-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "результат",
+        "reading": "rezultat",
+        "romaji": "rezultat",
+        "meaning_id": "hasil",
+        "example_native": "Результат превзошёл ожидания.",
+        "example_romaji": "rezultat",
+        "example_id": "Hasilnya melampaui harapan.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c040",
+        "module_id": "ru-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "регулярность",
+        "reading": "regulyarnost",
+        "romaji": "regulyarnost",
+        "meaning_id": "konsistensi",
+        "example_native": "Регулярность важнее скорости.",
+        "example_romaji": "regulyarnost",
+        "example_id": "Konsistensi lebih penting daripada kecepatan.",
+        "mnemonic": "Topik: Opini & Media B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c041",
+        "module_id": "ru-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "вызов",
+        "reading": "vyzov",
+        "romaji": "vyzov",
+        "meaning_id": "tantangan",
+        "example_native": "Это интересный новый вызов.",
+        "example_romaji": "vyzov",
+        "example_id": "Ini adalah tantangan baru yang menarik.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c042",
+        "module_id": "ru-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "однако",
+        "reading": "odnako",
+        "romaji": "odnako",
+        "meaning_id": "namun demikian",
+        "example_native": "Язык сложный, однако очень красивый.",
+        "example_romaji": "odnako",
+        "example_id": "Bahasanya rumit, namun sangat indah.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c043",
+        "module_id": "ru-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "улучшить",
+        "reading": "uluchshit",
+        "romaji": "uluchshit",
+        "meaning_id": "meningkatkan",
+        "example_native": "Повторение помогает улучшить память.",
+        "example_romaji": "uluchshit",
+        "example_id": "Pengulangan membantu meningkatkan daya ingat.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c044",
+        "module_id": "ru-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "преимущество",
+        "reading": "preimushchestvo",
+        "romaji": "preimushchestvo",
+        "meaning_id": "keunggulan",
+        "example_native": "Главное преимущество — работа офлайн.",
+        "example_romaji": "preimushchestvo",
+        "example_id": "Keunggulan utamanya adalah berjalan offline.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c045",
+        "module_id": "ru-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "тенденция",
+        "reading": "tendentsiya",
+        "romaji": "tendentsiya",
+        "meaning_id": "tren",
+        "example_native": "Эта тенденция продолжает расти.",
+        "example_romaji": "tendentsiya",
+        "example_id": "Tren ini terus bertumbuh.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c046",
+        "module_id": "ru-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "неизбежный",
+        "reading": "neizbezhnyy",
+        "romaji": "neizbezhnyy",
+        "meaning_id": "tidak terhindarkan",
+        "example_native": "Ошибки на старте неизбежны.",
+        "example_romaji": "neizbezhnyy",
+        "example_id": "Kesalahan di awal tidak terhindarkan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c047",
+        "module_id": "ru-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "противоречие",
+        "reading": "protivorechiye",
+        "romaji": "protivorechiye",
+        "meaning_id": "kontradiksi",
+        "example_native": "Здесь нет никакого противоречия.",
+        "example_romaji": "protivorechiye",
+        "example_id": "Tidak ada kontradiksi apa pun di sini.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c048",
+        "module_id": "ru-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "незаменимый",
+        "reading": "nezamenimyy",
+        "romaji": "nezamenimyy",
+        "meaning_id": "tak tergantikan",
+        "example_native": "Словарь — незаменимый инструмент.",
+        "example_romaji": "nezamenimyy",
+        "example_id": "Kamus adalah alat yang tak tergantikan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c049",
+        "module_id": "ru-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "несмотря на",
+        "reading": "nesmotrya na",
+        "romaji": "nesmotrya na",
+        "meaning_id": "meskipun",
+        "example_native": "Несмотря на усталость, я позанимался.",
+        "example_romaji": "nesmotrya na",
+        "example_id": "Meskipun lelah, saya tetap berlatih.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "ru-k10-c050",
+        "module_id": "ru-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "существенный",
+        "reading": "sushchestvennyy",
+        "romaji": "sushchestvennyy",
+        "meaning_id": "signifikan / esensial",
+        "example_native": "Это существенный шаг вперёд.",
+        "example_romaji": "sushchestvennyy",
+        "example_id": "Ini adalah langkah maju yang signifikan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "ru-k10-q1",
+        "module_id": "ru-k10-m01",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"человек\" (chelovek)?",
+        "options": [
+          "besok",
+          "nama",
+          "orang / manusia",
+          "teman"
+        ],
+        "answer": "orang / manusia",
+        "explanation_id": "\"человек\" (chelovek) berarti \"orang / manusia\". Contoh: Он очень добрый человек. (Dia adalah orang yang sangat baik hati.)"
+      },
+      {
+        "id": "ru-k10-q2",
+        "module_id": "ru-k10-m03",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"пить\" (pit)?",
+        "options": [
+          "kereta api",
+          "membeli",
+          "minum",
+          "pergi (jalan kaki)"
+        ],
+        "answer": "minum",
+        "explanation_id": "\"пить\" (pit) berarti \"minum\". Contoh: Я люблю пить чёрный чай. (Saya suka minum teh hitam.)"
+      },
+      {
+        "id": "ru-k10-q3",
+        "module_id": "ru-k10-m05",
+        "level": "A2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"опыт\" (opyt)?",
+        "options": [
+          "bepergian / traveling",
+          "pengalaman",
+          "persiapan",
+          "pertemuan / janji"
+        ],
+        "answer": "pengalaman",
+        "explanation_id": "\"опыт\" (opyt) berarti \"pengalaman\". Contoh: Это был полезный опыт. (Itu adalah pengalaman yang berguna.)"
+      },
+      {
+        "id": "ru-k10-q4",
+        "module_id": "ru-k10-m06",
+        "level": "B1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"влияние\" (vliyaniye)?",
+        "options": [
+          "membandingkan",
+          "memutuskan / memecahkan",
+          "pengaruh",
+          "salah paham"
+        ],
+        "answer": "pengaruh",
+        "explanation_id": "\"влияние\" (vliyaniye) berarti \"pengaruh\". Contoh: Практика оказывает сильное влияние. (Latihan memberikan pengaruh yang kuat.)"
+      },
+      {
+        "id": "ru-k10-q5",
+        "module_id": "ru-k10-m07",
+        "level": "B2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"вызов\" (vyzov)?",
+        "options": [
+          "keunggulan",
+          "namun demikian",
+          "tantangan",
+          "tidak terhindarkan"
+        ],
+        "answer": "tantangan",
+        "explanation_id": "\"вызов\" (vyzov) berarti \"tantangan\". Contoh: Это интересный новый вызов. (Ini adalah tantangan baru yang menarik.)"
+      }
+    ],
+    "dialogs": [],
+    "readings": [],
+    "grammar": []
+  },
+  {
+    "schema_version": "1.0",
+    "language": {
+      "code": "th",
+      "name_id": "Thailand",
+      "name_native": "ภาษาไทย",
+      "tts_lang": "th-TH",
+      "roadmap_levels": [
+        "A0",
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    },
+    "modules": [
+      {
+        "id": "th-k10-m01",
+        "level": "A1",
+        "title": "Dasar & Sapaan",
+        "order": 60,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Dasar & Sapaan\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Thailand"
+        ]
+      },
+      {
+        "id": "th-k10-m02",
+        "level": "A1",
+        "title": "Waktu & Rutinitas",
+        "order": 61,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Waktu & Rutinitas\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Thailand"
+        ]
+      },
+      {
+        "id": "th-k10-m03",
+        "level": "A1",
+        "title": "Aktivitas Inti",
+        "order": 62,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Aktivitas Inti\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Thailand"
+        ]
+      },
+      {
+        "id": "th-k10-m04",
+        "level": "A1",
+        "title": "Travel & Tempat",
+        "order": 63,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Travel & Tempat\" pada level A1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Thailand"
+        ]
+      },
+      {
+        "id": "th-k10-m05",
+        "level": "A2",
+        "title": "Harian A2",
+        "order": 64,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Harian A2\" pada level A2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Thailand"
+        ]
+      },
+      {
+        "id": "th-k10-m06",
+        "level": "B1",
+        "title": "Opini & Budaya B1",
+        "order": 65,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Opini & Budaya B1\" pada level B1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Thailand"
+        ]
+      },
+      {
+        "id": "th-k10-m07",
+        "level": "B2",
+        "title": "Formal & Lanjutan B2-C1",
+        "order": 66,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Formal & Lanjutan B2-C1\" pada level B2",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Thailand"
+        ]
+      },
+      {
+        "id": "th-k10-m08",
+        "level": "C1",
+        "title": "Formal & Lanjutan B2-C1",
+        "order": 67,
+        "estimated_minutes": 20,
+        "objectives": [
+          "Menguasai kosakata inti topik \"Formal & Lanjutan B2-C1\" pada level C1",
+          "Melatih pelafalan dan pemakaian kata dalam kalimat kontekstual Thailand"
+        ]
+      }
+    ],
+    "flashcards": [
+      {
+        "id": "th-k10-c001",
+        "module_id": "th-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "ฉัน / ผม",
+        "reading": "chǎn / phǒm",
+        "romaji": "chǎn / phǒm",
+        "meaning_id": "saya (netral / pria)",
+        "example_native": "ผมมาจากอินโดนีเซียครับ",
+        "example_romaji": "chǎn / phǒm",
+        "example_id": "Saya berasal dari Indonesia.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c002",
+        "module_id": "th-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "คน",
+        "reading": "khon",
+        "romaji": "khon",
+        "meaning_id": "orang",
+        "example_native": "คนไทยใจดีมาก",
+        "example_romaji": "khon",
+        "example_id": "Orang Thailand sangat ramah.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c003",
+        "module_id": "th-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "เพื่อน",
+        "reading": "phûean",
+        "romaji": "phûean",
+        "meaning_id": "teman",
+        "example_native": "ไปกินข้าวกับเพื่อน",
+        "example_romaji": "phûean",
+        "example_id": "Pergi makan bersama teman.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c004",
+        "module_id": "th-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "ครอบครัว",
+        "reading": "khrôop-khrua",
+        "romaji": "khrôop-khrua",
+        "meaning_id": "keluarga",
+        "example_native": "ฉันรักครอบครัวมาก",
+        "example_romaji": "khrôop-khrua",
+        "example_id": "Saya sangat menyayangi keluarga saya.",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c005",
+        "module_id": "th-k10-m01",
+        "level": "A1",
+        "category": "frasa",
+        "front": "ชื่อ",
+        "reading": "chûe",
+        "romaji": "chûe",
+        "meaning_id": "nama",
+        "example_native": "คุณชื่ออะไรครับ",
+        "example_romaji": "chûe",
+        "example_id": "Siapa nama Anda?",
+        "mnemonic": "Topik: Dasar & Sapaan (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c006",
+        "module_id": "th-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "วันนี้",
+        "reading": "wan-níi",
+        "romaji": "wan-níi",
+        "meaning_id": "hari ini",
+        "example_native": "วันนี้อากาศดีมาก",
+        "example_romaji": "wan-níi",
+        "example_id": "Hari ini cuacanya sangat bagus.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c007",
+        "module_id": "th-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "พรุ่งนี้",
+        "reading": "phrûng-níi",
+        "romaji": "phrûng-níi",
+        "meaning_id": "besok",
+        "example_native": "เจอกันพรุ่งนี้นะ",
+        "example_romaji": "phrûng-níi",
+        "example_id": "Sampai ketemu besok ya.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c008",
+        "module_id": "th-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "เมื่อวาน",
+        "reading": "mûea-waan",
+        "romaji": "mûea-waan",
+        "meaning_id": "kemarin",
+        "example_native": "เมื่อวานฉันเรียนภาษาไทย",
+        "example_romaji": "mûea-waan",
+        "example_id": "Kemarin saya belajar bahasa Thailand.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c009",
+        "module_id": "th-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "เวลา",
+        "reading": "wee-laa",
+        "romaji": "wee-laa",
+        "meaning_id": "waktu",
+        "example_native": "เย็นนี้มีเวลาไหม",
+        "example_romaji": "wee-laa",
+        "example_id": "Sore ini apakah kamu ada waktu?",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c010",
+        "module_id": "th-k10-m02",
+        "level": "A1",
+        "category": "waktu",
+        "front": "ทุกวัน",
+        "reading": "thúk wan",
+        "romaji": "thúk wan",
+        "meaning_id": "setiap hari",
+        "example_native": "ฉันทบทวนคำศัพท์ทุกวัน",
+        "example_romaji": "thúk wan",
+        "example_id": "Saya mengulas kosakata setiap hari.",
+        "mnemonic": "Topik: Waktu & Rutinitas (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c011",
+        "module_id": "th-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "กิน",
+        "reading": "kin",
+        "romaji": "kin",
+        "meaning_id": "makan",
+        "example_native": "กินข้าวหรือยัง",
+        "example_romaji": "kin",
+        "example_id": "Sudah makan atau belum?",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c012",
+        "module_id": "th-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "ดื่ม",
+        "reading": "dùem",
+        "romaji": "dùem",
+        "meaning_id": "minum",
+        "example_native": "ดื่มกาแฟเย็นสักแก้วไหม",
+        "example_romaji": "dùem",
+        "example_id": "Mau minum segelas es kopi?",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c013",
+        "module_id": "th-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "ไป",
+        "reading": "pai",
+        "romaji": "pai",
+        "meaning_id": "pergi",
+        "example_native": "อยากไปเที่ยวเชียงใหม่",
+        "example_romaji": "pai",
+        "example_id": "Ingin pergi berwisata ke Chiang Mai.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c014",
+        "module_id": "th-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "ดู",
+        "reading": "duu",
+        "romaji": "duu",
+        "meaning_id": "melihat / menonton",
+        "example_native": "ชอบดูซีรีส์ไทยมาก",
+        "example_romaji": "duu",
+        "example_id": "Saya suka sekali menonton serial Thailand.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c015",
+        "module_id": "th-k10-m03",
+        "level": "A1",
+        "category": "kerja",
+        "front": "ซื้อ",
+        "reading": "súe",
+        "romaji": "súe",
+        "meaning_id": "membeli",
+        "example_native": "ไปซื้อผลไม้ที่ตลาด",
+        "example_romaji": "súe",
+        "example_id": "Pergi membeli buah di pasar.",
+        "mnemonic": "Topik: Aktivitas Inti (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c016",
+        "module_id": "th-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "รถไฟฟ้า",
+        "reading": "rót-fai-fáa",
+        "romaji": "rót-fai-fáa",
+        "meaning_id": "kereta BTS / MRT",
+        "example_native": "นั่งรถไฟฟ้าสะดวกมาก",
+        "example_romaji": "rót-fai-fáa",
+        "example_id": "Naik kereta BTS/MRT sangat praktis.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c017",
+        "module_id": "th-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "ร้านอาหาร",
+        "reading": "ráan aa-hǎan",
+        "romaji": "ráan aa-hǎan",
+        "meaning_id": "restoran",
+        "example_native": "ร้านอาหารนี้อร่อยมาก",
+        "example_romaji": "ráan aa-hǎan",
+        "example_id": "Restoran ini sangat enak.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c018",
+        "module_id": "th-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "น้ำ",
+        "reading": "náam",
+        "romaji": "náam",
+        "meaning_id": "air",
+        "example_native": "ขอน้ำเปล่าหนึ่งขวดครับ",
+        "example_romaji": "náam",
+        "example_id": "Minta sebotol air putih, ya.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c019",
+        "module_id": "th-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "ราคา",
+        "reading": "raa-khaa",
+        "romaji": "raa-khaa",
+        "meaning_id": "harga",
+        "example_native": "ราคาไม่แพงเลย",
+        "example_romaji": "raa-khaa",
+        "example_id": "Harganya tidak mahal sama sekali.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c020",
+        "module_id": "th-k10-m04",
+        "level": "A1",
+        "category": "travel",
+        "front": "ถนน",
+        "reading": "thà-nǒn",
+        "romaji": "thà-nǒn",
+        "meaning_id": "jalan",
+        "example_native": "เดินตรงไปตามถนนนี้",
+        "example_romaji": "thà-nǒn",
+        "example_id": "Jalan lurus terus menyusuri jalan ini.",
+        "mnemonic": "Topik: Travel & Tempat (A1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c021",
+        "module_id": "th-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "ประสบการณ์",
+        "reading": "prà-sòp-kaan",
+        "romaji": "prà-sòp-kaan",
+        "meaning_id": "pengalaman",
+        "example_native": "เป็นประสบการณ์ที่ดีมาก",
+        "example_romaji": "prà-sòp-kaan",
+        "example_id": "Ini adalah pengalaman yang sangat baik.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c022",
+        "module_id": "th-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "นัด",
+        "reading": "nát",
+        "romaji": "nát",
+        "meaning_id": "janji temu",
+        "example_native": "วันนี้มีนัดกับเพื่อนตอนเย็น",
+        "example_romaji": "nát",
+        "example_id": "Hari ini saya ada janji dengan teman sore hari.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c023",
+        "module_id": "th-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "อธิบาย",
+        "reading": "à-thí-baai",
+        "romaji": "à-thí-baai",
+        "meaning_id": "menjelaskan",
+        "example_native": "ช่วยอธิบายอีกครั้งได้ไหม",
+        "example_romaji": "à-thí-baai",
+        "example_id": "Bisakah bantu jelaskan sekali lagi?",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c024",
+        "module_id": "th-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "เตรียมตัว",
+        "reading": "triam tua",
+        "romaji": "triam tua",
+        "meaning_id": "mempersiapkan diri",
+        "example_native": "กำลังเตรียมตัวสอบอยู่",
+        "example_romaji": "triam tua",
+        "example_id": "Sedang mempersiapkan diri untuk ujian.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c025",
+        "module_id": "th-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "นิสัย",
+        "reading": "ní-sǎi",
+        "romaji": "ní-sǎi",
+        "meaning_id": "kebiasaan / sifat",
+        "example_native": "การอ่านทุกวันเป็นนิสัยที่ดี",
+        "example_romaji": "ní-sǎi",
+        "example_id": "Membaca setiap hari adalah kebiasaan baik.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c026",
+        "module_id": "th-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "ท่องเที่ยว",
+        "reading": "thông-thîao",
+        "romaji": "thông-thîao",
+        "meaning_id": "berwisata / traveling",
+        "example_native": "ชอบท่องเที่ยวและชิมอาหารท้องถิ่น",
+        "example_romaji": "thông-thîao",
+        "example_id": "Suka berwisata dan mencicipi kuliner lokal.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c027",
+        "module_id": "th-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "จอง",
+        "reading": "joong",
+        "romaji": "joong",
+        "meaning_id": "memesan / reservasi",
+        "example_native": "จองโรงแรมล่วงหน้าแล้ว",
+        "example_romaji": "joong",
+        "example_id": "Sudah memesan hotel sebelumnya.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c028",
+        "module_id": "th-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "เป้าหมาย",
+        "reading": "pâo-mǎai",
+        "romaji": "pâo-mǎai",
+        "meaning_id": "target / tujuan",
+        "example_native": "เป้าหมายคือพูดได้คล่อง",
+        "example_romaji": "pâo-mǎai",
+        "example_id": "Target saya adalah berbicara dengan lancar.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c029",
+        "module_id": "th-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "ช่วย",
+        "reading": "chûai",
+        "romaji": "chûai",
+        "meaning_id": "membantu",
+        "example_native": "ขอบคุณที่ช่วยนะครับ",
+        "example_romaji": "chûai",
+        "example_id": "Terima kasih sudah membantu, ya.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c030",
+        "module_id": "th-k10-m05",
+        "level": "A2",
+        "category": "kosakata",
+        "front": "พิเศษ",
+        "reading": "phí-sèet",
+        "romaji": "phí-sèet",
+        "meaning_id": "spesial / khusus",
+        "example_native": "วันนี้เป็นวันพิเศษ",
+        "example_romaji": "phí-sèet",
+        "example_id": "Hari ini adalah hari yang spesial.",
+        "mnemonic": "Topik: Harian A2 (A2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c031",
+        "module_id": "th-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "อิทธิพล",
+        "reading": "ìt-thí-phon",
+        "romaji": "ìt-thí-phon",
+        "meaning_id": "pengaruh",
+        "example_native": "เพลงมีอิทธิพลต่ออารมณ์มาก",
+        "example_romaji": "ìt-thí-phon",
+        "example_id": "Lagu punya pengaruh besar terhadap perasaan.",
+        "mnemonic": "Topik: Opini & Budaya B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c032",
+        "module_id": "th-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "เข้าใจผิด",
+        "reading": "khâo-jai phìt",
+        "romaji": "khâo-jai phìt",
+        "meaning_id": "salah paham",
+        "example_native": "อย่าเข้าใจผิดนะครับ",
+        "example_romaji": "khâo-jai phìt",
+        "example_id": "Jangan salah paham, ya.",
+        "mnemonic": "Topik: Opini & Budaya B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c033",
+        "module_id": "th-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "เกรงใจ",
+        "reading": "kreng-jai",
+        "romaji": "kreng-jai",
+        "meaning_id": "sungkan / tenggang rasa",
+        "example_native": "ไม่ต้องเกรงใจนะ",
+        "example_romaji": "kreng-jai",
+        "example_id": "Tidak perlu sungkan, ya.",
+        "mnemonic": "Topik: Opini & Budaya B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c034",
+        "module_id": "th-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "ตัดสินใจ",
+        "reading": "tàt-sǐn-jai",
+        "romaji": "tàt-sǐn-jai",
+        "meaning_id": "memutuskan",
+        "example_native": "ตัดสินใจเรียนวันละ 20 นาที",
+        "example_romaji": "tàt-sǐn-jai",
+        "example_id": "Memutuskan belajar dua puluh menit sehari.",
+        "mnemonic": "Topik: Opini & Budaya B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c035",
+        "module_id": "th-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "วิธีแก้",
+        "reading": "wí-thii kâe",
+        "romaji": "wí-thii kâe",
+        "meaning_id": "solusi",
+        "example_native": "เราเจอวิธีแก้ที่ดีแล้ว",
+        "example_romaji": "wí-thii kâe",
+        "example_id": "Kami sudah menemukan solusi yang bagus.",
+        "mnemonic": "Topik: Opini & Budaya B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c036",
+        "module_id": "th-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "เปรียบเทียบ",
+        "reading": "prìap-thîap",
+        "romaji": "prìap-thîap",
+        "meaning_id": "membandingkan",
+        "example_native": "ลองเปรียบเทียบสองวิธีดู",
+        "example_romaji": "prìap-thîap",
+        "example_id": "Coba bandingkan kedua cara ini.",
+        "mnemonic": "Topik: Opini & Budaya B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c037",
+        "module_id": "th-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "ยืนยัน",
+        "reading": "yuen-yan",
+        "romaji": "yuen-yan",
+        "meaning_id": "mengonfirmasi",
+        "example_native": "ขอยืนยันเวลานัดครับ",
+        "example_romaji": "yuen-yan",
+        "example_id": "Saya ingin mengonfirmasi waktu janji temu.",
+        "mnemonic": "Topik: Opini & Budaya B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c038",
+        "module_id": "th-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "ประทับใจ",
+        "reading": "prà-tháp-jai",
+        "romaji": "prà-tháp-jai",
+        "meaning_id": "terkesan",
+        "example_native": "ประทับใจการบริการมาก",
+        "example_romaji": "prà-tháp-jai",
+        "example_id": "Sangat terkesan dengan pelayanannya.",
+        "mnemonic": "Topik: Opini & Budaya B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c039",
+        "module_id": "th-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "ผลลัพธ์",
+        "reading": "phǒn-láp",
+        "romaji": "phǒn-láp",
+        "meaning_id": "hasil",
+        "example_native": "ผลลัพธ์ดีเกินคาด",
+        "example_romaji": "phǒn-láp",
+        "example_id": "Hasilnya melampaui ekspektasi.",
+        "mnemonic": "Topik: Opini & Budaya B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c040",
+        "module_id": "th-k10-m06",
+        "level": "B1",
+        "category": "opini",
+        "front": "สม่ำเสมอ",
+        "reading": "sà-màm-sà-mǒe",
+        "romaji": "sà-màm-sà-mǒe",
+        "meaning_id": "konsisten / rutin",
+        "example_native": "ฝึกอย่างสม่ำเสมอจะเก่งเร็ว",
+        "example_romaji": "sà-màm-sà-mǒe",
+        "example_id": "Berlatih secara konsisten akan membuatmu cepat mahir.",
+        "mnemonic": "Topik: Opini & Budaya B1 (B1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c041",
+        "module_id": "th-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "ความท้าทาย",
+        "reading": "khwaam-tháa-thaai",
+        "romaji": "khwaam-tháa-thaai",
+        "meaning_id": "tantangan",
+        "example_native": "เป็นความท้าทายที่สนุกมาก",
+        "example_romaji": "khwaam-tháa-thaai",
+        "example_id": "Ini tantangan yang sangat seru.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c042",
+        "module_id": "th-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "อย่างไรก็ตาม",
+        "reading": "yàang-rai kôo-taam",
+        "romaji": "yàang-rai kôo-taam",
+        "meaning_id": "namun demikian",
+        "example_native": "แม้จะยาก อย่างไรก็ตามเราจะพยายาม",
+        "example_romaji": "yàang-rai kôo-taam",
+        "example_id": "Meski sulit, namun demikian kita tetap berusaha.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c043",
+        "module_id": "th-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "พัฒนา",
+        "reading": "phát-thá-naa",
+        "romaji": "phát-thá-naa",
+        "meaning_id": "mengembangkan / meningkatkan",
+        "example_native": "อยากพัฒนาทักษะการฟัง",
+        "example_romaji": "phát-thá-naa",
+        "example_id": "Ingin mengembangkan keterampilan mendengar.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c044",
+        "module_id": "th-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "ข้อดี",
+        "reading": "khôo-dii",
+        "romaji": "khôo-dii",
+        "meaning_id": "keunggulan",
+        "example_native": "ข้อดีคือใช้งานออฟไลน์ได้",
+        "example_romaji": "khôo-dii",
+        "example_id": "Keunggulannya adalah bisa dipakai offline.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c045",
+        "module_id": "th-k10-m07",
+        "level": "B2",
+        "category": "akademik",
+        "front": "แนวโน้ม",
+        "reading": "naeo-nóom",
+        "romaji": "naeo-nóom",
+        "meaning_id": "tren",
+        "example_native": "การเรียนออนไลน์มีแนวโน้มเพิ่มขึ้น",
+        "example_romaji": "naeo-nóom",
+        "example_id": "Belajar daring memiliki tren yang terus naik.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (B2).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c046",
+        "module_id": "th-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "หลีกเลี่ยงไม่ได้",
+        "reading": "lìik-lîang mâi dâi",
+        "romaji": "lìik-lîang mâi dâi",
+        "meaning_id": "tidak terhindarkan",
+        "example_native": "การเปลี่ยนแปลงหลีกเลี่ยงไม่ได้",
+        "example_romaji": "lìik-lîang mâi dâi",
+        "example_id": "Perubahan adalah hal yang tidak terhindarkan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c047",
+        "module_id": "th-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "การสื่อสาร",
+        "reading": "kaan-sùe-sǎan",
+        "romaji": "kaan-sùe-sǎan",
+        "meaning_id": "komunikasi",
+        "example_native": "การสื่อสารที่ชัดเจนสำคัญมาก",
+        "example_romaji": "kaan-sùe-sǎan",
+        "example_id": "Komunikasi yang jelas sangatlah penting.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c048",
+        "module_id": "th-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "จำเป็นอย่างยิ่ง",
+        "reading": "jam-pen yàang yîng",
+        "romaji": "jam-pen yàang yîng",
+        "meaning_id": "mutlak diperlukan",
+        "example_native": "พื้นฐานที่แน่นจำเป็นอย่างยิ่ง",
+        "example_romaji": "jam-pen yàang yîng",
+        "example_id": "Fondasi yang kuat mutlak diperlukan.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c049",
+        "module_id": "th-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "แม้ว่า",
+        "reading": "máe-wâa",
+        "romaji": "máe-wâa",
+        "meaning_id": "meskipun",
+        "example_native": "แม้ว่าจะมีเวลาน้อยก็ยังฝึกได้",
+        "example_romaji": "máe-wâa",
+        "example_id": "Meskipun waktunya sedikit, tetap bisa berlatih.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      },
+      {
+        "id": "th-k10-c050",
+        "module_id": "th-k10-m08",
+        "level": "C1",
+        "category": "akademik",
+        "front": "ใจเย็นๆ",
+        "reading": "jai-yen-yen",
+        "romaji": "jai-yen-yen",
+        "meaning_id": "tenang / kepala dingin",
+        "example_native": "ค่อยๆ คุยกัน ใจเย็นๆ นะ",
+        "example_romaji": "jai-yen-yen",
+        "example_id": "Mari bicara pelan-pelan, tetap tenang ya.",
+        "mnemonic": "Topik: Formal & Lanjutan B2-C1 (C1).",
+        "srs": {
+          "ease_factor": 2.5,
+          "interval_days": 0,
+          "repetitions": 0,
+          "due_date": null
+        }
+      }
+    ],
+    "quizzes": [
+      {
+        "id": "th-k10-q1",
+        "module_id": "th-k10-m01",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"ฉัน / ผม\" (chǎn / phǒm)?",
+        "options": [
+          "hari ini",
+          "keluarga",
+          "orang",
+          "saya (netral / pria)"
+        ],
+        "answer": "saya (netral / pria)",
+        "explanation_id": "\"ฉัน / ผม\" (chǎn / phǒm) berarti \"saya (netral / pria)\". Contoh: ผมมาจากอินโดนีเซียครับ (Saya berasal dari Indonesia.)"
+      },
+      {
+        "id": "th-k10-q2",
+        "module_id": "th-k10-m03",
+        "level": "A1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"กิน\" (kin)?",
+        "options": [
+          "kereta BTS / MRT",
+          "makan",
+          "melihat / menonton",
+          "minum"
+        ],
+        "answer": "makan",
+        "explanation_id": "\"กิน\" (kin) berarti \"makan\". Contoh: กินข้าวหรือยัง (Sudah makan atau belum?)"
+      },
+      {
+        "id": "th-k10-q3",
+        "module_id": "th-k10-m05",
+        "level": "A2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"ประสบการณ์\" (prà-sòp-kaan)?",
+        "options": [
+          "berwisata / traveling",
+          "janji temu",
+          "mempersiapkan diri",
+          "pengalaman"
+        ],
+        "answer": "pengalaman",
+        "explanation_id": "\"ประสบการณ์\" (prà-sòp-kaan) berarti \"pengalaman\". Contoh: เป็นประสบการณ์ที่ดีมาก (Ini adalah pengalaman yang sangat baik.)"
+      },
+      {
+        "id": "th-k10-q4",
+        "module_id": "th-k10-m06",
+        "level": "B1",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"อิทธิพล\" (ìt-thí-phon)?",
+        "options": [
+          "membandingkan",
+          "memutuskan",
+          "pengaruh",
+          "salah paham"
+        ],
+        "answer": "pengaruh",
+        "explanation_id": "\"อิทธิพล\" (ìt-thí-phon) berarti \"pengaruh\". Contoh: เพลงมีอิทธิพลต่ออารมณ์มาก (Lagu punya pengaruh besar terhadap perasaan.)"
+      },
+      {
+        "id": "th-k10-q5",
+        "module_id": "th-k10-m07",
+        "level": "B2",
+        "type": "multiple_choice",
+        "prompt": "Apa arti dari \"ความท้าทาย\" (khwaam-tháa-thaai)?",
+        "options": [
+          "keunggulan",
+          "namun demikian",
+          "tantangan",
+          "tidak terhindarkan"
+        ],
+        "answer": "tantangan",
+        "explanation_id": "\"ความท้าทาย\" (khwaam-tháa-thaai) berarti \"tantangan\". Contoh: เป็นความท้าทายที่สนุกมาก (Ini tantangan yang sangat seru.)"
+      }
+    ],
+    "dialogs": [],
+    "readings": [],
+    "grammar": []
   }
 ];
 })(window);
