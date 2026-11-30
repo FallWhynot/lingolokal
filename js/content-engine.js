@@ -907,7 +907,9 @@
     if (!pack || !lesson) return [];
     const rng = makeRng(`${pack.language && pack.language.code}|${lesson.id}|prod`);
     const cards = lesson.cards || [];
-    const withEx = shuffle(cards.filter((c) => c.example_native && c.example_id), rng);
+    const withFullEx = shuffle(cards.filter((c) => c.example_native && c.example_id), rng);
+    const withNativeOnly = shuffle(cards.filter((c) => c.example_native && !c.example_id), rng);
+    const withEx = withFullEx.concat(withNativeOnly);
     const items = [];
 
     // 1. Up to 4 Sentence Builder (Word Order) tasks
@@ -919,16 +921,17 @@
       if (scrambled.join('|') === tokens.join('|') && tokens.length > 1) {
         scrambled = tokens.slice(1).concat(tokens[0]);
       }
+      const guideText = c.example_id || `Susun kalimat memakai "${c.front}" (${c.meaning_id})`;
       items.push({
         id: `prod-bld-${lesson.id}-${c.id}`,
         kind: 'builder',
         prompt: `Susun potongan berikut menjadi kalimat yang benar:`,
-        translation_id: c.example_id,
+        translation_id: guideText,
         speakText: c.example_native,
         correctTokens: tokens,
         scrambledTokens: scrambled,
         answerText: c.example_native,
-        explanation: `Kalimat lengkap: "${c.example_native}" (${c.example_id}).`
+        explanation: `Kalimat lengkap: "${c.example_native}"${c.example_id ? ` (${c.example_id})` : ` · Kata kunci: ${c.front} = ${c.meaning_id}`}.`
       });
     }
 

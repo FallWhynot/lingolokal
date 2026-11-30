@@ -288,7 +288,10 @@
     const extras = (global.LingoData && Array.isArray(global.LingoData.EXTRA_PACKS))
       ? global.LingoData.EXTRA_PACKS
       : [];
-    extras.forEach((pack) => {
+    const megas = (global.LingoData && Array.isArray(global.LingoData.MEGA_PACKS))
+      ? global.LingoData.MEGA_PACKS
+      : [];
+    extras.concat(megas).forEach((pack) => {
       try {
         mergePack(targetState, deepClone(pack), true);
       } catch (_err) {

@@ -1780,6 +1780,10 @@
     const pct = syllabus.length > 0 ? Math.round((passedCount / syllabus.length) * 100) : 0;
     const totalCards = pack.flashcards.filter((c) => c.module_id === mod.id).length;
     const title = cleanModuleTitle(mod);
+    const q = String(ui.syllabusQuery || '').trim().toLowerCase();
+    const visibleUnits = q
+      ? syllabus.filter((u) => u.title.toLowerCase().includes(q) || (u.topicLabel && u.topicLabel.toLowerCase().includes(q)) || String(u.unitNumber) === q)
+      : syllabus;
 
     return `
       <div class="lesson-shell">
@@ -1800,10 +1804,16 @@
           <div class="progress-track" style="height:8px;">
             <div class="progress-fill jade" style="width:${pct}%"></div>
           </div>
+          ${syllabus.length > 5 ? `
+            <div style="margin-top:14px;">
+              <label for="syllabus-search" class="sr-only">Cari topik pertemuan</label>
+              <input id="syllabus-search" type="search" class="phonetic-input" value="${esc(ui.syllabusQuery || '')}" placeholder="Cari topik pertemuan (mis. Kuliner, Travel, Bisnis)...">
+            </div>
+          ` : ''}
         </article>
 
         <div class="syllabus-grid">
-          ${syllabus.map((u) => {
+          ${visibleUnits.length ? visibleUnits.map((u) => {
             const rec = lessonMap[u.id] || null;
             const passed = Boolean(rec && rec.passed);
             const best = rec && typeof rec.bestScore === 'number' ? rec.bestScore : null;
@@ -1835,7 +1845,12 @@
                 </div>
               </article>
             `;
-          }).join('')}
+          }).join('') : `
+            <div class="empty-state" style="grid-column:1 / -1;">
+              <h2>Topik pertemuan tidak ditemukan</h2>
+              <p>Coba kata kunci lain atau kosongkan kolom pencarian untuk melihat semua ${syllabus.length} pertemuan.</p>
+            </div>
+          `}
         </div>
       </div>
     `;
@@ -6631,6 +6646,11 @@
         ui.grammarQuery = ev.target.value;
         renderView();
         const el = document.getElementById('grammar-search');
+        if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
+      } else if (id === 'syllabus-search') {
+        ui.syllabusQuery = ev.target.value;
+        renderView();
+        const el = document.getElementById('syllabus-search');
         if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
       } else if (id === 'dict-search') {
         ui.dictQuery = ev.target.value;
