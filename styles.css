@@ -584,6 +584,7 @@ h1, h2, h3, h4, p, ul, ol {
   min-width: 0;
 }
 
+.topbar-home-mobile,
 .topbar-lang-mobile {
   display: none;
 }
@@ -2220,6 +2221,11 @@ dialog::backdrop {
 
   .sidebar {
     display: none;
+  }
+
+  .topbar-home-mobile {
+    display: inline-flex;
+    flex-shrink: 0;
   }
 
   .topbar-lang-mobile {
@@ -5412,10 +5418,23 @@ body {
     display: flex;
   }
 
+  .topbar-left {
+    flex: 1 1 auto;
+    min-width: 0;
+    gap: 6px;
+  }
+
+  .topbar-home-mobile {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+  }
+
   .topbar-lang-mobile {
     order: 1;
     flex: 1 1 auto;
     min-width: 0;
+    max-width: 175px;
     width: auto;
   }
 
@@ -5426,8 +5445,8 @@ body {
   .topbar-lang-mobile .lang-trigger.compact {
     width: 100%;
     min-height: 44px;
-    padding: 6px 10px;
-    gap: 8px;
+    padding: 5px 8px;
+    gap: 6px;
   }
 
   .topbar-lang-mobile .lang-trigger-native {
@@ -5435,16 +5454,16 @@ body {
   }
 
   .topbar-lang-mobile .lang-trigger-name {
-    font-size: 0.88rem;
+    font-size: 0.84rem;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
   }
 
   .topbar-lang-mobile .lang-trigger-stamp {
-    width: 28px;
-    height: 28px;
-    font-size: 0.74rem;
+    width: 24px;
+    height: 24px;
+    font-size: 0.7rem;
   }
 
   .topbar-right {
