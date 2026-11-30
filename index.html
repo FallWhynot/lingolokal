@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Naskh+Arabic:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Noto+Sans+KR:wght@400;500&family=Noto+Sans+SC:wght@400;500&family=Noto+Sans+Thai:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=24">
+  <link rel="stylesheet" href="./styles.css?v=25">
   <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script defer src="./data/catalog.js"></script>
   <script defer src="./data/scripts.js"></script>
@@ -38,16 +38,56 @@
   <script defer src="./data/mega-packs.js?v=22"></script>
   <script defer src="./js/storage.js?v=22"></script>
   <script defer src="./js/content-engine.js?v=22"></script>
-  <script defer src="./js/app.js?v=24"></script>
+  <script defer src="./js/app.js?v=25"></script>
 </head>
-<body>
+<body data-mode="home">
+  <script>
+    try {
+      if (localStorage.getItem('skip-homepage') === '1') {
+        document.body.dataset.mode = 'app';
+      }
+    } catch (_e) {}
+  </script>
   <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- Neo-Brutalist Homepage (Landing Layer) -->
+  <div id="home-landing" class="home-landing">
+    <header class="home-nav">
+      <div class="home-nav-inner">
+        <a href="#home-top" class="brand-link" data-action="home-scroll-top">
+          <span class="brand-mark" aria-hidden="true">LL</span>
+          <span class="brand-text">
+            <span class="brand-name">LingoLokal</span>
+            <span class="brand-sub">Studio 11 Bahasa</span>
+          </span>
+        </a>
+        <nav class="home-nav-links" aria-label="Navigasi beranda utama">
+          <a href="#home-languages" class="home-nav-link">11 Bahasa</a>
+          <a href="#home-method" class="home-nav-link">Metode 6 Tahap</a>
+          <a href="#home-features" class="home-nav-link">Keunggulan</a>
+        </nav>
+        <div class="home-nav-actions">
+          <button type="button" id="home-theme-toggle-btn" class="icon-btn" aria-label="Ubah tema warna">
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.354 15.354A9 9 0 0 1 8.646 3.646 9.003 9.003 0 0 0 12 21a9.003 9.003 0 0 0 8.354-5.646Z"/>
+            </svg>
+          </button>
+          <button type="button" id="home-nav-cta" class="btn-primary btn-sm" data-action="home-enter">Masuk Studio</button>
+        </div>
+      </div>
+    </header>
+    <main id="home-main" class="home-main" tabindex="-1"></main>
+  </div>
 
   <div class="app-shell">
     <!-- Desktop Sidebar -->
     <aside class="sidebar" aria-label="Navigasi utama">
       <div class="sidebar-brand">
-        <a href="#dashboard" class="brand-link" data-nav="dashboard">
+        <a href="#home" class="brand-link" data-action="open-homepage" title="Kembali ke Homepage LingoLokal">
           <span class="brand-mark" aria-hidden="true">LL</span>
           <span class="brand-text">
             <span class="brand-name">LingoLokal</span>
@@ -152,10 +192,10 @@
     <div class="Drawer-scroller">
       <nav class="Drawer-sheet" aria-label="Navigasi seluler">
         <div class="drawer-head">
-          <span class="brand-link">
+          <button type="button" class="brand-link brand-link-btn" data-action="open-homepage" title="Kembali ke Homepage LingoLokal">
             <span class="brand-mark" aria-hidden="true">LL</span>
             <span class="brand-name">LingoLokal</span>
-          </span>
+          </button>
           <button type="button" id="drawer-close" class="icon-btn" aria-label="Tutup menu" autofocus>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
               <path d="M18 6 6 18M6 6l12 12"/>

@@ -69,6 +69,8 @@
   // --- Runtime App State ---
   let state = null;
   let currentView = 'dashboard';
+  let appMode = 'home';
+  let cachedHomeStats = null;
   let timerPaused = false;
   let timerInterval = null;
   let unsavedSeconds = 0;
@@ -79,6 +81,8 @@
 
   // Per-view transient UI state
   const ui = {
+    homePreviewLang: 'ja',
+    homePreviewFlipped: false,
     dashFilter: 'all', // all | active | importable
     dashTryInput: '',
     modLevel: 'ALL',
@@ -392,6 +396,21 @@
     applyDarkPalette(valid);
   }
 
+  function getSkipHomepagePref() {
+    try {
+      return global.localStorage.getItem('skip-homepage') === '1';
+    } catch (_e) {
+      return false;
+    }
+  }
+
+  function setSkipHomepagePref(skip) {
+    try {
+      if (skip) global.localStorage.setItem('skip-homepage', '1');
+      else global.localStorage.removeItem('skip-homepage');
+    } catch (_e) {}
+  }
+
   function toggleThemeTwoState() {
     const sys = getSystemTheme();
     const stored = getStoredScheme();
@@ -676,7 +695,7 @@
   function startStudyTimer() {
     if (timerInterval) clearInterval(timerInterval);
     timerInterval = setInterval(() => {
-      if (timerPaused || document.hidden || !state) return;
+      if (timerPaused || document.hidden || !state || appMode !== 'app') return;
       const today = Store.getTodayKey(0);
       const log = Store.ensureDayLog(state, today);
       log.seconds = (log.seconds || 0) + 1;
@@ -1209,6 +1228,313 @@
     const main = document.getElementById('main-content');
     if (main) main.scrollTop = 0;
     global.scrollTo({ top: 0, behavior: 'auto' });
+  }
+
+  // --- Homepage (Landing Layer) ---
+  const HOME_PREVIEW_SAMPLES = {
+    ja: {
+      code: 'ja',
+      tab: 'JP',
+      langName: 'Jepang',
+      word: 'おはようございます',
+      reading: 'ohayou gozaimasu',
+      meaning: 'Selamat pagi (sopan)',
+      example: '先生、おはようございます。',
+      exampleId: 'Selamat pagi, Guru.'
+    },
+    en: {
+      code: 'en',
+      tab: 'EN',
+      langName: 'Inggris',
+      word: 'Consistent',
+      reading: '/kənˈsɪs.tənt/',
+      meaning: 'Konsisten / ajek',
+      example: 'Ten minutes a day builds consistent habits.',
+      exampleId: 'Sepuluh menit sehari membangun kebiasaan konsisten.'
+    },
+    ko: {
+      code: 'ko',
+      tab: 'KO',
+      langName: 'Korea',
+      word: '감사합니다',
+      reading: 'gamsahamnida',
+      meaning: 'Terima kasih (formal)',
+      example: '도와주셔서 감사합니다.',
+      exampleId: 'Terima kasih sudah membantu.'
+    },
+    ar: {
+      code: 'ar',
+      tab: 'AR',
+      langName: 'Arab',
+      word: 'شُكْرًا جَزِيلًا',
+      reading: 'syukran jaziilan',
+      meaning: 'Terima kasih banyak',
+      example: 'شُكْرًا جَزِيلًا عَلَى مُسَاعَدَتِكَ.',
+      exampleId: 'Terima kasih banyak atas bantuanmu.',
+      rtl: true
+    }
+  };
+
+  function computeHomeStats() {
+    if (cachedHomeStats) return cachedHomeStats;
+    let totalCards = 0;
+    let totalUnits = 0;
+    let activeLangCount = 0;
+    const byLang = {};
+    LANGUAGE_CATALOG.forEach((meta) => {
+      const p = state && state.packs && state.packs[meta.code];
+      if (!p) {
+        byLang[meta.code] = { cards: 0, levels: 0, units: 0 };
+        return;
+      }
+      activeLangCount += 1;
+      const cards = Array.isArray(p.flashcards) ? p.flashcards.length : 0;
+      const levels = Array.isArray(p.modules) ? p.modules.length : 0;
+      let units = 0;
+      if (CE && typeof CE.buildLevelSyllabus === 'function' && Array.isArray(p.modules)) {
+        p.modules.forEach((m) => {
+          const syl = CE.buildLevelSyllabus(p, m.id, 22);
+          units += Array.isArray(syl) ? syl.length : (syl && Array.isArray(syl.units) ? syl.units.length : 1);
+        });
+      } else {
+        units = levels;
+      }
+      totalCards += cards;
+      totalUnits += units;
+      byLang[meta.code] = { cards, levels, units };
+    });
+    cachedHomeStats = { activeLangCount, totalCards, totalUnits, byLang };
+    return cachedHomeStats;
+  }
+
+  function setAppMode(mode, opts = {}) {
+    const targetMode = mode === 'home' ? 'home' : 'app';
+    appMode = targetMode;
+    document.body.dataset.mode = targetMode;
+    if (global.LingoDrawer) global.LingoDrawer.close();
+
+    if (targetMode === 'home') {
+      renderHomepage();
+      global.scrollTo({ top: 0, behavior: 'auto' });
+      return;
+    }
+
+    if (opts.lang && LANGUAGE_CATALOG.some((l) => l.code === opts.lang) && opts.lang !== state.activeLang) {
+      state.activeLang = opts.lang;
+      resetViewStateForLang();
+      persistState();
+    }
+    if (opts.view && NAV_ITEMS.some((n) => n.id === opts.view)) {
+      currentView = opts.view;
+      if (currentView === 'writing' && !langSupportsWriting(state.activeLang)) {
+        currentView = 'modules';
+      }
+    }
+    renderChrome();
+    renderView(true);
+    global.scrollTo({ top: 0, behavior: 'auto' });
+    if (opts.openOnboarding && !state.onboardingDone) {
+      requestAnimationFrame(() => openOnboardingModal(false));
+    }
+  }
+
+  function renderHomepage() {
+    const host = document.getElementById('home-main');
+    if (!host || !state) return;
+
+    const stats = computeHomeStats();
+    const activeMeta = getCatalogMeta(state.activeLang);
+    const streakCount = (state.streak && state.streak.count) || 0;
+    const totalProgress = Object.keys(state.srs || {}).length;
+    const isReturning = Boolean(state.onboardingDone || streakCount > 0 || totalProgress > 0);
+
+    const navCta = document.getElementById('home-nav-cta');
+    if (navCta) {
+      navCta.textContent = isReturning ? 'Lanjutkan Belajar' : 'Masuk Studio';
+    }
+
+    const preview = HOME_PREVIEW_SAMPLES[ui.homePreviewLang] || HOME_PREVIEW_SAMPLES.ja;
+    const primaryCtaLabel = isReturning
+      ? `Lanjutkan Belajar (${activeMeta.name_id})`
+      : 'Mulai Belajar Sekarang';
+
+    const numFmt = (n) => Number(n || 0).toLocaleString('id-ID');
+
+    const langCardsHtml = LANGUAGE_CATALOG.map((lang) => {
+      const info = stats.byLang[lang.code] || { cards: 0, levels: 0, units: 0 };
+      const isAct = lang.code === state.activeLang;
+      const hasWriting = langSupportsWriting(lang.code);
+      return `
+        <button type="button" class="home-lang-card ${isAct ? 'is-active-lang' : ''}" data-action="home-pick-lang" data-lang="${esc(lang.code)}">
+          <div class="home-lang-top">
+            <span class="home-lang-stamp" aria-hidden="true">${esc(lang.stamp)}</span>
+            <span class="home-lang-pill">${hasWriting ? 'Aksara & Tulis' : `${info.levels} Level`}</span>
+          </div>
+          <div class="home-lang-name">${esc(lang.name_id)}</div>
+          <div class="home-lang-native">${esc(lang.name_native)}</div>
+          <div class="home-lang-meta">
+            <span>${numFmt(info.cards)} kata</span>
+            <span>${info.units} pertemuan</span>
+          </div>
+        </button>
+      `;
+    }).join('');
+
+    const methodSteps = [
+      { n: '01', title: 'Konsep & Pola', desc: 'Ringkasan tata bahasa atau pola kalimat inti yang langsung terhubung ke kosakata pertemuan.' },
+      { n: '02', title: 'Kosakata Terkelompok', desc: 'Sekitar 20 kata dikelompokkan per tema, lengkap dengan bacaan, arti, dan tombol audio TTS.' },
+      { n: '03', title: 'Recall & Audio', desc: 'Latihan mendengarkan dan tebak arti aktif; kata yang lupa otomatis diulang sampai menempel.' },
+      { n: '04', title: 'Konteks Bacaan', desc: 'Dialog atau bacaan pendek dengan fitur sembunyikan terjemahan dan 3 pertanyaan pemahaman.' },
+      { n: '05', title: 'Produksi Kalimat', desc: 'Susun kata jadi kalimat utuh dan ketik jawaban isian rumpang dengan petunjuk 1 huruf.' },
+      { n: '06', title: 'Ujian Penguasaan', desc: '10 soal campuran dengan ambang lulus 75% dan mode remedial khusus untuk soal yang meleset.' }
+    ];
+
+    host.innerHTML = `
+      <section class="home-hero" id="home-top">
+        <div class="home-hero-copy">
+          <span class="home-eyebrow">
+            <span class="home-eyebrow-dot" aria-hidden="true"></span>
+            100% Offline · Tanpa Akun · ${stats.activeLangCount} Bahasa
+          </span>
+          <h1 class="home-hero-title">Kuasai ${stats.activeLangCount} bahasa langsung di browsermu.</h1>
+          <p class="home-hero-sub">
+            ${numFmt(stats.totalCards)} kosakata terkurasi dalam ${numFmt(stats.totalUnits)} pertemuan 6 tahap, jadwal hafalan SRS, kuis harian, dan latihan aksara non-Latin. Semua tersimpan lokal di perangkatmu.
+          </p>
+          <div class="home-hero-actions">
+            <button type="button" class="btn-primary home-cta-lg" data-action="home-enter">${esc(primaryCtaLabel)}</button>
+            <a href="#home-languages" class="btn-secondary home-cta-lg">Pilih dari ${stats.activeLangCount} Bahasa</a>
+          </div>
+          ${isReturning ? `
+            <div class="home-resume-note">
+              <span>Progres lokal aktif:</span>
+              <strong>${esc(activeMeta.name_id)}</strong>
+              <span>·</span>
+              <span>Streak ${streakCount} hari</span>
+            </div>
+          ` : ''}
+        </div>
+
+        <aside class="home-preview-shell" aria-label="Pratinjau kartu hafalan interaktif">
+          <div class="home-preview-head">
+            <span class="home-preview-label">Coba Kartu Langsung</span>
+            <div class="home-preview-tabs" role="tablist" aria-label="Pilih contoh bahasa">
+              ${Object.values(HOME_PREVIEW_SAMPLES).map((item) => `
+                <button type="button" class="home-preview-tab ${item.code === preview.code ? 'active' : ''}" data-action="home-preview-lang" data-lang="${item.code}" aria-selected="${item.code === preview.code}">${item.tab}</button>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="home-preview-card ${ui.homePreviewFlipped ? 'is-flipped' : ''}" role="button" tabindex="0" data-action="home-preview-flip" aria-label="Balik kartu pratinjau">
+            ${ui.homePreviewFlipped ? `
+              <div class="home-preview-meaning">${esc(preview.meaning)}</div>
+              <div class="home-preview-reading">${esc(preview.reading)}</div>
+              <div class="home-preview-example" ${preview.rtl ? 'dir="rtl"' : ''}>${esc(preview.example)}</div>
+              <div class="home-preview-hint">${esc(preview.exampleId)}</div>
+            ` : `
+              <div class="home-preview-word" ${preview.rtl ? 'dir="rtl"' : ''}>${esc(preview.word)}</div>
+              <div class="home-preview-reading">${esc(preview.reading)}</div>
+              <div class="home-preview-hint">Klik kartu untuk melihat arti & contoh kalimat</div>
+            `}
+          </div>
+
+          <div class="home-preview-foot">
+            <button type="button" class="btn-secondary btn-sm" data-speak="${esc(preview.word)}" data-speak-lang="${esc(preview.code)}">Dengar Pelafalan</button>
+            <button type="button" class="btn-ghost btn-sm" data-action="home-pick-lang" data-lang="${esc(preview.code)}">Mulai ${esc(preview.langName)} &rarr;</button>
+          </div>
+        </aside>
+      </section>
+
+      <section class="home-stats-strip" aria-label="Ringkasan isi kurikulum">
+        <div class="home-stat-box">
+          <span class="home-stat-val">${stats.activeLangCount} Bahasa</span>
+          <span class="home-stat-lbl">Asia, Eropa & Timur Tengah</span>
+        </div>
+        <div class="home-stat-box">
+          <span class="home-stat-val">${numFmt(stats.totalCards)}</span>
+          <span class="home-stat-lbl">Kosakata unik + contoh kalimat</span>
+        </div>
+        <div class="home-stat-box">
+          <span class="home-stat-val">${numFmt(stats.totalUnits)}</span>
+          <span class="home-stat-lbl">Pertemuan kelas 6 tahap</span>
+        </div>
+        <div class="home-stat-box">
+          <span class="home-stat-val">0 Login</span>
+          <span class="home-stat-lbl">100% lokal di IndexedDB</span>
+        </div>
+      </section>
+
+      <section class="home-section" id="home-languages">
+        <div class="home-section-head">
+          <div>
+            <h2 class="home-section-title">Pilih Bahasa yang Ingin Kamu Pelajari</h2>
+            <p class="home-section-sub">Klik salah satu kartu untuk langsung masuk ke Studio di bahasa tersebut. Kamu bisa berpindah bahasa kapan saja tanpa kehilangan progres.</p>
+          </div>
+        </div>
+        <div class="home-lang-grid">
+          ${langCardsHtml}
+        </div>
+      </section>
+
+      <section class="home-section" id="home-method">
+        <div class="home-section-head">
+          <div>
+            <h2 class="home-section-title">Alur Kelas 6 Tahap di Setiap Pertemuan</h2>
+            <p class="home-section-sub">Setiap level dipecah menjadi pertemuan padat berisi sekitar 20 kosakata agar belajar terasa terstruktur dari pengenalan sampai produksi kalimat.</p>
+          </div>
+        </div>
+        <div class="home-method-grid">
+          ${methodSteps.map((s) => `
+            <article class="home-method-card">
+              <span class="home-method-num">${s.n}</span>
+              <h3 class="home-method-title">${esc(s.title)}</h3>
+              <p class="home-method-desc">${esc(s.desc)}</p>
+            </article>
+          `).join('')}
+        </div>
+      </section>
+
+      <section class="home-section" id="home-features">
+        <div class="home-section-head">
+          <div>
+            <h2 class="home-section-title">Dirancang untuk Belajar Fokus & Offline</h2>
+            <p class="home-section-sub">Tanpa iklan, tanpa notifikasi paksa, dan tetap berjalan lancar meski koneksi internet sedang mati.</p>
+          </div>
+        </div>
+        <div class="home-pillars-grid">
+          <article class="home-pillar-card">
+            <span class="home-pillar-tag">Offline & PWA</span>
+            <h3 class="home-method-title">Tersimpan Penuh di Perangkatmu</h3>
+            <p class="home-method-desc">Seluruh riwayat belajar, streak, dan kartu pribadi tersimpan di IndexedDB lokal serta bisa diekspor ke file JSON kapan saja.</p>
+          </article>
+          <article class="home-pillar-card">
+            <span class="home-pillar-tag sky">SRS SM-2</span>
+            <h3 class="home-method-title">Pengulangan Terjadwal Pintar</h3>
+            <p class="home-method-desc">Sistem spaced repetition memunculkan ulang kata tepat sebelum terlupa, dilengkapi Sprint 60 Detik dan Kuis Harian.</p>
+          </article>
+          <article class="home-pillar-card">
+            <span class="home-pillar-tag amber">6 Aksara Non-Latin</span>
+            <h3 class="home-method-title">Latihan Kanvas Tulis Aksara</h3>
+            <p class="home-method-desc">Khusus Jepang, Korea, Mandarin, Arab, Rusia, dan Thailand tersedia kanvas latihan menulis aksara dengan panduan transparan.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="home-cta-banner">
+        <div>
+          <h2>Siap mulai sesi belajar pertamamu hari ini?</h2>
+          <p>Masuk ke Studio, pilih levelmu, dan selesaikan satu pertemuan dalam 10 hingga 15 menit.</p>
+        </div>
+        <button type="button" class="btn-primary home-cta-lg" data-action="home-enter">${esc(primaryCtaLabel)}</button>
+      </section>
+
+      <footer class="home-footer">
+        <span><strong>LingoLokal</strong> · Studio Belajar 11 Bahasa Offline</span>
+        <div class="home-footer-links">
+          <button type="button" class="btn-ghost btn-sm" data-action="home-open-settings">Pengaturan & Backup JSON</button>
+          <button type="button" class="btn-ghost btn-sm" data-action="home-enter">Buka Studio</button>
+        </div>
+      </footer>
+    `;
   }
 
   // --- Helper: Guided Beginner Path, Breadcrumbs & Next-Step Footer ---
@@ -5541,6 +5867,14 @@
 
           <div style="border-top:1px solid var(--border);margin-top:14px;padding-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;">
             <div>
+              <span class="field-label-sm" style="margin-bottom:2px;">Halaman Pembuka (Homepage)</span>
+              <p class="kpi-label" style="font-size:0.8rem;">Tampilkan Homepage dulu saat membuka LingoLokal, atau langsung masuk ke Beranda.</p>
+            </div>
+            <button type="button" class="btn-secondary btn-sm" data-action="toggle-skip-home">${getSkipHomepagePref() ? 'Langsung Beranda' : 'Tampilkan Homepage'}</button>
+          </div>
+
+          <div style="border-top:1px solid var(--border);margin-top:14px;padding-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <div>
               <span class="field-label-sm" style="margin-bottom:2px;">Kecepatan Audio Pelafalan</span>
               <p class="kpi-label" style="font-size:0.8rem;">Aktifkan 0.75x agar pelafalan lebih pelan dan jelas untuk pemula.</p>
             </div>
@@ -5683,14 +6017,16 @@
       });
     }
 
-    // Topbar theme toggle
-    const themeBtn = document.getElementById('theme-toggle-btn');
-    if (themeBtn) {
-      themeBtn.addEventListener('click', () => {
-        toggleThemeTwoState();
-        if (currentView === 'settings') renderView();
-      });
-    }
+    // Topbar & Homepage theme toggle
+    ['theme-toggle-btn', 'home-theme-toggle-btn'].forEach((btnId) => {
+      const themeBtn = document.getElementById(btnId);
+      if (themeBtn) {
+        themeBtn.addEventListener('click', () => {
+          toggleThemeTwoState();
+          if (currentView === 'settings') renderView();
+        });
+      }
+    });
 
     // Cross-tab theme sync
     global.addEventListener('storage', (ev) => {
@@ -5723,6 +6059,52 @@
       const action = actEl.getAttribute('data-action');
 
       switch (action) {
+        case 'open-homepage':
+          ev.preventDefault();
+          setAppMode('home');
+          break;
+        case 'home-scroll-top':
+          ev.preventDefault();
+          global.scrollTo({ top: 0, behavior: 'smooth' });
+          break;
+        case 'home-enter':
+          setAppMode('app', { view: currentView || 'dashboard', openOnboarding: !state.onboardingDone });
+          break;
+        case 'home-open-settings':
+          setAppMode('app', { view: 'settings' });
+          break;
+        case 'home-pick-lang': {
+          const code = actEl.getAttribute('data-lang');
+          if (code && LANGUAGE_CATALOG.some((l) => l.code === code)) {
+            if (!state.onboardingDone) {
+              state.onboardingDone = true;
+              persistState();
+            }
+            const gate = Store.getScriptGateStatus(state, code);
+            setAppMode('app', { lang: code, view: gate.unlocked ? 'modules' : 'alphabet' });
+          }
+          break;
+        }
+        case 'home-preview-lang': {
+          const code = actEl.getAttribute('data-lang');
+          if (code && HOME_PREVIEW_SAMPLES[code]) {
+            ui.homePreviewLang = code;
+            ui.homePreviewFlipped = false;
+            renderHomepage();
+          }
+          break;
+        }
+        case 'home-preview-flip':
+          ui.homePreviewFlipped = !ui.homePreviewFlipped;
+          renderHomepage();
+          break;
+        case 'toggle-skip-home': {
+          const next = !getSkipHomepagePref();
+          setSkipHomepagePref(next);
+          renderView();
+          showToast(next ? 'Saat dibuka, LingoLokal akan langsung masuk ke Beranda.' : 'Homepage akan ditampilkan saat LingoLokal dibuka.', 'default');
+          break;
+        }
         case 'dash-filter':
           ui.dashFilter = actEl.getAttribute('data-val');
           renderView();
@@ -7175,8 +7557,11 @@
     renderChrome();
     renderView(true);
     startStudyTimer();
-    if (!state.onboardingDone) {
-      requestAnimationFrame(() => openOnboardingModal(false));
+
+    if (getSkipHomepagePref()) {
+      setAppMode('app', { openOnboarding: !state.onboardingDone });
+    } else {
+      setAppMode('home');
     }
   }
 
