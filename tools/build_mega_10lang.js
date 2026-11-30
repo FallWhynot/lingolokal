@@ -2,6 +2,7 @@
 const fs = require('fs');
 
 const INPUT_FILES = [
+  ['en', 'd:/DNLD/kamus_en_inggris_700.csv'],
   ['ja', 'd:/DNLD/kamus_ja_jepang_700.csv'],
   ['ko', 'd:/DNLD/kamus_ko_korea_700.csv'],
   ['zh', 'd:/DNLD/kamus_zh_mandarin_700.csv'],
@@ -18,6 +19,7 @@ const UNION_CHECK_CSV = 'd:/DNLD/kamus_gabungan_10_bahasa_2000kata.csv';
 const OUT_MEGA_JS = 'C:/Users/HP/.gemini/antigravity/scratch/lingolokal/data/mega-packs.js';
 
 const LANG_META = {
+  en: { code: 'en', name_id: 'Inggris', name_native: 'English', tts_lang: 'en-US', roadmap_levels: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'] },
   ja: { code: 'ja', name_id: 'Jepang', name_native: '日本語', tts_lang: 'ja-JP', roadmap_levels: ['A0', 'N5', 'N4', 'N3', 'N2', 'N1'] },
   ko: { code: 'ko', name_id: 'Korea', name_native: '한국어', tts_lang: 'ko-KR', roadmap_levels: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'] },
   zh: { code: 'zh', name_id: 'Mandarin', name_native: '中文', tts_lang: 'zh-CN', roadmap_levels: ['A0', 'HSK1', 'HSK2', 'HSK3', 'HSK4', 'HSK5', 'HSK6'] },
@@ -61,6 +63,9 @@ function cleanStr(s) {
 // Map 30 raw CSV module topics into 10 clean Macro-Topics + semantic category
 function classifyMacroTopic(rawModule) {
   const m = cleanStr(rawModule).toLowerCase();
+  if (/kosakata inti|fondasi/.test(m)) {
+    return { idx: 0, title: 'Kosakata Inti & Pemakaian Harian', cat: 'kosakata' };
+  }
   if (/salam|sapaan|orang|keluarga|relasi|sosial/.test(m) && !/berita|hukum/.test(m)) {
     return { idx: 1, title: 'Salam, Relasi & Keluarga', cat: 'frasa' };
   }
@@ -172,7 +177,7 @@ INPUT_FILES.forEach(([code]) => {
       });
     }
     const modId = modMap.get(modKey);
-    const rom = r.Romaji || '';
+    const rom = r.Romaji || r.IPA || '';
     const card = {
       id: `${code}-m700-${String(idx + 1).padStart(4, '0')}`,
       module_id: modId,
