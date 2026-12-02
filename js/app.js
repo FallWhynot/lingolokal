@@ -412,6 +412,27 @@
     applyDarkPalette(valid);
   }
 
+  function getStoredUiStyle() {
+    try {
+      const v = global.localStorage.getItem('ui-style');
+      return v === 'brutal' ? 'brutal' : 'flat';
+    } catch (_e) {
+      return 'flat';
+    }
+  }
+
+  function applyUiStyle(style) {
+    document.documentElement.dataset.uiStyle = style === 'brutal' ? 'brutal' : 'flat';
+  }
+
+  function setUiStylePreference(style) {
+    const valid = style === 'brutal' ? 'brutal' : 'flat';
+    try {
+      global.localStorage.setItem('ui-style', valid);
+    } catch (_e) {}
+    applyUiStyle(valid);
+  }
+
   function getSkipHomepagePref() {
     try {
       return global.localStorage.getItem('skip-homepage') === '1';
@@ -6176,6 +6197,14 @@
 
           <div style="border-top:1px solid var(--border);margin-top:14px;padding-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;">
             <div>
+              <span class="field-label-sm" style="margin-bottom:2px;">Efek Bayangan (Gaya Tampilan)</span>
+              <p class="kpi-label" style="font-size:0.8rem;">Mode Datar menghilangkan bayangan keras agar lebih tenang saat belajar. Bayangan tipis tetap ada di menu melayang &amp; modal.</p>
+            </div>
+            <button type="button" class="btn-secondary btn-sm" data-action="toggle-ui-style">${getStoredUiStyle() === 'brutal' ? 'Bayangan: Aktif' : 'Datar (Tanpa Bayangan)'}</button>
+          </div>
+
+          <div style="border-top:1px solid var(--border);margin-top:14px;padding-top:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;">
+            <div>
               <span class="field-label-sm" style="margin-bottom:2px;">Halaman Pembuka (Homepage)</span>
               <p class="kpi-label" style="font-size:0.8rem;">Tampilkan Homepage dulu saat membuka LingoLokal, atau langsung masuk ke Beranda.</p>
             </div>
@@ -6346,6 +6375,9 @@
       } else if (ev.key === 'dark-palette') {
         applyDarkPalette(getStoredDarkPalette());
         if (currentView === 'settings') renderView();
+      } else if (ev.key === 'ui-style') {
+        applyUiStyle(getStoredUiStyle());
+        if (currentView === 'settings') renderView();
       }
     });
 
@@ -6408,6 +6440,13 @@
           ui.homePreviewFlipped = !ui.homePreviewFlipped;
           renderHomepage();
           break;
+        case 'toggle-ui-style': {
+          const next = getStoredUiStyle() === 'brutal' ? 'flat' : 'brutal';
+          setUiStylePreference(next);
+          renderView();
+          showToast(next === 'flat' ? 'Mode Datar (tanpa bayangan) aktif.' : 'Efek bayangan Neo-Brutal diaktifkan.', 'default');
+          break;
+        }
         case 'toggle-skip-home': {
           const next = !getSkipHomepagePref();
           setSkipHomepagePref(next);
@@ -8011,6 +8050,7 @@
   async function init() {
     applyColorScheme(getStoredScheme());
     applyDarkPalette(getStoredDarkPalette());
+    applyUiStyle(getStoredUiStyle());
     initMobileDrawer();
     initDialogs();
     bindGlobalEvents();

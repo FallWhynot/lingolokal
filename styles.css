@@ -8099,3 +8099,94 @@ body[data-mode="app"] .home-landing {
   font-weight: 700;
   color: var(--ink);
 }
+
+/* ==========================================================================
+   FLAT EDITORIAL VISUAL SYSTEM (v30 - Default Zero-Shadow + Soft Overlays)
+   Removes all 128 hard offset shadows on content; keeps subtle elevation only
+   on floating overlays (.lang-menu, .app-dialog, .toast, .Drawer-sheet).
+   Toggleable back to 'brutal' from Pengaturan -> Efek Bayangan.
+   ========================================================================== */
+:root[data-ui-style="flat"] {
+  --shadow-brutal-sm: none;
+  --shadow-brutal: none;
+  --shadow-brutal-lg: none;
+  --shadow-card: none;
+  --shadow-hover: none;
+  --shadow-btn: none;
+  --shadow-modal: light-dark(0 12px 32px rgba(17, 17, 17, 0.14), 0 14px 36px rgba(0, 0, 0, 0.48));
+}
+
+:root[data-ui-style="flat"] *:not(.lang-menu):not(.app-dialog):not(.toast):not(.Drawer-sheet) {
+  box-shadow: none !important;
+}
+
+/* Subtle, calm elevation ONLY for floating overlays */
+:root[data-ui-style="flat"] .lang-menu,
+:root[data-ui-style="flat"] .toast {
+  box-shadow: light-dark(0 10px 26px rgba(17, 17, 17, 0.12), 0 12px 30px rgba(0, 0, 0, 0.45)) !important;
+  border-width: 1.5px;
+}
+
+:root[data-ui-style="flat"] .app-dialog,
+:root[data-ui-style="flat"] .Drawer-sheet {
+  box-shadow: light-dark(0 16px 40px rgba(17, 17, 17, 0.16), 0 18px 44px rgba(0, 0, 0, 0.55)) !important;
+}
+
+/* Refined 2-tier border clarity without shadow noise */
+:root[data-ui-style="flat"] .card,
+:root[data-ui-style="flat"] .kpi-card,
+:root[data-ui-style="flat"] .dialog-bubble,
+:root[data-ui-style="flat"] .home-stat-box,
+:root[data-ui-style="flat"] .home-method-card,
+:root[data-ui-style="flat"] .home-pillar-card,
+:root[data-ui-style="flat"] .daily-goal-card {
+  border-width: 1.5px;
+}
+
+:root[data-ui-style="flat"] .calm-hero,
+:root[data-ui-style="flat"] .home-preview-shell,
+:root[data-ui-style="flat"] .home-cta-banner {
+  border-width: 2px;
+}
+
+/* Calm flat hover states (tint & border emphasis, zero diagonal shadow jumps) */
+:root[data-ui-style="flat"] .nav-btn:hover,
+:root[data-ui-style="flat"] .btn-primary:hover,
+:root[data-ui-style="flat"] .btn-secondary:hover,
+:root[data-ui-style="flat"] .btn-jade:hover,
+:root[data-ui-style="flat"] .icon-btn:hover,
+:root[data-ui-style="flat"] .audio-btn:hover,
+:root[data-ui-style="flat"] .hub-subtab-btn:hover,
+:root[data-ui-style="flat"] .calm-action-card:hover,
+:root[data-ui-style="flat"] .home-nav-link:hover,
+:root[data-ui-style="flat"] .home-lang-card:hover,
+:root[data-ui-style="flat"] .home-preview-card:hover,
+:root[data-ui-style="flat"] .home-preview-tab:hover,
+:root[data-ui-style="flat"] .sb-chip:hover:not(:disabled),
+:root[data-ui-style="flat"] .palette-option-btn:hover,
+:root[data-ui-style="flat"] .module-card:hover,
+:root[data-ui-style="flat"] .syllabus-card:hover,
+:root[data-ui-style="flat"] .quiz-opt-btn:hover,
+:root[data-ui-style="flat"] .sm2-btn:hover {
+  transform: none;
+  border-color: var(--border-strong);
+}
+
+:root[data-ui-style="flat"] .btn-primary:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-border);
+}
+
+:root[data-ui-style="flat"] .calm-action-card:hover,
+:root[data-ui-style="flat"] .home-lang-card:hover,
+:root[data-ui-style="flat"] .syllabus-card:hover {
+  background: var(--surface-subtle);
+  border-color: var(--accent-border);
+}
+
+:root[data-ui-style="flat"] .btn-primary:active,
+:root[data-ui-style="flat"] .btn-secondary:active,
+:root[data-ui-style="flat"] .sb-chip:active:not(:disabled),
+:root[data-ui-style="flat"] .nav-btn:active {
+  transform: scale(0.99);
+}

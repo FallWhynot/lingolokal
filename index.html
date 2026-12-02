@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-ui-style="flat">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,6 +14,8 @@
       if (savedDarkPalette && ['obsidian', 'sumi', 'pine', 'graphite'].indexOf(savedDarkPalette) !== -1) {
         document.documentElement.dataset.darkPalette = savedDarkPalette;
       }
+      var savedUiStyle = localStorage.getItem('ui-style');
+      document.documentElement.dataset.uiStyle = savedUiStyle === 'brutal' ? 'brutal' : 'flat';
     } catch (_e) {}
   </script>
   <title>LingoLokal: Studio Belajar 11 Bahasa Offline</title>
@@ -26,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Naskh+Arabic:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Noto+Sans+KR:wght@400;500&family=Noto+Sans+SC:wght@400;500&family=Noto+Sans+Thai:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=28">
+  <link rel="stylesheet" href="./styles.css?v=30">
   <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script defer src="./data/catalog.js"></script>
   <script defer src="./data/scripts.js"></script>
@@ -39,7 +41,7 @@
   <script defer src="./data/roleplays.js?v=29"></script>
   <script defer src="./js/storage.js?v=27"></script>
   <script defer src="./js/content-engine.js?v=29"></script>
-  <script defer src="./js/app.js?v=29"></script>
+  <script defer src="./js/app.js?v=30"></script></script>
 </head>
 <body data-mode="home">
   <script>
