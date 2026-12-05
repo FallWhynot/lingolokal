@@ -168,6 +168,9 @@
     conjForm: 'ALL',
     conjMode: 'choice', // choice | type
     conjIdx: 0,
+    conjOrder: [],
+    conjOrderKey: '',
+    conjSeed: 0,
     conjPicked: null,
     conjTyped: '',
     conjShowRule: false,
@@ -1208,6 +1211,12 @@
     ui.sbPlaced = [];
     ui.sbChecked = false;
     ui.grammarLevel = 'ALL';
+    ui.conjOrder = [];
+    ui.conjOrderKey = '';
+    ui.conjIdx = 0;
+    ui.conjPicked = null;
+    ui.conjTyped = '';
+    ui.conjShowRule = false;
     rebuildFlashcardQueue();
     rebuildQuizSession();
   }
@@ -5539,11 +5548,42 @@
   // ==========================================================================
   // VIEW: CONJUGATION TRAINER (PELATIH KONJUGASI & POLA BENTUK)
   // ==========================================================================
-  function getFilteredConjugations() {
+  function buildShuffledConjOrder(items, prevFirstId) {
+    const ids = items.map((i) => i.id);
+    for (let i = ids.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const tmp = ids[i];
+      ids[i] = ids[j];
+      ids[j] = tmp;
+    }
+    if (prevFirstId && ids.length > 1 && ids[0] === prevFirstId) {
+      const swapIdx = 1 + Math.floor(Math.random() * (ids.length - 1));
+      const tmp = ids[0];
+      ids[0] = ids[swapIdx];
+      ids[swapIdx] = tmp;
+    }
+    return ids;
+  }
+
+  function getFilteredConjugations(forceShuffle) {
     const langData = CONJUGATION_DATA && CONJUGATION_DATA[state.activeLang];
     if (!langData || !Array.isArray(langData.items)) return [];
-    if (ui.conjForm === 'ALL') return langData.items;
-    return langData.items.filter((i) => i.targetForm === ui.conjForm);
+    const baseList = ui.conjForm === 'ALL'
+      ? langData.items
+      : langData.items.filter((i) => i.targetForm === ui.conjForm);
+    const key = `${state.activeLang}|${ui.conjForm}`;
+    const byId = new Map(baseList.map((i) => [i.id, i]));
+    const needsRebuild = forceShuffle
+      || ui.conjOrderKey !== key
+      || !Array.isArray(ui.conjOrder)
+      || ui.conjOrder.length !== baseList.length
+      || ui.conjOrder.some((id) => !byId.has(id));
+    if (needsRebuild) {
+      const curId = (!forceShuffle ? null : (ui.conjOrder && ui.conjOrder[ui.conjIdx])) || null;
+      ui.conjOrder = buildShuffledConjOrder(baseList, curId);
+      ui.conjOrderKey = key;
+    }
+    return ui.conjOrder.map((id) => byId.get(id)).filter(Boolean);
   }
 
   function renderConjugation() {
@@ -5551,15 +5591,20 @@
     const meta = getCatalogMeta(state.activeLang);
     if (!langData) return renderMissingPackState('Latihan Konjugasi');
 
-    const list = getFilteredConjugations();
+    const list = getFilteredConjugations(false);
     if (ui.conjIdx >= list.length) ui.conjIdx = 0;
     const item = list[ui.conjIdx] || langData.items[0];
     const cStats = (state.conjugationStats && state.conjugationStats[state.activeLang]) || { total: 0, correct: 0, bestStreak: 0 };
     const acc = cStats.total > 0 ? Math.round((cStats.correct / cStats.total) * 100) : 0;
 
-    // Deterministic shuffled options per item
+    // Shuffled options per item + session seed so option positions rotate on refresh
     const rawOpts = [item.answer, ...(item.distractors || [])];
-    const opts = rawOpts.slice().sort((a, b) => ((a.length * 7 + item.id.length) % 13) - ((b.length * 7 + item.id.length) % 13));
+    const seedOffset = (ui.conjSeed || 0) * 5 + ui.conjIdx * 3;
+    const opts = rawOpts.slice().sort((a, b) => {
+      const ha = ((a.length * 11 + a.charCodeAt(0) + seedOffset) % 19);
+      const hb = ((b.length * 11 + b.charCodeAt(0) + seedOffset) % 19);
+      return ha - hb;
+    });
 
     const isAnswered = ui.conjPicked !== null;
     const isCorrect = isAnswered && ui.conjPicked.toLowerCase().trim() === item.answer.toLowerCase().trim();
@@ -5578,9 +5623,15 @@
           <h1 class="page-title">${esc(langData.modeTitle)}</h1>
           <p class="page-sub">${esc(langData.modeSubtitle)}</p>
         </div>
-        <div class="segmented" role="group" aria-label="Mode latihan konjugasi">
-          <button type="button" class="seg-btn ${ui.conjMode === 'choice' ? 'active' : ''}" data-action="conj-mode" data-val="choice">Pilihan Cepat</button>
-          <button type="button" class="seg-btn ${ui.conjMode === 'type' ? 'active' : ''}" data-action="conj-mode" data-val="type">Ketik Jawaban</button>
+        <div class="toolbar-group">
+          <div class="segmented" role="group" aria-label="Mode latihan konjugasi">
+            <button type="button" class="seg-btn ${ui.conjMode === 'choice' ? 'active' : ''}" data-action="conj-mode" data-val="choice">Pilihan Cepat</button>
+            <button type="button" class="seg-btn ${ui.conjMode === 'type' ? 'active' : ''}" data-action="conj-mode" data-val="type">Ketik Jawaban</button>
+          </div>
+          <button type="button" class="btn-secondary btn-sm" data-action="conj-refresh" title="Acak ulang & reset sesi soal">
+            ${ICONS.refresh}
+            <span>Acak / Reset</span>
+          </button>
         </div>
       </div>
 
@@ -7475,11 +7526,24 @@
         // --- Conjugation Trainer ---
         case 'conj-filter-form':
           ui.conjForm = actEl.getAttribute('data-form') || 'ALL';
+          ui.conjSeed = (ui.conjSeed || 0) + 1;
+          getFilteredConjugations(true);
           ui.conjIdx = 0;
           ui.conjPicked = null;
           ui.conjTyped = '';
           ui.conjShowRule = false;
           renderView();
+          break;
+        case 'conj-refresh':
+          ui.conjSeed = (ui.conjSeed || 0) + 1;
+          getFilteredConjugations(true);
+          ui.conjIdx = 0;
+          ui.conjPicked = null;
+          ui.conjTyped = '';
+          ui.conjShowRule = false;
+          ui.conjStreak = 0;
+          renderView();
+          showToast('Soal perubahan kata diacak ulang & sesi direset.', 'default');
           break;
         case 'conj-mode':
           ui.conjMode = actEl.getAttribute('data-val') || 'choice';
